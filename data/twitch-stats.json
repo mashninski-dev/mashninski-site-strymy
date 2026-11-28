@@ -719,14 +719,14 @@
         "categories": [
           {
             "game": "Empire: Total War",
-            "sec": 9348
+            "sec": 9484
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2711,3600,3037,0],
-        "last_seen_at": "2026-11-28T19:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2711,3600,3173,0],
+        "last_seen_at": "2026-11-28T19:52:53Z",
         "started_at": "2026-11-28T17:14:49Z",
         "stream_id": "319408231527",
-        "viewer_sec": 66603,
+        "viewer_sec": 67691,
         "viewers": 8
       },
       "monthly": {
@@ -3849,14 +3849,14 @@
         "categories": [
           {
             "game": "Games + Demos",
-            "sec": 3608
+            "sec": 3744
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,571,3037,0],
-        "last_seen_at": "2026-11-28T19:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,571,3173,0],
+        "last_seen_at": "2026-11-28T19:52:53Z",
         "started_at": "2026-11-28T18:50:29Z",
         "stream_id": "319596942438",
-        "viewer_sec": 23772,
+        "viewer_sec": 24996,
         "viewers": 9
       },
       "monthly": {
@@ -4379,14 +4379,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 41379
+            "sec": 41515
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2342,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3037,0],
-        "last_seen_at": "2026-11-28T19:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2342,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3173,0],
+        "last_seen_at": "2026-11-28T19:52:53Z",
         "started_at": "2026-11-28T08:20:58Z",
         "stream_id": "319589414374",
-        "viewer_sec": 41652,
+        "viewer_sec": 41788,
         "viewers": 1
       },
       "monthly": {
@@ -5031,15 +5031,15 @@
           },
           {
             "game": "Legend of Grimrock",
-            "sec": 593
+            "sec": 729
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,911,0],
-        "last_seen_at": "2026-11-28T19:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1047,0],
+        "last_seen_at": "2026-11-28T19:52:53Z",
         "started_at": "2026-11-28T19:35:26Z",
         "stream_id": "319597800294",
-        "viewer_sec": 1627,
-        "viewers": 4
+        "viewer_sec": 2375,
+        "viewers": 7
       },
       "monthly": {
         "2026-10": {
@@ -5707,20 +5707,7 @@
           "2026-11-01": 312
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Grand Theft Auto VI",
-            "sec": 15537
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1700,3600,3600,3600,3037,0],
-        "last_seen_at": "2026-11-28T19:50:37Z",
-        "started_at": "2026-11-28T15:31:40Z",
-        "stream_id": "319593831782",
-        "viewer_sec": 23382,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-10": {
           "categories": {
@@ -5740,8 +5727,8 @@
         "2026-11": {
           "categories": {
             "Grand Theft Auto VI": {
-              "launches": 6,
-              "minutes": 1955
+              "launches": 7,
+              "minutes": 2216
             },
             "HELLDIVERS": {
               "launches": 1,
@@ -5756,13 +5743,26 @@
               "minutes": 193
             }
           },
-          "hours": [240,219,36,0,0,0,0,0,0,0,0,0,0,0,0,24,120,159,170,120,300,459,379,329],
-          "launches": 9,
-          "minutes": 2554,
-          "viewer_minutes": 9213
+          "hours": [240,219,36,0,0,0,0,0,0,0,0,0,0,0,0,24,120,159,198,180,360,519,432,329],
+          "launches": 10,
+          "minutes": 2815,
+          "viewer_minutes": 9605
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Grand Theft Auto VI",
+              "minutes": 261
+            }
+          ],
+          "ended_at": "2026-11-28T19:52:53Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,60,60,60,53,0],
+          "started_at": "2026-11-28T15:31:40Z",
+          "viewer_minutes": 392,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -7214,14 +7214,14 @@
         "categories": [
           {
             "game": "Escape from Tarkov",
-            "sec": 4003
+            "sec": 4139
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,966,3037,0],
-        "last_seen_at": "2026-11-28T19:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,966,3173,0],
+        "last_seen_at": "2026-11-28T19:52:53Z",
         "started_at": "2026-11-28T18:43:54Z",
         "stream_id": "319596830694",
-        "viewer_sec": 4479,
+        "viewer_sec": 4887,
         "viewers": 3
       },
       "monthly": {
@@ -7450,6 +7450,6 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T19:50:37Z",
+  "updated_at": "2026-11-28T19:52:53Z",
   "viewers_since": "2026-11-02"
 }
