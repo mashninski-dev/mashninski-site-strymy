@@ -719,15 +719,15 @@
         "categories": [
           {
             "game": "Empire: Total War",
-            "sec": 9951
+            "sec": 10440
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2711,3600,3600,40],
-        "last_seen_at": "2026-11-28T20:00:40Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2711,3600,3600,529],
+        "last_seen_at": "2026-11-28T20:08:49Z",
         "started_at": "2026-11-28T17:14:49Z",
         "stream_id": "319408231527",
-        "viewer_sec": 71660,
-        "viewers": 9
+        "viewer_sec": 75816,
+        "viewers": 8
       },
       "monthly": {
         "2026-10": {
@@ -3849,15 +3849,15 @@
         "categories": [
           {
             "game": "Games + Demos",
-            "sec": 4211
+            "sec": 4700
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,571,3600,40],
-        "last_seen_at": "2026-11-28T20:00:40Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,571,3600,529],
+        "last_seen_at": "2026-11-28T20:08:49Z",
         "started_at": "2026-11-28T18:50:29Z",
         "stream_id": "319596942438",
-        "viewer_sec": 28965,
-        "viewers": 8
+        "viewer_sec": 33121,
+        "viewers": 9
       },
       "monthly": {
         "2026-10": {
@@ -4379,14 +4379,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 41982
+            "sec": 42471
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2342,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,40],
-        "last_seen_at": "2026-11-28T20:00:40Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2342,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,529],
+        "last_seen_at": "2026-11-28T20:08:49Z",
         "started_at": "2026-11-28T08:20:58Z",
         "stream_id": "319589414374",
-        "viewer_sec": 42255,
+        "viewer_sec": 42744,
         "viewers": 1
       },
       "monthly": {
@@ -5031,15 +5031,15 @@
           },
           {
             "game": "Legend of Grimrock",
-            "sec": 1196
+            "sec": 1685
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1474,40],
-        "last_seen_at": "2026-11-28T20:00:40Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1474,529],
+        "last_seen_at": "2026-11-28T20:08:49Z",
         "started_at": "2026-11-28T19:35:26Z",
         "stream_id": "319597800294",
-        "viewer_sec": 5410,
-        "viewers": 6
+        "viewer_sec": 8833,
+        "viewers": 8
       },
       "monthly": {
         "2026-10": {
@@ -7188,8 +7188,8 @@
     },
     "yozas_gubka": {
       "followers": {
-        "changed_at": "2026-11-27T20:24:44Z",
-        "count": 13,
+        "changed_at": "2026-11-28T20:08:49Z",
+        "count": 14,
         "daily": {
           "2026-11-16": 0,
           "2026-11-17": 1,
@@ -7210,35 +7210,35 @@
           "2026-11-01": 0
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Escape from Tarkov",
-            "sec": 4606
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,966,3600,40],
-        "last_seen_at": "2026-11-28T20:00:40Z",
-        "started_at": "2026-11-28T18:43:54Z",
-        "stream_id": "319596830694",
-        "viewer_sec": 6288,
-        "viewers": 3
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
             "Escape from Tarkov": {
-              "launches": 16,
-              "minutes": 1077
+              "launches": 17,
+              "minutes": 1162
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,56,60,34,25,16,46,43,0,65,123,172,278,141,15],
-          "launches": 16,
-          "minutes": 1077,
-          "viewer_minutes": 1327
+          "hours": [0,0,0,0,0,0,0,0,0,0,56,60,34,25,16,46,43,0,65,123,172,294,201,24],
+          "launches": 17,
+          "minutes": 1162,
+          "viewer_minutes": 1456
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Escape from Tarkov",
+              "minutes": 85
+            }
+          ],
+          "ended_at": "2026-11-28T20:08:49Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,60,9],
+          "started_at": "2026-11-28T18:43:54Z",
+          "viewer_minutes": 129,
+          "viewers_last": 3
+        },
         {
           "categories": [
             {
@@ -7450,6 +7450,6 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T20:00:40Z",
+  "updated_at": "2026-11-28T20:08:49Z",
   "viewers_since": "2026-11-02"
 }
