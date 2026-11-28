@@ -366,8 +366,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Empire: Total War": {
-          "launches": 3,
-          "minutes": 640
+          "launches": 4,
+          "minutes": 816
         },
         "Gallipoli": {
           "launches": 1,
@@ -389,9 +389,9 @@
       "display_name": "annigilatormg42",
       "followers_end": null,
       "followers_start": 57,
-      "hours": [125,60,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,240,171,37,151,203,299,243],
-      "launches": 10,
-      "minutes": 1959,
+      "hours": [125,60,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,240,171,37,196,263,359,254],
+      "launches": 11,
+      "minutes": 2135,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-31T21:54:22Z",
       "sessions": [
@@ -453,9 +453,15 @@
           "ended_at": "2026-11-27T23:48:29Z",
           "started_at": "2026-11-27T20:44:58Z",
           "viewer_minutes": 858
+        },
+        {
+          "duration_min": 176,
+          "ended_at": "2026-11-28T20:10:41Z",
+          "started_at": "2026-11-28T17:14:49Z",
+          "viewer_minutes": 1279
         }
       ],
-      "viewer_minutes": 8007
+      "viewer_minutes": 9286
     },
     "bel_asch": {
       "added_at": "2026-09-11",
@@ -2780,5 +2786,5 @@
       "viewer_minutes": 1456
     }
   },
-  "updated_at": "2026-11-28T20:08:49Z"
+  "updated_at": "2026-11-28T20:12:12Z"
 }

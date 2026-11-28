@@ -715,20 +715,7 @@
           "2026-11-01": 57
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Empire: Total War",
-            "sec": 10550
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2711,3600,3600,639],
-        "last_seen_at": "2026-11-28T20:10:39Z",
-        "started_at": "2026-11-28T17:14:49Z",
-        "stream_id": "319408231527",
-        "viewer_sec": 76696,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-10": {
           "categories": {
@@ -768,8 +755,8 @@
         "2026-11": {
           "categories": {
             "Empire: Total War": {
-              "launches": 3,
-              "minutes": 640
+              "launches": 4,
+              "minutes": 816
             },
             "Gallipoli": {
               "launches": 1,
@@ -788,13 +775,26 @@
               "minutes": 364
             }
           },
-          "hours": [125,60,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,240,171,37,151,203,299,243],
-          "launches": 10,
-          "minutes": 1959,
-          "viewer_minutes": 8007
+          "hours": [125,60,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,240,171,37,196,263,359,254],
+          "launches": 11,
+          "minutes": 2135,
+          "viewer_minutes": 9286
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Empire: Total War",
+              "minutes": 176
+            }
+          ],
+          "ended_at": "2026-11-28T20:10:41Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,60,60,11],
+          "started_at": "2026-11-28T17:14:49Z",
+          "viewer_minutes": 1279,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -3849,15 +3849,15 @@
         "categories": [
           {
             "game": "Games + Demos",
-            "sec": 4810
+            "sec": 4903
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,571,3600,639],
-        "last_seen_at": "2026-11-28T20:10:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,571,3600,732],
+        "last_seen_at": "2026-11-28T20:12:12Z",
         "started_at": "2026-11-28T18:50:29Z",
         "stream_id": "319596942438",
-        "viewer_sec": 34111,
-        "viewers": 9
+        "viewer_sec": 35134,
+        "viewers": 13
       },
       "monthly": {
         "2026-10": {
@@ -4379,14 +4379,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 42581
+            "sec": 42674
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2342,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,639],
-        "last_seen_at": "2026-11-28T20:10:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2342,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,732],
+        "last_seen_at": "2026-11-28T20:12:12Z",
         "started_at": "2026-11-28T08:20:58Z",
         "stream_id": "319589414374",
-        "viewer_sec": 42854,
+        "viewer_sec": 42947,
         "viewers": 1
       },
       "monthly": {
@@ -5031,14 +5031,14 @@
           },
           {
             "game": "Legend of Grimrock",
-            "sec": 1795
+            "sec": 1888
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1474,639],
-        "last_seen_at": "2026-11-28T20:10:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1474,732],
+        "last_seen_at": "2026-11-28T20:12:12Z",
         "started_at": "2026-11-28T19:35:26Z",
         "stream_id": "319597800294",
-        "viewer_sec": 9768,
+        "viewer_sec": 10605,
         "viewers": 9
       },
       "monthly": {
@@ -7450,6 +7450,6 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T20:10:39Z",
+  "updated_at": "2026-11-28T20:12:12Z",
   "viewers_since": "2026-11-02"
 }

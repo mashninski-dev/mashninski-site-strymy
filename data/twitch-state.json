@@ -338,6 +338,21 @@
       "display_name": "annigilatormg42",
       "history": [
         {
+          "duration_min": 176,
+          "ended_at": "2026-11-28T20:10:41Z",
+          "game": "Empire: Total War",
+          "source": "vod",
+          "started_at": "2026-11-28T17:14:49Z",
+          "stream_id": "319408231527",
+          "title": "Спрабуем збудаваць ЗША)",
+          "vod": {
+            "gone": false,
+            "id": "2943416303",
+            "seen_at": "2026-11-28T20:12:13Z",
+            "url": "https://www.twitch.tv/videos/2943416303"
+          }
+        },
+        {
           "duration_min": 184,
           "ended_at": "2026-11-27T23:48:29Z",
           "game": "Tropico 6",
@@ -621,44 +636,29 @@
             "seen_at": "2026-10-11T17:09:15Z",
             "url": "https://www.twitch.tv/videos/2897901625"
           }
-        },
-        {
-          "duration_min": 137,
-          "ended_at": "2026-10-07T20:58:53Z",
-          "game": "Painkiller",
-          "source": "vod",
-          "started_at": "2026-10-07T18:41:46Z",
-          "stream_id": "318724023015",
-          "title": "Пякельны Містэр Проппер у Чысцілішчы)",
-          "vod": {
-            "gone": false,
-            "id": "2894486388",
-            "seen_at": "2026-10-07T21:00:28Z",
-            "url": "https://www.twitch.tv/videos/2894486388"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 184,
-        "ended_at": "2026-11-27T23:48:29Z",
-        "game": "Tropico 6",
+        "duration_min": 176,
+        "ended_at": "2026-11-28T20:10:41Z",
+        "game": "Empire: Total War",
         "source": "vod",
-        "started_at": "2026-11-27T20:44:58Z",
-        "stream_id": "319518594405",
-        "title": "Будуем Свабоду з калючым дротам ды вышкамі з аўтаматчыкамі))",
+        "started_at": "2026-11-28T17:14:49Z",
+        "stream_id": "319408231527",
+        "title": "Спрабуем збудаваць ЗША)",
         "vod": {
           "gone": false,
-          "id": "2942574341",
-          "seen_at": "2026-11-27T23:50:07Z",
-          "url": "https://www.twitch.tv/videos/2942574341"
+          "id": "2943416303",
+          "seen_at": "2026-11-28T20:12:13Z",
+          "url": "https://www.twitch.tv/videos/2943416303"
         }
       },
       "live": {
-        "game": "Empire: Total War",
-        "since": "2026-11-28T17:14:49Z",
-        "stream_id": "319408231527",
-        "title": "Спрабуем збудаваць ЗША)",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -3563,7 +3563,7 @@
         "since": "2026-11-28T18:50:29Z",
         "stream_id": "319596942438",
         "title": "Усялякае рознае дзіўнае",
-        "viewers": 9
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5752,5 +5752,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-28T20:10:39Z"
+  "updated_at": "2026-11-28T20:12:12Z"
 }
