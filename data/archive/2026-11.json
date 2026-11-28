@@ -1483,8 +1483,8 @@
           "minutes": 262
         },
         "Games + Demos": {
-          "launches": 4,
-          "minutes": 600
+          "launches": 5,
+          "minutes": 775
         },
         "Just Chatting": {
           "launches": 4,
@@ -1506,9 +1506,9 @@
       "display_name": "Nine_Ravens_Cemetery",
       "followers_end": null,
       "followers_start": 304,
-      "hours": [368,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,300,1618,1596],
-      "launches": 27,
-      "minutes": 3954,
+      "hours": [413,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,310,1678,1656],
+      "launches": 28,
+      "minutes": 4129,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-31T22:32:57Z",
       "sessions": [
@@ -1672,9 +1672,15 @@
           "ended_at": "2026-11-27T20:59:08Z",
           "started_at": "2026-11-27T18:59:24Z",
           "viewer_minutes": 814
+        },
+        {
+          "duration_min": 175,
+          "ended_at": "2026-11-28T21:45:25Z",
+          "started_at": "2026-11-28T18:50:29Z",
+          "viewer_minutes": 1696
         }
       ],
-      "viewer_minutes": 31469
+      "viewer_minutes": 33165
     },
     "radyjo_holas": {
       "added_at": "2026-09-11",
@@ -2786,5 +2792,5 @@
       "viewer_minutes": 1456
     }
   },
-  "updated_at": "2026-11-28T20:12:12Z"
+  "updated_at": "2026-11-28T21:47:10Z"
 }

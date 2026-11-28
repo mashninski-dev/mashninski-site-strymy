@@ -3773,8 +3773,8 @@
     },
     "nine_ravens_cemetery": {
       "followers": {
-        "changed_at": "2026-11-25T16:30:50Z",
-        "count": 312,
+        "changed_at": "2026-11-28T21:47:10Z",
+        "count": 313,
         "daily": {
           "2026-10-30": 302,
           "2026-10-31": 304,
@@ -3814,20 +3814,7 @@
           "2026-11-01": 304
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Games + Demos",
-            "sec": 10210
-          }
-        ],
-        "hours_sec": [2439,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,571,3600,3600],
-        "last_seen_at": "2026-11-28T21:40:39Z",
-        "started_at": "2026-11-28T18:50:29Z",
-        "stream_id": "319596942438",
-        "viewer_sec": 98947,
-        "viewers": 10
-      },
+      "in_progress": null,
       "monthly": {
         "2026-10": {
           "categories": {
@@ -3863,8 +3850,8 @@
               "minutes": 262
             },
             "Games + Demos": {
-              "launches": 4,
-              "minutes": 600
+              "launches": 5,
+              "minutes": 775
             },
             "Just Chatting": {
               "launches": 4,
@@ -3883,13 +3870,26 @@
               "minutes": 164
             }
           },
-          "hours": [368,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,300,1618,1596],
-          "launches": 27,
-          "minutes": 3954,
-          "viewer_minutes": 31469
+          "hours": [413,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,310,1678,1656],
+          "launches": 28,
+          "minutes": 4129,
+          "viewer_minutes": 33165
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Games + Demos",
+              "minutes": 175
+            }
+          ],
+          "ended_at": "2026-11-28T21:45:25Z",
+          "hours": [45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,60,60],
+          "started_at": "2026-11-28T18:50:29Z",
+          "viewer_minutes": 1696,
+          "viewers_last": 10
+        },
         {
           "categories": [
             {
@@ -4337,14 +4337,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 47981
+            "sec": 48372
           }
         ],
-        "hours_sec": [2439,0,0,0,0,0,0,0,0,0,0,2342,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-11-28T21:40:39Z",
+        "hours_sec": [2830,0,0,0,0,0,0,0,0,0,0,2342,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-11-28T21:47:10Z",
         "started_at": "2026-11-28T08:20:58Z",
         "stream_id": "319589414374",
-        "viewer_sec": 49817,
+        "viewer_sec": 50599,
         "viewers": 2
       },
       "monthly": {
@@ -4989,15 +4989,15 @@
           },
           {
             "game": "Legend of Grimrock",
-            "sec": 7195
+            "sec": 7586
           }
         ],
-        "hours_sec": [2439,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1474,3600],
-        "last_seen_at": "2026-11-28T21:40:39Z",
+        "hours_sec": [2830,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1474,3600],
+        "last_seen_at": "2026-11-28T21:47:10Z",
         "started_at": "2026-11-28T19:35:26Z",
         "stream_id": "319597800294",
-        "viewer_sec": 97354,
-        "viewers": 20
+        "viewer_sec": 104783,
+        "viewers": 18
       },
       "monthly": {
         "2026-10": {
@@ -7384,6 +7384,6 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T21:40:39Z",
+  "updated_at": "2026-11-28T21:47:10Z",
   "viewers_since": "2026-11-02"
 }
