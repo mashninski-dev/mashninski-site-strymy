@@ -3017,7 +3017,7 @@
         "since": "2026-11-29T17:55:56Z",
         "stream_id": "319545819109",
         "title": "[BLR] Нядзельны трыял. Хэлрайзер. 2 гадзіны",
-        "viewers": 9
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3563,7 +3563,7 @@
         "since": "2026-11-29T18:32:38Z",
         "stream_id": "317340224341",
         "title": "Дэмачкавы чыл",
-        "viewers": 7
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5547,7 +5547,7 @@
         "since": "2026-11-29T16:55:10Z",
         "stream_id": "317433741140",
         "title": "🔥ВЫГУЛЬВАЕМ САБАК ВЕЧАРАМ У НЯДЗЕЛЮ+СЛУХАЕМ МУЗЫКУ 🥰@watafakablr",
-        "viewers": 9
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5558,6 +5558,16 @@
       "description": "Збягаю з Таркава. Спрабую стрыміць Escape from Tarkov па-беларуску (іншыя гульні магчымыя, але мяне пакуль торкае толькі Таркаў).",
       "display_name": "yozas_gubka",
       "history": [
+        {
+          "duration_min": 233,
+          "ended_at": "2026-11-29T19:05:32Z",
+          "game": "Escape from Tarkov",
+          "source": "observed",
+          "started_at": "2026-11-29T15:12:04Z",
+          "stream_id": "317376452950",
+          "title": "Збягаю з Таркава з мальцамі (фідзім на Рэзэрве)",
+          "vod": null
+        },
         {
           "duration_min": 85,
           "ended_at": "2026-11-28T20:08:49Z",
@@ -5730,21 +5740,21 @@
         }
       ],
       "last_stream": {
-        "duration_min": 85,
-        "ended_at": "2026-11-28T20:08:49Z",
+        "duration_min": 233,
+        "ended_at": "2026-11-29T19:05:32Z",
         "game": "Escape from Tarkov",
         "source": "observed",
-        "started_at": "2026-11-28T18:43:54Z",
-        "stream_id": "319596830694",
+        "started_at": "2026-11-29T15:12:04Z",
+        "stream_id": "317376452950",
         "title": "Збягаю з Таркава з мальцамі (фідзім на Рэзэрве)",
         "vod": null
       },
       "live": {
-        "game": "Escape from Tarkov",
-        "since": "2026-11-29T15:12:04Z",
-        "stream_id": "317376452950",
-        "title": "Збягаю з Таркава з мальцамі (фідзім на Рэзэрве)",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -5752,5 +5762,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-29T19:00:37Z"
+  "updated_at": "2026-11-29T19:05:32Z"
 }
