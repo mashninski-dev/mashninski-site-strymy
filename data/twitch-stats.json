@@ -3043,20 +3043,7 @@
           "2026-11-01": 201
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Clive Barker's Hellraiser: Revival",
-            "sec": 7489
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,244,3600,3600,45],
-        "last_seen_at": "2026-11-29T20:00:45Z",
-        "started_at": "2026-11-29T17:55:56Z",
-        "stream_id": "319545819109",
-        "viewer_sec": 62907,
-        "viewers": 12
-      },
+      "in_progress": null,
       "monthly": {
         "2026-10": {
           "categories": {
@@ -3147,6 +3134,10 @@
               "launches": 1,
               "minutes": 250
             },
+            "Clive Barker's Hellraiser: Revival": {
+              "launches": 1,
+              "minutes": 127
+            },
             "Crimson Desert": {
               "launches": 1,
               "minutes": 311
@@ -3200,13 +3191,26 @@
               "minutes": 157
             }
           },
-          "hours": [258,81,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,62,228,1201,1332,1020],
-          "launches": 23,
-          "minutes": 4229,
-          "viewer_minutes": 18676
+          "hours": [258,81,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,62,232,1261,1392,1023],
+          "launches": 24,
+          "minutes": 4356,
+          "viewer_minutes": 19745
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Clive Barker's Hellraiser: Revival",
+              "minutes": 127
+            }
+          ],
+          "ended_at": "2026-11-29T20:02:31Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,60,60,3],
+          "started_at": "2026-11-29T17:55:56Z",
+          "viewer_minutes": 1069,
+          "viewers_last": 12
+        },
         {
           "categories": [
             {
@@ -3822,15 +3826,15 @@
         "categories": [
           {
             "game": "Games + Demos",
-            "sec": 5287
+            "sec": 5502
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1642,3600,45],
-        "last_seen_at": "2026-11-29T20:00:45Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1642,3600,260],
+        "last_seen_at": "2026-11-29T20:04:20Z",
         "started_at": "2026-11-29T18:32:38Z",
         "stream_id": "317340224341",
-        "viewer_sec": 36757,
-        "viewers": 10
+        "viewer_sec": 38799,
+        "viewers": 9
       },
       "monthly": {
         "2026-10": {
@@ -4354,14 +4358,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 128387
+            "sec": 128602
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5942,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,3645],
-        "last_seen_at": "2026-11-29T20:00:45Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5942,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,3860],
+        "last_seen_at": "2026-11-29T20:04:20Z",
         "started_at": "2026-11-28T08:20:58Z",
         "stream_id": "319589414374",
-        "viewer_sec": 133980,
+        "viewer_sec": 134195,
         "viewers": 1
       },
       "monthly": {
@@ -4980,15 +4984,15 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 1135
+            "sec": 1350
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1090,45],
-        "last_seen_at": "2026-11-29T20:00:45Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1090,260],
+        "last_seen_at": "2026-11-29T20:04:20Z",
         "started_at": "2026-11-29T19:41:50Z",
         "stream_id": "317340697045",
-        "viewer_sec": 2540,
-        "viewers": 3
+        "viewer_sec": 3937,
+        "viewers": 10
       },
       "monthly": {
         "2026-10": {
@@ -7450,6 +7454,6 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T20:00:45Z",
+  "updated_at": "2026-11-29T20:04:20Z",
   "viewers_since": "2026-11-02"
 }
