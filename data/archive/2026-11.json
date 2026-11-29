@@ -1053,8 +1053,8 @@
           "minutes": 452
         },
         "Just Chatting": {
-          "launches": 2,
-          "minutes": 137
+          "launches": 3,
+          "minutes": 291
         },
         "Lucky Tower Ultimate": {
           "launches": 1,
@@ -1068,9 +1068,9 @@
       "display_name": "mashninski",
       "followers_end": null,
       "followers_start": 176,
-      "hours": [69,0,0,0,0,0,0,0,0,0,0,0,0,54,145,334,573,531,237,44,60,67,150,130],
-      "launches": 18,
-      "minutes": 2395,
+      "hours": [69,0,0,0,0,0,0,0,0,0,0,0,0,54,145,334,573,540,297,104,85,67,150,130],
+      "launches": 19,
+      "minutes": 2549,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-31T20:36:05Z",
       "sessions": [
@@ -1180,9 +1180,15 @@
           "ended_at": "2026-11-28T14:32:56Z",
           "started_at": "2026-11-28T11:10:46Z",
           "viewer_minutes": 1080
+        },
+        {
+          "duration_min": 154,
+          "ended_at": "2026-11-29T17:24:35Z",
+          "started_at": "2026-11-29T14:50:45Z",
+          "viewer_minutes": 1124
         }
       ],
-      "viewer_minutes": 23812
+      "viewer_minutes": 24936
     },
     "mihas_gareza": {
       "added_at": "2026-09-11",
@@ -2830,5 +2836,5 @@
       "viewer_minutes": 1456
     }
   },
-  "updated_at": "2026-11-29T16:16:38Z"
+  "updated_at": "2026-11-29T17:26:07Z"
 }

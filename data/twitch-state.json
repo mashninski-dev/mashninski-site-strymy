@@ -2365,6 +2365,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 154,
+          "ended_at": "2026-11-29T17:24:35Z",
+          "game": "Just Chatting",
+          "source": "vod",
+          "started_at": "2026-11-29T14:50:45Z",
+          "stream_id": "319420645863",
+          "title": "Cyberpunk: Edgerunners 2 з беларускімі сабамі · серыі 1 – 5",
+          "vod": {
+            "gone": false,
+            "id": "2944345955",
+            "seen_at": "2026-11-29T17:26:07Z",
+            "url": "https://www.twitch.tv/videos/2944345955"
+          }
+        },
+        {
           "duration_min": 202,
           "ended_at": "2026-11-28T14:32:56Z",
           "game": "ELDEN RING",
@@ -2648,44 +2663,29 @@
             "seen_at": "2026-10-31T20:37:41Z",
             "url": "https://www.twitch.tv/videos/2915811616"
           }
-        },
-        {
-          "duration_min": 247,
-          "ended_at": "2026-10-29T17:16:34Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-10-29T13:09:34Z",
-          "stream_id": "319188805350",
-          "title": "Белы сабака і Аксенфурт",
-          "vod": {
-            "gone": false,
-            "id": "2913904380",
-            "seen_at": "2026-10-29T17:18:16Z",
-            "url": "https://www.twitch.tv/videos/2913904380"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 202,
-        "ended_at": "2026-11-28T14:32:56Z",
-        "game": "ELDEN RING",
+        "duration_min": 154,
+        "ended_at": "2026-11-29T17:24:35Z",
+        "game": "Just Chatting",
         "source": "vod",
-        "started_at": "2026-11-28T11:10:46Z",
-        "stream_id": "319590851686",
-        "title": "Грузінскі кароткі метр + Elden Ring",
+        "started_at": "2026-11-29T14:50:45Z",
+        "stream_id": "319420645863",
+        "title": "Cyberpunk: Edgerunners 2 з беларускімі сабамі · серыі 1 – 5",
         "vod": {
           "gone": false,
-          "id": "2943158937",
-          "seen_at": "2026-11-28T14:34:41Z",
-          "url": "https://www.twitch.tv/videos/2943158937"
+          "id": "2944345955",
+          "seen_at": "2026-11-29T17:26:07Z",
+          "url": "https://www.twitch.tv/videos/2944345955"
         }
       },
       "live": {
-        "game": "Just Chatting",
-        "since": "2026-11-29T14:50:45Z",
-        "stream_id": "319420645863",
-        "title": "Cyberpunk: Edgerunners 2 з беларускімі сабамі · серыі 1 – 5",
-        "viewers": 7
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -5752,5 +5752,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-29T17:20:46Z"
+  "updated_at": "2026-11-29T17:26:07Z"
 }
