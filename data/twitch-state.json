@@ -3013,11 +3013,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Clive Barker's Hellraiser: Revival",
+        "since": "2026-11-29T17:55:56Z",
+        "stream_id": "319545819109",
+        "title": "[BLR] Нядзельны трыял. Хэлрайзер. 2 гадзіны",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -5547,7 +5547,7 @@
         "since": "2026-11-29T16:55:10Z",
         "stream_id": "317433741140",
         "title": "🔥ВЫГУЛЬВАЕМ САБАК ВЕЧАРАМ У НЯДЗЕЛЮ+СЛУХАЕМ МУЗЫКУ 🥰@watafakablr",
-        "viewers": 7
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5752,5 +5752,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-29T17:50:40Z"
+  "updated_at": "2026-11-29T17:56:24Z"
 }
