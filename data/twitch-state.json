@@ -980,7 +980,7 @@
         "since": "2026-11-29T10:55:33Z",
         "stream_id": "319604518630",
         "title": "Ідзем да Эшфардаў 🏰 | Resident Evil Code: Veronica X",
-        "viewers": 3
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -5307,6 +5307,16 @@
       "display_name": "watafakablr",
       "history": [
         {
+          "duration_min": 65,
+          "ended_at": "2026-11-29T14:05:08Z",
+          "game": "The Elder Scrolls V: Skyrim",
+          "source": "observed",
+          "started_at": "2026-11-29T13:00:29Z",
+          "stream_id": "317431854804",
+          "title": "🔥#1 SKYRIM у 2К ды на матчынай мове, бачыў такое? 🥰@watafakablr",
+          "vod": null
+        },
+        {
           "duration_min": 104,
           "ended_at": "2026-11-29T13:00:48Z",
           "game": "The Elder Scrolls V: Skyrim",
@@ -5520,34 +5530,24 @@
           "stream_id": "317082020309",
           "title": "🔥ЗМАГАЕМСЯ СУПРАЦЬ 2ух ЦІМ АДНАЧАСОВА + заўтра РАНІЦАЙ СУПЕР НОВАЯ ГУЛЬНЯ толькі яна ў бэтатэсце🥰@watafakablr",
           "vod": null
-        },
-        {
-          "duration_min": 312,
-          "ended_at": "2026-10-22T20:25:09Z",
-          "game": "WARDOGS",
-          "source": "observed",
-          "started_at": "2026-10-22T15:13:33Z",
-          "stream_id": "317110937558",
-          "title": "🔥ПАСЛЯ ГЭТАЙ ГУЛЬНІ Я НАБЫЎ ЛЯДОЎНЮ З СІСТЭМАЙ NO FROST🥰@watafakablr",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 104,
-        "ended_at": "2026-11-29T13:00:48Z",
+        "duration_min": 65,
+        "ended_at": "2026-11-29T14:05:08Z",
         "game": "The Elder Scrolls V: Skyrim",
         "source": "observed",
-        "started_at": "2026-11-29T11:16:30Z",
-        "stream_id": "317431167444",
+        "started_at": "2026-11-29T13:00:29Z",
+        "stream_id": "317431854804",
         "title": "🔥#1 SKYRIM у 2К ды на матчынай мове, бачыў такое? 🥰@watafakablr",
         "vod": null
       },
       "live": {
-        "game": "The Elder Scrolls V: Skyrim",
-        "since": "2026-11-29T13:00:29Z",
-        "stream_id": "317431854804",
-        "title": "🔥#1 SKYRIM у 2К ды на матчынай мове, бачыў такое? 🥰@watafakablr",
-        "viewers": 12
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5752,5 +5752,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-29T14:00:40Z"
+  "updated_at": "2026-11-29T14:05:08Z"
 }

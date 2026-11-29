@@ -2615,8 +2615,8 @@
           "minutes": 88
         },
         "The Elder Scrolls V: Skyrim": {
-          "launches": 1,
-          "minutes": 104
+          "launches": 2,
+          "minutes": 169
         },
         "WARDOGS": {
           "launches": 3,
@@ -2626,9 +2626,9 @@
       "display_name": "watafakablr",
       "followers_end": null,
       "followers_start": 478,
-      "hours": [35,0,0,0,0,0,0,0,0,0,0,0,0,60,164,180,74,0,69,171,328,360,360,229],
-      "launches": 9,
-      "minutes": 2030,
+      "hours": [35,0,0,0,0,0,0,0,0,0,0,0,0,60,164,180,134,5,69,171,328,360,360,229],
+      "launches": 10,
+      "minutes": 2095,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-31T21:47:59Z",
       "sessions": [
@@ -2685,9 +2685,15 @@
           "ended_at": "2026-11-29T13:00:48Z",
           "started_at": "2026-11-29T11:16:30Z",
           "viewer_minutes": 893
+        },
+        {
+          "duration_min": 65,
+          "ended_at": "2026-11-29T14:05:08Z",
+          "started_at": "2026-11-29T13:00:29Z",
+          "viewer_minutes": 827
         }
       ],
-      "viewer_minutes": 19310
+      "viewer_minutes": 20137
     },
     "yozas_gubka": {
       "added_at": "2026-11-16",
@@ -2812,5 +2818,5 @@
       "viewer_minutes": 1456
     }
   },
-  "updated_at": "2026-11-29T13:00:48Z"
+  "updated_at": "2026-11-29T14:05:08Z"
 }
