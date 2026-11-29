@@ -1944,6 +1944,10 @@
           "launches": 2,
           "minutes": 929
         },
+        "Legend of Grimrock": {
+          "launches": 1,
+          "minutes": 467
+        },
         "Outlast": {
           "launches": 1,
           "minutes": 266
@@ -1969,16 +1973,16 @@
           "minutes": 5405
         },
         "Valheim": {
-          "launches": 7,
-          "minutes": 2124
+          "launches": 8,
+          "minutes": 2129
         }
       },
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1019,
-      "hours": [1440,1440,1440,1440,1273,911,429,82,0,0,0,0,0,0,0,0,17,60,96,152,492,1094,1437,1440],
-      "launches": 25,
-      "minutes": 13243,
+      "hours": [1500,1500,1500,1500,1333,971,457,82,0,0,0,0,0,0,0,0,17,60,96,152,492,1094,1462,1500],
+      "launches": 26,
+      "minutes": 13715,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-01T02:02:08Z",
       "sessions": [
@@ -2130,9 +2134,15 @@
           "ended_at": "2026-11-28T03:00:31Z",
           "started_at": "2026-11-27T19:02:51Z",
           "viewer_minutes": 4664
+        },
+        {
+          "duration_min": 472,
+          "ended_at": "2026-11-29T03:27:46Z",
+          "started_at": "2026-11-28T19:35:26Z",
+          "viewer_minutes": 7857
         }
       ],
-      "viewer_minutes": 145527
+      "viewer_minutes": 153384
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -2792,5 +2802,5 @@
       "viewer_minutes": 1456
     }
   },
-  "updated_at": "2026-11-28T21:47:10Z"
+  "updated_at": "2026-11-29T03:29:24Z"
 }
