@@ -670,6 +670,21 @@
       "display_name": "Bel_Asch",
       "history": [
         {
+          "duration_min": 201,
+          "ended_at": "2026-11-29T14:16:17Z",
+          "game": "Resident Evil Code: Veronica X HD",
+          "source": "vod",
+          "started_at": "2026-11-29T10:55:33Z",
+          "stream_id": "319604518630",
+          "title": "Ідзем да Эшфардаў 🏰 | Resident Evil Code: Veronica X",
+          "vod": {
+            "gone": false,
+            "id": "2944197760",
+            "seen_at": "2026-11-29T14:18:06Z",
+            "url": "https://www.twitch.tv/videos/2944197760"
+          }
+        },
+        {
           "duration_min": 301,
           "ended_at": "2026-11-28T17:47:17Z",
           "game": "Resident Evil Code: Veronica X HD",
@@ -943,44 +958,29 @@
             "seen_at": "2026-10-09T16:26:05Z",
             "url": "https://www.twitch.tv/videos/2895999641"
           }
-        },
-        {
-          "duration_min": 166,
-          "ended_at": "2026-10-07T17:03:39Z",
-          "game": "Dragon Age: Inquisition",
-          "source": "vod",
-          "started_at": "2026-10-07T14:17:28Z",
-          "stream_id": "318720260711",
-          "title": "Падзямелля & беларускія субтытры 😈 | Dragon Age: Inquisition",
-          "vod": {
-            "gone": false,
-            "id": "2894290419",
-            "seen_at": "2026-10-07T17:05:14Z",
-            "url": "https://www.twitch.tv/videos/2894290419"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 301,
-        "ended_at": "2026-11-28T17:47:17Z",
+        "duration_min": 201,
+        "ended_at": "2026-11-29T14:16:17Z",
         "game": "Resident Evil Code: Veronica X HD",
         "source": "vod",
-        "started_at": "2026-11-28T12:46:29Z",
-        "stream_id": "319404481767",
-        "title": "Час пакут 🥲 | Resident Evil Code: Veronica X",
+        "started_at": "2026-11-29T10:55:33Z",
+        "stream_id": "319604518630",
+        "title": "Ідзем да Эшфардаў 🏰 | Resident Evil Code: Veronica X",
         "vod": {
           "gone": false,
-          "id": "2943212090",
-          "seen_at": "2026-11-28T17:48:51Z",
-          "url": "https://www.twitch.tv/videos/2943212090"
+          "id": "2944197760",
+          "seen_at": "2026-11-29T14:18:06Z",
+          "url": "https://www.twitch.tv/videos/2944197760"
         }
       },
       "live": {
-        "game": "Resident Evil Code: Veronica X HD",
-        "since": "2026-11-29T10:55:33Z",
-        "stream_id": "319604518630",
-        "title": "Ідзем да Эшфардаў 🏰 | Resident Evil Code: Veronica X",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -5547,7 +5547,7 @@
         "since": "2026-11-29T14:04:58Z",
         "stream_id": "317375909974",
         "title": "🔥#1 SKYRIM у 2К ды на матчынай мове, бачыў такое? 🥰@watafakablr",
-        "viewers": 9
+        "viewers": 17
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5752,5 +5752,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-29T14:10:49Z"
+  "updated_at": "2026-11-29T14:18:06Z"
 }

@@ -952,20 +952,7 @@
           "2026-11-01": 216
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Resident Evil Code: Veronica X HD",
-            "sec": 11716
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,267,3600,3600,3600,649,0,0,0,0,0,0],
-        "last_seen_at": "2026-11-29T14:10:49Z",
-        "started_at": "2026-11-29T10:55:33Z",
-        "stream_id": "319604518630",
-        "viewer_sec": 26809,
-        "viewers": 4
-      },
+      "in_progress": null,
       "monthly": {
         "2026-10": {
           "categories": {
@@ -1005,21 +992,34 @@
               "minutes": 67
             },
             "Resident Evil Code: Veronica X HD": {
-              "launches": 2,
-              "minutes": 443
+              "launches": 3,
+              "minutes": 644
             },
             "Special Events": {
               "launches": 1,
               "minutes": 86
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,15,60,60,116,180,190,230,116,101,193,157,81],
-          "launches": 8,
-          "minutes": 1499,
-          "viewer_minutes": 7171
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,15,64,120,176,240,206,230,116,101,193,157,81],
+          "launches": 9,
+          "minutes": 1700,
+          "viewer_minutes": 7640
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Resident Evil Code: Veronica X HD",
+              "minutes": 201
+            }
+          ],
+          "ended_at": "2026-11-29T14:16:17Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,4,60,60,60,16,0,0,0,0,0,0],
+          "started_at": "2026-11-29T10:55:33Z",
+          "viewer_minutes": 469,
+          "viewers_last": 4
+        },
         {
           "categories": [
             {
@@ -4328,14 +4328,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 107391
+            "sec": 107828
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5942,7200,7200,7200,7200,7200,4249,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-11-29T14:10:49Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5942,7200,7200,7200,7200,7200,4686,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-11-29T14:18:06Z",
         "started_at": "2026-11-28T08:20:58Z",
         "stream_id": "319589414374",
-        "viewer_sec": 112984,
+        "viewer_sec": 113421,
         "viewers": 1
       },
       "monthly": {
@@ -6833,15 +6833,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim",
-            "sec": 351
+            "sec": 788
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,351,0,0,0,0,0,0],
-        "last_seen_at": "2026-11-29T14:10:49Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,788,0,0,0,0,0,0],
+        "last_seen_at": "2026-11-29T14:18:06Z",
         "started_at": "2026-11-29T14:04:58Z",
         "stream_id": "317375909974",
-        "viewer_sec": 1458,
-        "viewers": 9
+        "viewer_sec": 7139,
+        "viewers": 17
       },
       "monthly": {
         "2026-10": {
@@ -7385,6 +7385,6 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T14:10:49Z",
+  "updated_at": "2026-11-29T14:18:06Z",
   "viewers_since": "2026-11-02"
 }
