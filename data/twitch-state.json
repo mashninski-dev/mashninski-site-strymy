@@ -980,7 +980,7 @@
         "since": "2026-11-29T10:55:33Z",
         "stream_id": "319604518630",
         "title": "Ідзем да Эшфардаў 🏰 | Resident Evil Code: Veronica X",
-        "viewers": 2
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -5543,11 +5543,11 @@
         "vod": null
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "The Elder Scrolls V: Skyrim",
+        "since": "2026-11-29T11:16:30Z",
+        "stream_id": "317431167444",
+        "title": "🔥#1 SKYRIM у 2К ды на матчынай мове, бачыў такое? 🥰@watafakablr",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5752,5 +5752,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-29T11:10:40Z"
+  "updated_at": "2026-11-29T11:17:02Z"
 }
