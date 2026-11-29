@@ -658,7 +658,7 @@
         "since": "2026-11-29T14:29:27Z",
         "stream_id": "319607069158",
         "title": "Змагаемся за жыццёвы прастор для нашай Цёмнай Прыгажуні)",
-        "viewers": 8
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -2685,7 +2685,7 @@
         "since": "2026-11-29T14:50:45Z",
         "stream_id": "319420645863",
         "title": "Cyberpunk: Edgerunners 2 з беларускімі сабамі · серыі 1 – 5",
-        "viewers": 9
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -5307,6 +5307,16 @@
       "display_name": "watafakablr",
       "history": [
         {
+          "duration_min": 132,
+          "ended_at": "2026-11-29T16:16:38Z",
+          "game": "The Elder Scrolls V: Skyrim",
+          "source": "observed",
+          "started_at": "2026-11-29T14:04:58Z",
+          "stream_id": "317375909974",
+          "title": "🔥#1 SKYRIM у 2К ды на матчынай мове, бачыў такое? 🥰@watafakablr",
+          "vod": null
+        },
+        {
           "duration_min": 65,
           "ended_at": "2026-11-29T14:05:08Z",
           "game": "The Elder Scrolls V: Skyrim",
@@ -5520,34 +5530,24 @@
           "stream_id": "317122486742",
           "title": "🔥СІМУЛЯТАР ХРНЦУЗСКІХ БЕСаПРДКаЎ бэта тэст🥰@watafakablr",
           "vod": null
-        },
-        {
-          "duration_min": 393,
-          "ended_at": "2026-10-23T22:40:56Z",
-          "game": "WARDOGS",
-          "source": "observed",
-          "started_at": "2026-10-23T16:07:51Z",
-          "stream_id": "317082020309",
-          "title": "🔥ЗМАГАЕМСЯ СУПРАЦЬ 2ух ЦІМ АДНАЧАСОВА + заўтра РАНІЦАЙ СУПЕР НОВАЯ ГУЛЬНЯ толькі яна ў бэтатэсце🥰@watafakablr",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 65,
-        "ended_at": "2026-11-29T14:05:08Z",
+        "duration_min": 132,
+        "ended_at": "2026-11-29T16:16:38Z",
         "game": "The Elder Scrolls V: Skyrim",
         "source": "observed",
-        "started_at": "2026-11-29T13:00:29Z",
-        "stream_id": "317431854804",
+        "started_at": "2026-11-29T14:04:58Z",
+        "stream_id": "317375909974",
         "title": "🔥#1 SKYRIM у 2К ды на матчынай мове, бачыў такое? 🥰@watafakablr",
         "vod": null
       },
       "live": {
-        "game": "The Elder Scrolls V: Skyrim",
-        "since": "2026-11-29T14:04:58Z",
-        "stream_id": "317375909974",
-        "title": "🔥#1 SKYRIM у 2К ды на матчынай мове, бачыў такое? 🥰@watafakablr",
-        "viewers": 11
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5752,5 +5752,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-29T16:10:39Z"
+  "updated_at": "2026-11-29T16:16:38Z"
 }
