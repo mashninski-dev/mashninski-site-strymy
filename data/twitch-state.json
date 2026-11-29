@@ -338,6 +338,21 @@
       "display_name": "annigilatormg42",
       "history": [
         {
+          "duration_min": 256,
+          "ended_at": "2026-11-29T18:45:45Z",
+          "game": "Total War: WARHAMMER III",
+          "source": "vod",
+          "started_at": "2026-11-29T14:29:27Z",
+          "stream_id": "319607069158",
+          "title": "Змагаемся за жыццёвы прастор для нашай Цёмнай Прыгажуні)",
+          "vod": {
+            "gone": false,
+            "id": "2944331014",
+            "seen_at": "2026-11-29T18:47:28Z",
+            "url": "https://www.twitch.tv/videos/2944331014"
+          }
+        },
+        {
           "duration_min": 176,
           "ended_at": "2026-11-28T20:10:41Z",
           "game": "Empire: Total War",
@@ -621,44 +636,29 @@
             "seen_at": "2026-10-16T19:45:16Z",
             "url": "https://www.twitch.tv/videos/2902436276"
           }
-        },
-        {
-          "duration_min": 222,
-          "ended_at": "2026-10-11T17:07:42Z",
-          "game": "Total War: WARHAMMER III",
-          "source": "vod",
-          "started_at": "2026-10-11T13:25:27Z",
-          "stream_id": "318963079782",
-          "title": "Глядзім на новых Лордаў)",
-          "vod": {
-            "gone": false,
-            "id": "2897901625",
-            "seen_at": "2026-10-11T17:09:15Z",
-            "url": "https://www.twitch.tv/videos/2897901625"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 176,
-        "ended_at": "2026-11-28T20:10:41Z",
-        "game": "Empire: Total War",
+        "duration_min": 256,
+        "ended_at": "2026-11-29T18:45:45Z",
+        "game": "Total War: WARHAMMER III",
         "source": "vod",
-        "started_at": "2026-11-28T17:14:49Z",
-        "stream_id": "319408231527",
-        "title": "Спрабуем збудаваць ЗША)",
+        "started_at": "2026-11-29T14:29:27Z",
+        "stream_id": "319607069158",
+        "title": "Змагаемся за жыццёвы прастор для нашай Цёмнай Прыгажуні)",
         "vod": {
           "gone": false,
-          "id": "2943416303",
-          "seen_at": "2026-11-28T20:12:13Z",
-          "url": "https://www.twitch.tv/videos/2943416303"
+          "id": "2944331014",
+          "seen_at": "2026-11-29T18:47:28Z",
+          "url": "https://www.twitch.tv/videos/2944331014"
         }
       },
       "live": {
-        "game": "Total War: WARHAMMER III",
-        "since": "2026-11-29T14:29:27Z",
-        "stream_id": "319607069158",
-        "title": "Змагаемся за жыццёвы прастор для нашай Цёмнай Прыгажуні)",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -3017,7 +3017,7 @@
         "since": "2026-11-29T17:55:56Z",
         "stream_id": "319545819109",
         "title": "[BLR] Нядзельны трыял. Хэлрайзер. 2 гадзіны",
-        "viewers": 10
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3563,7 +3563,7 @@
         "since": "2026-11-29T18:32:38Z",
         "stream_id": "317340224341",
         "title": "Дэмачкавы чыл",
-        "viewers": 3
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5752,5 +5752,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-29T18:40:47Z"
+  "updated_at": "2026-11-29T18:47:27Z"
 }

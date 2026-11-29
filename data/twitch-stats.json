@@ -684,20 +684,7 @@
           "2026-11-01": 57
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Total War: WARHAMMER III",
-            "sec": 15080
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1833,3600,3600,3600,2447,0,0],
-        "last_seen_at": "2026-11-29T18:40:47Z",
-        "started_at": "2026-11-29T14:29:27Z",
-        "stream_id": "319607069158",
-        "viewer_sec": 90273,
-        "viewers": 3
-      },
+      "in_progress": null,
       "monthly": {
         "2026-10": {
           "categories": {
@@ -749,21 +736,34 @@
               "minutes": 70
             },
             "Total War: WARHAMMER III": {
-              "launches": 4,
-              "minutes": 750
+              "launches": 5,
+              "minutes": 1006
             },
             "Tropico 6": {
               "launches": 2,
               "minutes": 364
             }
           },
-          "hours": [125,60,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,240,171,37,196,263,359,254],
-          "launches": 11,
-          "minutes": 2135,
-          "viewer_minutes": 9286
+          "hours": [125,60,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,271,231,97,256,309,359,254],
+          "launches": 12,
+          "minutes": 2391,
+          "viewer_minutes": 10806
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Total War: WARHAMMER III",
+              "minutes": 256
+            }
+          ],
+          "ended_at": "2026-11-29T18:45:45Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,31,60,60,60,46,0,0],
+          "started_at": "2026-11-29T14:29:27Z",
+          "viewer_minutes": 1520,
+          "viewers_last": 3
+        },
         {
           "categories": [
             {
@@ -3047,15 +3047,15 @@
         "categories": [
           {
             "game": "Clive Barker's Hellraiser: Revival",
-            "sec": 2691
+            "sec": 3091
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,244,2447,0,0],
-        "last_seen_at": "2026-11-29T18:40:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,244,2847,0,0],
+        "last_seen_at": "2026-11-29T18:47:27Z",
         "started_at": "2026-11-29T17:55:56Z",
         "stream_id": "319545819109",
-        "viewer_sec": 14255,
-        "viewers": 10
+        "viewer_sec": 18055,
+        "viewers": 9
       },
       "monthly": {
         "2026-10": {
@@ -3822,15 +3822,15 @@
         "categories": [
           {
             "game": "Games + Demos",
-            "sec": 489
+            "sec": 889
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,489,0,0],
-        "last_seen_at": "2026-11-29T18:40:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,889,0,0],
+        "last_seen_at": "2026-11-29T18:47:27Z",
         "started_at": "2026-11-29T18:32:38Z",
         "stream_id": "317340224341",
-        "viewer_sec": 690,
-        "viewers": 3
+        "viewer_sec": 2690,
+        "viewers": 7
       },
       "monthly": {
         "2026-10": {
@@ -4354,14 +4354,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 123589
+            "sec": 123989
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5942,7200,7200,7200,7200,7200,7200,7200,7200,7200,6047,3600,3600],
-        "last_seen_at": "2026-11-29T18:40:47Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5942,7200,7200,7200,7200,7200,7200,7200,7200,7200,6447,3600,3600],
+        "last_seen_at": "2026-11-29T18:47:27Z",
         "started_at": "2026-11-28T08:20:58Z",
         "stream_id": "319589414374",
-        "viewer_sec": 129182,
+        "viewer_sec": 129582,
         "viewers": 1
       },
       "monthly": {
@@ -4596,8 +4596,8 @@
     },
     "rudzi_belarus": {
       "followers": {
-        "changed_at": "2026-11-25T13:20:40Z",
-        "count": 952,
+        "changed_at": "2026-11-29T18:47:27Z",
+        "count": 953,
         "daily": {
           "2026-10-30": 943,
           "2026-10-31": 944,
@@ -6859,14 +6859,14 @@
         "categories": [
           {
             "game": "WARDOGS",
-            "sec": 6337
+            "sec": 6737
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,290,3600,2447,0,0],
-        "last_seen_at": "2026-11-29T18:40:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,290,3600,2847,0,0],
+        "last_seen_at": "2026-11-29T18:47:27Z",
         "started_at": "2026-11-29T16:55:10Z",
         "stream_id": "317433741140",
-        "viewer_sec": 45943,
+        "viewer_sec": 49143,
         "viewers": 8
       },
       "monthly": {
@@ -7188,14 +7188,14 @@
         "categories": [
           {
             "game": "Escape from Tarkov",
-            "sec": 12523
+            "sec": 12923
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2876,3600,3600,2447,0,0],
-        "last_seen_at": "2026-11-29T18:40:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2876,3600,3600,2847,0,0],
+        "last_seen_at": "2026-11-29T18:47:27Z",
         "started_at": "2026-11-29T15:12:04Z",
         "stream_id": "317376452950",
-        "viewer_sec": 8975,
+        "viewer_sec": 9375,
         "viewers": 1
       },
       "monthly": {
@@ -7437,6 +7437,6 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T18:40:47Z",
+  "updated_at": "2026-11-29T18:47:27Z",
   "viewers_since": "2026-11-02"
 }
