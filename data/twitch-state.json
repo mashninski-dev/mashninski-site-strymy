@@ -2685,7 +2685,7 @@
         "since": "2026-11-30T16:59:04Z",
         "stream_id": "319557475045",
         "title": "Каапны панядзелак",
-        "viewers": 0
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -4449,7 +4449,7 @@
         "since": "2026-11-30T16:53:41Z",
         "stream_id": "317440001748",
         "title": "Фізіка пакінула чат від Іринка подруга",
-        "viewers": 3
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5238,11 +5238,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "RV There Yet?",
+        "since": "2026-11-30T17:05:14Z",
+        "stream_id": "319620942822",
+        "title": "Там ці не? ◉ Rv There Yet?",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -5557,7 +5557,7 @@
         "since": "2026-11-30T15:19:00Z",
         "stream_id": "317383259350",
         "title": "🔥#2 SKYRIM  праходжанне якое я запамятаў 🥰@watafakablr",
-        "viewers": 13
+        "viewers": 14
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5772,5 +5772,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-30T17:00:40Z"
+  "updated_at": "2026-11-30T17:05:44Z"
 }
