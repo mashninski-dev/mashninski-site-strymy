@@ -418,8 +418,8 @@
           "minutes": 70
         },
         "Total War: WARHAMMER III": {
-          "launches": 5,
-          "minutes": 1006
+          "launches": 6,
+          "minutes": 1212
         },
         "Tropico 6": {
           "launches": 2,
@@ -429,9 +429,9 @@
       "display_name": "annigilatormg42",
       "followers_end": 61,
       "followers_start": 57,
-      "hours": [125,60,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,271,231,97,256,309,359,254],
-      "launches": 12,
-      "minutes": 2391,
+      "hours": [185,112,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,271,231,97,256,309,393,314],
+      "launches": 13,
+      "minutes": 2597,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-31T21:54:22Z",
       "sessions": [
@@ -505,9 +505,15 @@
           "ended_at": "2026-11-29T18:45:45Z",
           "started_at": "2026-11-29T14:29:27Z",
           "viewer_minutes": 1520
+        },
+        {
+          "duration_min": 206,
+          "ended_at": "2026-11-30T22:51:53Z",
+          "started_at": "2026-11-30T19:25:37Z",
+          "viewer_minutes": 1177
         }
       ],
-      "viewer_minutes": 10806
+      "viewer_minutes": 11983
     },
     "bel_asch": {
       "added_at": "2026-09-11",
@@ -2998,5 +3004,5 @@
       "viewer_minutes": 1700
     }
   },
-  "updated_at": "2026-11-30T22:03:39Z"
+  "updated_at": "2026-11-30T22:53:34Z"
 }

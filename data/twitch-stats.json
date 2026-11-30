@@ -632,20 +632,7 @@
           "2026-12-01": 61
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Total War: WARHAMMER III",
-            "sec": 12361
-          }
-        ],
-        "hours_sec": [3600,3098,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2063,3600],
-        "last_seen_at": "2026-11-30T22:51:38Z",
-        "started_at": "2026-11-30T19:25:37Z",
-        "stream_id": "319560067813",
-        "viewer_sec": 70462,
-        "viewers": 10
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -662,21 +649,34 @@
               "minutes": 70
             },
             "Total War: WARHAMMER III": {
-              "launches": 5,
-              "minutes": 1006
+              "launches": 6,
+              "minutes": 1212
             },
             "Tropico 6": {
               "launches": 2,
               "minutes": 364
             }
           },
-          "hours": [125,60,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,271,231,97,256,309,359,254],
-          "launches": 12,
-          "minutes": 2391,
-          "viewer_minutes": 10806
+          "hours": [185,112,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,271,231,97,256,309,393,314],
+          "launches": 13,
+          "minutes": 2597,
+          "viewer_minutes": 11983
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Total War: WARHAMMER III",
+              "minutes": 206
+            }
+          ],
+          "ended_at": "2026-11-30T22:51:53Z",
+          "hours": [60,52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,60],
+          "started_at": "2026-11-30T19:25:37Z",
+          "viewer_minutes": 1177,
+          "viewers_last": 10
+        },
         {
           "categories": [
             {
@@ -3860,14 +3860,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 52230
+            "sec": 52346
           }
         ],
-        "hours_sec": [3600,3098,0,0,0,0,0,0,0,0,0,2332,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-11-30T22:51:38Z",
+        "hours_sec": [3600,3214,0,0,0,0,0,0,0,0,0,2332,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-11-30T22:53:34Z",
         "started_at": "2026-11-30T08:21:08Z",
         "stream_id": "319552703461",
-        "viewer_sec": 55878,
+        "viewer_sec": 55994,
         "viewers": 1
       },
       "monthly": {
@@ -4439,15 +4439,15 @@
           },
           {
             "game": "Legend of Grimrock",
-            "sec": 4256
+            "sec": 4372
           }
         ],
-        "hours_sec": [3600,3098,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,379,3600,3600,3600,3600],
-        "last_seen_at": "2026-11-30T22:51:38Z",
+        "hours_sec": [3600,3214,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,379,3600,3600,3600,3600],
+        "last_seen_at": "2026-11-30T22:53:34Z",
         "started_at": "2026-11-30T16:53:41Z",
         "stream_id": "317440001748",
-        "viewer_sec": 240294,
-        "viewers": 15
+        "viewer_sec": 242266,
+        "viewers": 19
       },
       "monthly": {
         "2026-11": {
@@ -6736,6 +6736,6 @@
       ]
     }
   },
-  "updated_at": "2026-11-30T22:51:38Z",
+  "updated_at": "2026-11-30T22:53:34Z",
   "viewers_since": "2026-11-02"
 }
