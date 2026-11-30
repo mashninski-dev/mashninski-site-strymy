@@ -1106,6 +1106,10 @@
           "launches": 1,
           "minutes": 80
         },
+        "RV There Yet?": {
+          "launches": 1,
+          "minutes": 15
+        },
         "The Witcher 3: Wild Hunt Remastered": {
           "launches": 5,
           "minutes": 624
@@ -1114,9 +1118,9 @@
       "display_name": "mashninski",
       "followers_end": null,
       "followers_start": 176,
-      "hours": [69,0,0,0,0,0,0,0,0,0,0,0,0,54,145,334,573,540,297,104,85,67,150,130],
-      "launches": 19,
-      "minutes": 2549,
+      "hours": [69,0,0,0,0,0,0,0,0,0,0,0,0,54,145,334,573,540,297,105,99,67,150,130],
+      "launches": 20,
+      "minutes": 2564,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-31T20:36:05Z",
       "sessions": [
@@ -1232,9 +1236,15 @@
           "ended_at": "2026-11-29T17:24:35Z",
           "started_at": "2026-11-29T14:50:45Z",
           "viewer_minutes": 1124
+        },
+        {
+          "duration_min": 15,
+          "ended_at": "2026-11-30T17:14:14Z",
+          "started_at": "2026-11-30T16:59:04Z",
+          "viewer_minutes": 11
         }
       ],
-      "viewer_minutes": 24936
+      "viewer_minutes": 24947
     },
     "mihas_gareza": {
       "added_at": "2026-09-11",
@@ -2942,5 +2952,5 @@
       "viewer_minutes": 1630
     }
   },
-  "updated_at": "2026-11-30T17:13:24Z"
+  "updated_at": "2026-11-30T17:15:54Z"
 }

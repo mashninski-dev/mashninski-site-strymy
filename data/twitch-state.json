@@ -2365,6 +2365,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 15,
+          "ended_at": "2026-11-30T17:14:14Z",
+          "game": "RV There Yet?",
+          "source": "vod",
+          "started_at": "2026-11-30T16:59:04Z",
+          "stream_id": "319557475045",
+          "title": "Каапны панядзелак",
+          "vod": {
+            "gone": false,
+            "id": "2945363909",
+            "seen_at": "2026-11-30T17:15:55Z",
+            "url": "https://www.twitch.tv/videos/2945363909"
+          }
+        },
+        {
           "duration_min": 154,
           "ended_at": "2026-11-29T17:24:35Z",
           "game": "Just Chatting",
@@ -2648,44 +2663,29 @@
             "seen_at": "2026-11-01T14:48:45Z",
             "url": "https://www.twitch.tv/videos/2916592511"
           }
-        },
-        {
-          "duration_min": 324,
-          "ended_at": "2026-10-31T20:36:05Z",
-          "game": "ELDEN RING",
-          "source": "vod",
-          "started_at": "2026-10-31T15:11:35Z",
-          "stream_id": "319216148326",
-          "title": "Таямнічыя сэнсы OVER THE GARDEN WALL",
-          "vod": {
-            "gone": false,
-            "id": "2915811616",
-            "seen_at": "2026-10-31T20:37:41Z",
-            "url": "https://www.twitch.tv/videos/2915811616"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 154,
-        "ended_at": "2026-11-29T17:24:35Z",
-        "game": "Just Chatting",
+        "duration_min": 15,
+        "ended_at": "2026-11-30T17:14:14Z",
+        "game": "RV There Yet?",
         "source": "vod",
-        "started_at": "2026-11-29T14:50:45Z",
-        "stream_id": "319420645863",
-        "title": "Cyberpunk: Edgerunners 2 з беларускімі сабамі · серыі 1 – 5",
+        "started_at": "2026-11-30T16:59:04Z",
+        "stream_id": "319557475045",
+        "title": "Каапны панядзелак",
         "vod": {
           "gone": false,
-          "id": "2944345955",
-          "seen_at": "2026-11-29T17:26:07Z",
-          "url": "https://www.twitch.tv/videos/2944345955"
+          "id": "2945363909",
+          "seen_at": "2026-11-30T17:15:55Z",
+          "url": "https://www.twitch.tv/videos/2945363909"
         }
       },
       "live": {
-        "game": "RV There Yet?",
-        "since": "2026-11-30T16:59:04Z",
-        "stream_id": "319557475045",
-        "title": "Каапны панядзелак",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -4449,7 +4449,7 @@
         "since": "2026-11-30T16:53:41Z",
         "stream_id": "317440001748",
         "title": "Фізіка пакінула чат від Іринка подруга",
-        "viewers": 4
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5557,7 +5557,7 @@
         "since": "2026-11-30T15:19:00Z",
         "stream_id": "317383259350",
         "title": "🔥#2 SKYRIM  праходжанне якое я запамятаў 🥰@watafakablr",
-        "viewers": 11
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5772,5 +5772,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-30T17:13:24Z"
+  "updated_at": "2026-11-30T17:15:54Z"
 }
