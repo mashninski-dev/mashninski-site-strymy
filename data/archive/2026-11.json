@@ -2358,12 +2358,12 @@
           "minutes": 849
         },
         "Just Chatting": {
-          "launches": 12,
-          "minutes": 495
+          "launches": 13,
+          "minutes": 514
         },
         "League of Legends": {
-          "launches": 2,
-          "minutes": 315
+          "launches": 3,
+          "minutes": 552
         },
         "Megabonk": {
           "launches": 1,
@@ -2381,9 +2381,9 @@
       "display_name": "thelelyskek",
       "followers_end": null,
       "followers_start": 117,
-      "hours": [29,0,0,0,0,0,0,0,0,0,0,5,70,279,380,420,320,229,66,0,31,60,102,71],
-      "launches": 9,
-      "minutes": 2063,
+      "hours": [29,0,0,0,0,0,0,0,0,0,0,5,70,337,440,480,380,247,66,0,31,60,102,71],
+      "launches": 10,
+      "minutes": 2319,
       "prev_broadcast_at": null,
       "prev_ended_at": null,
       "sessions": [
@@ -2440,9 +2440,15 @@
           "ended_at": "2026-11-25T21:28:49Z",
           "started_at": "2026-11-25T19:18:09Z",
           "viewer_minutes": 612
+        },
+        {
+          "duration_min": 256,
+          "ended_at": "2026-11-30T14:17:54Z",
+          "started_at": "2026-11-30T10:01:40Z",
+          "viewer_minutes": 1756
         }
       ],
-      "viewer_minutes": 18221
+      "viewer_minutes": 19977
     },
     "toddzie": {
       "added_at": "2026-09-11",
@@ -2896,5 +2902,5 @@
       "viewer_minutes": 1630
     }
   },
-  "updated_at": "2026-11-30T12:58:27Z"
+  "updated_at": "2026-11-30T14:17:54Z"
 }

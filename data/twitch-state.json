@@ -4701,6 +4701,16 @@
       "display_name": "thelelyskek",
       "history": [
         {
+          "duration_min": 256,
+          "ended_at": "2026-11-30T14:17:54Z",
+          "game": "League of Legends",
+          "source": "observed",
+          "started_at": "2026-11-30T10:01:40Z",
+          "stream_id": "317343164245",
+          "title": "[BEL/ENG] Або я гэтае зраблю сёння, або...",
+          "vod": null
+        },
+        {
           "duration_min": 131,
           "ended_at": "2026-11-25T21:28:49Z",
           "game": "Counter-Strike",
@@ -4807,21 +4817,21 @@
         }
       ],
       "last_stream": {
-        "duration_min": 131,
-        "ended_at": "2026-11-25T21:28:49Z",
-        "game": "Counter-Strike",
+        "duration_min": 256,
+        "ended_at": "2026-11-30T14:17:54Z",
+        "game": "League of Legends",
         "source": "observed",
-        "started_at": "2026-11-25T19:18:09Z",
-        "stream_id": "317405748948",
-        "title": "[BEL/ENG] Мне гэта штосьці нагадвае...",
+        "started_at": "2026-11-30T10:01:40Z",
+        "stream_id": "317343164245",
+        "title": "[BEL/ENG] Або я гэтае зраблю сёння, або...",
         "vod": null
       },
       "live": {
-        "game": "League of Legends",
-        "since": "2026-11-30T10:01:40Z",
-        "stream_id": "317343164245",
-        "title": "[BEL/ENG] Або я гэтае зраблю сёння, або...",
-        "viewers": 12
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -5762,5 +5772,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-30T14:10:38Z"
+  "updated_at": "2026-11-30T14:17:54Z"
 }
