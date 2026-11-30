@@ -195,6 +195,11 @@
           "id": "694310267",
           "login": "shagrael_by",
           "name": "ShagraeL_BY"
+        },
+        {
+          "id": "837601083",
+          "login": "ucenamescy",
+          "name": "Ucenamescy"
         }
       ],
       "started_at": "2026-11-30T17:08:34Z"
@@ -2520,6 +2525,10 @@
           "launches": 2,
           "minutes": 148
         },
+        "RV There Yet?": {
+          "launches": 1,
+          "minutes": 6
+        },
         "Silver Pines": {
           "launches": 11,
           "minutes": 1611
@@ -2532,9 +2541,9 @@
       "display_name": "Ucenamescy",
       "followers_end": null,
       "followers_start": 150,
-      "hours": [523,378,54,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,119,429,714,711],
-      "launches": 19,
-      "minutes": 2952,
+      "hours": [523,378,54,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,125,429,714,711],
+      "launches": 20,
+      "minutes": 2958,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-30T20:29:57Z",
       "sessions": [
@@ -2650,9 +2659,15 @@
           "ended_at": "2026-11-28T00:34:01Z",
           "started_at": "2026-11-28T00:08:41Z",
           "viewer_minutes": 18
+        },
+        {
+          "duration_min": 6,
+          "ended_at": "2026-11-30T17:11:24Z",
+          "started_at": "2026-11-30T17:05:14Z",
+          "viewer_minutes": 5
         }
       ],
-      "viewer_minutes": 21107
+      "viewer_minutes": 21112
     },
     "ulaadzik": {
       "added_at": "2026-09-11",
@@ -2927,5 +2942,5 @@
       "viewer_minutes": 1630
     }
   },
-  "updated_at": "2026-11-30T17:10:40Z"
+  "updated_at": "2026-11-30T17:13:24Z"
 }

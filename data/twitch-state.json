@@ -4922,6 +4922,21 @@
       "display_name": "Ucenamescy",
       "history": [
         {
+          "duration_min": 6,
+          "ended_at": "2026-11-30T17:11:24Z",
+          "game": "RV There Yet?",
+          "source": "vod",
+          "started_at": "2026-11-30T17:05:14Z",
+          "stream_id": "319620942822",
+          "title": "Там ці не? ◉ Rv There Yet?",
+          "vod": {
+            "gone": false,
+            "id": "2945370118",
+            "seen_at": "2026-11-30T17:13:25Z",
+            "url": "https://www.twitch.tv/videos/2945370118"
+          }
+        },
+        {
           "duration_min": 25,
           "ended_at": "2026-11-28T00:34:01Z",
           "game": "Just Chatting",
@@ -5205,44 +5220,29 @@
             "seen_at": "2026-11-01T20:48:07Z",
             "url": "https://www.twitch.tv/videos/2916850963"
           }
-        },
-        {
-          "duration_min": 193,
-          "ended_at": "2026-10-30T20:29:57Z",
-          "game": "Silver Pines",
-          "source": "vod",
-          "started_at": "2026-10-30T17:17:20Z",
-          "stream_id": "319144599013",
-          "title": "Завітвайце на: Усе набоі скончыліся ◉ Silver Pines #6",
-          "vod": {
-            "gone": false,
-            "id": "2914958261",
-            "seen_at": "2026-10-30T20:30:38Z",
-            "url": "https://www.twitch.tv/videos/2914958261"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 25,
-        "ended_at": "2026-11-28T00:34:01Z",
-        "game": "Just Chatting",
+        "duration_min": 6,
+        "ended_at": "2026-11-30T17:11:24Z",
+        "game": "RV There Yet?",
         "source": "vod",
-        "started_at": "2026-11-28T00:08:41Z",
-        "stream_id": "319587033702",
-        "title": "Тэст",
+        "started_at": "2026-11-30T17:05:14Z",
+        "stream_id": "319620942822",
+        "title": "Там ці не? ◉ Rv There Yet?",
         "vod": {
           "gone": false,
-          "id": "2942754241",
-          "seen_at": "2026-11-28T00:35:48Z",
-          "url": "https://www.twitch.tv/videos/2942754241"
+          "id": "2945370118",
+          "seen_at": "2026-11-30T17:13:25Z",
+          "url": "https://www.twitch.tv/videos/2945370118"
         }
       },
       "live": {
         "game": "RV There Yet?",
-        "since": "2026-11-30T17:05:14Z",
-        "stream_id": "319620942822",
+        "since": "2026-11-30T17:12:34Z",
+        "stream_id": "319621040614",
         "title": "Там ці не? ◉ Rv There Yet?",
-        "viewers": 1
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -5772,5 +5772,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-30T17:10:40Z"
+  "updated_at": "2026-11-30T17:13:24Z"
 }
