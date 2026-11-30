@@ -175,7 +175,7 @@
       "started_at": "2026-11-16T17:54:08Z"
     },
     "fbc45d85-1664-4c67-ba85-8fcd99ddcfeb": {
-      "ended_at": null,
+      "ended_at": "2026-11-30T21:22:54Z",
       "games": [
         "RV There Yet?"
       ],
@@ -1107,8 +1107,8 @@
           "minutes": 80
         },
         "RV There Yet?": {
-          "launches": 1,
-          "minutes": 15
+          "launches": 2,
+          "minutes": 261
         },
         "The Witcher 3: Wild Hunt Remastered": {
           "launches": 5,
@@ -1118,9 +1118,9 @@
       "display_name": "mashninski",
       "followers_end": 192,
       "followers_start": 176,
-      "hours": [69,0,0,0,0,0,0,0,0,0,0,0,0,54,145,334,573,540,297,105,99,67,150,130],
-      "launches": 20,
-      "minutes": 2564,
+      "hours": [90,0,0,0,0,0,0,0,0,0,0,0,0,54,145,334,573,540,297,105,143,127,210,190],
+      "launches": 21,
+      "minutes": 2810,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-31T20:36:05Z",
       "sessions": [
@@ -1242,9 +1242,15 @@
           "ended_at": "2026-11-30T17:14:14Z",
           "started_at": "2026-11-30T16:59:04Z",
           "viewer_minutes": 11
+        },
+        {
+          "duration_min": 246,
+          "ended_at": "2026-11-30T21:21:21Z",
+          "started_at": "2026-11-30T17:15:51Z",
+          "viewer_minutes": 1165
         }
       ],
-      "viewer_minutes": 24947
+      "viewer_minutes": 26112
     },
     "mihas_gareza": {
       "added_at": "2026-09-11",
@@ -1293,6 +1299,10 @@
           "launches": 2,
           "minutes": 397
         },
+        "RV There Yet?": {
+          "launches": 1,
+          "minutes": 255
+        },
         "Resonance: A Plague Tale Legacy": {
           "launches": 1,
           "minutes": 127
@@ -1317,9 +1327,9 @@
       "display_name": "Mihas_Gareza",
       "followers_end": 206,
       "followers_start": 201,
-      "hours": [258,81,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,62,232,1261,1392,1023],
-      "launches": 24,
-      "minutes": 4356,
+      "hours": [280,81,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,62,285,1321,1452,1083],
+      "launches": 25,
+      "minutes": 4611,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-29T21:31:30Z",
       "sessions": [
@@ -1465,9 +1475,15 @@
           "ended_at": "2026-11-29T20:02:31Z",
           "started_at": "2026-11-29T17:55:56Z",
           "viewer_minutes": 1069
+        },
+        {
+          "duration_min": 255,
+          "ended_at": "2026-11-30T21:22:17Z",
+          "started_at": "2026-11-30T17:07:26Z",
+          "viewer_minutes": 878
         }
       ],
-      "viewer_minutes": 19745
+      "viewer_minutes": 20623
     },
     "ms_bahiema": {
       "added_at": "2026-09-11",
@@ -2976,5 +2992,5 @@
       "viewer_minutes": 1700
     }
   },
-  "updated_at": "2026-11-30T21:08:09Z"
+  "updated_at": "2026-11-30T21:22:54Z"
 }

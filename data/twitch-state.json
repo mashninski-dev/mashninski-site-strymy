@@ -658,7 +658,7 @@
         "since": "2026-11-30T19:25:37Z",
         "stream_id": "319560067813",
         "title": "Змагаемся за жыццёвы прастор для нашай Шыпячай Прыгажуні)",
-        "viewers": 5
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -2365,6 +2365,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 246,
+          "ended_at": "2026-11-30T21:21:21Z",
+          "game": "RV There Yet?",
+          "source": "vod",
+          "started_at": "2026-11-30T17:15:51Z",
+          "stream_id": "319621086950",
+          "title": "Каапны панядзелак",
+          "vod": {
+            "gone": false,
+            "id": "2945378221",
+            "seen_at": "2026-11-30T21:22:55Z",
+            "url": "https://www.twitch.tv/videos/2945378221"
+          }
+        },
+        {
           "duration_min": 15,
           "ended_at": "2026-11-30T17:14:14Z",
           "game": "RV There Yet?",
@@ -2648,44 +2663,29 @@
             "seen_at": "2026-11-02T15:16:54Z",
             "url": "https://www.twitch.tv/videos/2917515559"
           }
-        },
-        {
-          "duration_min": 203,
-          "ended_at": "2026-11-01T14:47:07Z",
-          "game": "ELDEN RING",
-          "source": "vod",
-          "started_at": "2026-11-01T11:24:07Z",
-          "stream_id": "319164803557",
-          "title": "Ні кропкі не гарыць",
-          "vod": {
-            "gone": false,
-            "id": "2916592511",
-            "seen_at": "2026-11-01T14:48:45Z",
-            "url": "https://www.twitch.tv/videos/2916592511"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 15,
-        "ended_at": "2026-11-30T17:14:14Z",
+        "duration_min": 246,
+        "ended_at": "2026-11-30T21:21:21Z",
         "game": "RV There Yet?",
         "source": "vod",
-        "started_at": "2026-11-30T16:59:04Z",
-        "stream_id": "319557475045",
+        "started_at": "2026-11-30T17:15:51Z",
+        "stream_id": "319621086950",
         "title": "Каапны панядзелак",
         "vod": {
           "gone": false,
-          "id": "2945363909",
-          "seen_at": "2026-11-30T17:15:55Z",
-          "url": "https://www.twitch.tv/videos/2945363909"
+          "id": "2945378221",
+          "seen_at": "2026-11-30T21:22:55Z",
+          "url": "https://www.twitch.tv/videos/2945378221"
         }
       },
       "live": {
-        "game": "RV There Yet?",
-        "since": "2026-11-30T17:15:51Z",
-        "stream_id": "319621086950",
-        "title": "Каапны панядзелак",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -2696,6 +2696,21 @@
       "description": "Беларускі хлопчык трохі за 30 гадоў у вольны час гуляе у відэагульні і атрымвае платынавыя трафеі.",
       "display_name": "Mihas_Gareza",
       "history": [
+        {
+          "duration_min": 255,
+          "ended_at": "2026-11-30T21:22:17Z",
+          "game": "RV There Yet?",
+          "source": "vod",
+          "started_at": "2026-11-30T17:07:26Z",
+          "stream_id": "319557638757",
+          "title": "[BLR] Каапны панядзелак.  Мы ўжо на месцы? Апошні дзень спатыфаю",
+          "vod": {
+            "gone": false,
+            "id": "2945371869",
+            "seen_at": "2026-11-30T21:22:55Z",
+            "url": "https://www.twitch.tv/videos/2945371869"
+          }
+        },
         {
           "duration_min": 127,
           "ended_at": "2026-11-29T20:02:31Z",
@@ -2980,44 +2995,29 @@
             "seen_at": "2026-11-08T21:08:02Z",
             "url": "https://www.twitch.tv/videos/2923218885"
           }
-        },
-        {
-          "duration_min": 163,
-          "ended_at": "2026-11-06T20:55:53Z",
-          "game": "Grand Theft Auto V",
-          "source": "vod",
-          "started_at": "2026-11-06T18:12:24Z",
-          "stream_id": "319228343269",
-          "title": "[BLR] Пятнічны стрым. Рыхтуемся да GTA VI. Унікальныя скокі",
-          "vod": {
-            "gone": false,
-            "id": "2921313758",
-            "seen_at": "2026-11-06T20:57:34Z",
-            "url": "https://www.twitch.tv/videos/2921313758"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 127,
-        "ended_at": "2026-11-29T20:02:31Z",
-        "game": "Clive Barker's Hellraiser: Revival",
+        "duration_min": 255,
+        "ended_at": "2026-11-30T21:22:17Z",
+        "game": "RV There Yet?",
         "source": "vod",
-        "started_at": "2026-11-29T17:55:56Z",
-        "stream_id": "319545819109",
-        "title": "[BLR] Нядзельны трыял. Хэлрайзер. 2 гадзіны",
+        "started_at": "2026-11-30T17:07:26Z",
+        "stream_id": "319557638757",
+        "title": "[BLR] Каапны панядзелак.  Мы ўжо на месцы? Апошні дзень спатыфаю",
         "vod": {
           "gone": false,
-          "id": "2944501022",
-          "seen_at": "2026-11-29T20:04:20Z",
-          "url": "https://www.twitch.tv/videos/2944501022"
+          "id": "2945371869",
+          "seen_at": "2026-11-30T21:22:55Z",
+          "url": "https://www.twitch.tv/videos/2945371869"
         }
       },
       "live": {
-        "game": "RV There Yet?",
-        "since": "2026-11-30T17:07:26Z",
-        "stream_id": "319557638757",
-        "title": "[BLR] Каапны панядзелак.  Мы ўжо на месцы? Апошні дзень спатыфаю",
-        "viewers": 6
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -5787,5 +5787,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-30T21:20:36Z"
+  "updated_at": "2026-11-30T21:22:54Z"
 }
