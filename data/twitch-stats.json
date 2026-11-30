@@ -173,6 +173,31 @@
         }
       ],
       "started_at": "2026-11-16T17:54:08Z"
+    },
+    "fbc45d85-1664-4c67-ba85-8fcd99ddcfeb": {
+      "ended_at": null,
+      "games": [
+        "RV There Yet?"
+      ],
+      "host_id": "890636706",
+      "participants": [
+        {
+          "id": "890636706",
+          "login": "mihas_gareza",
+          "name": "Mihas_Gareza"
+        },
+        {
+          "id": "126967399",
+          "login": "mashninski",
+          "name": "mashninski"
+        },
+        {
+          "id": "694310267",
+          "login": "shagrael_by",
+          "name": "ShagraeL_BY"
+        }
+      ],
+      "started_at": "2026-11-30T17:08:34Z"
     }
   },
   "streamers": {
@@ -2543,14 +2568,14 @@
         "categories": [
           {
             "game": "RV There Yet?",
-            "sec": 541
+            "sec": 696
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56,485,0,0,0],
-        "last_seen_at": "2026-11-30T17:08:05Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56,640,0,0,0],
+        "last_seen_at": "2026-11-30T17:10:40Z",
         "started_at": "2026-11-30T16:59:04Z",
         "stream_id": "319557475045",
-        "viewer_sec": 293,
+        "viewer_sec": 448,
         "viewers": 1
       },
       "monthly": {
@@ -2968,15 +2993,15 @@
         "categories": [
           {
             "game": "RV There Yet?",
-            "sec": 39
+            "sec": 194
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0,0,0],
-        "last_seen_at": "2026-11-30T17:08:05Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,194,0,0,0],
+        "last_seen_at": "2026-11-30T17:10:40Z",
         "started_at": "2026-11-30T17:07:26Z",
         "stream_id": "319557638757",
-        "viewer_sec": 0,
-        "viewers": 0
+        "viewer_sec": 77,
+        "viewers": 1
       },
       "monthly": {
         "2026-10": {
@@ -4259,14 +4284,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 31617
+            "sec": 31772
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2332,3600,3600,3600,3600,3600,3600,3600,3600,485,0,0,0],
-        "last_seen_at": "2026-11-30T17:08:05Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2332,3600,3600,3600,3600,3600,3600,3600,3600,640,0,0,0],
+        "last_seen_at": "2026-11-30T17:10:40Z",
         "started_at": "2026-11-30T08:21:08Z",
         "stream_id": "319552703461",
-        "viewer_sec": 35265,
+        "viewer_sec": 35420,
         "viewers": 1
       },
       "monthly": {
@@ -4876,14 +4901,14 @@
         "categories": [
           {
             "game": "RV There Yet?",
-            "sec": 864
+            "sec": 1019
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,379,485,0,0,0],
-        "last_seen_at": "2026-11-30T17:08:05Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,379,640,0,0,0],
+        "last_seen_at": "2026-11-30T17:10:40Z",
         "started_at": "2026-11-30T16:53:41Z",
         "stream_id": "317440001748",
-        "viewer_sec": 1675,
+        "viewer_sec": 2295,
         "viewers": 4
       },
       "monthly": {
@@ -6286,14 +6311,14 @@
         "categories": [
           {
             "game": "RV There Yet?",
-            "sec": 171
+            "sec": 326
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,171,0,0,0],
-        "last_seen_at": "2026-11-30T17:08:05Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,326,0,0,0],
+        "last_seen_at": "2026-11-30T17:10:40Z",
         "started_at": "2026-11-30T17:05:14Z",
         "stream_id": "319620942822",
-        "viewer_sec": 70,
+        "viewer_sec": 225,
         "viewers": 1
       },
       "monthly": {
@@ -6786,15 +6811,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim",
-            "sec": 6545
+            "sec": 6700
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2460,3600,485,0,0,0],
-        "last_seen_at": "2026-11-30T17:08:05Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2460,3600,640,0,0,0],
+        "last_seen_at": "2026-11-30T17:10:40Z",
         "started_at": "2026-11-30T15:19:00Z",
         "stream_id": "317383259350",
-        "viewer_sec": 53821,
-        "viewers": 14
+        "viewer_sec": 55758,
+        "viewers": 11
       },
       "monthly": {
         "2026-10": {
@@ -7367,6 +7392,6 @@
       ]
     }
   },
-  "updated_at": "2026-11-30T17:08:05Z",
+  "updated_at": "2026-11-30T17:10:40Z",
   "viewers_since": "2026-11-02"
 }
