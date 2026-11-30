@@ -1553,8 +1553,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Art": {
-          "launches": 16,
-          "minutes": 2026
+          "launches": 17,
+          "minutes": 2156
         },
         "Dressmaker (2026)": {
           "launches": 2,
@@ -1584,9 +1584,9 @@
       "display_name": "Nine_Ravens_Cemetery",
       "followers_end": 313,
       "followers_start": 304,
-      "hours": [428,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,337,1738,1716],
-      "launches": 29,
-      "minutes": 4291,
+      "hours": [434,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,340,1798,1776],
+      "launches": 30,
+      "minutes": 4421,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-31T22:32:57Z",
       "sessions": [
@@ -1762,9 +1762,15 @@
           "ended_at": "2026-11-29T21:14:35Z",
           "started_at": "2026-11-29T18:32:38Z",
           "viewer_minutes": 1269
+        },
+        {
+          "duration_min": 130,
+          "ended_at": "2026-11-30T21:06:12Z",
+          "started_at": "2026-11-30T18:56:37Z",
+          "viewer_minutes": 687
         }
       ],
-      "viewer_minutes": 34434
+      "viewer_minutes": 35121
     },
     "radyjo_holas": {
       "added_at": "2026-09-11",
@@ -2970,5 +2976,5 @@
       "viewer_minutes": 1700
     }
   },
-  "updated_at": "2026-11-30T21:00:51Z"
+  "updated_at": "2026-11-30T21:08:09Z"
 }
