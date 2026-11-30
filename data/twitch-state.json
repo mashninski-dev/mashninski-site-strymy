@@ -2685,7 +2685,7 @@
         "since": "2026-11-30T17:15:51Z",
         "stream_id": "319621086950",
         "title": "Каапны панядзелак",
-        "viewers": 5
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -3017,7 +3017,7 @@
         "since": "2026-11-30T17:07:26Z",
         "stream_id": "319557638757",
         "title": "[BLR] Каапны панядзелак.  Мы ўжо на месцы? Апошні дзень спатыфаю",
-        "viewers": 4
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4449,7 +4449,7 @@
         "since": "2026-11-30T16:53:41Z",
         "stream_id": "317440001748",
         "title": "Фізіка пакінула чат від Іринка подруга",
-        "viewers": 12
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5770,11 +5770,11 @@
         "vod": null
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Escape from Tarkov",
+        "since": "2026-11-30T18:04:48Z",
+        "stream_id": "317440760020",
+        "title": "Збягаю з Таркава з мальцамі (фідзім на Рэзэрве)",
+        "viewers": 0
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -5782,5 +5782,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-30T18:03:59Z"
+  "updated_at": "2026-11-30T18:05:26Z"
 }
