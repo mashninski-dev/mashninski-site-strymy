@@ -6,6 +6,21 @@
       "display_name": "AngryRalef",
       "history": [
         {
+          "duration_min": 216,
+          "ended_at": "2026-11-30T12:51:14Z",
+          "game": "Silver Pines",
+          "source": "vod",
+          "started_at": "2026-11-30T09:14:58Z",
+          "stream_id": "317342981461",
+          "title": "Пачынаем Срэбраныя Сосны. Silver Pines",
+          "vod": {
+            "gone": false,
+            "id": "2945124258",
+            "seen_at": "2026-11-30T12:58:28Z",
+            "url": "https://www.twitch.tv/videos/2945124258"
+          }
+        },
+        {
           "duration_min": 212,
           "ended_at": "2026-11-27T12:42:57Z",
           "game": "I Have No Mouth, and I Must Scream",
@@ -289,44 +304,29 @@
             "seen_at": "2026-11-02T13:00:33Z",
             "url": "https://www.twitch.tv/videos/2917433795"
           }
-        },
-        {
-          "duration_min": 222,
-          "ended_at": "2026-10-30T12:58:11Z",
-          "game": "Games + Demos",
-          "source": "vod",
-          "started_at": "2026-10-30T09:15:45Z",
-          "stream_id": "317161292246",
-          "title": "2d Сайлэнт Хілл у змрочным фэнтэзі. Fear & Hunger",
-          "vod": {
-            "gone": false,
-            "id": "2914686935",
-            "seen_at": "2026-10-30T12:59:44Z",
-            "url": "https://www.twitch.tv/videos/2914686935"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 212,
-        "ended_at": "2026-11-27T12:42:57Z",
-        "game": "I Have No Mouth, and I Must Scream",
+        "duration_min": 216,
+        "ended_at": "2026-11-30T12:51:14Z",
+        "game": "Silver Pines",
         "source": "vod",
-        "started_at": "2026-11-27T09:11:24Z",
-        "stream_id": "319508585573",
-        "title": "На планеце засталіся толькі чатыры чалавекі і ШІ іх катуе. I Have No Mouth, But I Must Scream",
+        "started_at": "2026-11-30T09:14:58Z",
+        "stream_id": "317342981461",
+        "title": "Пачынаем Срэбраныя Сосны. Silver Pines",
         "vod": {
           "gone": false,
-          "id": "2942096623",
-          "seen_at": "2026-11-27T12:44:41Z",
-          "url": "https://www.twitch.tv/videos/2942096623"
+          "id": "2945124258",
+          "seen_at": "2026-11-30T12:58:28Z",
+          "url": "https://www.twitch.tv/videos/2945124258"
         }
       },
       "live": {
-        "game": "Silver Pines",
-        "since": "2026-11-30T09:14:58Z",
-        "stream_id": "317342981461",
-        "title": "Пачынаем Срэбраныя Сосны. Silver Pines",
-        "viewers": 13
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -4821,7 +4821,7 @@
         "since": "2026-11-30T10:01:40Z",
         "stream_id": "317343164245",
         "title": "[BEL/ENG] Або я гэтае зраблю сёння, або...",
-        "viewers": 8
+        "viewers": 19
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -5762,5 +5762,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-11-30T12:50:46Z"
+  "updated_at": "2026-11-30T12:58:27Z"
 }

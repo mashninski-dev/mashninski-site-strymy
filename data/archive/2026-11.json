@@ -229,8 +229,12 @@
           "minutes": 214
         },
         "Scarlet Deer Inn": {
+          "launches": 2,
+          "minutes": 337
+        },
+        "Silver Pines": {
           "launches": 1,
-          "minutes": 221
+          "minutes": 101
         },
         "The Blood of Dawnwalker": {
           "launches": 1,
@@ -240,9 +244,9 @@
       "display_name": "AngryRalef",
       "followers_end": null,
       "followers_start": 1302,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,862,1080,1080,901,8,0,0,0,0,0,0,0],
-      "launches": 19,
-      "minutes": 3933,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,907,1140,1140,952,8,0,0,0,0,0,0,0],
+      "launches": 20,
+      "minutes": 4149,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-30T12:58:11Z",
       "sessions": [
@@ -358,9 +362,15 @@
           "ended_at": "2026-11-27T12:42:57Z",
           "started_at": "2026-11-27T09:11:24Z",
           "viewer_minutes": 3045
+        },
+        {
+          "duration_min": 216,
+          "ended_at": "2026-11-30T12:51:14Z",
+          "started_at": "2026-11-30T09:14:58Z",
+          "viewer_minutes": 3355
         }
       ],
-      "viewer_minutes": 61077
+      "viewer_minutes": 64432
     },
     "annigilatormg42": {
       "added_at": "2026-09-11",
@@ -2886,5 +2896,5 @@
       "viewer_minutes": 1630
     }
   },
-  "updated_at": "2026-11-30T08:22:20Z"
+  "updated_at": "2026-11-30T12:58:27Z"
 }
