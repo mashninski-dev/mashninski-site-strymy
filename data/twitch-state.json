@@ -980,7 +980,7 @@
         "since": "2026-12-01T15:01:01Z",
         "stream_id": "319631521766",
         "title": "Святочныя вайбы 🎉 | Dragon Age: Inquisition",
-        "viewers": 5
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -2685,7 +2685,7 @@
         "since": "2026-12-01T14:46:10Z",
         "stream_id": "319568061285",
         "title": "Cyberpunk: Edgerunners 2 з беларускімі сабамі · серыі 5 – 10",
-        "viewers": 9
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -3805,7 +3805,7 @@
         "since": "2026-11-30T08:21:08Z",
         "stream_id": "319552703461",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 2
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -4842,11 +4842,11 @@
         "vod": null
       },
       "live": {
-        "game": "Just Chatting",
+        "game": "League of Legends",
         "since": "2026-12-01T15:53:42Z",
         "stream_id": "319445725927",
         "title": "[BEL/ENG] Я раблю...",
-        "viewers": 4
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -5802,5 +5802,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-01T16:00:41Z"
+  "updated_at": "2026-12-01T16:10:38Z"
 }
