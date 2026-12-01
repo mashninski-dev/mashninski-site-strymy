@@ -160,16 +160,29 @@
     },
     "lepus81": {
       "added_at": "2026-09-11",
-      "categories": {},
+      "categories": {
+        "Grand Theft Auto VI": {
+          "launches": 1,
+          "minutes": 233
+        }
+      },
       "display_name": "lepus81",
       "followers_end": null,
       "followers_start": 658,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-      "launches": 0,
-      "minutes": 0,
+      "hours": [60,60,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60],
+      "launches": 1,
+      "minutes": 233,
       "prev_broadcast_at": null,
-      "prev_ended_at": null,
-      "sessions": []
+      "prev_ended_at": "2026-11-26T19:19:15Z",
+      "sessions": [
+        {
+          "duration_min": 233,
+          "ended_at": "2026-12-01T23:01:43Z",
+          "started_at": "2026-12-01T19:08:16Z",
+          "viewer_minutes": 2730
+        }
+      ],
+      "viewer_minutes": 2730
     },
     "lilzorka_": {
       "added_at": "2026-09-11",
@@ -540,5 +553,5 @@
       "viewer_minutes": 219
     }
   },
-  "updated_at": "2026-12-01T21:57:44Z"
+  "updated_at": "2026-12-01T23:03:18Z"
 }
