@@ -2224,7 +2224,7 @@
         "since": "2026-12-01T19:08:16Z",
         "stream_id": "317391862614",
         "title": "GTA VI па-беларуску! Дзень 5",
-        "viewers": 11
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -3017,7 +3017,7 @@
         "since": "2026-12-01T17:57:57Z",
         "stream_id": "319447711335",
         "title": "[BLR] Індзі аўторак. Гусь шкодніца",
-        "viewers": 3
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3578,7 +3578,7 @@
         "since": "2026-12-01T19:00:57Z",
         "stream_id": "319571876453",
         "title": "Першы дзень зімы!",
-        "viewers": 11
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4464,7 +4464,7 @@
         "since": "2026-12-01T19:07:21Z",
         "stream_id": "319572011877",
         "title": "Топ-канцент на Скеліге від Іринка подруга",
-        "viewers": 15
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5584,6 +5584,16 @@
       "display_name": "yozas_gubka",
       "history": [
         {
+          "duration_min": 201,
+          "ended_at": "2026-12-01T19:56:08Z",
+          "game": "Escape from Tarkov",
+          "source": "observed",
+          "started_at": "2026-12-01T16:35:01Z",
+          "stream_id": "317446826452",
+          "title": "Збягаю з Таркава з мальцамі (завязываемся на Развязцы)",
+          "vod": null
+        },
+        {
           "duration_min": 46,
           "ended_at": "2026-11-30T18:50:57Z",
           "game": "Escape from Tarkov",
@@ -5772,34 +5782,24 @@
           "stream_id": "319439178598",
           "title": "Таркаў па-беларуску",
           "vod": null
-        },
-        {
-          "duration_min": 11,
-          "ended_at": "2026-11-17T16:03:23Z",
-          "game": "Escape from Tarkov",
-          "source": "observed",
-          "started_at": "2026-11-17T15:52:03Z",
-          "stream_id": "319247576423",
-          "title": "Таркаў па-беларуску",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 46,
-        "ended_at": "2026-11-30T18:50:57Z",
+        "duration_min": 201,
+        "ended_at": "2026-12-01T19:56:08Z",
         "game": "Escape from Tarkov",
         "source": "observed",
-        "started_at": "2026-11-30T18:04:48Z",
-        "stream_id": "317440760020",
-        "title": "Збягаю з Таркава з мальцамі (фідзім на Рэзэрве)",
+        "started_at": "2026-12-01T16:35:01Z",
+        "stream_id": "317446826452",
+        "title": "Збягаю з Таркава з мальцамі (завязываемся на Развязцы)",
         "vod": null
       },
       "live": {
-        "game": "Escape from Tarkov",
-        "since": "2026-12-01T16:35:01Z",
-        "stream_id": "317446826452",
-        "title": "Збягаю з Таркава з мальцамі (завязываемся на Развязцы)",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -5807,5 +5807,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-01T19:48:31Z"
+  "updated_at": "2026-12-01T19:56:08Z"
 }
