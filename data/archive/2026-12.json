@@ -381,16 +381,33 @@
     },
     "thelelyskek": {
       "added_at": "2026-11-05",
-      "categories": {},
+      "categories": {
+        "Just Chatting": {
+          "launches": 1,
+          "minutes": 10
+        },
+        "League of Legends": {
+          "launches": 2,
+          "minutes": 189
+        }
+      },
       "display_name": "thelelyskek",
       "followers_end": null,
       "followers_start": 125,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-      "launches": 0,
-      "minutes": 0,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,60,60,60,12,0],
+      "launches": 1,
+      "minutes": 199,
       "prev_broadcast_at": null,
-      "prev_ended_at": null,
-      "sessions": []
+      "prev_ended_at": "2026-11-30T14:17:54Z",
+      "sessions": [
+        {
+          "duration_min": 199,
+          "ended_at": "2026-12-01T19:12:24Z",
+          "started_at": "2026-12-01T15:53:42Z",
+          "viewer_minutes": 1192
+        }
+      ],
+      "viewer_minutes": 1192
     },
     "toddzie": {
       "added_at": "2026-09-11",
@@ -471,5 +488,5 @@
       "sessions": []
     }
   },
-  "updated_at": "2026-12-01T18:20:30Z"
+  "updated_at": "2026-12-01T19:12:24Z"
 }
