@@ -3029,6 +3029,21 @@
       "display_name": "ms_bahiema",
       "history": [
         {
+          "duration_min": 170,
+          "ended_at": "2026-12-01T14:00:26Z",
+          "game": "World of Warcraft",
+          "source": "vod",
+          "started_at": "2026-12-01T11:10:36Z",
+          "stream_id": "317388594262",
+          "title": "[BEL] паазероцімся?",
+          "vod": {
+            "gone": false,
+            "id": "2946070657",
+            "seen_at": "2026-12-01T14:00:49Z",
+            "url": "https://www.twitch.tv/videos/2946070657"
+          }
+        },
+        {
           "duration_min": 192,
           "ended_at": "2026-11-24T14:29:10Z",
           "game": "World of Warcraft",
@@ -3085,26 +3100,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 192,
-        "ended_at": "2026-11-24T14:29:10Z",
+        "duration_min": 170,
+        "ended_at": "2026-12-01T14:00:26Z",
         "game": "World of Warcraft",
         "source": "vod",
-        "started_at": "2026-11-24T11:17:19Z",
-        "stream_id": "317395048148",
+        "started_at": "2026-12-01T11:10:36Z",
+        "stream_id": "317388594262",
         "title": "[BEL] паазероцімся?",
         "vod": {
           "gone": false,
-          "id": "2939259077",
-          "seen_at": "2026-11-24T14:30:53Z",
-          "url": "https://www.twitch.tv/videos/2939259077"
+          "id": "2946070657",
+          "seen_at": "2026-12-01T14:00:49Z",
+          "url": "https://www.twitch.tv/videos/2946070657"
         }
       },
       "live": {
-        "game": "World of Warcraft",
-        "since": "2026-12-01T11:10:36Z",
-        "stream_id": "317388594262",
-        "title": "[BEL] паазероцімся?",
-        "viewers": 24
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1b38b284-561d-4158-b998-05f6a2664097-profile_image-300x300.png",
@@ -5787,5 +5802,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-01T13:40:39Z"
+  "updated_at": "2026-12-01T14:00:48Z"
 }
