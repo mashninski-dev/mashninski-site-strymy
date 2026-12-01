@@ -4,16 +4,29 @@
   "streamers": {
     "angryralef": {
       "added_at": "2026-09-11",
-      "categories": {},
+      "categories": {
+        "Silver Pines": {
+          "launches": 1,
+          "minutes": 251
+        }
+      },
       "display_name": "AngryRalef",
       "followers_end": null,
       "followers_start": 1312,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-      "launches": 0,
-      "minutes": 0,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,48,60,60,60,22,0,0,0,0,0,0,0],
+      "launches": 1,
+      "minutes": 251,
       "prev_broadcast_at": null,
-      "prev_ended_at": null,
-      "sessions": []
+      "prev_ended_at": "2026-11-30T12:51:14Z",
+      "sessions": [
+        {
+          "duration_min": 251,
+          "ended_at": "2026-12-01T13:22:21Z",
+          "started_at": "2026-12-01T09:11:37Z",
+          "viewer_minutes": 3778
+        }
+      ],
+      "viewer_minutes": 3778
     },
     "annigilatormg42": {
       "added_at": "2026-09-11",
@@ -419,5 +432,5 @@
       "sessions": []
     }
   },
-  "updated_at": "2026-12-01T13:18:59Z"
+  "updated_at": "2026-12-01T13:24:06Z"
 }

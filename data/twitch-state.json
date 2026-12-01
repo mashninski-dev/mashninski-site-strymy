@@ -6,6 +6,21 @@
       "display_name": "AngryRalef",
       "history": [
         {
+          "duration_min": 251,
+          "ended_at": "2026-12-01T13:22:21Z",
+          "game": "Silver Pines",
+          "source": "vod",
+          "started_at": "2026-12-01T09:11:37Z",
+          "stream_id": "317387987158",
+          "title": "Ці горад звар'яцеў, ці сам галоўны герой. Silver Pines",
+          "vod": {
+            "gone": false,
+            "id": "2946026869",
+            "seen_at": "2026-12-01T13:24:06Z",
+            "url": "https://www.twitch.tv/videos/2946026869"
+          }
+        },
+        {
           "duration_min": 216,
           "ended_at": "2026-11-30T12:51:14Z",
           "game": "Silver Pines",
@@ -289,44 +304,29 @@
             "seen_at": "2026-11-03T12:58:37Z",
             "url": "https://www.twitch.tv/videos/2918308689"
           }
-        },
-        {
-          "duration_min": 229,
-          "ended_at": "2026-11-02T12:58:49Z",
-          "game": "CONTROL Resonant",
-          "source": "vod",
-          "started_at": "2026-11-02T09:09:22Z",
-          "stream_id": "317147981269",
-          "title": "Бясконцы горад, ад верху да нізу. Control Resonant",
-          "vod": {
-            "gone": false,
-            "id": "2917433795",
-            "seen_at": "2026-11-02T13:00:33Z",
-            "url": "https://www.twitch.tv/videos/2917433795"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 216,
-        "ended_at": "2026-11-30T12:51:14Z",
+        "duration_min": 251,
+        "ended_at": "2026-12-01T13:22:21Z",
         "game": "Silver Pines",
         "source": "vod",
-        "started_at": "2026-11-30T09:14:58Z",
-        "stream_id": "317342981461",
-        "title": "Пачынаем Срэбраныя Сосны. Silver Pines",
+        "started_at": "2026-12-01T09:11:37Z",
+        "stream_id": "317387987158",
+        "title": "Ці горад звар'яцеў, ці сам галоўны герой. Silver Pines",
         "vod": {
           "gone": false,
-          "id": "2945124258",
-          "seen_at": "2026-11-30T12:58:28Z",
-          "url": "https://www.twitch.tv/videos/2945124258"
+          "id": "2946026869",
+          "seen_at": "2026-12-01T13:24:06Z",
+          "url": "https://www.twitch.tv/videos/2946026869"
         }
       },
       "live": {
-        "game": "Silver Pines",
-        "since": "2026-12-01T09:11:37Z",
-        "stream_id": "317387987158",
-        "title": "Ці горад звар'яцеў, ці сам галоўны герой. Silver Pines",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -3104,7 +3104,7 @@
         "since": "2026-12-01T11:10:36Z",
         "stream_id": "317388594262",
         "title": "[BEL] паазероцімся?",
-        "viewers": 42
+        "viewers": 37
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1b38b284-561d-4158-b998-05f6a2664097-profile_image-300x300.png",
@@ -5787,5 +5787,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-01T13:18:59Z"
+  "updated_at": "2026-12-01T13:24:06Z"
 }
