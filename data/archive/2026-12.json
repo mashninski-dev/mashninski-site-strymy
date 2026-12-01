@@ -264,16 +264,29 @@
     },
     "rudzi_belarus": {
       "added_at": "2026-09-11",
-      "categories": {},
+      "categories": {
+        "GeoGuessr": {
+          "launches": 1,
+          "minutes": 120
+        }
+      },
       "display_name": "Rudzi_Belarus",
       "followers_end": null,
       "followers_start": 955,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-      "launches": 0,
-      "minutes": 0,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,60,16,0,0,0,0,0,0,0],
+      "launches": 1,
+      "minutes": 120,
       "prev_broadcast_at": null,
-      "prev_ended_at": null,
-      "sessions": []
+      "prev_ended_at": "2026-11-27T13:10:53Z",
+      "sessions": [
+        {
+          "duration_min": 120,
+          "ended_at": "2026-12-01T13:16:13Z",
+          "started_at": "2026-12-01T11:16:27Z",
+          "viewer_minutes": 3304
+        }
+      ],
+      "viewer_minutes": 3304
     },
     "shagrael_by": {
       "added_at": "2026-09-11",
@@ -406,5 +419,5 @@
       "sessions": []
     }
   },
-  "updated_at": "2026-11-30T21:00:51Z"
+  "updated_at": "2026-12-01T13:18:59Z"
 }

@@ -326,7 +326,7 @@
         "since": "2026-12-01T09:11:37Z",
         "stream_id": "317387987158",
         "title": "Ці горад звар'яцеў, ці сам галоўны герой. Silver Pines",
-        "viewers": 1
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -3104,7 +3104,7 @@
         "since": "2026-12-01T11:10:36Z",
         "stream_id": "317388594262",
         "title": "[BEL] паазероцімся?",
-        "viewers": 18
+        "viewers": 42
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1b38b284-561d-4158-b998-05f6a2664097-profile_image-300x300.png",
@@ -3802,6 +3802,21 @@
       "display_name": "Rudzi_Belarus",
       "history": [
         {
+          "duration_min": 120,
+          "ended_at": "2026-12-01T13:16:13Z",
+          "game": "GeoGuessr",
+          "source": "vod",
+          "started_at": "2026-12-01T11:16:27Z",
+          "stream_id": "319566288869",
+          "title": "Адгадвае месцы на планеце! GeoGuessr",
+          "vod": {
+            "gone": false,
+            "id": "2946073137",
+            "seen_at": "2026-12-01T13:18:59Z",
+            "url": "https://www.twitch.tv/videos/2946073137"
+          }
+        },
+        {
           "duration_min": 135,
           "ended_at": "2026-11-27T13:10:53Z",
           "game": "Silver Pines",
@@ -4085,44 +4100,29 @@
             "seen_at": "2026-10-28T13:37:31Z",
             "url": "https://www.twitch.tv/videos/2913010618"
           }
-        },
-        {
-          "duration_min": 102,
-          "ended_at": "2026-10-28T12:49:20Z",
-          "game": "SILENT HILL: townfall",
-          "source": "vod",
-          "started_at": "2026-10-28T11:07:24Z",
-          "stream_id": "318980585703",
-          "title": "Канец Silent Hill: Townfall? Вежа з пенсіянеркамі!",
-          "vod": {
-            "gone": false,
-            "id": "2912962939",
-            "seen_at": "2026-10-28T12:51:21Z",
-            "url": "https://www.twitch.tv/videos/2912962939"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 135,
-        "ended_at": "2026-11-27T13:10:53Z",
-        "game": "Silver Pines",
+        "duration_min": 120,
+        "ended_at": "2026-12-01T13:16:13Z",
+        "game": "GeoGuessr",
         "source": "vod",
-        "started_at": "2026-11-27T10:55:55Z",
-        "stream_id": "319389710055",
-        "title": "Разблытваем блытаніну ў Срэбранасасноўску (бел.пераклад). Silver Pines",
+        "started_at": "2026-12-01T11:16:27Z",
+        "stream_id": "319566288869",
+        "title": "Адгадвае месцы на планеце! GeoGuessr",
         "vod": {
           "gone": false,
-          "id": "2942135316",
-          "seen_at": "2026-11-27T13:13:13Z",
-          "url": "https://www.twitch.tv/videos/2942135316"
+          "id": "2946073137",
+          "seen_at": "2026-12-01T13:18:59Z",
+          "url": "https://www.twitch.tv/videos/2946073137"
         }
       },
       "live": {
-        "game": "GeoGuessr",
-        "since": "2026-12-01T11:16:27Z",
-        "stream_id": "319566288869",
-        "title": "Адгадвае месцы на планеце! GeoGuessr",
-        "viewers": 34
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5787,5 +5787,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-01T13:10:51Z"
+  "updated_at": "2026-12-01T13:18:59Z"
 }
