@@ -6,6 +6,21 @@
       "display_name": "AngryRalef",
       "history": [
         {
+          "duration_min": 214,
+          "ended_at": "2026-12-02T12:53:27Z",
+          "game": "Silver Pines",
+          "source": "vod",
+          "started_at": "2026-12-02T09:19:01Z",
+          "stream_id": "319454780647",
+          "title": "Абыйсці горад, каб знайсці шлях на верх гары. Silver Pines",
+          "vod": {
+            "gone": false,
+            "id": "2946952957",
+            "seen_at": "2026-12-02T12:54:59Z",
+            "url": "https://www.twitch.tv/videos/2946952957"
+          }
+        },
+        {
           "duration_min": 251,
           "ended_at": "2026-12-01T13:22:21Z",
           "game": "Silver Pines",
@@ -289,44 +304,29 @@
             "seen_at": "2026-11-04T13:08:42Z",
             "url": "https://www.twitch.tv/videos/2919189317"
           }
-        },
-        {
-          "duration_min": 227,
-          "ended_at": "2026-11-03T12:56:59Z",
-          "game": "CONTROL Resonant",
-          "source": "vod",
-          "started_at": "2026-11-03T09:10:13Z",
-          "stream_id": "317235766740",
-          "title": "Праграма Галоўнага Кандыдата. CONTROL Resonant",
-          "vod": {
-            "gone": false,
-            "id": "2918308689",
-            "seen_at": "2026-11-03T12:58:37Z",
-            "url": "https://www.twitch.tv/videos/2918308689"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 251,
-        "ended_at": "2026-12-01T13:22:21Z",
+        "duration_min": 214,
+        "ended_at": "2026-12-02T12:53:27Z",
         "game": "Silver Pines",
         "source": "vod",
-        "started_at": "2026-12-01T09:11:37Z",
-        "stream_id": "317387987158",
-        "title": "Ці горад звар'яцеў, ці сам галоўны герой. Silver Pines",
+        "started_at": "2026-12-02T09:19:01Z",
+        "stream_id": "319454780647",
+        "title": "Абыйсці горад, каб знайсці шлях на верх гары. Silver Pines",
         "vod": {
           "gone": false,
-          "id": "2946026869",
-          "seen_at": "2026-12-01T13:24:06Z",
-          "url": "https://www.twitch.tv/videos/2946026869"
+          "id": "2946952957",
+          "seen_at": "2026-12-02T12:54:59Z",
+          "url": "https://www.twitch.tv/videos/2946952957"
         }
       },
       "live": {
-        "game": "Silver Pines",
-        "since": "2026-12-02T09:19:01Z",
-        "stream_id": "319454780647",
-        "title": "Абыйсці горад, каб знайсці шлях на верх гары. Silver Pines",
-        "viewers": 20
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -4137,7 +4137,7 @@
         "since": "2026-12-02T11:02:11Z",
         "stream_id": "319578182373",
         "title": "І зноў Срэбранасасноўск! Магчыма блізка фінал? Silver Pines (бел. пераклад)",
-        "viewers": 23
+        "viewers": 25
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -4856,7 +4856,7 @@
         "since": "2026-12-02T10:19:05Z",
         "stream_id": "317357103061",
         "title": "[BEL/ENG] Я раблю...",
-        "viewers": 4
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -5807,5 +5807,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-02T12:50:51Z"
+  "updated_at": "2026-12-02T12:54:59Z"
 }
