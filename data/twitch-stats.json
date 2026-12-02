@@ -1232,15 +1232,15 @@
         "categories": [
           {
             "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "sec": 27
+            "sec": 343
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,27,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-02T08:25:33Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,343,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-02T08:30:49Z",
         "started_at": "2026-12-02T08:25:06Z",
         "stream_id": "319640258662",
-        "viewer_sec": 0,
-        "viewers": 0
+        "viewer_sec": 158,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -3978,15 +3978,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 254
+            "sec": 570
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,254,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-02T08:25:33Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,570,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-02T08:30:49Z",
         "started_at": "2026-12-02T08:21:19Z",
         "stream_id": "319577151333",
-        "viewer_sec": 153,
-        "viewers": 2
+        "viewer_sec": 627,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -6924,6 +6924,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T08:25:33Z",
+  "updated_at": "2026-12-02T08:30:49Z",
   "viewers_since": "2026-11-02"
 }
