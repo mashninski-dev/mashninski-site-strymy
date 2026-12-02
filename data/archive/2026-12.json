@@ -1,5 +1,27 @@
 {
   "collecting_since": "2026-09-23",
+  "coops": {
+    "68779649-ece1-4ce2-9ba6-740e2a2b2590": {
+      "ended_at": null,
+      "games": [
+        "Counter-Strike"
+      ],
+      "host_id": "694310267",
+      "participants": [
+        {
+          "id": "694310267",
+          "login": "shagrael_by",
+          "name": "ShagraeL_BY"
+        },
+        {
+          "id": "837601083",
+          "login": "ucenamescy",
+          "name": "Ucenamescy"
+        }
+      ],
+      "started_at": "2026-12-02T19:30:54Z"
+    }
+  },
   "month": "2026-12",
   "streamers": {
     "angryralef": {
@@ -524,16 +546,29 @@
     },
     "ucenamescy": {
       "added_at": "2026-09-11",
-      "categories": {},
+      "categories": {
+        "Counter-Strike": {
+          "launches": 1,
+          "minutes": 4
+        }
+      },
       "display_name": "Ucenamescy",
       "followers_end": null,
       "followers_start": 162,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-      "launches": 0,
-      "minutes": 0,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0],
+      "launches": 1,
+      "minutes": 4,
       "prev_broadcast_at": null,
-      "prev_ended_at": null,
-      "sessions": []
+      "prev_ended_at": "2026-11-30T22:02:04Z",
+      "sessions": [
+        {
+          "duration_min": 4,
+          "ended_at": "2026-12-02T19:34:53Z",
+          "started_at": "2026-12-02T19:30:53Z",
+          "viewer_minutes": 4
+        }
+      ],
+      "viewer_minutes": 4
     },
     "ulaadzik": {
       "added_at": "2026-09-11",
@@ -611,5 +646,5 @@
       "viewer_minutes": 219
     }
   },
-  "updated_at": "2026-12-02T19:30:53Z"
+  "updated_at": "2026-12-02T19:37:02Z"
 }
