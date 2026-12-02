@@ -3017,7 +3017,7 @@
         "since": "2026-12-02T18:25:05Z",
         "stream_id": "317360592853",
         "title": "[BLR] Спідранім Вайс Сіці. Робім саб 1:40",
-        "viewers": 0
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4460,11 +4460,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Counter-Strike",
+        "since": "2026-12-02T18:28:20Z",
+        "stream_id": "319460468199",
+        "title": "3 грыўні ад Габена від Іринка подруга",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5817,5 +5817,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-02T18:25:38Z"
+  "updated_at": "2026-12-02T18:28:49Z"
 }

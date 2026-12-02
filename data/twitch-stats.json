@@ -2778,15 +2778,15 @@
         "categories": [
           {
             "game": "Grand Theft Auto: Vice City - The Definitive Edition",
-            "sec": 33
+            "sec": 224
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,0,0],
-        "last_seen_at": "2026-12-02T18:25:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,224,0,0],
+        "last_seen_at": "2026-12-02T18:28:49Z",
         "started_at": "2026-12-02T18:25:05Z",
         "stream_id": "317360592853",
-        "viewer_sec": 0,
-        "viewers": 0
+        "viewer_sec": 95,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -4005,14 +4005,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 36259
+            "sec": 36450
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2321,3600,3600,3600,3600,3600,3600,3600,3600,3600,1538,0,0],
-        "last_seen_at": "2026-12-02T18:25:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2321,3600,3600,3600,3600,3600,3600,3600,3600,3600,1729,0,0],
+        "last_seen_at": "2026-12-02T18:28:49Z",
         "started_at": "2026-12-02T08:21:19Z",
         "stream_id": "319577151333",
-        "viewer_sec": 63094,
+        "viewer_sec": 63285,
         "viewers": 1
       },
       "monthly": {
@@ -4620,7 +4620,20 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Counter-Strike",
+            "sec": 29
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,0,0],
+        "last_seen_at": "2026-12-02T18:28:49Z",
+        "started_at": "2026-12-02T18:28:20Z",
+        "stream_id": "319460468199",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6420,14 +6433,14 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim",
-            "sec": 9286
+            "sec": 9477
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,548,3600,3600,1538,0,0],
-        "last_seen_at": "2026-12-02T18:25:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,548,3600,3600,1729,0,0],
+        "last_seen_at": "2026-12-02T18:28:49Z",
         "started_at": "2026-12-02T15:50:52Z",
         "stream_id": "317359152597",
-        "viewer_sec": 90822,
+        "viewer_sec": 93878,
         "viewers": 16
       },
       "monthly": {
@@ -6998,6 +7011,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T18:25:38Z",
+  "updated_at": "2026-12-02T18:28:49Z",
   "viewers_since": "2026-11-02"
 }
