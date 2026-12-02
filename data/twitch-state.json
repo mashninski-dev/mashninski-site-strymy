@@ -4149,6 +4149,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 563,
+          "ended_at": "2026-12-02T04:30:01Z",
+          "game": "The Witcher 3: Wild Hunt Remastered",
+          "source": "vod",
+          "started_at": "2026-12-01T19:07:21Z",
+          "stream_id": "319572011877",
+          "title": "Топ-канцент на Скеліге від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2946381583",
+            "seen_at": "2026-12-02T04:30:50Z",
+            "url": "https://www.twitch.tv/videos/2946381583"
+          }
+        },
+        {
           "duration_min": 597,
           "ended_at": "2026-12-01T02:51:01Z",
           "game": "Legend of Grimrock",
@@ -4427,44 +4442,29 @@
             "seen_at": "2026-11-12T04:20:10Z",
             "url": "https://www.twitch.tv/videos/2925962267"
           }
-        },
-        {
-          "duration_min": 650,
-          "ended_at": "2026-11-11T03:23:21Z",
-          "game": "Valheim",
-          "source": "vod",
-          "started_at": "2026-11-10T16:32:51Z",
-          "stream_id": "319159487975",
-          "title": "Ну штось трошкі пабегаем від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2925001779",
-            "seen_at": "2026-11-11T03:24:58Z",
-            "url": "https://www.twitch.tv/videos/2925001779"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 597,
-        "ended_at": "2026-12-01T02:51:01Z",
-        "game": "Legend of Grimrock",
+        "duration_min": 563,
+        "ended_at": "2026-12-02T04:30:01Z",
+        "game": "The Witcher 3: Wild Hunt Remastered",
         "source": "vod",
-        "started_at": "2026-11-30T16:53:41Z",
-        "stream_id": "317440001748",
-        "title": "Мапа пакінула чат від Іринка подруга",
+        "started_at": "2026-12-01T19:07:21Z",
+        "stream_id": "319572011877",
+        "title": "Топ-канцент на Скеліге від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2945359531",
-          "seen_at": "2026-12-01T02:52:43Z",
-          "url": "https://www.twitch.tv/videos/2945359531"
+          "id": "2946381583",
+          "seen_at": "2026-12-02T04:30:50Z",
+          "url": "https://www.twitch.tv/videos/2946381583"
         }
       },
       "live": {
-        "game": "The Witcher 3: Wild Hunt Remastered",
-        "since": "2026-12-01T19:07:21Z",
-        "stream_id": "319572011877",
-        "title": "Топ-канцент на Скеліге від Іринка подруга",
-        "viewers": 16
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5807,5 +5807,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-02T04:20:37Z"
+  "updated_at": "2026-12-02T04:30:50Z"
 }
