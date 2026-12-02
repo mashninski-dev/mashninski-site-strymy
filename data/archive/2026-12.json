@@ -378,14 +378,18 @@
         "GeoGuessr": {
           "launches": 1,
           "minutes": 120
+        },
+        "Silver Pines": {
+          "launches": 1,
+          "minutes": 129
         }
       },
       "display_name": "Rudzi_Belarus",
       "followers_end": null,
       "followers_start": 955,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,60,16,0,0,0,0,0,0,0],
-      "launches": 1,
-      "minutes": 120,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,102,120,27,0,0,0,0,0,0,0],
+      "launches": 2,
+      "minutes": 249,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T13:10:53Z",
       "sessions": [
@@ -394,9 +398,15 @@
           "ended_at": "2026-12-01T13:16:13Z",
           "started_at": "2026-12-01T11:16:27Z",
           "viewer_minutes": 3304
+        },
+        {
+          "duration_min": 129,
+          "ended_at": "2026-12-02T13:11:29Z",
+          "started_at": "2026-12-02T11:02:11Z",
+          "viewer_minutes": 2920
         }
       ],
-      "viewer_minutes": 3304
+      "viewer_minutes": 6224
     },
     "shagrael_by": {
       "added_at": "2026-09-11",
@@ -585,5 +595,5 @@
       "viewer_minutes": 219
     }
   },
-  "updated_at": "2026-12-02T12:54:59Z"
+  "updated_at": "2026-12-02T13:14:49Z"
 }
