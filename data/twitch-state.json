@@ -3591,6 +3591,16 @@
       "history": [
         {
           "duration_min": 2880,
+          "ended_at": "2026-12-02T08:21:19Z",
+          "game": "Just Chatting",
+          "source": "observed",
+          "started_at": "2026-11-30T08:21:08Z",
+          "stream_id": "319552703461",
+          "title": "Беларускі кантэнт — хутка навіны пра праэкт",
+          "vod": null
+        },
+        {
+          "duration_min": 2880,
           "ended_at": "2026-11-30T08:21:08Z",
           "game": "Just Chatting",
           "source": "observed",
@@ -3778,34 +3788,24 @@
           "stream_id": "317140040022",
           "title": "Беларускі кантэнт — хутка навіны пра праэкт",
           "vod": null
-        },
-        {
-          "duration_min": 2880,
-          "ended_at": "2026-10-26T21:37:47Z",
-          "game": "Just Chatting",
-          "source": "observed",
-          "started_at": "2026-10-24T21:37:36Z",
-          "stream_id": "317091638229",
-          "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-          "vod": null
         }
       ],
       "last_stream": {
         "duration_min": 2880,
-        "ended_at": "2026-11-30T08:21:08Z",
+        "ended_at": "2026-12-02T08:21:19Z",
         "game": "Just Chatting",
         "source": "observed",
-        "started_at": "2026-11-28T08:20:58Z",
-        "stream_id": "319589414374",
+        "started_at": "2026-11-30T08:21:08Z",
+        "stream_id": "319552703461",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
         "vod": null
       },
       "live": {
         "game": "Just Chatting",
-        "since": "2026-11-30T08:21:08Z",
-        "stream_id": "319552703461",
+        "since": "2026-12-02T08:21:19Z",
+        "stream_id": "319577151333",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -5807,5 +5807,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-02T04:30:50Z"
+  "updated_at": "2026-12-02T08:22:36Z"
 }
