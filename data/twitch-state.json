@@ -3805,7 +3805,7 @@
         "since": "2026-12-02T08:21:19Z",
         "stream_id": "319577151333",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 31
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -4852,11 +4852,11 @@
         "vod": null
       },
       "live": {
-        "game": "Just Chatting",
+        "game": "League of Legends",
         "since": "2026-12-02T10:19:05Z",
         "stream_id": "317357103061",
         "title": "[BEL/ENG] Я раблю...",
-        "viewers": 2
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -5807,5 +5807,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-02T13:14:49Z"
+  "updated_at": "2026-12-02T13:20:45Z"
 }
