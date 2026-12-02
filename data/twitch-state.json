@@ -3578,7 +3578,7 @@
         "since": "2026-12-02T19:01:09Z",
         "stream_id": "317455237972",
         "title": "Другі дзень зімы",
-        "viewers": 10
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5352,6 +5352,16 @@
       "display_name": "watafakablr",
       "history": [
         {
+          "duration_min": 220,
+          "ended_at": "2026-12-02T19:30:53Z",
+          "game": "The Elder Scrolls V: Skyrim",
+          "source": "observed",
+          "started_at": "2026-12-02T15:50:52Z",
+          "stream_id": "317359152597",
+          "title": "🔥#3 SKYRIM - працягваем вандраваць разам з Вамі 🥰@watafakablr",
+          "vod": null
+        },
+        {
           "duration_min": 196,
           "ended_at": "2026-12-01T19:48:31Z",
           "game": "WARDOGS",
@@ -5555,34 +5565,24 @@
           "stream_id": "317157264982",
           "title": "🔥Калі што +1 заходзьце + замаўляйце музыку🥰@watafakablr",
           "vod": null
-        },
-        {
-          "duration_min": 239,
-          "ended_at": "2026-10-26T19:13:55Z",
-          "game": "WARDOGS",
-          "source": "observed",
-          "started_at": "2026-10-26T15:14:47Z",
-          "stream_id": "317137585238",
-          "title": "🔥Калі што +1 заходзьце + замаўляйце музыку🥰@watafakablr",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 196,
-        "ended_at": "2026-12-01T19:48:31Z",
-        "game": "WARDOGS",
+        "duration_min": 220,
+        "ended_at": "2026-12-02T19:30:53Z",
+        "game": "The Elder Scrolls V: Skyrim",
         "source": "observed",
-        "started_at": "2026-12-01T16:32:52Z",
-        "stream_id": "317390600406",
-        "title": "🔥Як і абяцаў ! сабачачая вечарына - а мы ўжо тут 🥰@watafakablr",
+        "started_at": "2026-12-02T15:50:52Z",
+        "stream_id": "317359152597",
+        "title": "🔥#3 SKYRIM - працягваем вандраваць разам з Вамі 🥰@watafakablr",
         "vod": null
       },
       "live": {
-        "game": "The Elder Scrolls V: Skyrim",
-        "since": "2026-12-02T15:50:52Z",
-        "stream_id": "317359152597",
-        "title": "🔥#3 SKYRIM - працягваем вандраваць разам з Вамі 🥰@watafakablr",
-        "viewers": 10
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5817,5 +5817,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-02T19:20:38Z"
+  "updated_at": "2026-12-02T19:30:53Z"
 }

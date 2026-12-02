@@ -2733,8 +2733,8 @@
     },
     "mihas_gareza": {
       "followers": {
-        "changed_at": "2026-12-02T19:20:38Z",
-        "count": 207,
+        "changed_at": "2026-12-02T19:30:53Z",
+        "count": 206,
         "daily": {
           "2026-11-02": 201,
           "2026-11-03": 202,
@@ -2778,14 +2778,14 @@
         "categories": [
           {
             "game": "Grand Theft Auto: Vice City - The Definitive Edition",
-            "sec": 3333
+            "sec": 3948
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2095,1238,0],
-        "last_seen_at": "2026-12-02T19:20:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2095,1853,0],
+        "last_seen_at": "2026-12-02T19:30:53Z",
         "started_at": "2026-12-02T18:25:05Z",
         "stream_id": "317360592853",
-        "viewer_sec": 6190,
+        "viewer_sec": 8650,
         "viewers": 4
       },
       "monthly": {
@@ -3495,15 +3495,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 1169
+            "sec": 1784
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1169,0],
-        "last_seen_at": "2026-12-02T19:20:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1784,0],
+        "last_seen_at": "2026-12-02T19:30:53Z",
         "started_at": "2026-12-02T19:01:09Z",
         "stream_id": "317455237972",
-        "viewer_sec": 5780,
-        "viewers": 10
+        "viewer_sec": 11315,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -4018,14 +4018,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 39559
+            "sec": 40174
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2321,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1238,0],
-        "last_seen_at": "2026-12-02T19:20:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2321,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1853,0],
+        "last_seen_at": "2026-12-02T19:30:53Z",
         "started_at": "2026-12-02T08:21:19Z",
         "stream_id": "319577151333",
-        "viewer_sec": 66394,
+        "viewer_sec": 67009,
         "viewers": 1
       },
       "monthly": {
@@ -4637,14 +4637,14 @@
         "categories": [
           {
             "game": "Counter-Strike",
-            "sec": 3138
+            "sec": 3753
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1900,1238,0],
-        "last_seen_at": "2026-12-02T19:20:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1900,1853,0],
+        "last_seen_at": "2026-12-02T19:30:53Z",
         "started_at": "2026-12-02T18:28:20Z",
         "stream_id": "319460468199",
-        "viewer_sec": 22952,
+        "viewer_sec": 32177,
         "viewers": 15
       },
       "monthly": {
@@ -6442,20 +6442,7 @@
           "2026-12-01": 482
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Elder Scrolls V: Skyrim",
-            "sec": 12586
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,548,3600,3600,3600,1238,0],
-        "last_seen_at": "2026-12-02T19:20:38Z",
-        "started_at": "2026-12-02T15:50:52Z",
-        "stream_id": "317359152597",
-        "viewer_sec": 133386,
-        "viewers": 10
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6491,18 +6478,35 @@
         },
         "2026-12": {
           "categories": {
+            "The Elder Scrolls V: Skyrim": {
+              "launches": 1,
+              "minutes": 220
+            },
             "WARDOGS": {
               "launches": 1,
               "minutes": 196
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,27,60,60,49,0],
-          "launches": 1,
-          "minutes": 196,
-          "viewer_minutes": 1709
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,87,120,120,80,0],
+          "launches": 2,
+          "minutes": 416,
+          "viewer_minutes": 4035
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Elder Scrolls V: Skyrim",
+              "minutes": 220
+            }
+          ],
+          "ended_at": "2026-12-02T19:30:53Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,60,60,60,31,0],
+          "started_at": "2026-12-02T15:50:52Z",
+          "viewer_minutes": 2326,
+          "viewers_last": 10
+        },
         {
           "categories": [
             {
@@ -7024,6 +7028,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T19:20:38Z",
+  "updated_at": "2026-12-02T19:30:53Z",
   "viewers_since": "2026-11-02"
 }
