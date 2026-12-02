@@ -2774,7 +2774,20 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Grand Theft Auto: Vice City - The Definitive Edition",
+            "sec": 33
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,0,0],
+        "last_seen_at": "2026-12-02T18:25:38Z",
+        "started_at": "2026-12-02T18:25:05Z",
+        "stream_id": "317360592853",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3992,14 +4005,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 35959
+            "sec": 36259
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2321,3600,3600,3600,3600,3600,3600,3600,3600,3600,1238,0,0],
-        "last_seen_at": "2026-12-02T18:20:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2321,3600,3600,3600,3600,3600,3600,3600,3600,3600,1538,0,0],
+        "last_seen_at": "2026-12-02T18:25:38Z",
         "started_at": "2026-12-02T08:21:19Z",
         "stream_id": "319577151333",
-        "viewer_sec": 62794,
+        "viewer_sec": 63094,
         "viewers": 1
       },
       "monthly": {
@@ -6407,15 +6420,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim",
-            "sec": 8986
+            "sec": 9286
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,548,3600,3600,1238,0,0],
-        "last_seen_at": "2026-12-02T18:20:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,548,3600,3600,1538,0,0],
+        "last_seen_at": "2026-12-02T18:25:38Z",
         "started_at": "2026-12-02T15:50:52Z",
         "stream_id": "317359152597",
-        "viewer_sec": 85872,
-        "viewers": 17
+        "viewer_sec": 90822,
+        "viewers": 16
       },
       "monthly": {
         "2026-11": {
@@ -6985,6 +6998,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T18:20:38Z",
+  "updated_at": "2026-12-02T18:25:38Z",
   "viewers_since": "2026-11-02"
 }
