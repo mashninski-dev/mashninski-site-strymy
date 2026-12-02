@@ -4464,7 +4464,7 @@
         "since": "2026-12-02T18:28:20Z",
         "stream_id": "319460468199",
         "title": "3 грыўні ад Габена від Іринка подруга",
-        "viewers": 12
+        "viewers": 19
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -4957,6 +4957,21 @@
       "display_name": "Ucenamescy",
       "history": [
         {
+          "duration_min": 208,
+          "ended_at": "2026-12-02T23:03:54Z",
+          "game": "Counter-Strike",
+          "source": "vod",
+          "started_at": "2026-12-02T19:35:34Z",
+          "stream_id": "319461581159",
+          "title": "CS ◉ CS",
+          "vod": {
+            "gone": false,
+            "id": "2947331645",
+            "seen_at": "2026-12-02T23:05:43Z",
+            "url": "https://www.twitch.tv/videos/2947331645"
+          }
+        },
+        {
           "duration_min": 4,
           "ended_at": "2026-12-02T19:34:53Z",
           "game": "Counter-Strike",
@@ -5240,44 +5255,29 @@
             "seen_at": "2026-11-09T23:44:23Z",
             "url": "https://www.twitch.tv/videos/2924209210"
           }
-        },
-        {
-          "duration_min": 162,
-          "ended_at": "2026-11-06T23:00:16Z",
-          "game": "Silver Pines",
-          "source": "vod",
-          "started_at": "2026-11-06T20:17:56Z",
-          "stream_id": "319111024615",
-          "title": "Сцягаемся Далей ◉ Silver Pines",
-          "vod": {
-            "gone": false,
-            "id": "2921425422",
-            "seen_at": "2026-11-06T23:00:40Z",
-            "url": "https://www.twitch.tv/videos/2921425422"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 4,
-        "ended_at": "2026-12-02T19:34:53Z",
+        "duration_min": 208,
+        "ended_at": "2026-12-02T23:03:54Z",
         "game": "Counter-Strike",
         "source": "vod",
-        "started_at": "2026-12-02T19:30:53Z",
-        "stream_id": "319461505639",
+        "started_at": "2026-12-02T19:35:34Z",
+        "stream_id": "319461581159",
         "title": "CS ◉ CS",
         "vod": {
           "gone": false,
-          "id": "2947327680",
-          "seen_at": "2026-12-02T19:37:02Z",
-          "url": "https://www.twitch.tv/videos/2947327680"
+          "id": "2947331645",
+          "seen_at": "2026-12-02T23:05:43Z",
+          "url": "https://www.twitch.tv/videos/2947331645"
         }
       },
       "live": {
-        "game": "Counter-Strike",
-        "since": "2026-12-02T19:35:34Z",
-        "stream_id": "319461581159",
-        "title": "CS ◉ CS",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -5817,5 +5817,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-02T23:00:49Z"
+  "updated_at": "2026-12-02T23:05:43Z"
 }

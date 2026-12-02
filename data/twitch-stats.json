@@ -74,7 +74,7 @@
       "started_at": "2026-11-11T17:18:06Z"
     },
     "68779649-ece1-4ce2-9ba6-740e2a2b2590": {
-      "ended_at": null,
+      "ended_at": "2026-12-02T23:05:43Z",
       "games": [
         "Counter-Strike"
       ],
@@ -4009,14 +4009,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 52770
+            "sec": 53064
           }
         ],
-        "hours_sec": [3600,3600,49,0,0,0,0,0,0,0,0,2321,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-02T23:00:49Z",
+        "hours_sec": [3600,3600,343,0,0,0,0,0,0,0,0,2321,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-02T23:05:43Z",
         "started_at": "2026-12-02T08:21:19Z",
         "stream_id": "319577151333",
-        "viewer_sec": 79605,
+        "viewer_sec": 79899,
         "viewers": 1
       },
       "monthly": {
@@ -4628,15 +4628,15 @@
         "categories": [
           {
             "game": "Counter-Strike",
-            "sec": 16349
+            "sec": 16643
           }
         ],
-        "hours_sec": [3600,3600,49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1900,3600,3600],
-        "last_seen_at": "2026-12-02T23:00:49Z",
+        "hours_sec": [3600,3600,343,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1900,3600,3600],
+        "last_seen_at": "2026-12-02T23:05:43Z",
         "started_at": "2026-12-02T18:28:20Z",
         "stream_id": "319460468199",
-        "viewer_sec": 186882,
-        "viewers": 12
+        "viewer_sec": 191439,
+        "viewers": 19
       },
       "monthly": {
         "2026-11": {
@@ -5983,20 +5983,7 @@
           "2026-12-01": 162
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Counter-Strike",
-            "sec": 12315
-          }
-        ],
-        "hours_sec": [3600,3600,49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1466,3600],
-        "last_seen_at": "2026-12-02T23:00:49Z",
-        "started_at": "2026-12-02T19:35:34Z",
-        "stream_id": "319461581159",
-        "viewer_sec": 91818,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6037,17 +6024,30 @@
         "2026-12": {
           "categories": {
             "Counter-Strike": {
-              "launches": 1,
-              "minutes": 4
+              "launches": 2,
+              "minutes": 212
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0],
-          "launches": 1,
-          "minutes": 4,
-          "viewer_minutes": 4
+          "hours": [60,60,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,60],
+          "launches": 2,
+          "minutes": 212,
+          "viewer_minutes": 1559
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Counter-Strike",
+              "minutes": 208
+            }
+          ],
+          "ended_at": "2026-12-02T23:03:54Z",
+          "hours": [60,60,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,60],
+          "started_at": "2026-12-02T19:35:34Z",
+          "viewer_minutes": 1555,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -7048,6 +7048,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T23:00:49Z",
+  "updated_at": "2026-12-02T23:05:43Z",
   "viewers_since": "2026-11-02"
 }
