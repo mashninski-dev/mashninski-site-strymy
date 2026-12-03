@@ -27,6 +27,10 @@
     "angryralef": {
       "added_at": "2026-09-11",
       "categories": {
+        "OpenTTD": {
+          "launches": 1,
+          "minutes": 205
+        },
         "Silver Pines": {
           "launches": 2,
           "minutes": 465
@@ -35,9 +39,9 @@
       "display_name": "AngryRalef",
       "followers_end": null,
       "followers_start": 1312,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,89,120,120,113,22,0,0,0,0,0,0,0],
-      "launches": 2,
-      "minutes": 465,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,127,180,180,160,22,0,0,0,0,0,0,0],
+      "launches": 3,
+      "minutes": 670,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T12:51:14Z",
       "sessions": [
@@ -52,9 +56,15 @@
           "ended_at": "2026-12-02T12:53:27Z",
           "started_at": "2026-12-02T09:19:01Z",
           "viewer_minutes": 3461
+        },
+        {
+          "duration_min": 205,
+          "ended_at": "2026-12-03T12:47:11Z",
+          "started_at": "2026-12-03T09:22:08Z",
+          "viewer_minutes": 4168
         }
       ],
-      "viewer_minutes": 7239
+      "viewer_minutes": 11407
     },
     "annigilatormg42": {
       "added_at": "2026-09-11",
@@ -694,5 +704,5 @@
       "viewer_minutes": 219
     }
   },
-  "updated_at": "2026-12-03T12:08:15Z"
+  "updated_at": "2026-12-03T12:48:48Z"
 }
