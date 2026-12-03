@@ -913,20 +913,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Resident Evil Code: Veronica X HD",
-            "sec": 7211
-          }
-        ],
-        "hours_sec": [643,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2968,3600],
-        "last_seen_at": "2026-12-03T21:10:43Z",
-        "started_at": "2026-12-03T19:10:32Z",
-        "stream_id": "319659409638",
-        "viewer_sec": 47262,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -961,15 +948,32 @@
             "Dragon Age: Inquisition": {
               "launches": 1,
               "minutes": 198
+            },
+            "Resident Evil Code: Veronica X HD": {
+              "launches": 1,
+              "minutes": 129
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,60,60,19,0,0],
-          "launches": 1,
-          "minutes": 198,
-          "viewer_minutes": 848
+          "hours": [19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,60,60,19,49,60],
+          "launches": 2,
+          "minutes": 327,
+          "viewer_minutes": 1695
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Resident Evil Code: Veronica X HD",
+              "minutes": 129
+            }
+          ],
+          "ended_at": "2026-12-03T21:19:11Z",
+          "hours": [19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,60],
+          "started_at": "2026-12-03T19:10:32Z",
+          "viewer_minutes": 847,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -2015,15 +2019,15 @@
         "categories": [
           {
             "game": "Grand Theft Auto VI",
-            "sec": 2622
+            "sec": 3229
           }
         ],
-        "hours_sec": [643,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1979],
-        "last_seen_at": "2026-12-03T21:10:43Z",
+        "hours_sec": [1250,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1979],
+        "last_seen_at": "2026-12-03T21:20:50Z",
         "started_at": "2026-12-03T20:27:01Z",
         "stream_id": "317368121941",
-        "viewer_sec": 18232,
-        "viewers": 8
+        "viewer_sec": 22481,
+        "viewers": 6
       },
       "monthly": {
         "2026-11": {
@@ -3412,15 +3416,15 @@
         "categories": [
           {
             "game": "DragonSword: Awakening",
-            "sec": 7159
+            "sec": 7766
           }
         ],
-        "hours_sec": [643,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2916,3600],
-        "last_seen_at": "2026-12-03T21:10:43Z",
+        "hours_sec": [1250,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2916,3600],
+        "last_seen_at": "2026-12-03T21:20:50Z",
         "started_at": "2026-12-03T19:11:24Z",
         "stream_id": "316378363368",
-        "viewer_sec": 14058,
-        "viewers": 1
+        "viewer_sec": 14968,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -3994,19 +3998,6 @@
           "started_at": "2026-11-03T17:02:11Z",
           "viewer_minutes": 1678,
           "viewers_last": 6
-        },
-        {
-          "categories": [
-            {
-              "game": "Art",
-              "minutes": 137
-            }
-          ],
-          "ended_at": "2026-11-02T21:11:13Z",
-          "hours": [11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,60,60],
-          "started_at": "2026-11-02T18:54:30Z",
-          "viewer_minutes": 1014,
-          "viewers_last": 10
         }
       ]
     },
@@ -4057,14 +4048,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 132564
+            "sec": 133171
           }
         ],
-        "hours_sec": [4243,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5921,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-03T21:10:43Z",
+        "hours_sec": [4850,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5921,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-03T21:20:50Z",
         "started_at": "2026-12-02T08:21:19Z",
         "stream_id": "319577151333",
-        "viewer_sec": 186035,
+        "viewer_sec": 186642,
         "viewers": 1
       },
       "monthly": {
@@ -7100,6 +7091,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T21:10:43Z",
+  "updated_at": "2026-12-03T21:20:50Z",
   "viewers_since": "2026-11-02"
 }
