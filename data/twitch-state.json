@@ -1874,7 +1874,7 @@
         "since": "2026-12-03T22:32:37Z",
         "stream_id": "320137518167",
         "title": "#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 0
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -1903,6 +1903,21 @@
       "description": "Вітаю! Стрымлю па-беларуску розныя гульні і намагаюся каб наша мова жыла. Кансультую, дапамагаю ў самастойным набыцці камплектуючых і ў рашэнні праблем з кампутарам. Далучайся па спасылках да маіх суполак. Будзе цікава і карысна ;)",
       "display_name": "lepus81",
       "history": [
+        {
+          "duration_min": 126,
+          "ended_at": "2026-12-03T22:33:04Z",
+          "game": "Grand Theft Auto VI",
+          "source": "vod",
+          "started_at": "2026-12-03T20:27:01Z",
+          "stream_id": "317368121941",
+          "title": "GTA VI па-беларуску! Дзень 6",
+          "vod": {
+            "gone": false,
+            "id": "2948278878",
+            "seen_at": "2026-12-03T22:34:47Z",
+            "url": "https://www.twitch.tv/videos/2948278878"
+          }
+        },
         {
           "duration_min": 233,
           "ended_at": "2026-12-01T23:01:43Z",
@@ -2187,44 +2202,29 @@
             "seen_at": "2026-10-19T15:48:30Z",
             "url": "https://www.twitch.tv/videos/2905010587"
           }
-        },
-        {
-          "duration_min": 203,
-          "ended_at": "2026-10-18T19:05:16Z",
-          "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-          "source": "vod",
-          "started_at": "2026-10-18T15:42:06Z",
-          "stream_id": "317087223510",
-          "title": "Э! Ідзі суды, пабалбочам! Чыкі-брыкі і ў дамкі!",
-          "vod": {
-            "gone": false,
-            "id": "2904268120",
-            "seen_at": "2026-10-18T19:06:56Z",
-            "url": "https://www.twitch.tv/videos/2904268120"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 233,
-        "ended_at": "2026-12-01T23:01:43Z",
+        "duration_min": 126,
+        "ended_at": "2026-12-03T22:33:04Z",
         "game": "Grand Theft Auto VI",
         "source": "vod",
-        "started_at": "2026-12-01T19:08:16Z",
-        "stream_id": "317391862614",
-        "title": "GTA VI па-беларуску! Дзень 5",
+        "started_at": "2026-12-03T20:27:01Z",
+        "stream_id": "317368121941",
+        "title": "GTA VI па-беларуску! Дзень 6",
         "vod": {
           "gone": false,
-          "id": "2946382388",
-          "seen_at": "2026-12-01T23:03:18Z",
-          "url": "https://www.twitch.tv/videos/2946382388"
+          "id": "2948278878",
+          "seen_at": "2026-12-03T22:34:47Z",
+          "url": "https://www.twitch.tv/videos/2948278878"
         }
       },
       "live": {
-        "game": "Grand Theft Auto VI",
-        "since": "2026-12-03T20:27:01Z",
-        "stream_id": "317368121941",
-        "title": "GTA VI па-беларуску! Дзень 6",
-        "viewers": 13
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -5822,5 +5822,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-03T22:33:16Z"
+  "updated_at": "2026-12-03T22:34:46Z"
 }
