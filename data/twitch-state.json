@@ -326,7 +326,7 @@
         "since": "2026-12-03T09:22:08Z",
         "stream_id": "319466560103",
         "title": "Транспартная імперыя робіць быр-быр-быр. Open Transport Tycoon Deluxe",
-        "viewers": 19
+        "viewers": 40
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -3817,6 +3817,21 @@
       "display_name": "Rudzi_Belarus",
       "history": [
         {
+          "duration_min": 115,
+          "ended_at": "2026-12-03T12:06:19Z",
+          "game": "Silver Pines",
+          "source": "vod",
+          "started_at": "2026-12-03T10:11:40Z",
+          "stream_id": "319653137894",
+          "title": "Мы блізка да фіналу Silver Pines (бел. пераклад)",
+          "vod": {
+            "gone": false,
+            "id": "2947882673",
+            "seen_at": "2026-12-03T12:08:17Z",
+            "url": "https://www.twitch.tv/videos/2947882673"
+          }
+        },
+        {
           "duration_min": 129,
           "ended_at": "2026-12-02T13:11:29Z",
           "game": "Silver Pines",
@@ -4100,44 +4115,29 @@
             "seen_at": "2026-10-30T12:23:53Z",
             "url": "https://www.twitch.tv/videos/2914722686"
           }
-        },
-        {
-          "duration_min": 113,
-          "ended_at": "2026-10-29T12:50:34Z",
-          "game": "SILENT HILL: townfall",
-          "source": "vod",
-          "started_at": "2026-10-29T10:58:02Z",
-          "stream_id": "318993529319",
-          "title": "Канец-Канец Silent Hill: Townfall? Наш герой - той яшчэ \"герой\".",
-          "vod": {
-            "gone": false,
-            "id": "2913840347",
-            "seen_at": "2026-10-29T12:52:03Z",
-            "url": "https://www.twitch.tv/videos/2913840347"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 129,
-        "ended_at": "2026-12-02T13:11:29Z",
+        "duration_min": 115,
+        "ended_at": "2026-12-03T12:06:19Z",
         "game": "Silver Pines",
         "source": "vod",
-        "started_at": "2026-12-02T11:02:11Z",
-        "stream_id": "319578182373",
-        "title": "І зноў Срэбранасасноўск! Магчыма блізка фінал? Silver Pines (бел. пераклад)",
+        "started_at": "2026-12-03T10:11:40Z",
+        "stream_id": "319653137894",
+        "title": "Мы блізка да фіналу Silver Pines (бел. пераклад)",
         "vod": {
           "gone": false,
-          "id": "2946991380",
-          "seen_at": "2026-12-02T13:14:49Z",
-          "url": "https://www.twitch.tv/videos/2946991380"
+          "id": "2947882673",
+          "seen_at": "2026-12-03T12:08:17Z",
+          "url": "https://www.twitch.tv/videos/2947882673"
         }
       },
       "live": {
-        "game": "Silver Pines",
-        "since": "2026-12-03T10:11:40Z",
-        "stream_id": "319653137894",
-        "title": "Мы блізка да фіналу Silver Pines (бел. пераклад)",
-        "viewers": 29
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5817,5 +5817,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-03T12:00:43Z"
+  "updated_at": "2026-12-03T12:08:15Z"
 }

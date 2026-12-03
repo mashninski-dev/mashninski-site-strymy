@@ -428,16 +428,16 @@
           "minutes": 120
         },
         "Silver Pines": {
-          "launches": 1,
-          "minutes": 129
+          "launches": 2,
+          "minutes": 244
         }
       },
       "display_name": "Rudzi_Belarus",
       "followers_end": null,
       "followers_start": 955,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,102,120,27,0,0,0,0,0,0,0],
-      "launches": 2,
-      "minutes": 249,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,48,162,126,27,0,0,0,0,0,0,0],
+      "launches": 3,
+      "minutes": 364,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T13:10:53Z",
       "sessions": [
@@ -452,9 +452,15 @@
           "ended_at": "2026-12-02T13:11:29Z",
           "started_at": "2026-12-02T11:02:11Z",
           "viewer_minutes": 2920
+        },
+        {
+          "duration_min": 115,
+          "ended_at": "2026-12-03T12:06:19Z",
+          "started_at": "2026-12-03T10:11:40Z",
+          "viewer_minutes": 2554
         }
       ],
-      "viewer_minutes": 6224
+      "viewer_minutes": 8778
     },
     "shagrael_by": {
       "added_at": "2026-09-11",
@@ -688,5 +694,5 @@
       "viewer_minutes": 219
     }
   },
-  "updated_at": "2026-12-03T11:54:36Z"
+  "updated_at": "2026-12-03T12:08:15Z"
 }
