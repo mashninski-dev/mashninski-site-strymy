@@ -3242,11 +3242,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "DragonSword: Awakening",
+        "since": "2026-12-03T19:11:24Z",
+        "stream_id": "316378363368",
+        "title": "Гульнявы вечар | Dragon Sword",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/053d6304-575f-448b-96c8-eb55a9bfd99d-profile_image-300x300.png",
@@ -5817,5 +5817,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-03T19:11:02Z"
+  "updated_at": "2026-12-03T19:12:09Z"
 }
