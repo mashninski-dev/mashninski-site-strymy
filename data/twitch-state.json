@@ -980,7 +980,7 @@
         "since": "2026-12-03T19:10:32Z",
         "stream_id": "319659409638",
         "title": "Зноў на востраве 🧪 | Resident Evil Code: Veronica X",
-        "viewers": 7
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -3017,7 +3017,7 @@
         "since": "2026-12-03T18:19:48Z",
         "stream_id": "319596321765",
         "title": "[BLR] Рэтра чацвер. Гнуты метал. Светавы тур",
-        "viewers": 3
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3578,7 +3578,7 @@
         "since": "2026-12-03T18:57:42Z",
         "stream_id": "319659146214",
         "title": "Зіма ўжо тры дні, а гарбузы не танчаць?",
-        "viewers": 4
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5582,7 +5582,7 @@
         "since": "2026-12-03T15:29:32Z",
         "stream_id": "317403401814",
         "title": "🔥#4 SKYRIM - давайце разам гуляць і чакаць пятнічку 🥰@watafakablr",
-        "viewers": 7
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5593,6 +5593,16 @@
       "description": "Збягаю з Таркава. Спрабую стрыміць Escape from Tarkov па-беларуску (іншыя гульні магчымыя, але мяне пакуль торкае толькі Таркаў).",
       "display_name": "yozas_gubka",
       "history": [
+        {
+          "duration_min": 160,
+          "ended_at": "2026-12-03T19:45:10Z",
+          "game": "Escape from Tarkov",
+          "source": "observed",
+          "started_at": "2026-12-03T17:05:39Z",
+          "stream_id": "319657227494",
+          "title": "Збягаю з Таркава з мальцамі (затарываемся на Ультры)",
+          "vod": null
+        },
         {
           "duration_min": 201,
           "ended_at": "2026-12-01T19:56:08Z",
@@ -5782,34 +5792,24 @@
           "stream_id": "319261998567",
           "title": "Таркаў па-беларуску",
           "vod": null
-        },
-        {
-          "duration_min": 20,
-          "ended_at": "2026-11-17T17:15:23Z",
-          "game": "Escape from Tarkov",
-          "source": "observed",
-          "started_at": "2026-11-17T16:55:04Z",
-          "stream_id": "319439178598",
-          "title": "Таркаў па-беларуску",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 201,
-        "ended_at": "2026-12-01T19:56:08Z",
+        "duration_min": 160,
+        "ended_at": "2026-12-03T19:45:10Z",
         "game": "Escape from Tarkov",
         "source": "observed",
-        "started_at": "2026-12-01T16:35:01Z",
-        "stream_id": "317446826452",
-        "title": "Збягаю з Таркава з мальцамі (завязываемся на Развязцы)",
+        "started_at": "2026-12-03T17:05:39Z",
+        "stream_id": "319657227494",
+        "title": "Збягаю з Таркава з мальцамі (затарываемся на Ультры)",
         "vod": null
       },
       "live": {
-        "game": "Escape from Tarkov",
-        "since": "2026-12-03T17:05:39Z",
-        "stream_id": "319657227494",
-        "title": "Збягаю з Таркава з мальцамі (затарываемся на Ультры)",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -5817,5 +5817,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-03T19:40:38Z"
+  "updated_at": "2026-12-03T19:45:10Z"
 }
