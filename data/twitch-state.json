@@ -5582,7 +5582,7 @@
         "since": "2026-12-03T15:29:32Z",
         "stream_id": "317403401814",
         "title": "🔥#4 SKYRIM - давайце разам гуляць і чакаць пятнічку 🥰@watafakablr",
-        "viewers": 10
+        "viewers": 11
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5805,11 +5805,11 @@
         "vod": null
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Escape from Tarkov",
+        "since": "2026-12-03T17:05:39Z",
+        "stream_id": "319657227494",
+        "title": "Збягаю з Таркава з мальцамі (з завода на Завод)",
+        "viewers": 0
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -5817,5 +5817,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-03T17:00:41Z"
+  "updated_at": "2026-12-03T17:06:10Z"
 }
