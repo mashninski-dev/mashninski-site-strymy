@@ -6,6 +6,21 @@
       "display_name": "AngryRalef",
       "history": [
         {
+          "duration_min": 103,
+          "ended_at": "2026-12-04T10:50:16Z",
+          "game": "MOUSE: P.I. For Hire",
+          "source": "vod",
+          "started_at": "2026-12-04T09:07:27Z",
+          "stream_id": "319603535717",
+          "title": "Дэтэктыў МЫШ і таямніцы горада. MOUSE: P.I. For Hire",
+          "vod": {
+            "gone": false,
+            "id": "2948764897",
+            "seen_at": "2026-12-04T10:52:26Z",
+            "url": "https://www.twitch.tv/videos/2948764897"
+          }
+        },
+        {
           "duration_min": 205,
           "ended_at": "2026-12-03T12:47:11Z",
           "game": "OpenTTD",
@@ -289,44 +304,29 @@
             "seen_at": "2026-11-06T12:54:47Z",
             "url": "https://www.twitch.tv/videos/2920993375"
           }
-        },
-        {
-          "duration_min": 232,
-          "ended_at": "2026-11-05T13:01:23Z",
-          "game": "From Dust",
-          "source": "vod",
-          "started_at": "2026-11-05T09:09:52Z",
-          "stream_id": "319087938919",
-          "title": "Робім цуды для племені. From Dust",
-          "vod": {
-            "gone": false,
-            "id": "2920092727",
-            "seen_at": "2026-11-05T13:03:02Z",
-            "url": "https://www.twitch.tv/videos/2920092727"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 205,
-        "ended_at": "2026-12-03T12:47:11Z",
-        "game": "OpenTTD",
+        "duration_min": 103,
+        "ended_at": "2026-12-04T10:50:16Z",
+        "game": "MOUSE: P.I. For Hire",
         "source": "vod",
-        "started_at": "2026-12-03T09:22:08Z",
-        "stream_id": "319466560103",
-        "title": "Транспартная імперыя робіць быр-быр-быр. Open Transport Tycoon Deluxe",
+        "started_at": "2026-12-04T09:07:27Z",
+        "stream_id": "319603535717",
+        "title": "Дэтэктыў МЫШ і таямніцы горада. MOUSE: P.I. For Hire",
         "vod": {
           "gone": false,
-          "id": "2947864997",
-          "seen_at": "2026-12-03T12:48:48Z",
-          "url": "https://www.twitch.tv/videos/2947864997"
+          "id": "2948764897",
+          "seen_at": "2026-12-04T10:52:26Z",
+          "url": "https://www.twitch.tv/videos/2948764897"
         }
       },
       "live": {
-        "game": "MOUSE: P.I. For Hire",
-        "since": "2026-12-04T09:07:27Z",
-        "stream_id": "319603535717",
-        "title": "Дэтэктыў МЫШ і таямніцы горада. MOUSE: P.I. For Hire",
-        "viewers": 23
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -1489,7 +1489,7 @@
         "since": "2026-12-04T08:32:07Z",
         "stream_id": "319603290597",
         "title": "#20 Бадзяемся па пытальнікі Навіграда | The Witcher 3 Remastered беларуская мова",
-        "viewers": 7
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -5842,5 +5842,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-04T10:50:37Z"
+  "updated_at": "2026-12-04T10:52:26Z"
 }
