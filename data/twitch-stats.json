@@ -921,14 +921,14 @@
         "categories": [
           {
             "game": "Dragon Age: Inquisition",
-            "sec": 8820
+            "sec": 8965
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,525,3600,3600,1095,0,0],
-        "last_seen_at": "2026-12-04T18:18:15Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,525,3600,3600,1240,0,0],
+        "last_seen_at": "2026-12-04T18:20:40Z",
         "started_at": "2026-12-04T15:51:15Z",
         "stream_id": "319607360997",
-        "viewer_sec": 32154,
+        "viewer_sec": 32589,
         "viewers": 3
       },
       "monthly": {
@@ -1794,20 +1794,7 @@
           "2026-12-01": 147
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Stardew Valley",
-            "sec": 32
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,0,0],
-        "last_seen_at": "2026-12-04T18:18:15Z",
-        "started_at": "2026-12-04T18:17:43Z",
-        "stream_id": "318023284471",
-        "viewer_sec": 0,
-        "viewers": 0
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1828,17 +1815,30 @@
         "2026-12": {
           "categories": {
             "Stardew Valley": {
-              "launches": 2,
-              "minutes": 229
+              "launches": 3,
+              "minutes": 232
             }
           },
-          "hours": [0,27,60,60,60,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0],
-          "launches": 2,
-          "minutes": 229,
+          "hours": [0,27,60,60,60,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0],
+          "launches": 3,
+          "minutes": 232,
           "viewer_minutes": 1206
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Stardew Valley",
+              "minutes": 3
+            }
+          ],
+          "ended_at": "2026-12-04T18:20:40Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0],
+          "started_at": "2026-12-04T18:17:43Z",
+          "viewer_minutes": 0,
+          "viewers_last": 0
+        },
         {
           "categories": [
             {
@@ -4093,14 +4093,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 35804
+            "sec": 35949
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3600,3600,3600,1095,0,0],
-        "last_seen_at": "2026-12-04T18:18:15Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3600,3600,3600,1240,0,0],
+        "last_seen_at": "2026-12-04T18:20:40Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 48730,
+        "viewer_sec": 48875,
         "viewers": 1
       },
       "monthly": {
@@ -4726,14 +4726,14 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 14583
+            "sec": 14728
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2688,3600,3600,3600,1095,0,0],
-        "last_seen_at": "2026-12-04T18:18:15Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2688,3600,3600,3600,1240,0,0],
+        "last_seen_at": "2026-12-04T18:20:40Z",
         "started_at": "2026-12-04T14:15:12Z",
         "stream_id": "317466367060",
-        "viewer_sec": 230418,
+        "viewer_sec": 231578,
         "viewers": 8
       },
       "monthly": {
@@ -6879,14 +6879,14 @@
         "categories": [
           {
             "game": "Escape from Tarkov",
-            "sec": 3329
+            "sec": 3474
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2234,1095,0,0],
-        "last_seen_at": "2026-12-04T18:18:15Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2234,1240,0,0],
+        "last_seen_at": "2026-12-04T18:20:40Z",
         "started_at": "2026-12-04T17:22:46Z",
         "stream_id": "317373906261",
-        "viewer_sec": 2552,
+        "viewer_sec": 2697,
         "viewers": 1
       },
       "monthly": {
@@ -7205,6 +7205,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T18:18:15Z",
+  "updated_at": "2026-12-04T18:20:40Z",
   "viewers_since": "2026-11-02"
 }

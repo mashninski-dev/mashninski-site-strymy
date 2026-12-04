@@ -1659,6 +1659,16 @@
       "display_name": "Kryvichanka",
       "history": [
         {
+          "duration_min": 3,
+          "ended_at": "2026-12-04T18:20:40Z",
+          "game": "Stardew Valley",
+          "source": "observed",
+          "started_at": "2026-12-04T18:17:43Z",
+          "stream_id": "318023284471",
+          "title": "#Hot cakes🦫🦫🦫 часінку",
+          "vod": null
+        },
+        {
           "duration_min": 5,
           "ended_at": "2026-12-04T18:06:28Z",
           "game": "Stardew Valley",
@@ -1847,34 +1857,24 @@
           "stream_id": "319610210903",
           "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
           "vod": null
-        },
-        {
-          "duration_min": 37,
-          "ended_at": "2026-10-18T00:08:46Z",
-          "game": "Starfield",
-          "source": "observed",
-          "started_at": "2026-10-17T23:31:57Z",
-          "stream_id": "317683952631",
-          "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 5,
-        "ended_at": "2026-12-04T18:06:28Z",
+        "duration_min": 3,
+        "ended_at": "2026-12-04T18:20:40Z",
         "game": "Stardew Valley",
         "source": "observed",
-        "started_at": "2026-12-04T18:01:10Z",
-        "stream_id": "320147375831",
+        "started_at": "2026-12-04T18:17:43Z",
+        "stream_id": "318023284471",
         "title": "#Hot cakes🦫🦫🦫 часінку",
         "vod": null
       },
       "live": {
-        "game": "Stardew Valley",
-        "since": "2026-12-04T18:17:43Z",
-        "stream_id": "318023284471",
-        "title": "#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 0
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -5862,5 +5862,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-04T18:18:15Z"
+  "updated_at": "2026-12-04T18:20:40Z"
 }
