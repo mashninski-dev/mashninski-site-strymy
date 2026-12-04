@@ -634,19 +634,6 @@
           "started_at": "2026-11-04T09:15:25Z",
           "viewer_minutes": 4047,
           "viewers_last": 40
-        },
-        {
-          "categories": [
-            {
-              "game": "CONTROL Resonant",
-              "minutes": 227
-            }
-          ],
-          "ended_at": "2026-11-03T12:56:59Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,50,60,60,57,0,0,0,0,0,0,0,0],
-          "started_at": "2026-11-03T09:10:13Z",
-          "viewer_minutes": 3532,
-          "viewers_last": 16
         }
       ]
     },
@@ -4080,15 +4067,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 16340
+            "sec": 16747
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3231,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-04T12:53:51Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,38,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-04T13:00:38Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 14293,
-        "viewers": 11
+        "viewer_sec": 18566,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -5710,13 +5697,13 @@
             },
             "League of Legends": {
               "launches": 4,
-              "minutes": 364
+              "minutes": 362
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,54,101,113,60,44,0,6,60,60,60,12,0],
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,54,101,111,60,44,0,6,60,60,60,12,0],
           "launches": 3,
-          "minutes": 571,
-          "viewer_minutes": 2621
+          "minutes": 569,
+          "viewer_minutes": 2610
         }
       },
       "recent_sessions": [
@@ -5728,13 +5715,13 @@
             },
             {
               "game": "League of Legends",
-              "minutes": 152
+              "minutes": 150
             }
           ],
-          "ended_at": "2026-12-04T11:52:57Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,54,60,53,0,0,0,0,0,0,0,0,0],
+          "ended_at": "2026-12-04T11:51:21Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,54,60,51,0,0,0,0,0,0,0,0,0],
           "started_at": "2026-12-04T09:06:20Z",
-          "viewer_minutes": 610,
+          "viewer_minutes": 599,
           "viewers_last": 7
         },
         {
@@ -7179,6 +7166,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T12:53:51Z",
+  "updated_at": "2026-12-04T13:00:38Z",
   "viewers_since": "2026-11-02"
 }
