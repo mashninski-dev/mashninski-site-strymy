@@ -4080,15 +4080,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 16159
+            "sec": 16340
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3050,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-04T12:50:50Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3231,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-04T12:53:51Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 13207,
-        "viewers": 1
+        "viewer_sec": 14293,
+        "viewers": 11
       },
       "monthly": {
         "2026-11": {
@@ -4370,20 +4370,7 @@
           "2026-12-01": 955
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Silver Pines",
-            "sec": 6908
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,258,3600,3050,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-04T12:50:50Z",
-        "started_at": "2026-12-04T10:55:42Z",
-        "stream_id": "319604294245",
-        "viewer_sec": 190215,
-        "viewers": 31
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4420,17 +4407,30 @@
               "minutes": 120
             },
             "Silver Pines": {
-              "launches": 2,
-              "minutes": 244
+              "launches": 3,
+              "minutes": 360
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,48,162,126,27,0,0,0,0,0,0,0],
-          "launches": 3,
-          "minutes": 364,
-          "viewer_minutes": 8778
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,52,222,177,27,0,0,0,0,0,0,0],
+          "launches": 4,
+          "minutes": 480,
+          "viewer_minutes": 11964
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Silver Pines",
+              "minutes": 116
+            }
+          ],
+          "ended_at": "2026-12-04T12:51:20Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,4,60,51,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-04T10:55:42Z",
+          "viewer_minutes": 3186,
+          "viewers_last": 31
+        },
         {
           "categories": [
             {
@@ -7179,6 +7179,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T12:50:50Z",
+  "updated_at": "2026-12-04T12:53:51Z",
   "viewers_since": "2026-11-02"
 }

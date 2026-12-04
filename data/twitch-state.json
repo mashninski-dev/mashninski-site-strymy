@@ -3820,7 +3820,7 @@
         "since": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 11
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -3831,6 +3831,21 @@
       "description": "Беларускі стрымер, аглядальнік на YouTube",
       "display_name": "Rudzi_Belarus",
       "history": [
+        {
+          "duration_min": 116,
+          "ended_at": "2026-12-04T12:51:20Z",
+          "game": "Silver Pines",
+          "source": "vod",
+          "started_at": "2026-12-04T10:55:42Z",
+          "stream_id": "319604294245",
+          "title": "100% фінал Silver Pines. (бел. пераклад). Твінпіксаўшчына.",
+          "vod": {
+            "gone": false,
+            "id": "2948804002",
+            "seen_at": "2026-12-04T12:53:52Z",
+            "url": "https://www.twitch.tv/videos/2948804002"
+          }
+        },
         {
           "duration_min": 115,
           "ended_at": "2026-12-03T12:06:19Z",
@@ -4115,44 +4130,29 @@
             "seen_at": "2026-11-02T13:10:01Z",
             "url": "https://www.twitch.tv/videos/2917469778"
           }
-        },
-        {
-          "duration_min": 87,
-          "ended_at": "2026-10-30T12:22:19Z",
-          "game": "SILENT HILL: townfall",
-          "source": "vod",
-          "started_at": "2026-10-30T10:55:39Z",
-          "stream_id": "319006161511",
-          "title": "КАНЕЦ ЦЯПЕР ДАКЛАДНА Silent Hill: Townfall. (магчыма)",
-          "vod": {
-            "gone": false,
-            "id": "2914722686",
-            "seen_at": "2026-10-30T12:23:53Z",
-            "url": "https://www.twitch.tv/videos/2914722686"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 115,
-        "ended_at": "2026-12-03T12:06:19Z",
+        "duration_min": 116,
+        "ended_at": "2026-12-04T12:51:20Z",
         "game": "Silver Pines",
         "source": "vod",
-        "started_at": "2026-12-03T10:11:40Z",
-        "stream_id": "319653137894",
-        "title": "Мы блізка да фіналу Silver Pines (бел. пераклад)",
+        "started_at": "2026-12-04T10:55:42Z",
+        "stream_id": "319604294245",
+        "title": "100% фінал Silver Pines. (бел. пераклад). Твінпіксаўшчына.",
         "vod": {
           "gone": false,
-          "id": "2947882673",
-          "seen_at": "2026-12-03T12:08:17Z",
-          "url": "https://www.twitch.tv/videos/2947882673"
+          "id": "2948804002",
+          "seen_at": "2026-12-04T12:53:52Z",
+          "url": "https://www.twitch.tv/videos/2948804002"
         }
       },
       "live": {
-        "game": "Silver Pines",
-        "since": "2026-12-04T10:55:42Z",
-        "stream_id": "319604294245",
-        "title": "100% фінал Silver Pines. (бел. пераклад). Твінпіксаўшчына.",
-        "viewers": 31
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5852,5 +5852,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-04T12:50:50Z"
+  "updated_at": "2026-12-04T12:53:51Z"
 }
