@@ -205,16 +205,29 @@
     },
     "kryvichanka": {
       "added_at": "2026-09-11",
-      "categories": {},
+      "categories": {
+        "Stardew Valley": {
+          "launches": 1,
+          "minutes": 224
+        }
+      },
       "display_name": "Kryvichanka",
       "followers_end": null,
       "followers_start": 147,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-      "launches": 0,
-      "minutes": 0,
+      "hours": [0,27,60,60,60,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      "launches": 1,
+      "minutes": 224,
       "prev_broadcast_at": null,
-      "prev_ended_at": null,
-      "sessions": []
+      "prev_ended_at": "2026-11-14T00:03:19Z",
+      "sessions": [
+        {
+          "duration_min": 224,
+          "ended_at": "2026-12-04T02:16:34Z",
+          "started_at": "2026-12-03T22:32:37Z",
+          "viewer_minutes": 1206
+        }
+      ],
+      "viewer_minutes": 1206
     },
     "kurisu_illusia": {
       "added_at": "2026-09-11",
@@ -761,5 +774,5 @@
       "viewer_minutes": 369
     }
   },
-  "updated_at": "2026-12-03T22:34:46Z"
+  "updated_at": "2026-12-04T02:16:34Z"
 }

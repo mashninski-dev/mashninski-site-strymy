@@ -1786,20 +1786,7 @@
           "2026-12-01": 147
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Stardew Valley",
-            "sec": 13090
-          }
-        ],
-        "hours_sec": [0,1643,3600,3600,3600,647,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-04T02:10:47Z",
-        "started_at": "2026-12-03T22:32:37Z",
-        "stream_id": "320137518167",
-        "viewer_sec": 70620,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1816,9 +1803,34 @@
           "launches": 9,
           "minutes": 870,
           "viewer_minutes": 1633
+        },
+        "2026-12": {
+          "categories": {
+            "Stardew Valley": {
+              "launches": 1,
+              "minutes": 224
+            }
+          },
+          "hours": [0,27,60,60,60,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "launches": 1,
+          "minutes": 224,
+          "viewer_minutes": 1206
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Stardew Valley",
+              "minutes": 224
+            }
+          ],
+          "ended_at": "2026-12-04T02:16:34Z",
+          "hours": [0,27,60,60,60,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-03T22:32:37Z",
+          "viewer_minutes": 1206,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -4060,14 +4072,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 150568
+            "sec": 150915
           }
         ],
-        "hours_sec": [7200,7200,7200,7200,7200,4247,3600,3600,3600,3600,3600,5921,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-04T02:10:47Z",
+        "hours_sec": [7200,7200,7200,7200,7200,4594,3600,3600,3600,3600,3600,5921,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-04T02:16:34Z",
         "started_at": "2026-12-02T08:21:19Z",
         "stream_id": "319577151333",
-        "viewer_sec": 204039,
+        "viewer_sec": 204386,
         "viewers": 1
       },
       "monthly": {
@@ -7103,6 +7115,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T02:10:47Z",
+  "updated_at": "2026-12-04T02:16:34Z",
   "viewers_since": "2026-11-02"
 }
