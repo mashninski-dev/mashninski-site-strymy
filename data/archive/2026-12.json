@@ -773,8 +773,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "The Elder Scrolls V: Skyrim": {
-          "launches": 2,
-          "minutes": 508
+          "launches": 3,
+          "minutes": 509
         },
         "WARDOGS": {
           "launches": 1,
@@ -784,9 +784,9 @@
       "display_name": "watafakablr",
       "followers_end": null,
       "followers_start": 482,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,147,180,180,140,17],
-      "launches": 3,
-      "minutes": 704,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,147,180,181,140,17],
+      "launches": 4,
+      "minutes": 705,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T20:10:37Z",
       "sessions": [
@@ -807,6 +807,12 @@
           "ended_at": "2026-12-03T20:17:15Z",
           "started_at": "2026-12-03T15:29:32Z",
           "viewer_minutes": 2623
+        },
+        {
+          "duration_min": 1,
+          "ended_at": "2026-12-04T18:31:04Z",
+          "started_at": "2026-12-04T18:29:45Z",
+          "viewer_minutes": 0
         }
       ],
       "viewer_minutes": 6658
@@ -844,5 +850,5 @@
       "viewer_minutes": 369
     }
   },
-  "updated_at": "2026-12-04T18:20:40Z"
+  "updated_at": "2026-12-04T18:32:19Z"
 }
