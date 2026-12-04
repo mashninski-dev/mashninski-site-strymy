@@ -917,20 +917,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Dragon Age: Inquisition",
-            "sec": 12104
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,525,3600,3600,3600,779,0],
-        "last_seen_at": "2026-12-04T19:12:59Z",
-        "started_at": "2026-12-04T15:51:15Z",
-        "stream_id": "319607360997",
-        "viewer_sec": 40888,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -963,21 +950,34 @@
         "2026-12": {
           "categories": {
             "Dragon Age: Inquisition": {
-              "launches": 1,
-              "minutes": 198
+              "launches": 2,
+              "minutes": 407
             },
             "Resident Evil Code: Veronica X HD": {
               "launches": 1,
               "minutes": 129
             }
           },
-          "hours": [19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,60,60,19,49,60],
-          "launches": 2,
-          "minutes": 327,
-          "viewer_minutes": 1695
+          "hours": [19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,120,120,79,69,60],
+          "launches": 3,
+          "minutes": 536,
+          "viewer_minutes": 2383
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Dragon Age: Inquisition",
+              "minutes": 209
+            }
+          ],
+          "ended_at": "2026-12-04T19:19:49Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,60,60,60,20,0],
+          "started_at": "2026-12-04T15:51:15Z",
+          "viewer_minutes": 688,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -1798,15 +1798,15 @@
         "categories": [
           {
             "game": "Stardew Valley",
-            "sec": 3135
+            "sec": 3651
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2356,779,0],
-        "last_seen_at": "2026-12-04T19:12:59Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2356,1295,0],
+        "last_seen_at": "2026-12-04T19:21:35Z",
         "started_at": "2026-12-04T18:20:44Z",
         "stream_id": "318023294583",
-        "viewer_sec": 11302,
-        "viewers": 4
+        "viewer_sec": 13624,
+        "viewers": 5
       },
       "monthly": {
         "2026-11": {
@@ -1999,8 +1999,8 @@
     },
     "kurisu_illusia": {
       "followers": {
-        "changed_at": "2026-11-25T16:30:50Z",
-        "count": 1000,
+        "changed_at": "2026-12-04T19:21:35Z",
+        "count": 1001,
         "daily": {
           "2026-11-04": 1001,
           "2026-11-05": 1000,
@@ -3283,19 +3283,6 @@
           "started_at": "2026-11-04T17:56:07Z",
           "viewer_minutes": 1112,
           "viewers_last": 2
-        },
-        {
-          "categories": [
-            {
-              "game": "Poppy Playtime",
-              "minutes": 75
-            }
-          ],
-          "ended_at": "2026-11-03T19:17:33Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,18,0],
-          "started_at": "2026-11-03T18:03:01Z",
-          "viewer_minutes": 312,
-          "viewers_last": 5
         }
       ]
     },
@@ -3594,15 +3581,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 860
+            "sec": 1376
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,81,779,0],
-        "last_seen_at": "2026-12-04T19:12:59Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,81,1295,0],
+        "last_seen_at": "2026-12-04T19:21:35Z",
         "started_at": "2026-12-04T18:58:39Z",
         "stream_id": "317468653780",
-        "viewer_sec": 2867,
-        "viewers": 5
+        "viewer_sec": 5963,
+        "viewers": 7
       },
       "monthly": {
         "2026-11": {
@@ -4119,14 +4106,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 39088
+            "sec": 39604
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,779,0],
-        "last_seen_at": "2026-12-04T19:12:59Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1295,0],
+        "last_seen_at": "2026-12-04T19:21:35Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 52572,
+        "viewer_sec": 53088,
         "viewers": 1
       },
       "monthly": {
@@ -4752,15 +4739,15 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 17867
+            "sec": 18383
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2688,3600,3600,3600,3600,779,0],
-        "last_seen_at": "2026-12-04T19:12:59Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2688,3600,3600,3600,3600,1295,0],
+        "last_seen_at": "2026-12-04T19:21:35Z",
         "started_at": "2026-12-04T14:15:12Z",
         "stream_id": "317466367060",
-        "viewer_sec": 257292,
-        "viewers": 6
+        "viewer_sec": 260904,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -6608,15 +6595,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim",
-            "sec": 2515
+            "sec": 3031
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1736,779,0],
-        "last_seen_at": "2026-12-04T19:12:59Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1736,1295,0],
+        "last_seen_at": "2026-12-04T19:21:35Z",
         "started_at": "2026-12-04T18:31:04Z",
         "stream_id": "317374559445",
-        "viewer_sec": 8632,
-        "viewers": 3
+        "viewer_sec": 9922,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -7257,6 +7244,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T19:12:59Z",
+  "updated_at": "2026-12-04T19:21:35Z",
   "viewers_since": "2026-11-02"
 }
