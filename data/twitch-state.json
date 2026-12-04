@@ -3589,11 +3589,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Art",
+        "since": "2026-12-04T18:58:39Z",
+        "stream_id": "317468653780",
+        "title": "Карчма і карчмыш",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -3820,7 +3820,7 @@
         "since": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 2
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -5627,7 +5627,7 @@
         "since": "2026-12-04T18:31:04Z",
         "stream_id": "317374559445",
         "title": "🔥#5 SKYRIM - хуткі стрымчанскі на некалькі гадзін 🥰@watafakablr",
-        "viewers": 4
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5862,5 +5862,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-04T18:50:46Z"
+  "updated_at": "2026-12-04T18:59:14Z"
 }
