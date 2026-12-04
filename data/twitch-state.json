@@ -654,11 +654,11 @@
         }
       },
       "live": {
-        "game": "Total War: WARHAMMER III",
+        "game": "Red Dead Redemption II",
         "since": "2026-12-04T19:53:37Z",
         "stream_id": "319485245415",
         "title": "Робім першыя крокі ды намацванні ў RDR 2 Online)",
-        "viewers": 0
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -678,7 +678,7 @@
           "stream_id": "319607360997",
           "title": "Выканаць ЎСЁ ❕ | Dragon Age: Inquisition",
           "vod": {
-            "gone": false,
+            "gone": true,
             "id": "2948969410",
             "seen_at": "2026-12-04T19:21:35Z",
             "url": "https://www.twitch.tv/videos/2948969410"
@@ -969,7 +969,7 @@
         "stream_id": "319607360997",
         "title": "Выканаць ЎСЁ ❕ | Dragon Age: Inquisition",
         "vod": {
-          "gone": false,
+          "gone": true,
           "id": "2948969410",
           "seen_at": "2026-12-04T19:21:35Z",
           "url": "https://www.twitch.tv/videos/2948969410"
@@ -3593,7 +3593,7 @@
         "since": "2026-12-04T18:58:39Z",
         "stream_id": "317468653780",
         "title": "Карчма і карчмыш",
-        "viewers": 9
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4479,7 +4479,7 @@
         "since": "2026-12-04T14:15:12Z",
         "stream_id": "317466367060",
         "title": "Дзікі (і) Захад від Іринка подруга",
-        "viewers": 6
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5627,7 +5627,7 @@
         "since": "2026-12-04T18:31:04Z",
         "stream_id": "317374559445",
         "title": "🔥#5 SKYRIM - хуткі стрымчанскі на некалькі гадзін 🥰@watafakablr",
-        "viewers": 6
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5862,5 +5862,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-04T19:54:21Z"
+  "updated_at": "2026-12-04T20:00:38Z"
 }
