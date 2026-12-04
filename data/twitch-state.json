@@ -1169,6 +1169,21 @@
       "display_name": "DzedMaksim",
       "history": [
         {
+          "duration_min": 178,
+          "ended_at": "2026-12-04T11:30:22Z",
+          "game": "The Witcher 3: Wild Hunt Remastered",
+          "source": "vod",
+          "started_at": "2026-12-04T08:32:07Z",
+          "stream_id": "319603290597",
+          "title": "#20 Бадзяемся па пытальнікі Навіграда | The Witcher 3 Remastered беларуская мова",
+          "vod": {
+            "gone": false,
+            "id": "2948752472",
+            "seen_at": "2026-12-04T11:30:40Z",
+            "url": "https://www.twitch.tv/videos/2948752472"
+          }
+        },
+        {
           "duration_min": 196,
           "ended_at": "2026-12-03T11:52:56Z",
           "game": "The Long Dark",
@@ -1452,44 +1467,29 @@
             "seen_at": "2026-11-03T08:03:22Z",
             "url": "https://www.twitch.tv/videos/2918284159"
           }
-        },
-        {
-          "duration_min": 161,
-          "ended_at": "2026-11-02T12:00:14Z",
-          "game": "Farming Simulator 25",
-          "source": "vod",
-          "started_at": "2026-11-02T09:19:13Z",
-          "stream_id": "319048599911",
-          "title": "Панядзелак на ферме | Farming Simulator 2025 беларуская мова",
-          "vod": {
-            "gone": false,
-            "id": "2917436772",
-            "seen_at": "2026-11-02T12:00:45Z",
-            "url": "https://www.twitch.tv/videos/2917436772"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 196,
-        "ended_at": "2026-12-03T11:52:56Z",
-        "game": "The Long Dark",
+        "duration_min": 178,
+        "ended_at": "2026-12-04T11:30:22Z",
+        "game": "The Witcher 3: Wild Hunt Remastered",
         "source": "vod",
-        "started_at": "2026-12-03T08:36:32Z",
-        "stream_id": "319652584550",
-        "title": "91# Руплівы картограф. Ваўчыная гара. Дзень 520+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
+        "started_at": "2026-12-04T08:32:07Z",
+        "stream_id": "319603290597",
+        "title": "#20 Бадзяемся па пытальнікі Навіграда | The Witcher 3 Remastered беларуская мова",
         "vod": {
           "gone": false,
-          "id": "2947849341",
-          "seen_at": "2026-12-03T11:54:37Z",
-          "url": "https://www.twitch.tv/videos/2947849341"
+          "id": "2948752472",
+          "seen_at": "2026-12-04T11:30:40Z",
+          "url": "https://www.twitch.tv/videos/2948752472"
         }
       },
       "live": {
-        "game": "The Witcher 3: Wild Hunt Remastered",
-        "since": "2026-12-04T08:32:07Z",
-        "stream_id": "319603290597",
-        "title": "#20 Бадзяемся па пытальнікі Навіграда | The Witcher 3 Remastered беларуская мова",
-        "viewers": 9
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -4891,7 +4891,7 @@
         "since": "2026-12-04T09:06:20Z",
         "stream_id": "317370390869",
         "title": "[BEL/ENG] Я дакладна раблю...",
-        "viewers": 4
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -5842,5 +5842,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-04T11:20:46Z"
+  "updated_at": "2026-12-04T11:30:39Z"
 }
