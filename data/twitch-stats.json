@@ -688,15 +688,15 @@
           },
           {
             "game": "Red Dead Redemption II",
-            "sec": 6601
+            "sec": 6893
           }
         ],
-        "hours_sec": [3039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,383,3600],
-        "last_seen_at": "2026-12-04T21:50:39Z",
+        "hours_sec": [3331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,383,3600],
+        "last_seen_at": "2026-12-04T21:55:31Z",
         "started_at": "2026-12-04T19:53:37Z",
         "stream_id": "319485245415",
-        "viewer_sec": 27784,
-        "viewers": 5
+        "viewer_sec": 29390,
+        "viewers": 6
       },
       "monthly": {
         "2026-11": {
@@ -1815,15 +1815,15 @@
         "categories": [
           {
             "game": "Stardew Valley",
-            "sec": 12595
+            "sec": 12887
           }
         ],
-        "hours_sec": [3039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2356,3600,3600],
-        "last_seen_at": "2026-12-04T21:50:39Z",
+        "hours_sec": [3331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2356,3600,3600],
+        "last_seen_at": "2026-12-04T21:55:31Z",
         "started_at": "2026-12-04T18:20:44Z",
         "stream_id": "318023294583",
-        "viewer_sec": 56786,
-        "viewers": 4
+        "viewer_sec": 58392,
+        "viewers": 7
       },
       "monthly": {
         "2026-11": {
@@ -4106,14 +4106,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 48548
+            "sec": 48840
           }
         ],
-        "hours_sec": [3039,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-04T21:50:39Z",
+        "hours_sec": [3331,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-04T21:55:31Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 62032,
+        "viewer_sec": 62324,
         "viewers": 1
       },
       "monthly": {
@@ -4739,15 +4739,15 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 27327
+            "sec": 27619
           }
         ],
-        "hours_sec": [3039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2688,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-04T21:50:39Z",
+        "hours_sec": [3331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2688,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-04T21:55:31Z",
         "started_at": "2026-12-04T14:15:12Z",
         "stream_id": "317466367060",
-        "viewer_sec": 335239,
-        "viewers": 11
+        "viewer_sec": 338159,
+        "viewers": 9
       },
       "monthly": {
         "2026-11": {
@@ -6592,20 +6592,7 @@
           "2026-12-01": 482
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Elder Scrolls V: Skyrim",
-            "sec": 11975
-          }
-        ],
-        "hours_sec": [3039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1736,3600,3600],
-        "last_seen_at": "2026-12-04T21:50:39Z",
-        "started_at": "2026-12-04T18:31:04Z",
-        "stream_id": "317374559445",
-        "viewer_sec": 59821,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6642,21 +6629,34 @@
         "2026-12": {
           "categories": {
             "The Elder Scrolls V: Skyrim": {
-              "launches": 3,
-              "minutes": 509
+              "launches": 4,
+              "minutes": 713
             },
             "WARDOGS": {
               "launches": 1,
               "minutes": 196
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,147,180,181,140,17],
-          "launches": 4,
-          "minutes": 705,
-          "viewer_minutes": 6658
+          "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,147,180,210,200,77],
+          "launches": 5,
+          "minutes": 909,
+          "viewer_minutes": 7684
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Elder Scrolls V: Skyrim",
+              "minutes": 204
+            }
+          ],
+          "ended_at": "2026-12-04T21:55:31Z",
+          "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,60,60],
+          "started_at": "2026-12-04T18:31:04Z",
+          "viewer_minutes": 1026,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -7246,6 +7246,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T21:50:39Z",
+  "updated_at": "2026-12-04T21:55:31Z",
   "viewers_since": "2026-11-02"
 }
