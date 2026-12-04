@@ -4093,15 +4093,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 12558
+            "sec": 12686
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3049,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-04T11:50:49Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3177,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-04T11:52:57Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 9310,
-        "viewers": 1
+        "viewer_sec": 9502,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -4387,15 +4387,15 @@
         "categories": [
           {
             "game": "Silver Pines",
-            "sec": 3307
+            "sec": 3435
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,258,3049,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-04T11:50:49Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,258,3177,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-04T11:52:57Z",
         "started_at": "2026-12-04T10:55:42Z",
         "stream_id": "319604294245",
-        "viewer_sec": 77275,
-        "viewers": 33
+        "viewer_sec": 81563,
+        "viewers": 34
       },
       "monthly": {
         "2026-11": {
@@ -5677,24 +5677,7 @@
           "2026-12-01": 125
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Just Chatting",
-            "sec": 858
-          },
-          {
-            "game": "League of Legends",
-            "sec": 9011
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,3220,3600,3049,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-04T11:50:49Z",
-        "started_at": "2026-12-04T09:06:20Z",
-        "stream_id": "317370390869",
-        "viewer_sec": 35705,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5735,21 +5718,38 @@
         "2026-12": {
           "categories": {
             "Just Chatting": {
-              "launches": 2,
-              "minutes": 192
+              "launches": 3,
+              "minutes": 206
             },
             "League of Legends": {
-              "launches": 3,
-              "minutes": 212
+              "launches": 4,
+              "minutes": 364
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,41,60,60,44,0,6,60,60,60,12,0],
-          "launches": 2,
-          "minutes": 404,
-          "viewer_minutes": 2011
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,54,101,113,60,44,0,6,60,60,60,12,0],
+          "launches": 3,
+          "minutes": 571,
+          "viewer_minutes": 2621
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 14
+            },
+            {
+              "game": "League of Legends",
+              "minutes": 152
+            }
+          ],
+          "ended_at": "2026-12-04T11:52:57Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,54,60,53,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-04T09:06:20Z",
+          "viewer_minutes": 610,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -7192,6 +7192,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T11:50:49Z",
+  "updated_at": "2026-12-04T11:52:57Z",
   "viewers_since": "2026-11-02"
 }

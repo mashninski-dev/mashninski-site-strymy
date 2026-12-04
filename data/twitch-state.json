@@ -3820,7 +3820,7 @@
         "since": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -4152,7 +4152,7 @@
         "since": "2026-12-04T10:55:42Z",
         "stream_id": "319604294245",
         "title": "100% фінал Silver Pines. (бел. пераклад). Твінпіксаўшчына.",
-        "viewers": 33
+        "viewers": 34
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -4741,6 +4741,16 @@
       "display_name": "thelelyskek",
       "history": [
         {
+          "duration_min": 167,
+          "ended_at": "2026-12-04T11:52:57Z",
+          "game": "League of Legends",
+          "source": "observed",
+          "started_at": "2026-12-04T09:06:20Z",
+          "stream_id": "317370390869",
+          "title": "[BEL/ENG] Я дакладна раблю...",
+          "vod": null
+        },
+        {
           "duration_min": 205,
           "ended_at": "2026-12-02T13:43:59Z",
           "game": "League of Legends",
@@ -4877,21 +4887,21 @@
         }
       ],
       "last_stream": {
-        "duration_min": 205,
-        "ended_at": "2026-12-02T13:43:59Z",
+        "duration_min": 167,
+        "ended_at": "2026-12-04T11:52:57Z",
         "game": "League of Legends",
         "source": "observed",
-        "started_at": "2026-12-02T10:19:05Z",
-        "stream_id": "317357103061",
-        "title": "[BEL/ENG] Я раблю...",
+        "started_at": "2026-12-04T09:06:20Z",
+        "stream_id": "317370390869",
+        "title": "[BEL/ENG] Я дакладна раблю...",
         "vod": null
       },
       "live": {
-        "game": "League of Legends",
-        "since": "2026-12-04T09:06:20Z",
-        "stream_id": "317370390869",
-        "title": "[BEL/ENG] Я дакладна раблю...",
-        "viewers": 7
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -5842,5 +5852,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-04T11:50:49Z"
+  "updated_at": "2026-12-04T11:52:57Z"
 }
