@@ -921,14 +921,14 @@
         "categories": [
           {
             "game": "Dragon Age: Inquisition",
-            "sec": 11976
+            "sec": 12104
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,525,3600,3600,3600,651,0],
-        "last_seen_at": "2026-12-04T19:10:51Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,525,3600,3600,3600,779,0],
+        "last_seen_at": "2026-12-04T19:12:59Z",
         "started_at": "2026-12-04T15:51:15Z",
         "stream_id": "319607360997",
-        "viewer_sec": 40760,
+        "viewer_sec": 40888,
         "viewers": 1
       },
       "monthly": {
@@ -1798,14 +1798,14 @@
         "categories": [
           {
             "game": "Stardew Valley",
-            "sec": 3007
+            "sec": 3135
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2356,651,0],
-        "last_seen_at": "2026-12-04T19:10:51Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2356,779,0],
+        "last_seen_at": "2026-12-04T19:12:59Z",
         "started_at": "2026-12-04T18:20:44Z",
         "stream_id": "318023294583",
-        "viewer_sec": 10790,
+        "viewer_sec": 11302,
         "viewers": 4
       },
       "monthly": {
@@ -3594,14 +3594,14 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 732
+            "sec": 860
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,81,651,0],
-        "last_seen_at": "2026-12-04T19:10:51Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,81,779,0],
+        "last_seen_at": "2026-12-04T19:12:59Z",
         "started_at": "2026-12-04T18:58:39Z",
         "stream_id": "317468653780",
-        "viewer_sec": 2227,
+        "viewer_sec": 2867,
         "viewers": 5
       },
       "monthly": {
@@ -4119,14 +4119,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 38960
+            "sec": 39088
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,651,0],
-        "last_seen_at": "2026-12-04T19:10:51Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,779,0],
+        "last_seen_at": "2026-12-04T19:12:59Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 52444,
+        "viewer_sec": 52572,
         "viewers": 1
       },
       "monthly": {
@@ -4752,15 +4752,15 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 17739
+            "sec": 17867
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2688,3600,3600,3600,3600,651,0],
-        "last_seen_at": "2026-12-04T19:10:51Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2688,3600,3600,3600,3600,779,0],
+        "last_seen_at": "2026-12-04T19:12:59Z",
         "started_at": "2026-12-04T14:15:12Z",
         "stream_id": "317466367060",
-        "viewer_sec": 256460,
-        "viewers": 7
+        "viewer_sec": 257292,
+        "viewers": 6
       },
       "monthly": {
         "2026-11": {
@@ -6608,14 +6608,14 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim",
-            "sec": 2387
+            "sec": 2515
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1736,651,0],
-        "last_seen_at": "2026-12-04T19:10:51Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1736,779,0],
+        "last_seen_at": "2026-12-04T19:12:59Z",
         "started_at": "2026-12-04T18:31:04Z",
         "stream_id": "317374559445",
-        "viewer_sec": 8248,
+        "viewer_sec": 8632,
         "viewers": 3
       },
       "monthly": {
@@ -6927,20 +6927,7 @@
           "2026-12-01": 14
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Escape from Tarkov",
-            "sec": 6485
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2234,3600,651,0],
-        "last_seen_at": "2026-12-04T19:10:51Z",
-        "started_at": "2026-12-04T17:22:46Z",
-        "stream_id": "317373906261",
-        "viewer_sec": 5708,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6957,17 +6944,30 @@
         "2026-12": {
           "categories": {
             "Escape from Tarkov": {
-              "launches": 2,
-              "minutes": 361
+              "launches": 3,
+              "minutes": 471
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,114,120,101,0],
-          "launches": 2,
-          "minutes": 361,
-          "viewer_minutes": 369
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,151,180,114,0],
+          "launches": 3,
+          "minutes": 471,
+          "viewer_minutes": 466
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Escape from Tarkov",
+              "minutes": 110
+            }
+          ],
+          "ended_at": "2026-12-04T19:12:59Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,60,13,0],
+          "started_at": "2026-12-04T17:22:46Z",
+          "viewer_minutes": 97,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -7257,6 +7257,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T19:10:51Z",
+  "updated_at": "2026-12-04T19:12:59Z",
   "viewers_since": "2026-11-02"
 }

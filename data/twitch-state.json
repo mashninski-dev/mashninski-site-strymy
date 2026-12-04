@@ -4479,7 +4479,7 @@
         "since": "2026-12-04T14:15:12Z",
         "stream_id": "317466367060",
         "title": "Дзікі (і) Захад від Іринка подруга",
-        "viewers": 7
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5639,6 +5639,16 @@
       "display_name": "yozas_gubka",
       "history": [
         {
+          "duration_min": 110,
+          "ended_at": "2026-12-04T19:12:59Z",
+          "game": "Escape from Tarkov",
+          "source": "observed",
+          "started_at": "2026-12-04T17:22:46Z",
+          "stream_id": "317373906261",
+          "title": "Збягаю з Таркава з мальцамі (ідзем у другую змену на Завод)",
+          "vod": null
+        },
+        {
           "duration_min": 160,
           "ended_at": "2026-12-03T19:45:10Z",
           "game": "Escape from Tarkov",
@@ -5827,34 +5837,24 @@
           "stream_id": "317345205460",
           "title": "Таркаў па-беларуску",
           "vod": null
-        },
-        {
-          "duration_min": 82,
-          "ended_at": "2026-11-18T18:58:59Z",
-          "game": "Escape from Tarkov",
-          "source": "observed",
-          "started_at": "2026-11-18T17:36:46Z",
-          "stream_id": "319261998567",
-          "title": "Таркаў па-беларуску",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 160,
-        "ended_at": "2026-12-03T19:45:10Z",
+        "duration_min": 110,
+        "ended_at": "2026-12-04T19:12:59Z",
         "game": "Escape from Tarkov",
         "source": "observed",
-        "started_at": "2026-12-03T17:05:39Z",
-        "stream_id": "319657227494",
-        "title": "Збягаю з Таркава з мальцамі (затарываемся на Ультры)",
+        "started_at": "2026-12-04T17:22:46Z",
+        "stream_id": "317373906261",
+        "title": "Збягаю з Таркава з мальцамі (ідзем у другую змену на Завод)",
         "vod": null
       },
       "live": {
-        "game": "Escape from Tarkov",
-        "since": "2026-12-04T17:22:46Z",
-        "stream_id": "317373906261",
-        "title": "Збягаю з Таркава з мальцамі (ідзем у другую змену на Завод)",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -5862,5 +5862,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-04T19:10:51Z"
+  "updated_at": "2026-12-04T19:12:59Z"
 }
