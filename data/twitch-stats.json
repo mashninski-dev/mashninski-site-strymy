@@ -917,7 +917,20 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Dragon Age: Inquisition",
+            "sec": 26
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,26,0,0,0,0,0],
+        "last_seen_at": "2026-12-04T15:51:41Z",
+        "started_at": "2026-12-04T15:51:15Z",
+        "stream_id": "319607360997",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4054,14 +4067,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 26946
+            "sec": 27010
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3037,0,0,0,0,0],
-        "last_seen_at": "2026-12-04T15:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3101,0,0,0,0,0],
+        "last_seen_at": "2026-12-04T15:51:41Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 39270,
+        "viewer_sec": 39334,
         "viewers": 1
       },
       "monthly": {
@@ -4687,14 +4700,14 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 5725
+            "sec": 5789
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2688,3037,0,0,0,0,0],
-        "last_seen_at": "2026-12-04T15:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2688,3101,0,0,0,0,0],
+        "last_seen_at": "2026-12-04T15:51:41Z",
         "started_at": "2026-12-04T14:15:12Z",
         "stream_id": "317466367060",
-        "viewer_sec": 94071,
+        "viewer_sec": 95415,
         "viewers": 21
       },
       "monthly": {
@@ -7153,6 +7166,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T15:50:37Z",
+  "updated_at": "2026-12-04T15:51:41Z",
   "viewers_since": "2026-11-02"
 }
