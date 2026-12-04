@@ -479,16 +479,16 @@
       "added_at": "2026-09-11",
       "categories": {
         "Art": {
-          "launches": 3,
-          "minutes": 381
+          "launches": 4,
+          "minutes": 504
         }
       },
       "display_name": "Nine_Ravens_Cemetery",
       "followers_end": null,
       "followers_start": 313,
-      "hours": [21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,178,180],
-      "launches": 3,
-      "minutes": 381,
+      "hours": [23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,238,240],
+      "launches": 4,
+      "minutes": 504,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:06:12Z",
       "sessions": [
@@ -509,9 +509,15 @@
           "ended_at": "2026-12-03T21:06:52Z",
           "started_at": "2026-12-03T18:57:42Z",
           "viewer_minutes": 717
+        },
+        {
+          "duration_min": 123,
+          "ended_at": "2026-12-04T21:02:08Z",
+          "started_at": "2026-12-04T18:58:39Z",
+          "viewer_minutes": 973
         }
       ],
-      "viewer_minutes": 2729
+      "viewer_minutes": 3702
     },
     "radyjo_holas": {
       "added_at": "2026-09-11",
@@ -862,5 +868,5 @@
       "viewer_minutes": 466
     }
   },
-  "updated_at": "2026-12-04T19:21:35Z"
+  "updated_at": "2026-12-04T21:03:48Z"
 }
