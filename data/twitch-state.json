@@ -2365,6 +2365,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 133,
+          "ended_at": "2026-12-05T14:58:14Z",
+          "game": "ELDEN RING",
+          "source": "vod",
+          "started_at": "2026-12-05T12:44:54Z",
+          "stream_id": "319492930279",
+          "title": "Б'емся ў Акадэміі і слухаем новы альбом Intellegencу",
+          "vod": {
+            "gone": false,
+            "id": "2949846596",
+            "seen_at": "2026-12-05T15:00:03Z",
+            "url": "https://www.twitch.tv/videos/2949846596"
+          }
+        },
+        {
           "duration_min": 166,
           "ended_at": "2026-12-01T17:32:10Z",
           "game": "Just Chatting",
@@ -2648,44 +2663,29 @@
             "seen_at": "2026-11-04T14:56:45Z",
             "url": "https://www.twitch.tv/videos/2919278315"
           }
-        },
-        {
-          "duration_min": 145,
-          "ended_at": "2026-11-03T15:03:36Z",
-          "game": "ELDEN RING",
-          "source": "vod",
-          "started_at": "2026-11-03T12:38:46Z",
-          "stream_id": "319063847911",
-          "title": "Крыху пабегаем і будзем траіць боса",
-          "vod": {
-            "gone": false,
-            "id": "2918388604",
-            "seen_at": "2026-11-03T15:05:12Z",
-            "url": "https://www.twitch.tv/videos/2918388604"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 166,
-        "ended_at": "2026-12-01T17:32:10Z",
-        "game": "Just Chatting",
+        "duration_min": 133,
+        "ended_at": "2026-12-05T14:58:14Z",
+        "game": "ELDEN RING",
         "source": "vod",
-        "started_at": "2026-12-01T14:46:10Z",
-        "stream_id": "319568061285",
-        "title": "Cyberpunk: Edgerunners 2 з беларускімі сабамі · серыі 5 – 10",
+        "started_at": "2026-12-05T12:44:54Z",
+        "stream_id": "319492930279",
+        "title": "Б'емся ў Акадэміі і слухаем новы альбом Intellegencу",
         "vod": {
           "gone": false,
-          "id": "2946181248",
-          "seen_at": "2026-12-01T17:33:58Z",
-          "url": "https://www.twitch.tv/videos/2946181248"
+          "id": "2949846596",
+          "seen_at": "2026-12-05T15:00:03Z",
+          "url": "https://www.twitch.tv/videos/2949846596"
         }
       },
       "live": {
-        "game": "ELDEN RING",
-        "since": "2026-12-05T12:44:54Z",
-        "stream_id": "319492930279",
-        "title": "Б'емся ў Акадэміі і слухаем новы альбом Intellegencу",
-        "viewers": 9
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -5857,5 +5857,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-05T14:50:47Z"
+  "updated_at": "2026-12-05T15:00:03Z"
 }
