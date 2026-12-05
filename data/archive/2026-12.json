@@ -623,6 +623,10 @@
           "launches": 1,
           "minutes": 576
         },
+        "Red Dead Redemption II": {
+          "launches": 1,
+          "minutes": 647
+        },
         "The Witcher 3: Wild Hunt Remastered": {
           "launches": 1,
           "minutes": 563
@@ -631,9 +635,9 @@
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1048,
-      "hours": [120,120,120,120,120,120,120,35,0,0,0,0,0,0,0,0,0,0,0,0,0,32,113,120],
-      "launches": 2,
-      "minutes": 1139,
+      "hours": [180,180,180,180,122,120,120,35,0,0,0,0,0,0,0,0,0,45,60,60,60,92,173,180],
+      "launches": 3,
+      "minutes": 1786,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -648,9 +652,15 @@
           "ended_at": "2026-12-03T04:04:40Z",
           "started_at": "2026-12-02T18:28:20Z",
           "viewer_minutes": 6154
+        },
+        {
+          "duration_min": 647,
+          "ended_at": "2026-12-05T01:02:23Z",
+          "started_at": "2026-12-04T14:15:12Z",
+          "viewer_minutes": 8128
         }
       ],
-      "viewer_minutes": 13515
+      "viewer_minutes": 21643
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -897,5 +907,5 @@
       "viewer_minutes": 466
     }
   },
-  "updated_at": "2026-12-04T22:35:31Z"
+  "updated_at": "2026-12-05T01:04:30Z"
 }

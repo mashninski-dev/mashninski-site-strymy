@@ -1774,7 +1774,7 @@
           "2026-12-04": 39,
           "2026-12-05": 39
         },
-        "fail_runs": 0,
+        "fail_runs": 1,
         "snapshots": {
           "2026-11-01": 39,
           "2026-12-01": 39
@@ -4122,14 +4122,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 59959
+            "sec": 60179
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,50,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-05T01:00:50Z",
+        "hours_sec": [3600,3600,3600,3600,270,0,0,0,0,0,0,2309,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-05T01:04:30Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 73443,
+        "viewer_sec": 73663,
         "viewers": 1
       },
       "monthly": {
@@ -4751,20 +4751,7 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Red Dead Redemption II",
-            "sec": 38738
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,50,0,0,0,0,0,0,0,0,0,0,0,0,2688,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-05T01:00:50Z",
-        "started_at": "2026-12-04T14:15:12Z",
-        "stream_id": "317466367060",
-        "viewer_sec": 486329,
-        "viewers": 15
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4844,18 +4831,35 @@
               "launches": 1,
               "minutes": 576
             },
+            "Red Dead Redemption II": {
+              "launches": 1,
+              "minutes": 647
+            },
             "The Witcher 3: Wild Hunt Remastered": {
               "launches": 1,
               "minutes": 563
             }
           },
-          "hours": [120,120,120,120,120,120,120,35,0,0,0,0,0,0,0,0,0,0,0,0,0,32,113,120],
-          "launches": 2,
-          "minutes": 1139,
-          "viewer_minutes": 13515
+          "hours": [180,180,180,180,122,120,120,35,0,0,0,0,0,0,0,0,0,45,60,60,60,92,173,180],
+          "launches": 3,
+          "minutes": 1786,
+          "viewer_minutes": 21643
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Red Dead Redemption II",
+              "minutes": 647
+            }
+          ],
+          "ended_at": "2026-12-05T01:02:23Z",
+          "hours": [60,60,60,60,2,0,0,0,0,0,0,0,0,0,0,0,0,45,60,60,60,60,60,60],
+          "started_at": "2026-12-04T14:15:12Z",
+          "viewer_minutes": 8128,
+          "viewers_last": 15
+        },
         {
           "categories": [
             {
@@ -7262,6 +7266,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T01:00:50Z",
+  "updated_at": "2026-12-05T01:04:30Z",
   "viewers_since": "2026-11-02"
 }
