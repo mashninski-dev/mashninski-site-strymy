@@ -3578,15 +3578,15 @@
         "categories": [
           {
             "game": "Darkness Under My Bed",
-            "sec": 6169
+            "sec": 6472
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3123,3046,0,0,0,0],
-        "last_seen_at": "2026-12-05T16:50:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3123,3349,0,0,0,0],
+        "last_seen_at": "2026-12-05T16:55:49Z",
         "started_at": "2026-12-05T15:07:57Z",
         "stream_id": "317381116373",
-        "viewer_sec": 60699,
-        "viewers": 14
+        "viewer_sec": 66001,
+        "viewers": 21
       },
       "monthly": {
         "2026-11": {
@@ -4099,14 +4099,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 116955
+            "sec": 117258
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5909,7200,7200,7200,7200,7200,7200,7200,6646,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-05T16:50:46Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5909,7200,7200,7200,7200,7200,7200,7200,6949,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-05T16:55:49Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 130439,
+        "viewer_sec": 130742,
         "viewers": 1
       },
       "monthly": {
@@ -5654,24 +5654,7 @@
           "2026-12-01": 125
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Just Chatting",
-            "sec": 5889
-          },
-          {
-            "game": "Minecraft",
-            "sec": 22809
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,452,3600,3600,3600,3600,3600,3600,3600,3046,0,0,0,0],
-        "last_seen_at": "2026-12-05T16:50:46Z",
-        "started_at": "2026-12-05T08:52:28Z",
-        "stream_id": "317471651924",
-        "viewer_sec": 178363,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5712,21 +5695,42 @@
         "2026-12": {
           "categories": {
             "Just Chatting": {
-              "launches": 3,
-              "minutes": 206
+              "launches": 4,
+              "minutes": 304
             },
             "League of Legends": {
               "launches": 4,
               "minutes": 362
+            },
+            "Minecraft": {
+              "launches": 1,
+              "minutes": 385
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,54,101,111,60,44,0,6,60,60,60,12,0],
-          "launches": 3,
-          "minutes": 569,
-          "viewer_minutes": 2610
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,8,114,161,171,120,104,60,66,116,60,60,12,0],
+          "launches": 4,
+          "minutes": 1052,
+          "viewer_minutes": 5613
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 98
+            },
+            {
+              "game": "Minecraft",
+              "minutes": 385
+            }
+          ],
+          "ended_at": "2026-12-05T16:55:49Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,8,60,60,60,60,60,60,60,56,0,0,0,0],
+          "started_at": "2026-12-05T08:52:28Z",
+          "viewer_minutes": 3003,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -6576,15 +6580,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim",
-            "sec": 1133
+            "sec": 1436
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1133,0,0,0,0],
-        "last_seen_at": "2026-12-05T16:50:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1436,0,0,0,0],
+        "last_seen_at": "2026-12-05T16:55:49Z",
         "started_at": "2026-12-05T16:31:53Z",
         "stream_id": "317419177558",
-        "viewer_sec": 3718,
-        "viewers": 5
+        "viewer_sec": 5687,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -7256,6 +7260,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T16:50:46Z",
+  "updated_at": "2026-12-05T16:55:49Z",
   "viewers_since": "2026-11-02"
 }
