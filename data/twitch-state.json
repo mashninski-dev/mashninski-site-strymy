@@ -1548,6 +1548,21 @@
       "display_name": "imPani4",
       "history": [
         {
+          "duration_min": 235,
+          "ended_at": "2026-12-05T15:49:41Z",
+          "game": "GeoGuessr",
+          "source": "vod",
+          "started_at": "2026-12-05T11:54:57Z",
+          "stream_id": "319492403687",
+          "title": "суботні стрым",
+          "vod": {
+            "gone": false,
+            "id": "2949817043",
+            "seen_at": "2026-12-05T15:50:38Z",
+            "url": "https://www.twitch.tv/videos/2949817043"
+          }
+        },
+        {
           "duration_min": 254,
           "ended_at": "2026-11-28T16:11:08Z",
           "game": "GeoGuessr",
@@ -1609,26 +1624,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 254,
-        "ended_at": "2026-11-28T16:11:08Z",
+        "duration_min": 235,
+        "ended_at": "2026-12-05T15:49:41Z",
         "game": "GeoGuessr",
         "source": "vod",
-        "started_at": "2026-11-28T11:56:48Z",
-        "stream_id": "319591289830",
+        "started_at": "2026-12-05T11:54:57Z",
+        "stream_id": "319492403687",
         "title": "суботні стрым",
         "vod": {
           "gone": false,
-          "id": "2943182196",
-          "seen_at": "2026-11-28T16:12:54Z",
-          "url": "https://www.twitch.tv/videos/2943182196"
+          "id": "2949817043",
+          "seen_at": "2026-12-05T15:50:38Z",
+          "url": "https://www.twitch.tv/videos/2949817043"
         }
       },
       "live": {
-        "game": "GeoGuessr",
-        "since": "2026-12-05T11:54:57Z",
-        "stream_id": "319492403687",
-        "title": "суботні стрым",
-        "viewers": 6
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-10-03T15:36:12Z",
@@ -3593,7 +3608,7 @@
         "since": "2026-12-05T15:07:57Z",
         "stream_id": "317381116373",
         "title": "Цемра пад ложкам",
-        "viewers": 6
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5857,5 +5872,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-05T15:40:47Z"
+  "updated_at": "2026-12-05T15:50:37Z"
 }

@@ -222,16 +222,29 @@
     },
     "impani4": {
       "added_at": "2026-10-03",
-      "categories": {},
+      "categories": {
+        "GeoGuessr": {
+          "launches": 1,
+          "minutes": 235
+        }
+      },
       "display_name": "imPani4",
       "followers_end": null,
       "followers_start": 122,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-      "launches": 0,
-      "minutes": 0,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,60,60,60,50,0,0,0,0,0],
+      "launches": 1,
+      "minutes": 235,
       "prev_broadcast_at": null,
-      "prev_ended_at": null,
-      "sessions": []
+      "prev_ended_at": "2026-11-28T16:11:08Z",
+      "sessions": [
+        {
+          "duration_min": 235,
+          "ended_at": "2026-12-05T15:49:41Z",
+          "started_at": "2026-12-05T11:54:57Z",
+          "viewer_minutes": 999
+        }
+      ],
+      "viewer_minutes": 999
     },
     "k4mbeg": {
       "added_at": "2026-09-11",
@@ -927,5 +940,5 @@
       "viewer_minutes": 466
     }
   },
-  "updated_at": "2026-12-05T15:00:03Z"
+  "updated_at": "2026-12-05T15:50:37Z"
 }
