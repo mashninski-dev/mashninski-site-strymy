@@ -124,16 +124,16 @@
           "minutes": 407
         },
         "Resident Evil Code: Veronica X HD": {
-          "launches": 1,
-          "minutes": 129
+          "launches": 2,
+          "minutes": 310
         }
       },
       "display_name": "Bel_Asch",
       "followers_end": null,
       "followers_start": 218,
-      "hours": [19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,120,120,79,69,60],
-      "launches": 3,
-      "minutes": 536,
+      "hours": [53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,120,120,105,129,120],
+      "launches": 4,
+      "minutes": 717,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-29T14:16:17Z",
       "sessions": [
@@ -154,9 +154,15 @@
           "ended_at": "2026-12-04T19:19:49Z",
           "started_at": "2026-12-04T15:51:15Z",
           "viewer_minutes": 688
+        },
+        {
+          "duration_min": 181,
+          "ended_at": "2026-12-05T21:34:30Z",
+          "started_at": "2026-12-05T18:33:34Z",
+          "viewer_minutes": 920
         }
       ],
-      "viewer_minutes": 2383
+      "viewer_minutes": 3303
     },
     "dzed_ahey": {
       "added_at": "2026-09-11",
@@ -989,5 +995,5 @@
       "viewer_minutes": 466
     }
   },
-  "updated_at": "2026-12-05T21:09:34Z"
+  "updated_at": "2026-12-05T21:36:01Z"
 }

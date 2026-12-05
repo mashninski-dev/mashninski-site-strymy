@@ -954,20 +954,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Resident Evil Code: Veronica X HD",
-            "sec": 10627
-          }
-        ],
-        "hours_sec": [1841,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1586,3600,3600],
-        "last_seen_at": "2026-12-05T21:30:41Z",
-        "started_at": "2026-12-05T18:33:34Z",
-        "stream_id": "319625840997",
-        "viewer_sec": 52885,
-        "viewers": 10
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1004,17 +991,30 @@
               "minutes": 407
             },
             "Resident Evil Code: Veronica X HD": {
-              "launches": 1,
-              "minutes": 129
+              "launches": 2,
+              "minutes": 310
             }
           },
-          "hours": [19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,120,120,79,69,60],
-          "launches": 3,
-          "minutes": 536,
-          "viewer_minutes": 2383
+          "hours": [53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,120,120,105,129,120],
+          "launches": 4,
+          "minutes": 717,
+          "viewer_minutes": 3303
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Resident Evil Code: Veronica X HD",
+              "minutes": 181
+            }
+          ],
+          "ended_at": "2026-12-05T21:34:30Z",
+          "hours": [34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,26,60,60],
+          "started_at": "2026-12-05T18:33:34Z",
+          "viewer_minutes": 920,
+          "viewers_last": 10
+        },
         {
           "categories": [
             {
@@ -4111,14 +4111,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 133750
+            "sec": 134070
           }
         ],
-        "hours_sec": [5441,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5909,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-05T21:30:41Z",
+        "hours_sec": [5761,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5909,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-05T21:36:01Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 147832,
+        "viewer_sec": 148152,
         "viewers": 1
       },
       "monthly": {
@@ -4731,15 +4731,15 @@
         "categories": [
           {
             "game": "Legend of Grimrock",
-            "sec": 10154
+            "sec": 10474
           }
         ],
-        "hours_sec": [1841,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1113,3600,3600],
-        "last_seen_at": "2026-12-05T21:30:41Z",
+        "hours_sec": [2161,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1113,3600,3600],
+        "last_seen_at": "2026-12-05T21:36:01Z",
         "started_at": "2026-12-05T18:41:27Z",
         "stream_id": "317383276117",
-        "viewer_sec": 81316,
-        "viewers": 14
+        "viewer_sec": 85476,
+        "viewers": 12
       },
       "monthly": {
         "2026-11": {
@@ -6144,15 +6144,15 @@
           },
           {
             "game": "The Painscreek Killings",
-            "sec": 6602
+            "sec": 6922
           }
         ],
-        "hours_sec": [1841,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1301,3600],
-        "last_seen_at": "2026-12-05T21:30:41Z",
+        "hours_sec": [2161,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1301,3600],
+        "last_seen_at": "2026-12-05T21:36:01Z",
         "started_at": "2026-12-05T19:38:19Z",
         "stream_id": "319627328101",
-        "viewer_sec": 53052,
-        "viewers": 10
+        "viewer_sec": 56572,
+        "viewers": 12
       },
       "monthly": {
         "2026-11": {
@@ -7303,6 +7303,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T21:30:41Z",
+  "updated_at": "2026-12-05T21:36:01Z",
   "viewers_since": "2026-11-02"
 }

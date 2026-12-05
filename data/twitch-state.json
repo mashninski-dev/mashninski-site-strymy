@@ -670,6 +670,21 @@
       "display_name": "Bel_Asch",
       "history": [
         {
+          "duration_min": 181,
+          "ended_at": "2026-12-05T21:34:30Z",
+          "game": "Resident Evil Code: Veronica X HD",
+          "source": "vod",
+          "started_at": "2026-12-05T18:33:34Z",
+          "stream_id": "319625840997",
+          "title": "Усё горш і горш 🪖 | Resident Evil Code: Veronica X",
+          "vod": {
+            "gone": false,
+            "id": "2950187723",
+            "seen_at": "2026-12-05T21:36:01Z",
+            "url": "https://www.twitch.tv/videos/2950187723"
+          }
+        },
+        {
           "duration_min": 209,
           "ended_at": "2026-12-04T19:19:49Z",
           "game": "Dragon Age: Inquisition",
@@ -943,44 +958,29 @@
             "seen_at": "2026-10-17T17:00:56Z",
             "url": "https://www.twitch.tv/videos/2903373504"
           }
-        },
-        {
-          "duration_min": 192,
-          "ended_at": "2026-10-16T19:19:21Z",
-          "game": "Dragon Age: Inquisition",
-          "source": "vod",
-          "started_at": "2026-10-16T16:07:39Z",
-          "stream_id": "318831565671",
-          "title": "Дараганагім у драганаге 🐉 | Dragon Age: Inquisition",
-          "vod": {
-            "gone": false,
-            "id": "2902351479",
-            "seen_at": "2026-10-16T19:23:26Z",
-            "url": "https://www.twitch.tv/videos/2902351479"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 209,
-        "ended_at": "2026-12-04T19:19:49Z",
-        "game": "Dragon Age: Inquisition",
+        "duration_min": 181,
+        "ended_at": "2026-12-05T21:34:30Z",
+        "game": "Resident Evil Code: Veronica X HD",
         "source": "vod",
-        "started_at": "2026-12-04T15:51:15Z",
-        "stream_id": "319607360997",
-        "title": "Выканаць ЎСЁ ❕ | Dragon Age: Inquisition",
+        "started_at": "2026-12-05T18:33:34Z",
+        "stream_id": "319625840997",
+        "title": "Усё горш і горш 🪖 | Resident Evil Code: Veronica X",
         "vod": {
-          "gone": true,
-          "id": "2948969410",
-          "seen_at": "2026-12-04T19:21:35Z",
-          "url": "https://www.twitch.tv/videos/2948969410"
+          "gone": false,
+          "id": "2950187723",
+          "seen_at": "2026-12-05T21:36:01Z",
+          "url": "https://www.twitch.tv/videos/2950187723"
         }
       },
       "live": {
-        "game": "Resident Evil Code: Veronica X HD",
-        "since": "2026-12-05T18:33:34Z",
-        "stream_id": "319625840997",
-        "title": "Усё горш і горш 🪖 | Resident Evil Code: Veronica X",
-        "viewers": 10
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -4509,7 +4509,7 @@
         "since": "2026-12-05T18:41:27Z",
         "stream_id": "317383276117",
         "title": "Стрым блуканняў від Іринка подруга",
-        "viewers": 14
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5367,7 +5367,7 @@
         "since": "2026-12-05T19:38:19Z",
         "stream_id": "319627328101",
         "title": "Дэтэктыў ◉ The Painscreek Killings",
-        "viewers": 10
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -5897,5 +5897,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-05T21:30:41Z"
+  "updated_at": "2026-12-05T21:36:01Z"
 }
