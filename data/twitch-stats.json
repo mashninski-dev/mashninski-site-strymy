@@ -4098,14 +4098,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 138548
+            "sec": 139108
           }
         ],
-        "hours_sec": [7200,6639,3600,3600,3600,3600,3600,3600,3600,3600,3600,5909,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-05T22:50:39Z",
+        "hours_sec": [7200,7199,3600,3600,3600,3600,3600,3600,3600,3600,3600,5909,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-05T22:59:59Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 152630,
+        "viewer_sec": 153190,
         "viewers": 1
       },
       "monthly": {
@@ -4718,15 +4718,15 @@
         "categories": [
           {
             "game": "Legend of Grimrock",
-            "sec": 14952
+            "sec": 15512
           }
         ],
-        "hours_sec": [3600,3039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1113,3600,3600],
-        "last_seen_at": "2026-12-05T22:50:39Z",
+        "hours_sec": [3600,3599,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1113,3600,3600],
+        "last_seen_at": "2026-12-05T22:59:59Z",
         "started_at": "2026-12-05T18:41:27Z",
         "stream_id": "317383276117",
-        "viewer_sec": 155235,
-        "viewers": 15
+        "viewer_sec": 165875,
+        "viewers": 23
       },
       "monthly": {
         "2026-11": {
@@ -6123,24 +6123,7 @@
           "2026-12-01": 162
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Counter-Strike",
-            "sec": 140
-          },
-          {
-            "game": "The Painscreek Killings",
-            "sec": 11400
-          }
-        ],
-        "hours_sec": [3600,3039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1301,3600],
-        "last_seen_at": "2026-12-05T22:50:39Z",
-        "started_at": "2026-12-05T19:38:19Z",
-        "stream_id": "319627328101",
-        "viewer_sec": 114473,
-        "viewers": 12
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6181,17 +6164,38 @@
         "2026-12": {
           "categories": {
             "Counter-Strike": {
-              "launches": 2,
-              "minutes": 212
+              "launches": 3,
+              "minutes": 214
+            },
+            "The Painscreek Killings": {
+              "launches": 1,
+              "minutes": 197
             }
           },
-          "hours": [60,60,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,60],
-          "launches": 2,
-          "minutes": 212,
-          "viewer_minutes": 1559
+          "hours": [120,118,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,120],
+          "launches": 3,
+          "minutes": 412,
+          "viewer_minutes": 3557
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Counter-Strike",
+              "minutes": 2
+            },
+            {
+              "game": "The Painscreek Killings",
+              "minutes": 197
+            }
+          ],
+          "ended_at": "2026-12-05T22:58:09Z",
+          "hours": [60,58,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,60],
+          "started_at": "2026-12-05T19:38:19Z",
+          "viewer_minutes": 1998,
+          "viewers_last": 12
+        },
         {
           "categories": [
             {
@@ -7277,6 +7281,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T22:50:39Z",
+  "updated_at": "2026-12-05T22:59:59Z",
   "viewers_since": "2026-11-02"
 }
