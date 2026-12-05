@@ -4907,11 +4907,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Just Chatting",
+        "since": "2026-12-05T08:52:28Z",
+        "stream_id": "317471651924",
+        "title": "[BEL/ENG] НОВЫ ДАХАСНОСНЫ СЕРВЕР!",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -5862,5 +5862,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-05T01:04:30Z"
+  "updated_at": "2026-12-05T08:53:06Z"
 }
