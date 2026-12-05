@@ -737,15 +737,15 @@
         },
         "Minecraft": {
           "launches": 1,
-          "minutes": 385
+          "minutes": 384
         }
       },
       "display_name": "thelelyskek",
       "followers_end": null,
       "followers_start": 125,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,8,114,161,171,120,104,60,66,116,60,60,12,0],
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,8,114,161,171,120,104,60,66,114,60,60,12,0],
       "launches": 4,
-      "minutes": 1052,
+      "minutes": 1051,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T14:17:54Z",
       "sessions": [
@@ -768,13 +768,13 @@
           "viewer_minutes": 599
         },
         {
-          "duration_min": 483,
-          "ended_at": "2026-12-05T16:55:49Z",
+          "duration_min": 482,
+          "ended_at": "2026-12-05T16:54:08Z",
           "started_at": "2026-12-05T08:52:28Z",
-          "viewer_minutes": 3003
+          "viewer_minutes": 2993
         }
       ],
-      "viewer_minutes": 5613
+      "viewer_minutes": 5603
     },
     "toddzie": {
       "added_at": "2026-09-11",
@@ -950,5 +950,5 @@
       "viewer_minutes": 466
     }
   },
-  "updated_at": "2026-12-05T16:55:49Z"
+  "updated_at": "2026-12-05T17:20:45Z"
 }
