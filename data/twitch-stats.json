@@ -2311,15 +2311,15 @@
         "categories": [
           {
             "game": "ROBLOX",
-            "sec": 1285
+            "sec": 1629
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,1245,0,0,0],
-        "last_seen_at": "2026-12-05T17:20:45Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,1589,0,0,0],
+        "last_seen_at": "2026-12-05T17:26:29Z",
         "started_at": "2026-12-05T16:59:20Z",
         "stream_id": "319497032423",
-        "viewer_sec": 3320,
-        "viewers": 3
+        "viewer_sec": 4696,
+        "viewers": 5
       },
       "monthly": {
         "2026-11": {
@@ -3587,20 +3587,7 @@
           "2026-12-01": 313
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Darkness Under My Bed",
-            "sec": 7968
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3123,3600,1245,0,0,0],
-        "last_seen_at": "2026-12-05T17:20:45Z",
-        "started_at": "2026-12-05T15:07:57Z",
-        "stream_id": "317381116373",
-        "viewer_sec": 90090,
-        "viewers": 13
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3643,15 +3630,32 @@
             "Art": {
               "launches": 4,
               "minutes": 504
+            },
+            "Darkness Under My Bed": {
+              "launches": 1,
+              "minutes": 137
             }
           },
-          "hours": [23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,238,240],
-          "launches": 4,
-          "minutes": 504,
-          "viewer_minutes": 3702
+          "hours": [23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,3,238,240],
+          "launches": 5,
+          "minutes": 641,
+          "viewer_minutes": 5254
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Darkness Under My Bed",
+              "minutes": 137
+            }
+          ],
+          "ended_at": "2026-12-05T17:24:37Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,0,0,0],
+          "started_at": "2026-12-05T15:07:57Z",
+          "viewer_minutes": 1552,
+          "viewers_last": 13
+        },
         {
           "categories": [
             {
@@ -4112,14 +4116,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 118754
+            "sec": 119098
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5909,7200,7200,7200,7200,7200,7200,7200,7200,4845,3600,3600,3600],
-        "last_seen_at": "2026-12-05T17:20:45Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5909,7200,7200,7200,7200,7200,7200,7200,7200,5189,3600,3600,3600],
+        "last_seen_at": "2026-12-05T17:26:29Z",
         "started_at": "2026-12-04T08:21:31Z",
         "stream_id": "319665272422",
-        "viewer_sec": 132238,
+        "viewer_sec": 132582,
         "viewers": 1
       },
       "monthly": {
@@ -6593,15 +6597,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim",
-            "sec": 2932
+            "sec": 3276
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1687,1245,0,0,0],
-        "last_seen_at": "2026-12-05T17:20:45Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1687,1589,0,0,0],
+        "last_seen_at": "2026-12-05T17:26:29Z",
         "started_at": "2026-12-05T16:31:53Z",
         "stream_id": "317419177558",
-        "viewer_sec": 21152,
-        "viewers": 14
+        "viewer_sec": 25796,
+        "viewers": 13
       },
       "monthly": {
         "2026-11": {
@@ -7273,6 +7277,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T17:20:45Z",
+  "updated_at": "2026-12-05T17:26:29Z",
   "viewers_since": "2026-11-02"
 }
