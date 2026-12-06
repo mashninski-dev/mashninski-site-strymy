@@ -3047,7 +3047,7 @@
         "since": "2026-12-06T18:25:06Z",
         "stream_id": "319513252199",
         "title": "[BLR] Нядзельны трыял. Глядзім намінанта ТГА",
-        "viewers": 7
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3623,7 +3623,7 @@
         "since": "2026-12-06T18:55:04Z",
         "stream_id": "317484005588",
         "title": "Хорарна шукаем шкарпэтку",
-        "viewers": 15
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5674,6 +5674,16 @@
       "display_name": "yozas_gubka",
       "history": [
         {
+          "duration_min": 103,
+          "ended_at": "2026-12-06T19:29:38Z",
+          "game": "Escape from Tarkov",
+          "source": "observed",
+          "started_at": "2026-12-06T17:46:23Z",
+          "stream_id": "317390552277",
+          "title": "Збягаю з Таркава з мальцамі (завяршаем батл-пас)",
+          "vod": null
+        },
+        {
           "duration_min": 11,
           "ended_at": "2026-12-06T17:46:23Z",
           "game": "Escape from Tarkov",
@@ -5862,34 +5872,24 @@
           "stream_id": "317266678997",
           "title": "Таркаў па-беларуску",
           "vod": null
-        },
-        {
-          "duration_min": 38,
-          "ended_at": "2026-11-19T17:46:10Z",
-          "game": "Escape from Tarkov",
-          "source": "observed",
-          "started_at": "2026-11-19T17:08:35Z",
-          "stream_id": "317266341077",
-          "title": "Таркаў па-беларуску",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 11,
-        "ended_at": "2026-12-06T17:46:23Z",
+        "duration_min": 103,
+        "ended_at": "2026-12-06T19:29:38Z",
         "game": "Escape from Tarkov",
         "source": "observed",
-        "started_at": "2026-12-06T17:35:49Z",
-        "stream_id": "317390469333",
+        "started_at": "2026-12-06T17:46:23Z",
+        "stream_id": "317390552277",
         "title": "Збягаю з Таркава з мальцамі (завяршаем батл-пас)",
         "vod": null
       },
       "live": {
-        "game": "Escape from Tarkov",
-        "since": "2026-12-06T17:46:23Z",
-        "stream_id": "317390552277",
-        "title": "Збягаю з Таркава з мальцамі (завяршаем батл-пас)",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -5897,5 +5897,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-06T19:20:38Z"
+  "updated_at": "2026-12-06T19:29:38Z"
 }
