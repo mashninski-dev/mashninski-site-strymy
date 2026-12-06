@@ -658,15 +658,15 @@
         "categories": [
           {
             "game": "Total War: WARHAMMER III",
-            "sec": 12136
+            "sec": 12571
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2499,3600,3600,2437,0,0,0],
-        "last_seen_at": "2026-12-06T17:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2499,3600,3600,2872,0,0,0],
+        "last_seen_at": "2026-12-06T17:47:52Z",
         "started_at": "2026-12-06T14:18:21Z",
         "stream_id": "319699361382",
-        "viewer_sec": 75084,
-        "viewers": 6
+        "viewer_sec": 77476,
+        "viewers": 5
       },
       "monthly": {
         "2026-11": {
@@ -4072,14 +4072,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 33536
+            "sec": 33971
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,3600,3600,3600,2437,0,0,0],
-        "last_seen_at": "2026-12-06T17:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,3600,3600,3600,2872,0,0,0],
+        "last_seen_at": "2026-12-06T17:47:52Z",
         "started_at": "2026-12-06T08:21:41Z",
         "stream_id": "319633265893",
-        "viewer_sec": 38338,
+        "viewer_sec": 38773,
         "viewers": 1
       },
       "monthly": {
@@ -6886,15 +6886,15 @@
         "categories": [
           {
             "game": "Escape from Tarkov",
-            "sec": 288
+            "sec": 89
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,288,0,0,0],
-        "last_seen_at": "2026-12-06T17:40:37Z",
-        "started_at": "2026-12-06T17:35:49Z",
-        "stream_id": "317390469333",
-        "viewer_sec": 0,
-        "viewers": 0
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,89,0,0,0],
+        "last_seen_at": "2026-12-06T17:47:52Z",
+        "started_at": "2026-12-06T17:46:23Z",
+        "stream_id": "317390552277",
+        "viewer_sec": 89,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -6912,17 +6912,30 @@
         "2026-12": {
           "categories": {
             "Escape from Tarkov": {
-              "launches": 3,
-              "minutes": 471
+              "launches": 4,
+              "minutes": 482
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,151,180,114,0],
-          "launches": 3,
-          "minutes": 471,
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,162,180,114,0],
+          "launches": 4,
+          "minutes": 482,
           "viewer_minutes": 466
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Escape from Tarkov",
+              "minutes": 11
+            }
+          ],
+          "ended_at": "2026-12-06T17:46:23Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0,0,0],
+          "started_at": "2026-12-06T17:35:49Z",
+          "viewer_minutes": 0,
+          "viewers_last": 0
+        },
         {
           "categories": [
             {
@@ -7225,6 +7238,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T17:40:37Z",
+  "updated_at": "2026-12-06T17:47:52Z",
   "viewers_since": "2026-11-02"
 }
