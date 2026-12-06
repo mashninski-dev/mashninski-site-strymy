@@ -5885,11 +5885,11 @@
         "vod": null
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Escape from Tarkov",
+        "since": "2026-12-06T17:35:49Z",
+        "stream_id": "317390469333",
+        "title": "Збягаю з Таркава з мальцамі (завяршаем батл-пас)",
+        "viewers": 0
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -5897,5 +5897,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-06T17:30:48Z"
+  "updated_at": "2026-12-06T17:36:20Z"
 }
