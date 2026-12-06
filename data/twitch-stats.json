@@ -658,14 +658,14 @@
         "categories": [
           {
             "game": "Total War: WARHAMMER III",
-            "sec": 2540
+            "sec": 3135
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2499,41,0,0,0,0,0],
-        "last_seen_at": "2026-12-06T15:00:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2499,636,0,0,0,0,0],
+        "last_seen_at": "2026-12-06T15:10:36Z",
         "started_at": "2026-12-06T14:18:21Z",
         "stream_id": "319699361382",
-        "viewer_sec": 10292,
+        "viewer_sec": 15052,
         "viewers": 8
       },
       "monthly": {
@@ -4072,15 +4072,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 23940
+            "sec": 24535
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,3600,41,0,0,0,0,0],
-        "last_seen_at": "2026-12-06T15:00:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,3600,636,0,0,0,0,0],
+        "last_seen_at": "2026-12-06T15:10:36Z",
         "started_at": "2026-12-06T08:21:41Z",
         "stream_id": "319633265893",
-        "viewer_sec": 27840,
-        "viewers": 2
+        "viewer_sec": 28732,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -5914,23 +5914,6 @@
           "started_at": "2026-11-09T10:12:36Z",
           "viewer_minutes": 883,
           "viewers_last": 6
-        },
-        {
-          "categories": [
-            {
-              "game": "Dishonored",
-              "minutes": 366
-            },
-            {
-              "game": "Just Chatting",
-              "minutes": 3
-            }
-          ],
-          "ended_at": "2026-11-05T15:04:07Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,5,60,60,60,60,60,60,4,0,0,0,0,0],
-          "started_at": "2026-11-05T08:54:57Z",
-          "viewer_minutes": 5414,
-          "viewers_last": 11
         }
       ]
     },
@@ -7229,6 +7212,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T15:00:41Z",
+  "updated_at": "2026-12-06T15:10:36Z",
   "viewers_since": "2026-11-02"
 }
