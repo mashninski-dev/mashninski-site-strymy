@@ -685,6 +685,10 @@
           "launches": 1,
           "minutes": 576
         },
+        "Legend of Grimrock": {
+          "launches": 1,
+          "minutes": 591
+        },
         "Red Dead Redemption II": {
           "launches": 1,
           "minutes": 647
@@ -697,9 +701,9 @@
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1048,
-      "hours": [180,180,180,180,122,120,120,35,0,0,0,0,0,0,0,0,0,45,60,60,60,92,173,180],
-      "launches": 3,
-      "minutes": 1786,
+      "hours": [240,240,240,240,182,180,180,67,0,0,0,0,0,0,0,0,0,45,60,60,60,111,233,240],
+      "launches": 4,
+      "minutes": 2377,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -720,9 +724,15 @@
           "ended_at": "2026-12-05T01:02:23Z",
           "started_at": "2026-12-04T14:15:12Z",
           "viewer_minutes": 8128
+        },
+        {
+          "duration_min": 591,
+          "ended_at": "2026-12-06T04:32:07Z",
+          "started_at": "2026-12-05T18:41:27Z",
+          "viewer_minutes": 7568
         }
       ],
-      "viewer_minutes": 21643
+      "viewer_minutes": 29211
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -1005,5 +1015,5 @@
       "viewer_minutes": 466
     }
   },
-  "updated_at": "2026-12-05T22:59:59Z"
+  "updated_at": "2026-12-06T04:33:43Z"
 }

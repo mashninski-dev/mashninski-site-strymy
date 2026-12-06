@@ -4194,6 +4194,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 591,
+          "ended_at": "2026-12-06T04:32:07Z",
+          "game": "Legend of Grimrock",
+          "source": "vod",
+          "started_at": "2026-12-05T18:41:27Z",
+          "stream_id": "317383276117",
+          "title": "Стрым блуканняў від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2950200080",
+            "seen_at": "2026-12-06T04:33:44Z",
+            "url": "https://www.twitch.tv/videos/2950200080"
+          }
+        },
+        {
           "duration_min": 647,
           "ended_at": "2026-12-05T01:02:23Z",
           "game": "Red Dead Redemption II",
@@ -4472,44 +4487,29 @@
             "seen_at": "2026-11-14T03:28:32Z",
             "url": "https://www.twitch.tv/videos/2927788904"
           }
-        },
-        {
-          "duration_min": 560,
-          "ended_at": "2026-11-13T03:23:49Z",
-          "game": "Valheim",
-          "source": "vod",
-          "started_at": "2026-11-12T18:03:29Z",
-          "stream_id": "319184497895",
-          "title": "Ну штось там будзем рабіць від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2926883039",
-            "seen_at": "2026-11-13T03:25:24Z",
-            "url": "https://www.twitch.tv/videos/2926883039"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 647,
-        "ended_at": "2026-12-05T01:02:23Z",
-        "game": "Red Dead Redemption II",
+        "duration_min": 591,
+        "ended_at": "2026-12-06T04:32:07Z",
+        "game": "Legend of Grimrock",
         "source": "vod",
-        "started_at": "2026-12-04T14:15:12Z",
-        "stream_id": "317466367060",
-        "title": "Дзікі (і) Захад від Іринка подруга",
+        "started_at": "2026-12-05T18:41:27Z",
+        "stream_id": "317383276117",
+        "title": "Стрым блуканняў від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2948907231",
-          "seen_at": "2026-12-05T01:04:32Z",
-          "url": "https://www.twitch.tv/videos/2948907231"
+          "id": "2950200080",
+          "seen_at": "2026-12-06T04:33:44Z",
+          "url": "https://www.twitch.tv/videos/2950200080"
         }
       },
       "live": {
-        "game": "Legend of Grimrock",
-        "since": "2026-12-05T18:41:27Z",
-        "stream_id": "317383276117",
-        "title": "Стрым блуканняў від Іринка подруга",
-        "viewers": 10
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5897,5 +5897,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-06T04:20:37Z"
+  "updated_at": "2026-12-06T04:33:43Z"
 }
