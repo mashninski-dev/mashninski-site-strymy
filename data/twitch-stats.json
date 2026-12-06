@@ -2817,20 +2817,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "STAR WARS: Galactic Racer",
-            "sec": 7531
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2094,3600,1837],
-        "last_seen_at": "2026-12-06T20:30:37Z",
-        "started_at": "2026-12-06T18:25:06Z",
-        "stream_id": "319513252199",
-        "viewer_sec": 53490,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2914,6 +2901,10 @@
               "launches": 1,
               "minutes": 154
             },
+            "STAR WARS: Galactic Racer": {
+              "launches": 1,
+              "minutes": 128
+            },
             "Twisted Metal 2": {
               "launches": 1,
               "minutes": 131
@@ -2923,13 +2914,26 @@
               "minutes": 238
             }
           },
-          "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,135,180,150],
-          "launches": 3,
-          "minutes": 523,
-          "viewer_minutes": 2156
+          "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,170,240,183],
+          "launches": 4,
+          "minutes": 651,
+          "viewer_minutes": 3067
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "STAR WARS: Galactic Racer",
+              "minutes": 128
+            }
+          ],
+          "ended_at": "2026-12-06T20:32:58Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,35,60,33],
+          "started_at": "2026-12-06T18:25:06Z",
+          "viewer_minutes": 911,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -3560,15 +3564,15 @@
         "categories": [
           {
             "game": "Darkness Under My Bed",
-            "sec": 5733
+            "sec": 5967
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,296,3600,1837],
-        "last_seen_at": "2026-12-06T20:30:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,296,3600,2071],
+        "last_seen_at": "2026-12-06T20:34:31Z",
         "started_at": "2026-12-06T18:55:04Z",
         "stream_id": "317484005588",
-        "viewer_sec": 71887,
-        "viewers": 12
+        "viewer_sec": 74929,
+        "viewers": 14
       },
       "monthly": {
         "2026-11": {
@@ -4085,14 +4089,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 43736
+            "sec": 43970
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1837],
-        "last_seen_at": "2026-12-06T20:30:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2071],
+        "last_seen_at": "2026-12-06T20:34:31Z",
         "started_at": "2026-12-06T08:21:41Z",
         "stream_id": "319633265893",
-        "viewer_sec": 49588,
+        "viewer_sec": 49822,
         "viewers": 1
       },
       "monthly": {
@@ -7251,6 +7255,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T20:30:37Z",
+  "updated_at": "2026-12-06T20:34:31Z",
   "viewers_since": "2026-11-02"
 }
