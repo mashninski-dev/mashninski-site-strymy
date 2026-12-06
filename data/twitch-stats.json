@@ -3547,20 +3547,7 @@
           "2026-12-01": 313
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Darkness Under My Bed",
-            "sec": 8743
-          }
-        ],
-        "hours_sec": [1247,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,296,3600,3600],
-        "last_seen_at": "2026-12-06T21:20:47Z",
-        "started_at": "2026-12-06T18:55:04Z",
-        "stream_id": "317484005588",
-        "viewer_sec": 115626,
-        "viewers": 16
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3605,17 +3592,30 @@
               "minutes": 504
             },
             "Darkness Under My Bed": {
-              "launches": 1,
-              "minutes": 137
+              "launches": 2,
+              "minutes": 284
             }
           },
-          "hours": [23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,3,238,240],
-          "launches": 5,
-          "minutes": 641,
-          "viewer_minutes": 5254
+          "hours": [45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,8,298,300],
+          "launches": 6,
+          "minutes": 788,
+          "viewer_minutes": 7201
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Darkness Under My Bed",
+              "minutes": 147
+            }
+          ],
+          "ended_at": "2026-12-06T21:22:00Z",
+          "hours": [22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,60,60],
+          "started_at": "2026-12-06T18:55:04Z",
+          "viewer_minutes": 1947,
+          "viewers_last": 16
+        },
         {
           "categories": [
             {
@@ -4063,14 +4063,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 46746
+            "sec": 46914
           }
         ],
-        "hours_sec": [1247,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-06T21:20:47Z",
+        "hours_sec": [1415,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-06T21:23:35Z",
         "started_at": "2026-12-06T08:21:41Z",
         "stream_id": "319633265893",
-        "viewer_sec": 52598,
+        "viewer_sec": 52766,
         "viewers": 1
       },
       "monthly": {
@@ -7230,6 +7230,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T21:20:47Z",
+  "updated_at": "2026-12-06T21:23:35Z",
   "viewers_since": "2026-11-02"
 }
