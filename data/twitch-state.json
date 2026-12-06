@@ -1000,7 +1000,7 @@
           "stream_id": "319590241126",
           "title": "Гуляем у 7 Days to Die па-беларуску",
           "vod": {
-            "gone": false,
+            "gone": true,
             "id": "2943128123",
             "seen_at": "2026-11-28T12:45:52Z",
             "url": "https://www.twitch.tv/videos/2943128123"
@@ -1146,7 +1146,7 @@
         "stream_id": "319590241126",
         "title": "Гуляем у 7 Days to Die па-беларуску",
         "vod": {
-          "gone": false,
+          "gone": true,
           "id": "2943128123",
           "seen_at": "2026-11-28T12:45:52Z",
           "url": "https://www.twitch.tv/videos/2943128123"
@@ -5897,5 +5897,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-06T04:33:43Z"
+  "updated_at": "2026-12-06T06:00:49Z"
 }
