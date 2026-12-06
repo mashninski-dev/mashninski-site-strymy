@@ -654,20 +654,7 @@
           "2026-12-01": 61
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Total War: WARHAMMER III",
-            "sec": 15737
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2499,3600,3600,3600,2438,0,0],
-        "last_seen_at": "2026-12-06T18:40:38Z",
-        "started_at": "2026-12-06T14:18:21Z",
-        "stream_id": "319699361382",
-        "viewer_sec": 98764,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -708,17 +695,30 @@
               "minutes": 153
             },
             "Total War: WARHAMMER III": {
-              "launches": 1,
-              "minutes": 7
+              "launches": 2,
+              "minutes": 277
             }
           },
-          "hours": [60,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,60,66,97],
-          "launches": 2,
-          "minutes": 332,
-          "viewer_minutes": 1220
+          "hours": [60,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,75,108,66,97],
+          "launches": 3,
+          "minutes": 602,
+          "viewer_minutes": 2905
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Total War: WARHAMMER III",
+              "minutes": 270
+            }
+          ],
+          "ended_at": "2026-12-06T18:48:23Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,60,48,0,0],
+          "started_at": "2026-12-06T14:18:21Z",
+          "viewer_minutes": 1685,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -2834,15 +2834,15 @@
         "categories": [
           {
             "game": "STAR WARS: Galactic Racer",
-            "sec": 932
+            "sec": 1490
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,932,0,0],
-        "last_seen_at": "2026-12-06T18:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1490,0,0],
+        "last_seen_at": "2026-12-06T18:49:56Z",
         "started_at": "2026-12-06T18:25:06Z",
         "stream_id": "319513252199",
-        "viewer_sec": 2247,
-        "viewers": 6
+        "viewer_sec": 6153,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -4085,14 +4085,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 37137
+            "sec": 37695
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,3600,3600,3600,3600,2438,0,0],
-        "last_seen_at": "2026-12-06T18:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,3600,3600,3600,3600,2996,0,0],
+        "last_seen_at": "2026-12-06T18:49:56Z",
         "started_at": "2026-12-06T08:21:41Z",
         "stream_id": "319633265893",
-        "viewer_sec": 42989,
+        "viewer_sec": 43547,
         "viewers": 1
       },
       "monthly": {
@@ -6899,14 +6899,14 @@
         "categories": [
           {
             "game": "Escape from Tarkov",
-            "sec": 3255
+            "sec": 3813
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,817,2438,0,0],
-        "last_seen_at": "2026-12-06T18:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,817,2996,0,0],
+        "last_seen_at": "2026-12-06T18:49:56Z",
         "started_at": "2026-12-06T17:46:23Z",
         "stream_id": "317390552277",
-        "viewer_sec": 3255,
+        "viewer_sec": 3813,
         "viewers": 1
       },
       "monthly": {
@@ -7251,6 +7251,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T18:40:38Z",
+  "updated_at": "2026-12-06T18:49:56Z",
   "viewers_since": "2026-11-02"
 }
