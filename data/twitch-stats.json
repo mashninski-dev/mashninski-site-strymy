@@ -1578,19 +1578,6 @@
           "started_at": "2026-11-06T07:57:42Z",
           "viewer_minutes": 2202,
           "viewers_last": 9
-        },
-        {
-          "categories": [
-            {
-              "game": "The Long Dark",
-              "minutes": 199
-            }
-          ],
-          "ended_at": "2026-11-05T11:47:42Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,31,60,60,48,0,0,0,0,0,0,0,0,0],
-          "started_at": "2026-11-05T08:28:38Z",
-          "viewer_minutes": 1482,
-          "viewers_last": 8
         }
       ]
     },
@@ -4098,15 +4085,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 11936
+            "sec": 12546
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,2437,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-06T11:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3047,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-06T11:50:47Z",
         "started_at": "2026-12-06T08:21:41Z",
         "stream_id": "319633265893",
-        "viewer_sec": 14037,
-        "viewers": 2
+        "viewer_sec": 14952,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -7268,6 +7255,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T11:40:37Z",
+  "updated_at": "2026-12-06T11:50:47Z",
   "viewers_since": "2026-11-02"
 }
