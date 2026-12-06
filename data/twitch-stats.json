@@ -654,7 +654,20 @@
           "2026-12-01": 61
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Total War: WARHAMMER III",
+            "sec": 41
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,41,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-06T14:19:02Z",
+        "started_at": "2026-12-06T14:18:21Z",
+        "stream_id": "319699361382",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4059,14 +4072,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 20936
+            "sec": 21441
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,637,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-06T14:10:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2299,3600,3600,3600,3600,3600,1142,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-06T14:19:02Z",
         "started_at": "2026-12-06T08:21:41Z",
         "stream_id": "319633265893",
-        "viewer_sec": 24535,
+        "viewer_sec": 25040,
         "viewers": 1
       },
       "monthly": {
@@ -7216,6 +7229,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T14:10:37Z",
+  "updated_at": "2026-12-06T14:19:02Z",
   "viewers_since": "2026-11-02"
 }
