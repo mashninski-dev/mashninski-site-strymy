@@ -178,16 +178,29 @@
     },
     "dzed_ahey": {
       "added_at": "2026-09-11",
-      "categories": {},
+      "categories": {
+        "Alan Wake II": {
+          "launches": 1,
+          "minutes": 10
+        }
+      },
       "display_name": "Dzed_Ahey",
       "followers_end": null,
       "followers_start": 55,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-      "launches": 0,
-      "minutes": 0,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0],
+      "launches": 1,
+      "minutes": 10,
       "prev_broadcast_at": null,
-      "prev_ended_at": null,
-      "sessions": []
+      "prev_ended_at": "2026-11-28T12:44:10Z",
+      "sessions": [
+        {
+          "duration_min": 10,
+          "ended_at": "2026-12-07T19:34:24Z",
+          "started_at": "2026-12-07T19:24:44Z",
+          "viewer_minutes": 20
+        }
+      ],
+      "viewer_minutes": 20
     },
     "dzedmaksim": {
       "added_at": "2026-09-11",
@@ -1083,5 +1096,5 @@
       "viewer_minutes": 698
     }
   },
-  "updated_at": "2026-12-07T19:33:36Z"
+  "updated_at": "2026-12-07T19:36:30Z"
 }
