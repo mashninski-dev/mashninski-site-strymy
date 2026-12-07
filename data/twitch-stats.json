@@ -1198,15 +1198,15 @@
         "categories": [
           {
             "game": "Alan Wake II",
-            "sec": 332
+            "sec": 876
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,332,0],
-        "last_seen_at": "2026-12-07T19:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,876,0],
+        "last_seen_at": "2026-12-07T19:49:41Z",
         "started_at": "2026-12-07T19:35:05Z",
         "stream_id": "319526401895",
-        "viewer_sec": 1216,
-        "viewers": 3
+        "viewer_sec": 5296,
+        "viewers": 12
       },
       "monthly": {
         "2026-11": {
@@ -2854,20 +2854,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Grand Theft Auto: Vice City - The Definitive Edition",
-            "sec": 6327
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,290,3600,2437,0],
-        "last_seen_at": "2026-12-07T19:40:37Z",
-        "started_at": "2026-12-07T17:55:10Z",
-        "stream_id": "319524544487",
-        "viewer_sec": 39216,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2948,8 +2935,8 @@
         "2026-12": {
           "categories": {
             "Grand Theft Auto: Vice City - The Definitive Edition": {
-              "launches": 1,
-              "minutes": 154
+              "launches": 2,
+              "minutes": 267
             },
             "STAR WARS: Galactic Racer": {
               "launches": 1,
@@ -2964,13 +2951,26 @@
               "minutes": 238
             }
           },
-          "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,170,240,183],
-          "launches": 4,
-          "minutes": 651,
-          "viewer_minutes": 3067
+          "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,230,288,183],
+          "launches": 5,
+          "minutes": 764,
+          "viewer_minutes": 3780
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Grand Theft Auto: Vice City - The Definitive Edition",
+              "minutes": 113
+            }
+          ],
+          "ended_at": "2026-12-07T19:48:01Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,60,48,0],
+          "started_at": "2026-12-07T17:55:10Z",
+          "viewer_minutes": 713,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -3601,15 +3601,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 2511
+            "sec": 3055
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,74,2437,0],
-        "last_seen_at": "2026-12-07T19:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,74,2981,0],
+        "last_seen_at": "2026-12-07T19:49:41Z",
         "started_at": "2026-12-07T18:58:46Z",
         "stream_id": "317434321622",
-        "viewer_sec": 19416,
-        "viewers": 11
+        "viewer_sec": 24856,
+        "viewers": 9
       },
       "monthly": {
         "2026-11": {
@@ -4126,14 +4126,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 127136
+            "sec": 127680
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5899,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6037,3600],
-        "last_seen_at": "2026-12-07T19:40:37Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5899,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6581,3600],
+        "last_seen_at": "2026-12-07T19:49:41Z",
         "started_at": "2026-12-06T08:21:41Z",
         "stream_id": "319633265893",
-        "viewer_sec": 146821,
+        "viewer_sec": 147365,
         "viewers": 1
       },
       "monthly": {
@@ -4720,15 +4720,15 @@
         "categories": [
           {
             "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 8105
+            "sec": 8649
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2068,3600,2437,0],
-        "last_seen_at": "2026-12-07T19:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2068,3600,2981,0],
+        "last_seen_at": "2026-12-07T19:49:41Z",
         "started_at": "2026-12-07T17:25:32Z",
         "stream_id": "319524085991",
-        "viewer_sec": 118203,
-        "viewers": 16
+        "viewer_sec": 125547,
+        "viewers": 11
       },
       "monthly": {
         "2026-11": {
@@ -7310,6 +7310,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-07T19:40:37Z",
+  "updated_at": "2026-12-07T19:49:41Z",
   "viewers_since": "2026-11-02"
 }

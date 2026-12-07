@@ -491,8 +491,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Grand Theft Auto: Vice City - The Definitive Edition": {
-          "launches": 1,
-          "minutes": 154
+          "launches": 2,
+          "minutes": 267
         },
         "STAR WARS: Galactic Racer": {
           "launches": 1,
@@ -510,9 +510,9 @@
       "display_name": "Mihas_Gareza",
       "followers_end": null,
       "followers_start": 206,
-      "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,170,240,183],
-      "launches": 4,
-      "minutes": 651,
+      "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,230,288,183],
+      "launches": 5,
+      "minutes": 764,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:22:17Z",
       "sessions": [
@@ -539,9 +539,15 @@
           "ended_at": "2026-12-06T20:32:58Z",
           "started_at": "2026-12-06T18:25:06Z",
           "viewer_minutes": 911
+        },
+        {
+          "duration_min": 113,
+          "ended_at": "2026-12-07T19:48:01Z",
+          "started_at": "2026-12-07T17:55:10Z",
+          "viewer_minutes": 713
         }
       ],
-      "viewer_minutes": 3067
+      "viewer_minutes": 3780
     },
     "ms_bahiema": {
       "added_at": "2026-09-11",
@@ -1096,5 +1102,5 @@
       "viewer_minutes": 698
     }
   },
-  "updated_at": "2026-12-07T19:36:30Z"
+  "updated_at": "2026-12-07T19:49:41Z"
 }
