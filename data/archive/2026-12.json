@@ -180,16 +180,20 @@
       "added_at": "2026-09-11",
       "categories": {
         "Alan Wake II": {
+          "launches": 2,
+          "minutes": 66
+        },
+        "FTL: Faster Than Light": {
           "launches": 1,
-          "minutes": 10
+          "minutes": 23
         }
       },
       "display_name": "Dzed_Ahey",
       "followers_end": null,
       "followers_start": 55,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0],
-      "launches": 1,
-      "minutes": 10,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,35,54],
+      "launches": 2,
+      "minutes": 89,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-28T12:44:10Z",
       "sessions": [
@@ -198,9 +202,15 @@
           "ended_at": "2026-12-07T19:34:24Z",
           "started_at": "2026-12-07T19:24:44Z",
           "viewer_minutes": 20
+        },
+        {
+          "duration_min": 79,
+          "ended_at": "2026-12-07T20:54:11Z",
+          "started_at": "2026-12-07T19:35:05Z",
+          "viewer_minutes": 495
         }
       ],
-      "viewer_minutes": 20
+      "viewer_minutes": 515
     },
     "dzedmaksim": {
       "added_at": "2026-09-11",
@@ -1102,5 +1112,5 @@
       "viewer_minutes": 698
     }
   },
-  "updated_at": "2026-12-07T19:49:41Z"
+  "updated_at": "2026-12-07T20:55:52Z"
 }
