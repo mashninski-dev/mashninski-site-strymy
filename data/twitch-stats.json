@@ -1194,7 +1194,20 @@
           "2026-12-01": 55
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Alan Wake II",
+            "sec": 532
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,532,0],
+        "last_seen_at": "2026-12-07T19:33:36Z",
+        "started_at": "2026-12-07T19:24:44Z",
+        "stream_id": "319526211943",
+        "viewer_sec": 1064,
+        "viewers": 2
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2425,7 +2438,7 @@
           "2026-12-06": 229,
           "2026-12-07": 229
         },
-        "fail_runs": 1,
+        "fail_runs": 0,
         "snapshots": {
           "2026-11-01": 231,
           "2026-12-01": 229
@@ -2820,15 +2833,15 @@
         "categories": [
           {
             "game": "Grand Theft Auto: Vice City - The Definitive Edition",
-            "sec": 4536
+            "sec": 5906
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,290,3600,646,0],
-        "last_seen_at": "2026-12-07T19:10:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,290,3600,2016,0],
+        "last_seen_at": "2026-12-07T19:33:36Z",
         "started_at": "2026-12-07T17:55:10Z",
         "stream_id": "319524544487",
-        "viewer_sec": 23585,
-        "viewers": 7
+        "viewer_sec": 35230,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -3563,15 +3576,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 720
+            "sec": 2090
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,74,646,0],
-        "last_seen_at": "2026-12-07T19:10:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,74,2016,0],
+        "last_seen_at": "2026-12-07T19:33:36Z",
         "started_at": "2026-12-07T18:58:46Z",
         "stream_id": "317434321622",
-        "viewer_sec": 1818,
-        "viewers": 6
+        "viewer_sec": 14833,
+        "viewers": 13
       },
       "monthly": {
         "2026-11": {
@@ -4088,14 +4101,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 125345
+            "sec": 126715
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5899,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4246,3600],
-        "last_seen_at": "2026-12-07T19:10:46Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5899,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,5616,3600],
+        "last_seen_at": "2026-12-07T19:33:36Z",
         "started_at": "2026-12-06T08:21:41Z",
         "stream_id": "319633265893",
-        "viewer_sec": 145030,
+        "viewer_sec": 146400,
         "viewers": 1
       },
       "monthly": {
@@ -4682,15 +4695,15 @@
         "categories": [
           {
             "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 6314
+            "sec": 7684
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2068,3600,646,0],
-        "last_seen_at": "2026-12-07T19:10:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2068,3600,2016,0],
+        "last_seen_at": "2026-12-07T19:33:36Z",
         "started_at": "2026-12-07T17:25:32Z",
         "stream_id": "319524085991",
-        "viewer_sec": 92018,
-        "viewers": 19
+        "viewer_sec": 112568,
+        "viewers": 11
       },
       "monthly": {
         "2026-11": {
@@ -6903,20 +6916,7 @@
           "2026-12-01": 14
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Escape from Tarkov",
-            "sec": 4574
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,328,3600,646,0],
-        "last_seen_at": "2026-12-07T19:10:46Z",
-        "started_at": "2026-12-07T17:54:32Z",
-        "stream_id": "317490160212",
-        "viewer_sec": 5406,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6933,17 +6933,30 @@
         "2026-12": {
           "categories": {
             "Escape from Tarkov": {
-              "launches": 5,
-              "minutes": 585
+              "launches": 6,
+              "minutes": 684
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,176,240,144,0],
-          "launches": 5,
-          "minutes": 585,
-          "viewer_minutes": 585
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,181,300,178,0],
+          "launches": 6,
+          "minutes": 684,
+          "viewer_minutes": 698
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Escape from Tarkov",
+              "minutes": 99
+            }
+          ],
+          "ended_at": "2026-12-07T19:33:36Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,60,34,0],
+          "started_at": "2026-12-07T17:54:32Z",
+          "viewer_minutes": 113,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -7272,6 +7285,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-07T19:10:46Z",
+  "updated_at": "2026-12-07T19:33:36Z",
   "viewers_since": "2026-11-02"
 }
