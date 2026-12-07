@@ -326,7 +326,7 @@
         "since": "2026-12-07T09:18:55Z",
         "stream_id": "317394013397",
         "title": "Мэрыя ў Сільвер Пайнс, там дзе далі прысуд Эдзі. Silver Pines",
-        "viewers": 22
+        "viewers": 21
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -4771,6 +4771,16 @@
       "display_name": "thelelyskek",
       "history": [
         {
+          "duration_min": 231,
+          "ended_at": "2026-12-07T12:33:44Z",
+          "game": "Minecraft",
+          "source": "observed",
+          "started_at": "2026-12-07T08:42:47Z",
+          "stream_id": "319519388647",
+          "title": "[BEL/ENG] Гэты сервер знёс мне дах | SVIDRY: ХАЙ ПРАЛЬЕЦА НАФТА.",
+          "vod": null
+        },
+        {
           "duration_min": 482,
           "ended_at": "2026-12-05T16:54:08Z",
           "game": "Minecraft",
@@ -4937,26 +4947,21 @@
         }
       ],
       "last_stream": {
-        "duration_min": 482,
-        "ended_at": "2026-12-05T16:54:08Z",
+        "duration_min": 231,
+        "ended_at": "2026-12-07T12:33:44Z",
         "game": "Minecraft",
-        "source": "vod",
-        "started_at": "2026-12-05T08:52:28Z",
-        "stream_id": "317471651924",
-        "title": "[BEL/ENG] НОВЫ ДАХАСНОСНЫ СЕРВЕР! | СТАРТ ПРАЕКТА... Вого... | SVIDRY: ХАЙ ПРАЛЬЕЦА НАФТА.",
-        "vod": {
-          "gone": false,
-          "id": "2949732791",
-          "seen_at": "2026-12-05T17:20:46Z",
-          "url": "https://www.twitch.tv/videos/2949732791"
-        }
-      },
-      "live": {
-        "game": "Minecraft",
-        "since": "2026-12-07T08:42:47Z",
+        "source": "observed",
+        "started_at": "2026-12-07T08:42:47Z",
         "stream_id": "319519388647",
         "title": "[BEL/ENG] Гэты сервер знёс мне дах | SVIDRY: ХАЙ ПРАЛЬЕЦА НАФТА.",
-        "viewers": 3
+        "vod": null
+      },
+      "live": {
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -5897,5 +5902,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-07T12:30:38Z"
+  "updated_at": "2026-12-07T12:33:44Z"
 }
