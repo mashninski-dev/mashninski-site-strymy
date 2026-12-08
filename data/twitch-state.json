@@ -4224,6 +4224,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 403,
+          "ended_at": "2026-12-08T00:08:32Z",
+          "game": "The Witcher 3: Wild Hunt Remastered",
+          "source": "vod",
+          "started_at": "2026-12-07T17:25:32Z",
+          "stream_id": "319524085991",
+          "title": "Дабіць Скеліге.. Цалкам! від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2952110865",
+            "seen_at": "2026-12-08T00:10:14Z",
+            "url": "https://www.twitch.tv/videos/2952110865"
+          }
+        },
+        {
           "duration_min": 591,
           "ended_at": "2026-12-06T04:32:07Z",
           "game": "Legend of Grimrock",
@@ -4502,44 +4517,29 @@
             "seen_at": "2026-11-15T04:13:25Z",
             "url": "https://www.twitch.tv/videos/2928751508"
           }
-        },
-        {
-          "duration_min": 552,
-          "ended_at": "2026-11-14T03:26:47Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-11-13T18:14:57Z",
-          "stream_id": "317224472021",
-          "title": "Яшчэ па пытальнічках і ў Навіград (бел. лакалізацыя) від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2927788904",
-            "seen_at": "2026-11-14T03:28:32Z",
-            "url": "https://www.twitch.tv/videos/2927788904"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 591,
-        "ended_at": "2026-12-06T04:32:07Z",
-        "game": "Legend of Grimrock",
+        "duration_min": 403,
+        "ended_at": "2026-12-08T00:08:32Z",
+        "game": "The Witcher 3: Wild Hunt Remastered",
         "source": "vod",
-        "started_at": "2026-12-05T18:41:27Z",
-        "stream_id": "317383276117",
-        "title": "Стрым блуканняў від Іринка подруга",
+        "started_at": "2026-12-07T17:25:32Z",
+        "stream_id": "319524085991",
+        "title": "Дабіць Скеліге.. Цалкам! від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2950200080",
-          "seen_at": "2026-12-06T04:33:44Z",
-          "url": "https://www.twitch.tv/videos/2950200080"
+          "id": "2952110865",
+          "seen_at": "2026-12-08T00:10:14Z",
+          "url": "https://www.twitch.tv/videos/2952110865"
         }
       },
       "live": {
-        "game": "The Witcher 3: Wild Hunt Remastered",
-        "since": "2026-12-07T17:25:32Z",
-        "stream_id": "319524085991",
-        "title": "Дабіць Скеліге.. Цалкам! від Іринка подруга",
-        "viewers": 14
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5932,5 +5932,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-08T00:00:45Z"
+  "updated_at": "2026-12-08T00:10:14Z"
 }
