@@ -3892,6 +3892,21 @@
       "display_name": "Rudzi_Belarus",
       "history": [
         {
+          "duration_min": 20,
+          "ended_at": "2026-12-08T12:53:55Z",
+          "game": "Dead Space 2",
+          "source": "vod",
+          "started_at": "2026-12-08T12:34:17Z",
+          "stream_id": "319533125479",
+          "title": "Глыбока ў космас! Працягваем пужаць космас інжынерам Айзэкам (Dead Space 2)",
+          "vod": {
+            "gone": false,
+            "id": "2952831662",
+            "seen_at": "2026-12-08T12:56:14Z",
+            "url": "https://www.twitch.tv/videos/2952831662"
+          }
+        },
+        {
           "duration_min": 29,
           "ended_at": "2026-12-08T12:32:43Z",
           "game": "Dead Space 2",
@@ -4175,44 +4190,29 @@
             "seen_at": "2026-11-09T13:11:21Z",
             "url": "https://www.twitch.tv/videos/2923945365"
           }
-        },
-        {
-          "duration_min": 135,
-          "ended_at": "2026-11-06T13:14:06Z",
-          "game": "Chants of Sennaar",
-          "source": "vod",
-          "started_at": "2026-11-06T10:58:39Z",
-          "stream_id": "317256539732",
-          "title": "Chants of Sennaar - лінгвістычная галаваломка (бел.пераклад). Выбар гледачоў.",
-          "vod": {
-            "gone": false,
-            "id": "2921033060",
-            "seen_at": "2026-11-06T13:15:40Z",
-            "url": "https://www.twitch.tv/videos/2921033060"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 29,
-        "ended_at": "2026-12-08T12:32:43Z",
+        "duration_min": 20,
+        "ended_at": "2026-12-08T12:53:55Z",
         "game": "Dead Space 2",
         "source": "vod",
-        "started_at": "2026-12-08T12:04:07Z",
-        "stream_id": "319532888935",
+        "started_at": "2026-12-08T12:34:17Z",
+        "stream_id": "319533125479",
         "title": "Глыбока ў космас! Працягваем пужаць космас інжынерам Айзэкам (Dead Space 2)",
         "vod": {
           "gone": false,
-          "id": "2952816502",
-          "seen_at": "2026-12-08T12:35:36Z",
-          "url": "https://www.twitch.tv/videos/2952816502"
+          "id": "2952831662",
+          "seen_at": "2026-12-08T12:56:14Z",
+          "url": "https://www.twitch.tv/videos/2952831662"
         }
       },
       "live": {
         "game": "Dead Space 2",
-        "since": "2026-12-08T12:34:17Z",
-        "stream_id": "319533125479",
+        "since": "2026-12-08T12:55:02Z",
+        "stream_id": "319533309159",
         "title": "Глыбока ў космас! Працягваем пужаць космас інжынерам Айзэкам (Dead Space 2)",
-        "viewers": 40
+        "viewers": 45
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5942,5 +5942,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-08T12:50:39Z"
+  "updated_at": "2026-12-08T12:56:13Z"
 }
