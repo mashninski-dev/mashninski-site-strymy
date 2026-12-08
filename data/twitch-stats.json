@@ -675,14 +675,14 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 7109
+            "sec": 7251
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,461,3600,3048],
-        "last_seen_at": "2026-12-08T20:50:48Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,461,3600,3190],
+        "last_seen_at": "2026-12-08T20:53:10Z",
         "started_at": "2026-12-08T18:52:19Z",
         "stream_id": "319728058854",
-        "viewer_sec": 27850,
+        "viewer_sec": 28418,
         "viewers": 4
       },
       "monthly": {
@@ -2901,20 +2901,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Amnesia: The Bunker",
-            "sec": 8783
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2135,3600,3048],
-        "last_seen_at": "2026-12-08T20:50:48Z",
-        "started_at": "2026-12-08T18:24:25Z",
-        "stream_id": "317497012308",
-        "viewer_sec": 48288,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2994,6 +2981,10 @@
         },
         "2026-12": {
           "categories": {
+            "Amnesia: The Bunker": {
+              "launches": 1,
+              "minutes": 147
+            },
             "Grand Theft Auto: Vice City - The Definitive Edition": {
               "launches": 2,
               "minutes": 267
@@ -3011,13 +3002,26 @@
               "minutes": 238
             }
           },
-          "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,230,288,183],
-          "launches": 5,
-          "minutes": 764,
-          "viewer_minutes": 3780
+          "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,266,348,235],
+          "launches": 6,
+          "minutes": 911,
+          "viewer_minutes": 4590
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Amnesia: The Bunker",
+              "minutes": 147
+            }
+          ],
+          "ended_at": "2026-12-08T20:51:38Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,36,60,52],
+          "started_at": "2026-12-08T18:24:25Z",
+          "viewer_minutes": 810,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -3648,15 +3652,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 6680
+            "sec": 6822
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,3600,3048],
-        "last_seen_at": "2026-12-08T20:50:48Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,3600,3190],
+        "last_seen_at": "2026-12-08T20:53:10Z",
         "started_at": "2026-12-08T18:59:28Z",
         "stream_id": "317497272020",
-        "viewer_sec": 76738,
-        "viewers": 12
+        "viewer_sec": 78300,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -4173,14 +4177,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 44935
+            "sec": 45077
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3048],
-        "last_seen_at": "2026-12-08T20:50:48Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3190],
+        "last_seen_at": "2026-12-08T20:53:10Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 55516,
+        "viewer_sec": 55658,
         "viewers": 1
       },
       "monthly": {
@@ -4862,14 +4866,14 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 8623
+            "sec": 8765
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1975,3600,3048],
-        "last_seen_at": "2026-12-08T20:50:48Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1975,3600,3190],
+        "last_seen_at": "2026-12-08T20:53:10Z",
         "started_at": "2026-12-08T18:27:05Z",
         "stream_id": "319727622246",
-        "viewer_sec": 94858,
+        "viewer_sec": 96704,
         "viewers": 13
       },
       "monthly": {
@@ -7453,6 +7457,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T20:50:48Z",
+  "updated_at": "2026-12-08T20:53:10Z",
   "viewers_since": "2026-11-02"
 }

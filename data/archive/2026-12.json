@@ -530,6 +530,10 @@
     "mihas_gareza": {
       "added_at": "2026-09-11",
       "categories": {
+        "Amnesia: The Bunker": {
+          "launches": 1,
+          "minutes": 147
+        },
         "Grand Theft Auto: Vice City - The Definitive Edition": {
           "launches": 2,
           "minutes": 267
@@ -550,9 +554,9 @@
       "display_name": "Mihas_Gareza",
       "followers_end": null,
       "followers_start": 206,
-      "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,230,288,183],
-      "launches": 5,
-      "minutes": 764,
+      "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,266,348,235],
+      "launches": 6,
+      "minutes": 911,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:22:17Z",
       "sessions": [
@@ -585,9 +589,15 @@
           "ended_at": "2026-12-07T19:48:01Z",
           "started_at": "2026-12-07T17:55:10Z",
           "viewer_minutes": 713
+        },
+        {
+          "duration_min": 147,
+          "ended_at": "2026-12-08T20:51:38Z",
+          "started_at": "2026-12-08T18:24:25Z",
+          "viewer_minutes": 810
         }
       ],
-      "viewer_minutes": 3780
+      "viewer_minutes": 4590
     },
     "ms_bahiema": {
       "added_at": "2026-09-11",
@@ -1212,5 +1222,5 @@
       "viewer_minutes": 698
     }
   },
-  "updated_at": "2026-12-08T20:01:08Z"
+  "updated_at": "2026-12-08T20:53:10Z"
 }
