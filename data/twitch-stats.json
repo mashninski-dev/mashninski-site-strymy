@@ -671,20 +671,7 @@
           "2026-12-01": 61
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Red Dead Redemption II",
-            "sec": 10707
-          }
-        ],
-        "hours_sec": [3046,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,461,3600,3600],
-        "last_seen_at": "2026-12-08T21:50:46Z",
-        "started_at": "2026-12-08T18:52:19Z",
-        "stream_id": "319728058854",
-        "viewer_sec": 43822,
-        "viewers": 3
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -721,21 +708,34 @@
               "minutes": 172
             },
             "Red Dead Redemption II": {
-              "launches": 1,
-              "minutes": 153
+              "launches": 2,
+              "minutes": 334
             },
             "Total War: WARHAMMER III": {
               "launches": 2,
               "minutes": 277
             }
           },
-          "hours": [60,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,75,108,66,97],
-          "launches": 3,
-          "minutes": 602,
-          "viewer_minutes": 2905
+          "hours": [114,34,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,75,116,126,157],
+          "launches": 4,
+          "minutes": 783,
+          "viewer_minutes": 3644
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Red Dead Redemption II",
+              "minutes": 181
+            }
+          ],
+          "ended_at": "2026-12-08T21:53:38Z",
+          "hours": [54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,60,60],
+          "started_at": "2026-12-08T18:52:19Z",
+          "viewer_minutes": 739,
+          "viewers_last": 3
+        },
         {
           "categories": [
             {
@@ -4164,14 +4164,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 48533
+            "sec": 48812
           }
         ],
-        "hours_sec": [3046,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-08T21:50:46Z",
+        "hours_sec": [3325,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-08T21:55:25Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 59114,
+        "viewer_sec": 59393,
         "viewers": 1
       },
       "monthly": {
@@ -4853,15 +4853,15 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 12221
+            "sec": 12500
           }
         ],
-        "hours_sec": [3046,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1975,3600,3600],
-        "last_seen_at": "2026-12-08T21:50:46Z",
+        "hours_sec": [3325,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1975,3600,3600],
+        "last_seen_at": "2026-12-08T21:55:25Z",
         "started_at": "2026-12-08T18:27:05Z",
         "stream_id": "319727622246",
-        "viewer_sec": 156868,
-        "viewers": 19
+        "viewer_sec": 162587,
+        "viewers": 22
       },
       "monthly": {
         "2026-11": {
@@ -7445,6 +7445,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T21:50:46Z",
+  "updated_at": "2026-12-08T21:55:25Z",
   "viewers_since": "2026-11-02"
 }

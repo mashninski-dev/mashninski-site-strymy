@@ -338,6 +338,21 @@
       "display_name": "annigilatormg42",
       "history": [
         {
+          "duration_min": 181,
+          "ended_at": "2026-12-08T21:53:38Z",
+          "game": "Red Dead Redemption II",
+          "source": "vod",
+          "started_at": "2026-12-08T18:52:19Z",
+          "stream_id": "319728058854",
+          "title": "Шукаем ды намацваем амерыканскую мару на Дзікам Захадзе)",
+          "vod": {
+            "gone": false,
+            "id": "2953093361",
+            "seen_at": "2026-12-08T21:55:26Z",
+            "url": "https://www.twitch.tv/videos/2953093361"
+          }
+        },
+        {
           "duration_min": 270,
           "ended_at": "2026-12-06T18:48:23Z",
           "game": "Total War: WARHAMMER III",
@@ -621,44 +636,29 @@
             "seen_at": "2026-10-25T18:21:34Z",
             "url": "https://www.twitch.tv/videos/2910472750"
           }
-        },
-        {
-          "duration_min": 122,
-          "ended_at": "2026-10-24T02:23:54Z",
-          "game": "Total War: Shogun 2",
-          "source": "vod",
-          "started_at": "2026-10-24T00:21:38Z",
-          "stream_id": "319122135782",
-          "title": "Пасярод начы. У Самурая няма мэты, ё толькі шлях)",
-          "vod": {
-            "gone": false,
-            "id": "2909012809",
-            "seen_at": "2026-10-24T02:25:27Z",
-            "url": "https://www.twitch.tv/videos/2909012809"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 270,
-        "ended_at": "2026-12-06T18:48:23Z",
-        "game": "Total War: WARHAMMER III",
+        "duration_min": 181,
+        "ended_at": "2026-12-08T21:53:38Z",
+        "game": "Red Dead Redemption II",
         "source": "vod",
-        "started_at": "2026-12-06T14:18:21Z",
-        "stream_id": "319699361382",
-        "title": "Змагаемся дзеля задавальнення нашай Цёмнай Прыгажуні)",
+        "started_at": "2026-12-08T18:52:19Z",
+        "stream_id": "319728058854",
+        "title": "Шукаем ды намацваем амерыканскую мару на Дзікам Захадзе)",
         "vod": {
           "gone": false,
-          "id": "2951049073",
-          "seen_at": "2026-12-06T18:49:56Z",
-          "url": "https://www.twitch.tv/videos/2951049073"
+          "id": "2953093361",
+          "seen_at": "2026-12-08T21:55:26Z",
+          "url": "https://www.twitch.tv/videos/2953093361"
         }
       },
       "live": {
-        "game": "Red Dead Redemption II",
-        "since": "2026-12-08T18:52:19Z",
-        "stream_id": "319728058854",
-        "title": "Шукаем ды намацваем амерыканскую мару на Дзікам Захадзе)",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -4539,7 +4539,7 @@
         "since": "2026-12-08T18:27:05Z",
         "stream_id": "319727622246",
         "title": "Артурчык робіць піў-піў (першае праходжанне) від Іринка подруга",
-        "viewers": 19
+        "viewers": 22
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5942,5 +5942,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-08T21:40:48Z"
+  "updated_at": "2026-12-08T21:55:25Z"
 }
