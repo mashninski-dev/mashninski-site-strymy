@@ -326,7 +326,7 @@
         "since": "2026-12-08T09:19:25Z",
         "stream_id": "319531780071",
         "title": "Каналізацыя і Царква. Silver Pines",
-        "viewers": 14
+        "viewers": 21
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -1199,6 +1199,21 @@
       "display_name": "DzedMaksim",
       "history": [
         {
+          "duration_min": 228,
+          "ended_at": "2026-12-08T12:13:17Z",
+          "game": "The Long Dark",
+          "source": "vod",
+          "started_at": "2026-12-08T08:25:32Z",
+          "stream_id": "319659833957",
+          "title": "92# Руплівы картограф. Ваўчыная гара. Дзень 520+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
+          "vod": {
+            "gone": false,
+            "id": "2952733402",
+            "seen_at": "2026-12-08T12:14:51Z",
+            "url": "https://www.twitch.tv/videos/2952733402"
+          }
+        },
+        {
           "duration_min": 178,
           "ended_at": "2026-12-04T11:30:22Z",
           "game": "The Witcher 3: Wild Hunt Remastered",
@@ -1482,44 +1497,29 @@
             "seen_at": "2026-11-03T11:57:45Z",
             "url": "https://www.twitch.tv/videos/2918287091"
           }
-        },
-        {
-          "duration_min": 5,
-          "ended_at": "2026-11-03T08:01:13Z",
-          "game": "The Long Dark",
-          "source": "vod",
-          "started_at": "2026-11-03T07:55:49Z",
-          "stream_id": "319061965159",
-          "title": "#2 Iron Road DLC. Адпраўленне з Зоны Запусцення.  |🪓The Long Dark беларуская мова",
-          "vod": {
-            "gone": false,
-            "id": "2918284159",
-            "seen_at": "2026-11-03T08:03:22Z",
-            "url": "https://www.twitch.tv/videos/2918284159"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 178,
-        "ended_at": "2026-12-04T11:30:22Z",
-        "game": "The Witcher 3: Wild Hunt Remastered",
+        "duration_min": 228,
+        "ended_at": "2026-12-08T12:13:17Z",
+        "game": "The Long Dark",
         "source": "vod",
-        "started_at": "2026-12-04T08:32:07Z",
-        "stream_id": "319603290597",
-        "title": "#20 Бадзяемся па пытальнікі Навіграда | The Witcher 3 Remastered беларуская мова",
+        "started_at": "2026-12-08T08:25:32Z",
+        "stream_id": "319659833957",
+        "title": "92# Руплівы картограф. Ваўчыная гара. Дзень 520+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
         "vod": {
           "gone": false,
-          "id": "2948752472",
-          "seen_at": "2026-12-04T11:30:40Z",
-          "url": "https://www.twitch.tv/videos/2948752472"
+          "id": "2952733402",
+          "seen_at": "2026-12-08T12:14:51Z",
+          "url": "https://www.twitch.tv/videos/2952733402"
         }
       },
       "live": {
-        "game": "The Long Dark",
-        "since": "2026-12-08T08:25:32Z",
-        "stream_id": "319659833957",
-        "title": "92# Руплівы картограф. Ваўчыная гара. Дзень 520+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
-        "viewers": 5
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -4212,7 +4212,7 @@
         "since": "2026-12-08T12:04:07Z",
         "stream_id": "319532888935",
         "title": "Глыбока ў космас! Працягваем пужаць космас інжынерам Айзэкам (Dead Space 2)",
-        "viewers": 22
+        "viewers": 20
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5942,5 +5942,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-08T12:10:40Z"
+  "updated_at": "2026-12-08T12:14:50Z"
 }
