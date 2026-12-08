@@ -655,8 +655,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Art": {
-          "launches": 5,
-          "minutes": 648
+          "launches": 6,
+          "minutes": 784
         },
         "Darkness Under My Bed": {
           "launches": 2,
@@ -666,9 +666,9 @@
       "display_name": "Nine_Ravens_Cemetery",
       "followers_end": null,
       "followers_start": 313,
-      "hours": [68,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,9,358,360],
-      "launches": 7,
-      "minutes": 932,
+      "hours": [83,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,10,418,420],
+      "launches": 8,
+      "minutes": 1068,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:06:12Z",
       "sessions": [
@@ -713,9 +713,15 @@
           "ended_at": "2026-12-07T21:23:08Z",
           "started_at": "2026-12-07T18:58:46Z",
           "viewer_minutes": 1425
+        },
+        {
+          "duration_min": 136,
+          "ended_at": "2026-12-08T21:15:16Z",
+          "started_at": "2026-12-08T18:59:28Z",
+          "viewer_minutes": 1508
         }
       ],
-      "viewer_minutes": 8626
+      "viewer_minutes": 10134
     },
     "radyjo_holas": {
       "added_at": "2026-09-11",
@@ -1222,5 +1228,5 @@
       "viewer_minutes": 698
     }
   },
-  "updated_at": "2026-12-08T20:53:10Z"
+  "updated_at": "2026-12-08T21:17:10Z"
 }

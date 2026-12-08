@@ -675,15 +675,15 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 8302
+            "sec": 8691
           }
         ],
-        "hours_sec": [641,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,461,3600,3600],
-        "last_seen_at": "2026-12-08T21:10:41Z",
+        "hours_sec": [1030,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,461,3600,3600],
+        "last_seen_at": "2026-12-08T21:17:10Z",
         "started_at": "2026-12-08T18:52:19Z",
         "stream_id": "319728058854",
-        "viewer_sec": 31271,
-        "viewers": 3
+        "viewer_sec": 33410,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -3648,20 +3648,7 @@
           "2026-12-01": 313
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Art",
-            "sec": 7873
-          }
-        ],
-        "hours_sec": [641,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,3600,3600],
-        "last_seen_at": "2026-12-08T21:10:41Z",
-        "started_at": "2026-12-08T18:59:28Z",
-        "stream_id": "317497272020",
-        "viewer_sec": 87985,
-        "viewers": 9
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3702,21 +3689,34 @@
         "2026-12": {
           "categories": {
             "Art": {
-              "launches": 5,
-              "minutes": 648
+              "launches": 6,
+              "minutes": 784
             },
             "Darkness Under My Bed": {
               "launches": 2,
               "minutes": 284
             }
           },
-          "hours": [68,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,9,358,360],
-          "launches": 7,
-          "minutes": 932,
-          "viewer_minutes": 8626
+          "hours": [83,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,10,418,420],
+          "launches": 8,
+          "minutes": 1068,
+          "viewer_minutes": 10134
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Art",
+              "minutes": 136
+            }
+          ],
+          "ended_at": "2026-12-08T21:15:16Z",
+          "hours": [15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,60,60],
+          "started_at": "2026-12-08T18:59:28Z",
+          "viewer_minutes": 1508,
+          "viewers_last": 9
+        },
         {
           "categories": [
             {
@@ -4177,14 +4177,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 46128
+            "sec": 46517
           }
         ],
-        "hours_sec": [641,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-08T21:10:41Z",
+        "hours_sec": [1030,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-08T21:17:10Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 56709,
+        "viewer_sec": 57098,
         "viewers": 1
       },
       "monthly": {
@@ -4866,15 +4866,15 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 9816
+            "sec": 10205
           }
         ],
-        "hours_sec": [641,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1975,3600,3600],
-        "last_seen_at": "2026-12-08T21:10:41Z",
+        "hours_sec": [1030,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1975,3600,3600],
+        "last_seen_at": "2026-12-08T21:17:10Z",
         "started_at": "2026-12-08T18:27:05Z",
         "stream_id": "319727622246",
-        "viewer_sec": 112390,
-        "viewers": 18
+        "viewer_sec": 119975,
+        "viewers": 21
       },
       "monthly": {
         "2026-11": {
@@ -7458,6 +7458,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T21:10:41Z",
+  "updated_at": "2026-12-08T21:17:10Z",
   "viewers_since": "2026-11-02"
 }
