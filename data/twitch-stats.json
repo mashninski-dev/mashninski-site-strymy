@@ -2829,19 +2829,6 @@
           "started_at": "2026-11-09T12:47:03Z",
           "viewer_minutes": 2789,
           "viewers_last": 19
-        },
-        {
-          "categories": [
-            {
-              "game": "The Witcher 3: Wild Hunt Remastered",
-              "minutes": 192
-            }
-          ],
-          "ended_at": "2026-11-07T13:18:29Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,54,60,60,18,0,0,0,0,0,0,0],
-          "started_at": "2026-11-07T10:06:29Z",
-          "viewer_minutes": 1592,
-          "viewers_last": 9
         }
       ]
     },
@@ -4134,14 +4121,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 17333
+            "sec": 17926
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,3600,646,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-08T13:10:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,3600,1239,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-08T13:20:39Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 18984,
+        "viewer_sec": 19577,
         "viewers": 1
       },
       "monthly": {
@@ -4428,15 +4415,15 @@
         "categories": [
           {
             "game": "Dead Space 2",
-            "sec": 944
+            "sec": 1537
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,298,646,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-08T13:10:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,298,1239,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-08T13:20:39Z",
         "started_at": "2026-12-08T12:55:02Z",
         "stream_id": "319533309159",
-        "viewer_sec": 31096,
-        "viewers": 27
+        "viewer_sec": 47700,
+        "viewers": 29
       },
       "monthly": {
         "2026-11": {
@@ -7388,6 +7375,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T13:10:46Z",
+  "updated_at": "2026-12-08T13:20:39Z",
   "viewers_since": "2026-11-02"
 }
