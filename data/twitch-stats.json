@@ -4121,14 +4121,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 17926
+            "sec": 18176
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,3600,1239,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-08T13:20:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,3600,1489,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-08T13:24:49Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 19577,
+        "viewer_sec": 19827,
         "viewers": 1
       },
       "monthly": {
@@ -4415,15 +4415,15 @@
         "categories": [
           {
             "game": "Dead Space 2",
-            "sec": 1537
+            "sec": 44
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,298,1239,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-08T13:20:39Z",
-        "started_at": "2026-12-08T12:55:02Z",
-        "stream_id": "319533309159",
-        "viewer_sec": 47700,
-        "viewers": 29
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-08T13:24:49Z",
+        "started_at": "2026-12-08T13:24:05Z",
+        "stream_id": "319533598951",
+        "viewer_sec": 0,
+        "viewers": 0
       },
       "monthly": {
         "2026-11": {
@@ -4457,8 +4457,8 @@
         "2026-12": {
           "categories": {
             "Dead Space 2": {
-              "launches": 5,
-              "minutes": 94
+              "launches": 6,
+              "minutes": 122
             },
             "GeoGuessr": {
               "launches": 1,
@@ -4469,13 +4469,26 @@
               "minutes": 360
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,52,264,229,27,0,0,0,0,0,0,0],
-          "launches": 9,
-          "minutes": 574,
-          "viewer_minutes": 14333
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,52,264,234,50,0,0,0,0,0,0,0],
+          "launches": 10,
+          "minutes": 602,
+          "viewer_minutes": 15192
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Dead Space 2",
+              "minutes": 28
+            }
+          ],
+          "ended_at": "2026-12-08T13:22:51Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,23,0,0,0,0,0,0,0],
+          "started_at": "2026-12-08T12:55:02Z",
+          "viewer_minutes": 859,
+          "viewers_last": 29
+        },
         {
           "categories": [
             {
@@ -7375,6 +7388,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T13:20:39Z",
+  "updated_at": "2026-12-08T13:24:49Z",
   "viewers_since": "2026-11-02"
 }
