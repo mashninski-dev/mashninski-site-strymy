@@ -1704,6 +1704,16 @@
       "display_name": "Kryvichanka",
       "history": [
         {
+          "duration_min": 80,
+          "ended_at": "2026-12-08T05:38:52Z",
+          "game": "Stardew Valley",
+          "source": "observed",
+          "started_at": "2026-12-08T04:18:24Z",
+          "stream_id": "320192694359",
+          "title": "#SilentEveningStream#Hot cakes🦫🦫🦫 часінку",
+          "vod": null
+        },
+        {
           "duration_min": 238,
           "ended_at": "2026-12-04T22:18:35Z",
           "game": "Stardew Valley",
@@ -1892,34 +1902,24 @@
           "stream_id": "319619671895",
           "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
           "vod": null
-        },
-        {
-          "duration_min": 152,
-          "ended_at": "2026-10-18T04:51:38Z",
-          "game": "Assassin's Creed Shadows",
-          "source": "observed",
-          "started_at": "2026-10-18T02:19:33Z",
-          "stream_id": "319610889943",
-          "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 238,
-        "ended_at": "2026-12-04T22:18:35Z",
+        "duration_min": 80,
+        "ended_at": "2026-12-08T05:38:52Z",
         "game": "Stardew Valley",
         "source": "observed",
-        "started_at": "2026-12-04T18:20:44Z",
-        "stream_id": "318023294583",
-        "title": "#Hot cakes🦫🦫🦫 часінку",
+        "started_at": "2026-12-08T04:18:24Z",
+        "stream_id": "320192694359",
+        "title": "#SilentEveningStream#Hot cakes🦫🦫🦫 часінку",
         "vod": null
       },
       "live": {
-        "game": "Stardew Valley",
-        "since": "2026-12-08T04:18:24Z",
-        "stream_id": "320192694359",
-        "title": "#SilentEveningStream#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -5932,5 +5932,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-08T05:30:39Z"
+  "updated_at": "2026-12-08T05:38:52Z"
 }
