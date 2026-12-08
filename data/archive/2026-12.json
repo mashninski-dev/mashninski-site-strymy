@@ -725,8 +725,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Dead Space 2": {
-          "launches": 1,
-          "minutes": 10
+          "launches": 2,
+          "minutes": 31
         },
         "GeoGuessr": {
           "launches": 1,
@@ -740,9 +740,9 @@
       "display_name": "Rudzi_Belarus",
       "followers_end": null,
       "followers_start": 955,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,52,232,177,27,0,0,0,0,0,0,0],
-      "launches": 5,
-      "minutes": 490,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,52,253,177,27,0,0,0,0,0,0,0],
+      "launches": 6,
+      "minutes": 511,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T13:10:53Z",
       "sessions": [
@@ -775,9 +775,15 @@
           "ended_at": "2026-12-08T11:25:55Z",
           "started_at": "2026-12-08T11:16:07Z",
           "viewer_minutes": 72
+        },
+        {
+          "duration_min": 21,
+          "ended_at": "2026-12-08T11:47:43Z",
+          "started_at": "2026-12-08T11:27:10Z",
+          "viewer_minutes": 599
         }
       ],
-      "viewer_minutes": 12036
+      "viewer_minutes": 12635
     },
     "shagrael_by": {
       "added_at": "2026-09-11",
@@ -1152,5 +1158,5 @@
       "viewer_minutes": 698
     }
   },
-  "updated_at": "2026-12-08T11:28:20Z"
+  "updated_at": "2026-12-08T11:50:50Z"
 }
