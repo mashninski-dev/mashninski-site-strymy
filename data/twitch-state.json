@@ -326,7 +326,7 @@
         "since": "2026-12-08T09:19:25Z",
         "stream_id": "319531780071",
         "title": "Каналізацыя і Царква. Silver Pines",
-        "viewers": 13
+        "viewers": 16
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -1519,7 +1519,7 @@
         "since": "2026-12-08T08:25:32Z",
         "stream_id": "319659833957",
         "title": "92# Руплівы картограф. Ваўчыная гара. Дзень 520+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
-        "viewers": 5
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -3892,6 +3892,21 @@
       "display_name": "Rudzi_Belarus",
       "history": [
         {
+          "duration_min": 14,
+          "ended_at": "2026-12-08T12:02:48Z",
+          "game": "Dead Space 2",
+          "source": "vod",
+          "started_at": "2026-12-08T11:49:14Z",
+          "stream_id": "319532771559",
+          "title": "Глыбока ў космас! Працягваем пужаць космас інжынерам Айзэкам (Dead Space 2)",
+          "vod": {
+            "gone": false,
+            "id": "2952808615",
+            "seen_at": "2026-12-08T12:05:04Z",
+            "url": "https://www.twitch.tv/videos/2952808615"
+          }
+        },
+        {
           "duration_min": 21,
           "ended_at": "2026-12-08T11:47:43Z",
           "game": "Dead Space 2",
@@ -4175,44 +4190,29 @@
             "seen_at": "2026-11-05T12:41:25Z",
             "url": "https://www.twitch.tv/videos/2920132098"
           }
-        },
-        {
-          "duration_min": 109,
-          "ended_at": "2026-11-04T12:56:50Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-11-04T11:08:09Z",
-          "stream_id": "319198102757",
-          "title": "Зноў Вядзьмар 3 (беларуская лакалізацыя)",
-          "vod": {
-            "gone": false,
-            "id": "2919231022",
-            "seen_at": "2026-11-04T12:58:21Z",
-            "url": "https://www.twitch.tv/videos/2919231022"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 21,
-        "ended_at": "2026-12-08T11:47:43Z",
+        "duration_min": 14,
+        "ended_at": "2026-12-08T12:02:48Z",
         "game": "Dead Space 2",
         "source": "vod",
-        "started_at": "2026-12-08T11:27:10Z",
-        "stream_id": "319532612071",
+        "started_at": "2026-12-08T11:49:14Z",
+        "stream_id": "319532771559",
         "title": "Глыбока ў космас! Працягваем пужаць космас інжынерам Айзэкам (Dead Space 2)",
         "vod": {
           "gone": false,
-          "id": "2952799300",
-          "seen_at": "2026-12-08T11:50:51Z",
-          "url": "https://www.twitch.tv/videos/2952799300"
+          "id": "2952808615",
+          "seen_at": "2026-12-08T12:05:04Z",
+          "url": "https://www.twitch.tv/videos/2952808615"
         }
       },
       "live": {
         "game": "Dead Space 2",
-        "since": "2026-12-08T11:49:14Z",
-        "stream_id": "319532771559",
+        "since": "2026-12-08T12:04:07Z",
+        "stream_id": "319532888935",
         "title": "Глыбока ў космас! Працягваем пужаць космас інжынерам Айзэкам (Dead Space 2)",
-        "viewers": 24
+        "viewers": 29
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5942,5 +5942,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-08T12:00:49Z"
+  "updated_at": "2026-12-08T12:05:02Z"
 }
