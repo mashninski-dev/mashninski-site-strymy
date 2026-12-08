@@ -6,6 +6,21 @@
       "display_name": "AngryRalef",
       "history": [
         {
+          "duration_min": 207,
+          "ended_at": "2026-12-08T12:46:26Z",
+          "game": "Silver Pines",
+          "source": "vod",
+          "started_at": "2026-12-08T09:19:25Z",
+          "stream_id": "319531780071",
+          "title": "Каналізацыя і Царква. Silver Pines",
+          "vod": {
+            "gone": false,
+            "id": "2952751655",
+            "seen_at": "2026-12-08T12:48:05Z",
+            "url": "https://www.twitch.tv/videos/2952751655"
+          }
+        },
+        {
           "duration_min": 205,
           "ended_at": "2026-12-07T12:44:12Z",
           "game": "Silver Pines",
@@ -289,44 +304,29 @@
             "seen_at": "2026-11-10T12:38:37Z",
             "url": "https://www.twitch.tv/videos/2924780649"
           }
-        },
-        {
-          "duration_min": 219,
-          "ended_at": "2026-11-09T12:51:51Z",
-          "game": "CONTROL Resonant",
-          "source": "vod",
-          "started_at": "2026-11-09T09:13:19Z",
-          "stream_id": "317231083222",
-          "title": "Гісторыя крызіса ў Ордзінарі і Манхэтэн у нябёсах. Control Resonant",
-          "vod": {
-            "gone": false,
-            "id": "2923910515",
-            "seen_at": "2026-11-09T12:53:25Z",
-            "url": "https://www.twitch.tv/videos/2923910515"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 205,
-        "ended_at": "2026-12-07T12:44:12Z",
+        "duration_min": 207,
+        "ended_at": "2026-12-08T12:46:26Z",
         "game": "Silver Pines",
         "source": "vod",
-        "started_at": "2026-12-07T09:18:55Z",
-        "stream_id": "317394013397",
-        "title": "Мэрыя ў Сільвер Пайнс, там дзе далі прысуд Эдзі. Silver Pines",
+        "started_at": "2026-12-08T09:19:25Z",
+        "stream_id": "319531780071",
+        "title": "Каналізацыя і Царква. Silver Pines",
         "vod": {
           "gone": false,
-          "id": "2951845365",
-          "seen_at": "2026-12-07T12:46:03Z",
-          "url": "https://www.twitch.tv/videos/2951845365"
+          "id": "2952751655",
+          "seen_at": "2026-12-08T12:48:05Z",
+          "url": "https://www.twitch.tv/videos/2952751655"
         }
       },
       "live": {
-        "game": "Silver Pines",
-        "since": "2026-12-08T09:19:25Z",
-        "stream_id": "319531780071",
-        "title": "Каналізацыя і Царква. Silver Pines",
-        "viewers": 17
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -4212,7 +4212,7 @@
         "since": "2026-12-08T12:34:17Z",
         "stream_id": "319533125479",
         "title": "Глыбока ў космас! Працягваем пужаць космас інжынерам Айзэкам (Dead Space 2)",
-        "viewers": 22
+        "viewers": 25
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5942,5 +5942,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-08T12:40:50Z"
+  "updated_at": "2026-12-08T12:48:04Z"
 }

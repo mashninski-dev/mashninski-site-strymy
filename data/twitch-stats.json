@@ -249,20 +249,7 @@
           "2026-12-01": 1312
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Silver Pines",
-            "sec": 12085
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2435,3600,3600,2450,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-08T12:40:50Z",
-        "started_at": "2026-12-08T09:19:25Z",
-        "stream_id": "319531780071",
-        "viewer_sec": 199028,
-        "viewers": 17
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -343,17 +330,30 @@
               "minutes": 205
             },
             "Silver Pines": {
-              "launches": 3,
-              "minutes": 578
+              "launches": 4,
+              "minutes": 785
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,221,290,240,204,22,0,0,0,0,0,0,0],
-          "launches": 5,
-          "minutes": 978,
-          "viewer_minutes": 16582
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,262,350,300,250,22,0,0,0,0,0,0,0],
+          "launches": 6,
+          "minutes": 1185,
+          "viewer_minutes": 19994
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Silver Pines",
+              "minutes": 207
+            }
+          ],
+          "ended_at": "2026-12-08T12:46:26Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,41,60,60,46,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-08T09:19:25Z",
+          "viewer_minutes": 3412,
+          "viewers_last": 17
+        },
         {
           "categories": [
             {
@@ -4134,14 +4134,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 15537
+            "sec": 15971
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,2450,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-08T12:40:50Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,2884,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-08T12:48:04Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 17188,
+        "viewer_sec": 17622,
         "viewers": 1
       },
       "monthly": {
@@ -4428,15 +4428,15 @@
         "categories": [
           {
             "game": "Dead Space 2",
-            "sec": 393
+            "sec": 827
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,393,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-08T12:40:50Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,827,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-08T12:48:04Z",
         "started_at": "2026-12-08T12:34:17Z",
         "stream_id": "319533125479",
-        "viewer_sec": 12097,
-        "viewers": 22
+        "viewer_sec": 22296,
+        "viewers": 25
       },
       "monthly": {
         "2026-11": {
@@ -7375,6 +7375,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T12:40:50Z",
+  "updated_at": "2026-12-08T12:48:04Z",
   "viewers_since": "2026-11-02"
 }
