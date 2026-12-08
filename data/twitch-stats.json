@@ -253,15 +253,15 @@
         "categories": [
           {
             "game": "Silver Pines",
-            "sec": 11477
+            "sec": 11770
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2435,3600,3600,1842,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-08T12:30:42Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2435,3600,3600,2135,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-08T12:35:35Z",
         "started_at": "2026-12-08T09:19:25Z",
         "stream_id": "319531780071",
-        "viewer_sec": 188399,
-        "viewers": 19
+        "viewer_sec": 193673,
+        "viewers": 17
       },
       "monthly": {
         "2026-11": {
@@ -4134,14 +4134,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 14929
+            "sec": 15222
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,1842,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-08T12:30:42Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2287,3600,3600,3600,2135,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-08T12:35:35Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 16580,
+        "viewer_sec": 16873,
         "viewers": 1
       },
       "monthly": {
@@ -4428,15 +4428,15 @@
         "categories": [
           {
             "game": "Dead Space 2",
-            "sec": 1595
+            "sec": 78
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1595,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-08T12:30:42Z",
-        "started_at": "2026-12-08T12:04:07Z",
-        "stream_id": "319532888935",
-        "viewer_sec": 39224,
-        "viewers": 26
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,78,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-08T12:35:35Z",
+        "started_at": "2026-12-08T12:34:17Z",
+        "stream_id": "319533125479",
+        "viewer_sec": 2808,
+        "viewers": 36
       },
       "monthly": {
         "2026-11": {
@@ -4470,8 +4470,8 @@
         "2026-12": {
           "categories": {
             "Dead Space 2": {
-              "launches": 3,
-              "minutes": 45
+              "launches": 4,
+              "minutes": 74
             },
             "GeoGuessr": {
               "launches": 1,
@@ -4482,13 +4482,26 @@
               "minutes": 360
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,52,264,180,27,0,0,0,0,0,0,0],
-          "launches": 7,
-          "minutes": 525,
-          "viewer_minutes": 13041
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,52,264,209,27,0,0,0,0,0,0,0],
+          "launches": 8,
+          "minutes": 554,
+          "viewer_minutes": 13747
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Dead Space 2",
+              "minutes": 29
+            }
+          ],
+          "ended_at": "2026-12-08T12:32:43Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,29,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-08T12:04:07Z",
+          "viewer_minutes": 706,
+          "viewers_last": 26
+        },
         {
           "categories": [
             {
@@ -7362,6 +7375,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T12:30:42Z",
+  "updated_at": "2026-12-08T12:35:35Z",
   "viewers_since": "2026-11-02"
 }
