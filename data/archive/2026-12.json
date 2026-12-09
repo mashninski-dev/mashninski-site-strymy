@@ -41,6 +41,26 @@
         }
       ],
       "started_at": "2026-12-02T19:30:54Z"
+    },
+    "f0d695c0-2b85-4f2d-869f-8b17b9ef67dc": {
+      "ended_at": null,
+      "games": [
+        "Counter-Strike"
+      ],
+      "host_id": "694310267",
+      "participants": [
+        {
+          "id": "694310267",
+          "login": "shagrael_by",
+          "name": "ShagraeL_BY"
+        },
+        {
+          "id": "837601083",
+          "login": "ucenamescy",
+          "name": "Ucenamescy"
+        }
+      ],
+      "started_at": "2026-12-09T21:16:08Z"
     }
   },
   "month": "2026-12",
@@ -1391,5 +1411,5 @@
       "viewer_minutes": 698
     }
   },
-  "updated_at": "2026-12-09T21:18:47Z"
+  "updated_at": "2026-12-09T21:20:39Z"
 }
