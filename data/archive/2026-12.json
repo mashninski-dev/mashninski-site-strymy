@@ -150,8 +150,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Dragon Age: Inquisition": {
-          "launches": 4,
-          "minutes": 453
+          "launches": 5,
+          "minutes": 488
         },
         "Resident Evil Code: Veronica X HD": {
           "launches": 2,
@@ -161,9 +161,9 @@
       "display_name": "Bel_Asch",
       "followers_end": null,
       "followers_start": 218,
-      "hours": [53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,97,134,120,105,129,120],
-      "launches": 6,
-      "minutes": 763,
+      "hours": [53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,97,169,120,105,129,120],
+      "launches": 7,
+      "minutes": 798,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-29T14:16:17Z",
       "sessions": [
@@ -202,9 +202,15 @@
           "ended_at": "2026-12-09T16:13:48Z",
           "started_at": "2026-12-09T15:53:01Z",
           "viewer_minutes": 74
+        },
+        {
+          "duration_min": 35,
+          "ended_at": "2026-12-09T16:49:16Z",
+          "started_at": "2026-12-09T16:14:21Z",
+          "viewer_minutes": 274
         }
       ],
-      "viewer_minutes": 3474
+      "viewer_minutes": 3748
     },
     "dzed_ahey": {
       "added_at": "2026-09-11",
@@ -1299,5 +1305,5 @@
       "viewer_minutes": 698
     }
   },
-  "updated_at": "2026-12-09T16:15:24Z"
+  "updated_at": "2026-12-09T16:50:51Z"
 }

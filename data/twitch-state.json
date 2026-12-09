@@ -670,6 +670,21 @@
       "display_name": "Bel_Asch",
       "history": [
         {
+          "duration_min": 35,
+          "ended_at": "2026-12-09T16:49:16Z",
+          "game": "Dragon Age: Inquisition",
+          "source": "vod",
+          "started_at": "2026-12-09T16:14:21Z",
+          "stream_id": "319547897575",
+          "title": "Даследуем Эмпрiз-дю-Лiон ❄️ | Dragon Age: Inquisition",
+          "vod": {
+            "gone": false,
+            "id": "2953882789",
+            "seen_at": "2026-12-09T16:50:52Z",
+            "url": "https://www.twitch.tv/videos/2953882789"
+          }
+        },
+        {
           "duration_min": 21,
           "ended_at": "2026-12-09T16:13:48Z",
           "game": "Dragon Age: Inquisition",
@@ -943,44 +958,29 @@
             "seen_at": "2026-10-21T18:33:46Z",
             "url": "https://www.twitch.tv/videos/2906804667"
           }
-        },
-        {
-          "duration_min": 129,
-          "ended_at": "2026-10-20T21:19:04Z",
-          "game": "Dragon Age: Inquisition",
-          "source": "vod",
-          "started_at": "2026-10-20T19:10:27Z",
-          "stream_id": "319023541477",
-          "title": "Невялікі чыл 🧘‍♀️ | Dragon Age: Inquisition",
-          "vod": {
-            "gone": false,
-            "id": "2906141292",
-            "seen_at": "2026-10-20T21:25:39Z",
-            "url": "https://www.twitch.tv/videos/2906141292"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 21,
-        "ended_at": "2026-12-09T16:13:48Z",
+        "duration_min": 35,
+        "ended_at": "2026-12-09T16:49:16Z",
         "game": "Dragon Age: Inquisition",
         "source": "vod",
-        "started_at": "2026-12-09T15:53:01Z",
-        "stream_id": "319547622247",
+        "started_at": "2026-12-09T16:14:21Z",
+        "stream_id": "319547897575",
         "title": "Даследуем Эмпрiз-дю-Лiон ❄️ | Dragon Age: Inquisition",
         "vod": {
           "gone": false,
-          "id": "2953866315",
-          "seen_at": "2026-12-09T16:15:25Z",
-          "url": "https://www.twitch.tv/videos/2953866315"
+          "id": "2953882789",
+          "seen_at": "2026-12-09T16:50:52Z",
+          "url": "https://www.twitch.tv/videos/2953882789"
         }
       },
       "live": {
-        "game": "Dragon Age: Inquisition",
-        "since": "2026-12-09T16:14:21Z",
-        "stream_id": "319547897575",
-        "title": "Даследуем Эмпрiз-дю-Лiон ❄️ | Dragon Age: Inquisition",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -5957,5 +5957,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-09T16:40:44Z"
+  "updated_at": "2026-12-09T16:50:51Z"
 }
