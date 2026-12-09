@@ -6,6 +6,21 @@
       "display_name": "AngryRalef",
       "history": [
         {
+          "duration_min": 217,
+          "ended_at": "2026-12-09T12:59:55Z",
+          "game": "Silver Pines",
+          "source": "vod",
+          "started_at": "2026-12-09T09:22:46Z",
+          "stream_id": "317443915606",
+          "title": "Б'ем сцены і лезем у каналізацыю, звычайны дзень вар'ята. Silver Pines",
+          "vod": {
+            "gone": false,
+            "id": "2953669084",
+            "seen_at": "2026-12-09T13:01:41Z",
+            "url": "https://www.twitch.tv/videos/2953669084"
+          }
+        },
+        {
           "duration_min": 207,
           "ended_at": "2026-12-08T12:46:26Z",
           "game": "Silver Pines",
@@ -289,44 +304,29 @@
             "seen_at": "2026-11-12T12:48:18Z",
             "url": "https://www.twitch.tv/videos/2926594279"
           }
-        },
-        {
-          "duration_min": 214,
-          "ended_at": "2026-11-10T12:36:52Z",
-          "game": "Games + Demos",
-          "source": "vod",
-          "started_at": "2026-11-10T09:03:16Z",
-          "stream_id": "319341998694",
-          "title": "Глядзім дэмкі. Fretless, Message From Aliens і штосьці яшчэ",
-          "vod": {
-            "gone": false,
-            "id": "2924780649",
-            "seen_at": "2026-11-10T12:38:37Z",
-            "url": "https://www.twitch.tv/videos/2924780649"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 207,
-        "ended_at": "2026-12-08T12:46:26Z",
+        "duration_min": 217,
+        "ended_at": "2026-12-09T12:59:55Z",
         "game": "Silver Pines",
         "source": "vod",
-        "started_at": "2026-12-08T09:19:25Z",
-        "stream_id": "319531780071",
-        "title": "Каналізацыя і Царква. Silver Pines",
+        "started_at": "2026-12-09T09:22:46Z",
+        "stream_id": "317443915606",
+        "title": "Б'ем сцены і лезем у каналізацыю, звычайны дзень вар'ята. Silver Pines",
         "vod": {
           "gone": false,
-          "id": "2952751655",
-          "seen_at": "2026-12-08T12:48:05Z",
-          "url": "https://www.twitch.tv/videos/2952751655"
+          "id": "2953669084",
+          "seen_at": "2026-12-09T13:01:41Z",
+          "url": "https://www.twitch.tv/videos/2953669084"
         }
       },
       "live": {
-        "game": "Silver Pines",
-        "since": "2026-12-09T09:22:46Z",
-        "stream_id": "317443915606",
-        "title": "Б'ем сцены і лезем у каналізацыю, звычайны дзень вар'ята. Silver Pines",
-        "viewers": 13
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -1566,7 +1566,7 @@
         "since": "2026-12-09T09:31:29Z",
         "stream_id": "319673400421",
         "title": "[eng/ua/by] Праект «Цэрбер». Глядзім новы сезон!",
-        "viewers": 2
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7c4b240-9260-45c6-b278-bee76f116471-profile_image-300x300.png",
@@ -5942,5 +5942,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-09T12:50:41Z"
+  "updated_at": "2026-12-09T13:01:39Z"
 }
