@@ -28,7 +28,7 @@
       "started_at": "2026-11-26T17:06:36Z"
     },
     "4ad34d80-c317-4f5d-9026-80e4156a8703": {
-      "ended_at": null,
+      "ended_at": "2026-12-09T21:08:42Z",
       "games": [
         "Human: Fall Flat",
         "Tony Hawk's Pro Skater 3+4"
@@ -3035,24 +3035,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Human: Fall Flat",
-            "sec": 2166
-          },
-          {
-            "game": "Tony Hawk's Pro Skater 3+4",
-            "sec": 9594
-          }
-        ],
-        "hours_sec": [38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,922,3600,3600,3600],
-        "last_seen_at": "2026-12-09T21:00:38Z",
-        "started_at": "2026-12-09T17:44:38Z",
-        "stream_id": "319678553573",
-        "viewer_sec": 48999,
-        "viewers": 3
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3140,9 +3123,17 @@
               "launches": 2,
               "minutes": 267
             },
+            "Human: Fall Flat": {
+              "launches": 1,
+              "minutes": 36
+            },
             "STAR WARS: Galactic Racer": {
               "launches": 1,
               "minutes": 128
+            },
+            "Tony Hawk's Pro Skater 3+4": {
+              "launches": 1,
+              "minutes": 166
             },
             "Twisted Metal 2": {
               "launches": 1,
@@ -3153,13 +3144,30 @@
               "minutes": 238
             }
           },
-          "hours": [56,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,266,348,235],
-          "launches": 6,
-          "minutes": 911,
-          "viewer_minutes": 4590
+          "hours": [63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,326,408,295],
+          "launches": 7,
+          "minutes": 1113,
+          "viewer_minutes": 5426
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Human: Fall Flat",
+              "minutes": 36
+            },
+            {
+              "game": "Tony Hawk's Pro Skater 3+4",
+              "minutes": 166
+            }
+          ],
+          "ended_at": "2026-12-09T21:07:03Z",
+          "hours": [7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,60,60,60],
+          "started_at": "2026-12-09T17:44:38Z",
+          "viewer_minutes": 836,
+          "viewers_last": 3
+        },
         {
           "categories": [
             {
@@ -3492,19 +3500,6 @@
           "started_at": "2026-11-09T18:11:08Z",
           "viewer_minutes": 732,
           "viewers_last": 4
-        },
-        {
-          "categories": [
-            {
-              "game": "Crimson Desert",
-              "minutes": 311
-            }
-          ],
-          "ended_at": "2026-11-08T21:06:27Z",
-          "hours": [6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,60,60,60,60,60],
-          "started_at": "2026-11-08T15:55:06Z",
-          "viewer_minutes": 2154,
-          "viewers_last": 5
         }
       ]
     },
@@ -3803,15 +3798,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 7214
+            "sec": 7698
           }
         ],
-        "hours_sec": [38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3576,3600],
-        "last_seen_at": "2026-12-09T21:00:38Z",
+        "hours_sec": [522,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3576,3600],
+        "last_seen_at": "2026-12-09T21:08:42Z",
         "started_at": "2026-12-09T19:00:24Z",
         "stream_id": "319740194406",
-        "viewer_sec": 69972,
-        "viewers": 10
+        "viewer_sec": 74328,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -4328,14 +4323,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 131925
+            "sec": 132409
           }
         ],
-        "hours_sec": [3638,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-09T21:00:38Z",
+        "hours_sec": [4122,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-09T21:08:42Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 163357,
+        "viewer_sec": 163841,
         "viewers": 1
       },
       "monthly": {
@@ -5047,15 +5042,15 @@
         "categories": [
           {
             "game": "Counter-Strike",
-            "sec": 3538
+            "sec": 4022
           }
         ],
-        "hours_sec": [38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3500],
-        "last_seen_at": "2026-12-09T21:00:38Z",
+        "hours_sec": [522,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3500],
+        "last_seen_at": "2026-12-09T21:08:42Z",
         "started_at": "2026-12-09T20:01:40Z",
         "stream_id": "319551373927",
-        "viewer_sec": 25974,
-        "viewers": 17
+        "viewer_sec": 32992,
+        "viewers": 12
       },
       "monthly": {
         "2026-11": {
@@ -5633,24 +5628,7 @@
           "2026-12-01": 328
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Human: Fall Flat",
-            "sec": 3475
-          },
-          {
-            "game": "Tony Hawk's Pro Skater 3+4",
-            "sec": 7946
-          }
-        ],
-        "hours_sec": [38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,583,3600,3600,3600],
-        "last_seen_at": "2026-12-09T21:00:38Z",
-        "started_at": "2026-12-09T17:50:17Z",
-        "stream_id": "319738903654",
-        "viewer_sec": 50887,
-        "viewers": 4
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5675,9 +5653,42 @@
           "launches": 10,
           "minutes": 2815,
           "viewer_minutes": 9605
+        },
+        "2026-12": {
+          "categories": {
+            "Human: Fall Flat": {
+              "launches": 1,
+              "minutes": 58
+            },
+            "Tony Hawk's Pro Skater 3+4": {
+              "launches": 1,
+              "minutes": 140
+            }
+          },
+          "hours": [9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,60,60,60],
+          "launches": 1,
+          "minutes": 198,
+          "viewer_minutes": 880
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Human: Fall Flat",
+              "minutes": 58
+            },
+            {
+              "game": "Tony Hawk's Pro Skater 3+4",
+              "minutes": 140
+            }
+          ],
+          "ended_at": "2026-12-09T21:08:42Z",
+          "hours": [9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,60,60,60],
+          "started_at": "2026-12-09T17:50:17Z",
+          "viewer_minutes": 880,
+          "viewers_last": 4
+        },
         {
           "categories": [
             {
@@ -6502,7 +6513,7 @@
         "2026-12": {
           "categories": {
             "Counter-Strike": {
-              "launches": 3,
+              "launches": 4,
               "minutes": 214
             },
             "The Painscreek Killings": {
@@ -6511,12 +6522,25 @@
             }
           },
           "hours": [120,118,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,120],
-          "launches": 3,
-          "minutes": 412,
+          "launches": 4,
+          "minutes": 413,
           "viewer_minutes": 3557
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Counter-Strike",
+              "minutes": 0
+            }
+          ],
+          "ended_at": "2026-12-09T21:08:44Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-09T21:08:40Z",
+          "viewer_minutes": 0,
+          "viewers_last": 0
+        },
         {
           "categories": [
             {
@@ -7636,6 +7660,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-09T21:00:38Z",
+  "updated_at": "2026-12-09T21:08:42Z",
   "viewers_since": "2026-11-02"
 }

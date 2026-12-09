@@ -2772,6 +2772,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 202,
+          "ended_at": "2026-12-09T21:07:03Z",
+          "game": "Tony Hawk's Pro Skater 3+4",
+          "source": "vod",
+          "started_at": "2026-12-09T17:44:38Z",
+          "stream_id": "319678553573",
+          "title": "[BLR] Каапчык са Слэшарам. ідзі падаюць пашмя",
+          "vod": {
+            "gone": false,
+            "id": "2953952459",
+            "seen_at": "2026-12-09T21:08:45Z",
+            "url": "https://www.twitch.tv/videos/2953952459"
+          }
+        },
+        {
           "duration_min": 147,
           "ended_at": "2026-12-08T20:51:38Z",
           "game": "Amnesia: The Bunker",
@@ -3055,44 +3070,29 @@
             "seen_at": "2026-11-16T22:22:28Z",
             "url": "https://www.twitch.tv/videos/2930669779"
           }
-        },
-        {
-          "duration_min": 134,
-          "ended_at": "2026-11-15T20:12:14Z",
-          "game": "007 First Light",
-          "source": "vod",
-          "started_at": "2026-11-15T17:58:12Z",
-          "stream_id": "317239543765",
-          "title": "[BLR] Нядзельны Трыял. Горад, які тоне. Першы прамень пасля. 2 гульні па гадзіне",
-          "vod": {
-            "gone": false,
-            "id": "2929796569",
-            "seen_at": "2026-11-15T20:14:09Z",
-            "url": "https://www.twitch.tv/videos/2929796569"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 147,
-        "ended_at": "2026-12-08T20:51:38Z",
-        "game": "Amnesia: The Bunker",
+        "duration_min": 202,
+        "ended_at": "2026-12-09T21:07:03Z",
+        "game": "Tony Hawk's Pro Skater 3+4",
         "source": "vod",
-        "started_at": "2026-12-08T18:24:25Z",
-        "stream_id": "317497012308",
-        "title": "[BLR] Індзі Аўторак. Амнэзія. Бункер",
+        "started_at": "2026-12-09T17:44:38Z",
+        "stream_id": "319678553573",
+        "title": "[BLR] Каапчык са Слэшарам. ідзі падаюць пашмя",
         "vod": {
           "gone": false,
-          "id": "2953071261",
-          "seen_at": "2026-12-08T20:53:10Z",
-          "url": "https://www.twitch.tv/videos/2953071261"
+          "id": "2953952459",
+          "seen_at": "2026-12-09T21:08:45Z",
+          "url": "https://www.twitch.tv/videos/2953952459"
         }
       },
       "live": {
-        "game": "Tony Hawk's Pro Skater 3+4",
-        "since": "2026-12-09T17:44:38Z",
-        "stream_id": "319678553573",
-        "title": "[BLR] Каапчык са Слэшарам. ідзі падаюць пашмя",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3668,7 +3668,7 @@
         "since": "2026-12-09T19:00:24Z",
         "stream_id": "319740194406",
         "title": "Мышы і не мышы",
-        "viewers": 10
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4554,7 +4554,7 @@
         "since": "2026-12-09T20:01:40Z",
         "stream_id": "319551373927",
         "title": "Та не сплю я від Іринка подруга",
-        "viewers": 17
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -4565,6 +4565,16 @@
       "description": "Часам — добры стрымер. Часам — вельмі добры. Але гэта ўжо як фартанё. Стрымлю не рэгулярна, затое з душой 🎮 Гуляю ў розныя гульні, але дупа стабільна гарыць толькі ў Counter-Strike🔥Калі раптам захочаш супрацу, ці проста напісаць «чаму ты зноў памёр?» — пішаш у Telegram ці ў Discord.",
       "display_name": "Sla5her_BY",
       "history": [
+        {
+          "duration_min": 198,
+          "ended_at": "2026-12-09T21:08:42Z",
+          "game": "Tony Hawk's Pro Skater 3+4",
+          "source": "observed",
+          "started_at": "2026-12-09T17:50:17Z",
+          "stream_id": "319738903654",
+          "title": "[BY] Шота новае?! [Bel/Ukr/Eng]",
+          "vod": null
+        },
         {
           "duration_min": 261,
           "ended_at": "2026-11-28T19:52:53Z",
@@ -4692,21 +4702,21 @@
         }
       ],
       "last_stream": {
-        "duration_min": 261,
-        "ended_at": "2026-11-28T19:52:53Z",
-        "game": "Grand Theft Auto VI",
+        "duration_min": 198,
+        "ended_at": "2026-12-09T21:08:42Z",
+        "game": "Tony Hawk's Pro Skater 3+4",
         "source": "observed",
-        "started_at": "2026-11-28T15:31:40Z",
-        "stream_id": "319593831782",
-        "title": "[BY] Мама я ў Вайс Сіці [Bel/Ukr/Eng]",
+        "started_at": "2026-12-09T17:50:17Z",
+        "stream_id": "319738903654",
+        "title": "[BY] Шота новае?! [Bel/Ukr/Eng]",
         "vod": null
       },
       "live": {
-        "game": "Tony Hawk's Pro Skater 3+4",
-        "since": "2026-12-09T17:50:17Z",
-        "stream_id": "319738903654",
-        "title": "[BY] Шота новае?! [Bel/Ukr/Eng]",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-10-07T19:53:47Z",
@@ -5107,6 +5117,21 @@
       "display_name": "Ucenamescy",
       "history": [
         {
+          "duration_min": 1,
+          "ended_at": "2026-12-09T21:08:44Z",
+          "game": "Counter-Strike",
+          "source": "vod",
+          "started_at": "2026-12-09T21:08:40Z",
+          "stream_id": "319552276839",
+          "title": "Кыс-Кыс ◉ CS",
+          "vod": {
+            "gone": false,
+            "id": "2954124254",
+            "seen_at": "2026-12-09T21:08:44Z",
+            "url": "https://www.twitch.tv/videos/2954124254"
+          }
+        },
+        {
           "duration_min": 200,
           "ended_at": "2026-12-05T22:58:09Z",
           "game": "The Painscreek Killings",
@@ -5390,36 +5415,21 @@
             "seen_at": "2026-11-12T20:14:00Z",
             "url": "https://www.twitch.tv/videos/2926884088"
           }
-        },
-        {
-          "duration_min": 222,
-          "ended_at": "2026-11-10T22:44:48Z",
-          "game": "Silver Pines",
-          "source": "vod",
-          "started_at": "2026-11-10T19:02:18Z",
-          "stream_id": "319278816613",
-          "title": "Каналізацыя і Анігіляцыя ◉ Silver Pines #9",
-          "vod": {
-            "gone": false,
-            "id": "2925121501",
-            "seen_at": "2026-11-10T22:46:28Z",
-            "url": "https://www.twitch.tv/videos/2925121501"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 200,
-        "ended_at": "2026-12-05T22:58:09Z",
-        "game": "The Painscreek Killings",
+        "duration_min": 1,
+        "ended_at": "2026-12-09T21:08:44Z",
+        "game": "Counter-Strike",
         "source": "vod",
-        "started_at": "2026-12-05T19:38:19Z",
-        "stream_id": "319627328101",
-        "title": "Дэтэктыў ◉ The Painscreek Killings",
+        "started_at": "2026-12-09T21:08:40Z",
+        "stream_id": "319552276839",
+        "title": "Кыс-Кыс ◉ CS",
         "vod": {
-          "gone": true,
-          "id": "2950282515",
-          "seen_at": "2026-12-05T23:00:00Z",
-          "url": "https://www.twitch.tv/videos/2950282515"
+          "gone": false,
+          "id": "2954124254",
+          "seen_at": "2026-12-09T21:08:44Z",
+          "url": "https://www.twitch.tv/videos/2954124254"
         }
       },
       "live": {
@@ -5957,5 +5967,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-09T21:00:38Z"
+  "updated_at": "2026-12-09T21:08:42Z"
 }
