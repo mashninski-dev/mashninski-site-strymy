@@ -975,15 +975,15 @@
         "categories": [
           {
             "game": "Dragon Age: Inquisition",
-            "sec": 1072
+            "sec": 63
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,419,653,0,0,0,0],
-        "last_seen_at": "2026-12-09T16:10:53Z",
-        "started_at": "2026-12-09T15:53:01Z",
-        "stream_id": "319547622247",
-        "viewer_sec": 3592,
-        "viewers": 5
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,0,0,0,0],
+        "last_seen_at": "2026-12-09T16:15:24Z",
+        "started_at": "2026-12-09T16:14:21Z",
+        "stream_id": "319547897575",
+        "viewer_sec": 378,
+        "viewers": 6
       },
       "monthly": {
         "2026-11": {
@@ -1017,21 +1017,34 @@
         "2026-12": {
           "categories": {
             "Dragon Age: Inquisition": {
-              "launches": 3,
-              "minutes": 432
+              "launches": 4,
+              "minutes": 453
             },
             "Resident Evil Code: Veronica X HD": {
               "launches": 2,
               "minutes": 310
             }
           },
-          "hours": [53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,90,120,120,105,129,120],
-          "launches": 5,
-          "minutes": 742,
-          "viewer_minutes": 3400
+          "hours": [53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,97,134,120,105,129,120],
+          "launches": 6,
+          "minutes": 763,
+          "viewer_minutes": 3474
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Dragon Age: Inquisition",
+              "minutes": 21
+            }
+          ],
+          "ended_at": "2026-12-09T16:13:48Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,14,0,0,0,0],
+          "started_at": "2026-12-09T15:53:01Z",
+          "viewer_minutes": 74,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -4230,14 +4243,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 114540
+            "sec": 114811
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,7200,7200,7200,4253,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-09T16:10:53Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,7200,7200,7200,4524,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-09T16:15:24Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 145972,
+        "viewer_sec": 146243,
         "viewers": 1
       },
       "monthly": {
@@ -7520,6 +7533,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-09T16:10:53Z",
+  "updated_at": "2026-12-09T16:15:24Z",
   "viewers_since": "2026-11-02"
 }
