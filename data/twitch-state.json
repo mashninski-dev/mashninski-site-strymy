@@ -1519,7 +1519,7 @@
         "since": "2026-12-09T08:24:18Z",
         "stream_id": "319733536486",
         "title": "5# Шпацыры па Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
-        "viewers": 6
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -3892,6 +3892,21 @@
       "display_name": "Rudzi_Belarus",
       "history": [
         {
+          "duration_min": 10,
+          "ended_at": "2026-12-09T11:07:47Z",
+          "game": "Crisol: Theater of Idols",
+          "source": "vod",
+          "started_at": "2026-12-09T10:57:52Z",
+          "stream_id": "319734414310",
+          "title": "Іспанскі шутар з вялізнымі лялькамі? Пагналі глядзець! Crimsol: Theater of Idols",
+          "vod": {
+            "gone": false,
+            "id": "2953703092",
+            "seen_at": "2026-12-09T11:09:47Z",
+            "url": "https://www.twitch.tv/videos/2953703092"
+          }
+        },
+        {
           "duration_min": 2,
           "ended_at": "2026-12-08T13:26:13Z",
           "game": "Dead Space 2",
@@ -4175,44 +4190,29 @@
             "seen_at": "2026-11-13T13:14:48Z",
             "url": "https://www.twitch.tv/videos/2927511253"
           }
-        },
-        {
-          "duration_min": 96,
-          "ended_at": "2026-11-12T13:08:57Z",
-          "game": "Silver Pines",
-          "source": "vod",
-          "started_at": "2026-11-12T11:32:51Z",
-          "stream_id": "319296815461",
-          "title": "Тэставая шмэга",
-          "vod": {
-            "gone": false,
-            "id": "2926644131",
-            "seen_at": "2026-11-12T13:10:38Z",
-            "url": "https://www.twitch.tv/videos/2926644131"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 2,
-        "ended_at": "2026-12-08T13:26:13Z",
-        "game": "Dead Space 2",
+        "duration_min": 10,
+        "ended_at": "2026-12-09T11:07:47Z",
+        "game": "Crisol: Theater of Idols",
         "source": "vod",
-        "started_at": "2026-12-08T13:24:05Z",
-        "stream_id": "319533598951",
-        "title": "Глыбока ў космас! Працягваем пужаць космас інжынерам Айзэкам (Dead Space 2)",
+        "started_at": "2026-12-09T10:57:52Z",
+        "stream_id": "319734414310",
+        "title": "Іспанскі шутар з вялізнымі лялькамі? Пагналі глядзець! Crimsol: Theater of Idols",
         "vod": {
           "gone": false,
-          "id": "2952858622",
-          "seen_at": "2026-12-08T13:27:47Z",
-          "url": "https://www.twitch.tv/videos/2952858622"
+          "id": "2953703092",
+          "seen_at": "2026-12-09T11:09:47Z",
+          "url": "https://www.twitch.tv/videos/2953703092"
         }
       },
       "live": {
-        "game": "Crisol: Theater of Idols",
-        "since": "2026-12-09T10:57:52Z",
-        "stream_id": "319734414310",
-        "title": "Іспанскі шутар з вялізнымі лялькамі? Пагналі глядзець! Crimsol: Theater of Idols",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5942,5 +5942,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-09T11:00:42Z"
+  "updated_at": "2026-12-09T11:09:46Z"
 }
