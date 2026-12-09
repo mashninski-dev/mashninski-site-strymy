@@ -1704,6 +1704,16 @@
       "display_name": "Kryvichanka",
       "history": [
         {
+          "duration_min": 136,
+          "ended_at": "2026-12-09T03:25:44Z",
+          "game": "Stardew Valley",
+          "source": "observed",
+          "started_at": "2026-12-09T01:10:05Z",
+          "stream_id": "320201077591",
+          "title": "#Hot cakes🦫🦫🦫 часінку",
+          "vod": null
+        },
+        {
           "duration_min": 159,
           "ended_at": "2026-12-08T20:01:08Z",
           "game": "Stardew Valley",
@@ -1892,34 +1902,24 @@
           "stream_id": "317719619447",
           "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
           "vod": null
-        },
-        {
-          "duration_min": 186,
-          "ended_at": "2026-10-21T02:13:44Z",
-          "game": "Assassin's Creed Shadows",
-          "source": "observed",
-          "started_at": "2026-10-20T23:07:14Z",
-          "stream_id": "319642475095",
-          "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 159,
-        "ended_at": "2026-12-08T20:01:08Z",
+        "duration_min": 136,
+        "ended_at": "2026-12-09T03:25:44Z",
         "game": "Stardew Valley",
         "source": "observed",
-        "started_at": "2026-12-08T17:22:27Z",
-        "stream_id": "320197351383",
+        "started_at": "2026-12-09T01:10:05Z",
+        "stream_id": "320201077591",
         "title": "#Hot cakes🦫🦫🦫 часінку",
         "vod": null
       },
       "live": {
-        "game": "Stardew Valley",
-        "since": "2026-12-09T01:10:05Z",
-        "stream_id": "320201077591",
-        "title": "#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -5942,5 +5942,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-09T03:20:37Z"
+  "updated_at": "2026-12-09T03:25:44Z"
 }

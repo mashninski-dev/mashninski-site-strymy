@@ -1880,20 +1880,7 @@
           "2026-12-01": 147
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Stardew Valley",
-            "sec": 7832
-          }
-        ],
-        "hours_sec": [0,0,0,0,2995,3600,1237,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-09T03:20:37Z",
-        "started_at": "2026-12-09T01:10:05Z",
-        "stream_id": "320201077591",
-        "viewer_sec": 11326,
-        "viewers": 4
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1914,17 +1901,30 @@
         "2026-12": {
           "categories": {
             "Stardew Valley": {
-              "launches": 6,
-              "minutes": 709
+              "launches": 7,
+              "minutes": 845
             }
           },
-          "hours": [60,46,60,60,60,17,0,42,39,0,0,0,0,0,0,0,0,0,0,0,38,107,120,61],
-          "launches": 6,
-          "minutes": 709,
-          "viewer_minutes": 3065
+          "hours": [60,46,60,60,110,77,26,42,39,0,0,0,0,0,0,0,0,0,0,0,38,107,120,61],
+          "launches": 7,
+          "minutes": 845,
+          "viewer_minutes": 3274
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Stardew Valley",
+              "minutes": 136
+            }
+          ],
+          "ended_at": "2026-12-09T03:25:44Z",
+          "hours": [0,0,0,0,50,60,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-09T01:10:05Z",
+          "viewer_minutes": 209,
+          "viewers_last": 4
+        },
         {
           "categories": [
             {
@@ -2106,19 +2106,6 @@
           "started_at": "2026-11-09T23:32:58Z",
           "viewer_minutes": 149,
           "viewers_last": 3
-        },
-        {
-          "categories": [
-            {
-              "game": "CONTROL Resonant",
-              "minutes": 139
-            }
-          ],
-          "ended_at": "2026-11-08T03:20:39Z",
-          "hours": [0,0,0,0,58,60,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-          "started_at": "2026-11-08T01:02:06Z",
-          "viewer_minutes": 198,
-          "viewers_last": 2
         }
       ]
     },
@@ -4164,14 +4151,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 68324
+            "sec": 68631
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,1237,0,0,0,0,2287,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-09T03:20:37Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,1544,0,0,0,0,2287,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-09T03:25:44Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 78905,
+        "viewer_sec": 79212,
         "viewers": 1
       },
       "monthly": {
@@ -7424,6 +7411,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-09T03:20:37Z",
+  "updated_at": "2026-12-09T03:25:44Z",
   "viewers_since": "2026-11-02"
 }
