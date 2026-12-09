@@ -979,14 +979,14 @@
           },
           {
             "game": "The Game Awards",
-            "sec": 2076
+            "sec": 2184
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2565,0,0,0],
-        "last_seen_at": "2026-12-09T17:45:14Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2673,0,0,0],
+        "last_seen_at": "2026-12-09T17:47:02Z",
         "started_at": "2026-12-09T17:02:29Z",
         "stream_id": "319738154470",
-        "viewer_sec": 8834,
+        "viewer_sec": 9590,
         "viewers": 7
       },
       "monthly": {
@@ -2672,20 +2672,7 @@
           "2026-12-01": 192
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 1338
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1338,0,0,0],
-        "last_seen_at": "2026-12-09T17:45:14Z",
-        "started_at": "2026-12-09T17:22:56Z",
-        "stream_id": "319738471526",
-        "viewer_sec": 3105,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2730,17 +2717,30 @@
               "minutes": 222
             },
             "The Witcher 3: Wild Hunt Remastered": {
-              "launches": 1,
-              "minutes": 84
+              "launches": 2,
+              "minutes": 106
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,60,72,105,120,119,60,0,0],
-          "launches": 4,
-          "minutes": 552,
-          "viewer_minutes": 3765
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,60,72,105,120,141,60,0,0],
+          "launches": 5,
+          "minutes": 574,
+          "viewer_minutes": 3817
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Witcher 3: Wild Hunt Remastered",
+              "minutes": 22
+            }
+          ],
+          "ended_at": "2026-12-09T17:45:16Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,0,0,0],
+          "started_at": "2026-12-09T17:22:56Z",
+          "viewer_minutes": 52,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -3014,15 +3014,15 @@
         "categories": [
           {
             "game": "Human: Fall Flat",
-            "sec": 36
+            "sec": 144
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,36,0,0,0],
-        "last_seen_at": "2026-12-09T17:45:14Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,144,0,0,0],
+        "last_seen_at": "2026-12-09T17:47:02Z",
         "started_at": "2026-12-09T17:44:38Z",
         "stream_id": "319678553573",
-        "viewer_sec": 0,
-        "viewers": 0
+        "viewer_sec": 54,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -4286,14 +4286,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 120201
+            "sec": 120309
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,7200,7200,7200,7200,6314,3600,3600,3600],
-        "last_seen_at": "2026-12-09T17:45:14Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,7200,7200,7200,7200,6422,3600,3600,3600],
+        "last_seen_at": "2026-12-09T17:47:02Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 151633,
+        "viewer_sec": 151741,
         "viewers": 1
       },
       "monthly": {
@@ -7576,6 +7576,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-09T17:45:14Z",
+  "updated_at": "2026-12-09T17:47:02Z",
   "viewers_since": "2026-11-02"
 }

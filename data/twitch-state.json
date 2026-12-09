@@ -2440,6 +2440,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 22,
+          "ended_at": "2026-12-09T17:45:16Z",
+          "game": "The Witcher 3: Wild Hunt Remastered",
+          "source": "vod",
+          "started_at": "2026-12-09T17:22:56Z",
+          "stream_id": "319738471526",
+          "title": "Чыловы геймінг · перакладаю Fear and Hunger",
+          "vod": {
+            "gone": false,
+            "id": "2953935705",
+            "seen_at": "2026-12-09T17:47:03Z",
+            "url": "https://www.twitch.tv/videos/2953935705"
+          }
+        },
+        {
           "duration_min": 113,
           "ended_at": "2026-12-08T18:59:47Z",
           "game": "ELDEN RING",
@@ -2723,44 +2738,29 @@
             "seen_at": "2026-11-06T14:33:32Z",
             "url": "https://www.twitch.tv/videos/2921072017"
           }
-        },
-        {
-          "duration_min": 117,
-          "ended_at": "2026-11-05T14:01:29Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-11-05T12:04:39Z",
-          "stream_id": "319089221863",
-          "title": "Штонешта",
-          "vod": {
-            "gone": false,
-            "id": "2920161126",
-            "seen_at": "2026-11-05T14:03:15Z",
-            "url": "https://www.twitch.tv/videos/2920161126"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 113,
-        "ended_at": "2026-12-08T18:59:47Z",
-        "game": "ELDEN RING",
+        "duration_min": 22,
+        "ended_at": "2026-12-09T17:45:16Z",
+        "game": "The Witcher 3: Wild Hunt Remastered",
         "source": "vod",
-        "started_at": "2026-12-08T17:07:07Z",
-        "stream_id": "319664867173",
-        "title": "Гуляем, потым глядзім мой Twitch Recap",
+        "started_at": "2026-12-09T17:22:56Z",
+        "stream_id": "319738471526",
+        "title": "Чыловы геймінг · перакладаю Fear and Hunger",
         "vod": {
           "gone": false,
-          "id": "2953006728",
-          "seen_at": "2026-12-08T19:01:29Z",
-          "url": "https://www.twitch.tv/videos/2953006728"
+          "id": "2953935705",
+          "seen_at": "2026-12-09T17:47:03Z",
+          "url": "https://www.twitch.tv/videos/2953935705"
         }
       },
       "live": {
-        "game": "The Witcher 3: Wild Hunt Remastered",
-        "since": "2026-12-09T17:22:56Z",
-        "stream_id": "319738471526",
-        "title": "Чыловы геймінг · перакладаю Fear and Hunger",
-        "viewers": 5
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -3092,7 +3092,7 @@
         "since": "2026-12-09T17:44:38Z",
         "stream_id": "319678553573",
         "title": "[BLR] Індзі Аўторак. Амнэзія. Бункер",
-        "viewers": 0
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -5957,5 +5957,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-09T17:45:14Z"
+  "updated_at": "2026-12-09T17:47:02Z"
 }

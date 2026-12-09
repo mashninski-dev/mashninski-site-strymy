@@ -542,16 +542,16 @@
           "minutes": 222
         },
         "The Witcher 3: Wild Hunt Remastered": {
-          "launches": 1,
-          "minutes": 84
+          "launches": 2,
+          "minutes": 106
         }
       },
       "display_name": "mashninski",
       "followers_end": null,
       "followers_start": 192,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,60,72,105,120,119,60,0,0],
-      "launches": 4,
-      "minutes": 552,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,60,72,105,120,141,60,0,0],
+      "launches": 5,
+      "minutes": 574,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:21:21Z",
       "sessions": [
@@ -578,9 +578,15 @@
           "ended_at": "2026-12-08T18:59:47Z",
           "started_at": "2026-12-08T17:07:07Z",
           "viewer_minutes": 980
+        },
+        {
+          "duration_min": 22,
+          "ended_at": "2026-12-09T17:45:16Z",
+          "started_at": "2026-12-09T17:22:56Z",
+          "viewer_minutes": 52
         }
       ],
-      "viewer_minutes": 3765
+      "viewer_minutes": 3817
     },
     "mihas_gareza": {
       "added_at": "2026-09-11",
@@ -1305,5 +1311,5 @@
       "viewer_minutes": 698
     }
   },
-  "updated_at": "2026-12-09T16:50:51Z"
+  "updated_at": "2026-12-09T17:47:02Z"
 }
