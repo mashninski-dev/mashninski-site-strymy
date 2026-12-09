@@ -3895,7 +3895,7 @@
         "since": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -3906,6 +3906,21 @@
       "description": "Беларускі стрымер, аглядальнік на YouTube",
       "display_name": "Rudzi_Belarus",
       "history": [
+        {
+          "duration_min": 132,
+          "ended_at": "2026-12-09T13:26:37Z",
+          "game": "Crisol: Theater of Idols",
+          "source": "vod",
+          "started_at": "2026-12-09T11:14:22Z",
+          "stream_id": "319545096295",
+          "title": "Іспанскі шутар з вялізнымі лялькамі? Пагналі глядзець! Crimsol: Theater of Idols",
+          "vod": {
+            "gone": false,
+            "id": "2953710372",
+            "seen_at": "2026-12-09T13:28:12Z",
+            "url": "https://www.twitch.tv/videos/2953710372"
+          }
+        },
         {
           "duration_min": 10,
           "ended_at": "2026-12-09T11:07:47Z",
@@ -4190,44 +4205,29 @@
             "seen_at": "2026-11-17T13:29:58Z",
             "url": "https://www.twitch.tv/videos/2931309578"
           }
-        },
-        {
-          "duration_min": 134,
-          "ended_at": "2026-11-13T13:12:12Z",
-          "game": "Silver Pines",
-          "source": "vod",
-          "started_at": "2026-11-13T10:58:30Z",
-          "stream_id": "319380619622",
-          "title": "Дэтэктыўнае агенства \"Срэбраны Пенсіянер\" - выжывач Silver Pines",
-          "vod": {
-            "gone": false,
-            "id": "2927511253",
-            "seen_at": "2026-11-13T13:14:48Z",
-            "url": "https://www.twitch.tv/videos/2927511253"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 10,
-        "ended_at": "2026-12-09T11:07:47Z",
+        "duration_min": 132,
+        "ended_at": "2026-12-09T13:26:37Z",
         "game": "Crisol: Theater of Idols",
         "source": "vod",
-        "started_at": "2026-12-09T10:57:52Z",
-        "stream_id": "319734414310",
+        "started_at": "2026-12-09T11:14:22Z",
+        "stream_id": "319545096295",
         "title": "Іспанскі шутар з вялізнымі лялькамі? Пагналі глядзець! Crimsol: Theater of Idols",
         "vod": {
           "gone": false,
-          "id": "2953703092",
-          "seen_at": "2026-12-09T11:09:47Z",
-          "url": "https://www.twitch.tv/videos/2953703092"
+          "id": "2953710372",
+          "seen_at": "2026-12-09T13:28:12Z",
+          "url": "https://www.twitch.tv/videos/2953710372"
         }
       },
       "live": {
-        "game": "Crisol: Theater of Idols",
-        "since": "2026-12-09T11:14:22Z",
-        "stream_id": "319545096295",
-        "title": "Іспанскі шутар з вялізнымі лялькамі? Пагналі глядзець! Crimsol: Theater of Idols",
-        "viewers": 37
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5957,5 +5957,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-09T13:26:35Z"
+  "updated_at": "2026-12-09T13:28:12Z"
 }
