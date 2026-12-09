@@ -670,6 +670,21 @@
       "display_name": "Bel_Asch",
       "history": [
         {
+          "duration_min": 88,
+          "ended_at": "2026-12-09T18:30:01Z",
+          "game": "The Game Awards",
+          "source": "vod",
+          "started_at": "2026-12-09T17:02:29Z",
+          "stream_id": "319738154470",
+          "title": "Глядзім анонсікі 💀 | Day of the Devs The Game Awards Digital Showcase (2026)",
+          "vod": {
+            "gone": false,
+            "id": "2953919481",
+            "seen_at": "2026-12-09T18:30:38Z",
+            "url": "https://www.twitch.tv/videos/2953919481"
+          }
+        },
+        {
           "duration_min": 35,
           "ended_at": "2026-12-09T16:49:16Z",
           "game": "Dragon Age: Inquisition",
@@ -943,44 +958,29 @@
             "seen_at": "2026-10-23T18:09:38Z",
             "url": "https://www.twitch.tv/videos/2908543520"
           }
-        },
-        {
-          "duration_min": 211,
-          "ended_at": "2026-10-21T18:29:33Z",
-          "game": "Silent Hill: Shattered Memories",
-          "source": "vod",
-          "started_at": "2026-10-21T14:58:53Z",
-          "stream_id": "319031396837",
-          "title": "Традыцыі не парушаюцца 🌁 | Silent Hill: Shattered Memories (Wii ver)",
-          "vod": {
-            "gone": false,
-            "id": "2906804667",
-            "seen_at": "2026-10-21T18:33:46Z",
-            "url": "https://www.twitch.tv/videos/2906804667"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 35,
-        "ended_at": "2026-12-09T16:49:16Z",
-        "game": "Dragon Age: Inquisition",
+        "duration_min": 88,
+        "ended_at": "2026-12-09T18:30:01Z",
+        "game": "The Game Awards",
         "source": "vod",
-        "started_at": "2026-12-09T16:14:21Z",
-        "stream_id": "319547897575",
-        "title": "Даследуем Эмпрiз-дю-Лiон ❄️ | Dragon Age: Inquisition",
+        "started_at": "2026-12-09T17:02:29Z",
+        "stream_id": "319738154470",
+        "title": "Глядзім анонсікі 💀 | Day of the Devs The Game Awards Digital Showcase (2026)",
         "vod": {
           "gone": false,
-          "id": "2953882789",
-          "seen_at": "2026-12-09T16:50:52Z",
-          "url": "https://www.twitch.tv/videos/2953882789"
+          "id": "2953919481",
+          "seen_at": "2026-12-09T18:30:38Z",
+          "url": "https://www.twitch.tv/videos/2953919481"
         }
       },
       "live": {
-        "game": "The Game Awards",
-        "since": "2026-12-09T17:02:29Z",
-        "stream_id": "319738154470",
-        "title": "Глядзім анонсікі 💀 | Day of the Devs The Game Awards Digital Showcase (2026)",
-        "viewers": 7
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -3092,7 +3092,7 @@
         "since": "2026-12-09T17:44:38Z",
         "stream_id": "319678553573",
         "title": "[BLR] Каапчык са Слэшарам. ідзі падаюць пашмя",
-        "viewers": 6
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4706,7 +4706,7 @@
         "since": "2026-12-09T17:50:17Z",
         "stream_id": "319738903654",
         "title": "[BY] Шота новае?! [Bel/Ukr/Eng]",
-        "viewers": 2
+        "viewers": 4
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-10-07T19:53:47Z",
@@ -5957,5 +5957,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-09T18:20:44Z"
+  "updated_at": "2026-12-09T18:30:38Z"
 }

@@ -992,24 +992,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Dragon Age: Inquisition",
-            "sec": 489
-          },
-          {
-            "game": "The Game Awards",
-            "sec": 4206
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3451,1244,0,0],
-        "last_seen_at": "2026-12-09T18:20:44Z",
-        "started_at": "2026-12-09T17:02:29Z",
-        "stream_id": "319738154470",
-        "viewer_sec": 20855,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1042,21 +1025,42 @@
         "2026-12": {
           "categories": {
             "Dragon Age: Inquisition": {
-              "launches": 5,
-              "minutes": 488
+              "launches": 6,
+              "minutes": 496
             },
             "Resident Evil Code: Veronica X HD": {
               "launches": 2,
               "minutes": 310
+            },
+            "The Game Awards": {
+              "launches": 1,
+              "minutes": 80
             }
           },
-          "hours": [53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,97,169,120,105,129,120],
-          "launches": 7,
-          "minutes": 798,
-          "viewer_minutes": 3748
+          "hours": [53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,97,169,178,135,129,120],
+          "launches": 8,
+          "minutes": 886,
+          "viewer_minutes": 4161
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Dragon Age: Inquisition",
+              "minutes": 8
+            },
+            {
+              "game": "The Game Awards",
+              "minutes": 80
+            }
+          ],
+          "ended_at": "2026-12-09T18:30:01Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,30,0,0],
+          "started_at": "2026-12-09T17:02:29Z",
+          "viewer_minutes": 413,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -2697,14 +2701,14 @@
         "categories": [
           {
             "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 2008
+            "sec": 2602
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,764,1244,0,0],
-        "last_seen_at": "2026-12-09T18:20:44Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,764,1838,0,0],
+        "last_seen_at": "2026-12-09T18:30:38Z",
         "started_at": "2026-12-09T17:47:16Z",
         "stream_id": "319678592229",
-        "viewer_sec": 10242,
+        "viewer_sec": 14400,
         "viewers": 7
       },
       "monthly": {
@@ -3052,15 +3056,15 @@
           },
           {
             "game": "Tony Hawk's Pro Skater 3+4",
-            "sec": 0
+            "sec": 594
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,922,1244,0,0],
-        "last_seen_at": "2026-12-09T18:20:44Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,922,1838,0,0],
+        "last_seen_at": "2026-12-09T18:30:38Z",
         "started_at": "2026-12-09T17:44:38Z",
         "stream_id": "319678553573",
-        "viewer_sec": 7774,
-        "viewers": 6
+        "viewer_sec": 11041,
+        "viewers": 5
       },
       "monthly": {
         "2026-11": {
@@ -4324,14 +4328,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 122331
+            "sec": 122925
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,7200,7200,7200,7200,7200,4844,3600,3600],
-        "last_seen_at": "2026-12-09T18:20:44Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,7200,7200,7200,7200,7200,5438,3600,3600],
+        "last_seen_at": "2026-12-09T18:30:38Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 153763,
+        "viewer_sec": 154357,
         "viewers": 1
       },
       "monthly": {
@@ -5620,15 +5624,15 @@
         "categories": [
           {
             "game": "Human: Fall Flat",
-            "sec": 1827
+            "sec": 2421
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,583,1244,0,0],
-        "last_seen_at": "2026-12-09T18:20:44Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,583,1838,0,0],
+        "last_seen_at": "2026-12-09T18:30:38Z",
         "started_at": "2026-12-09T17:50:17Z",
         "stream_id": "319738903654",
-        "viewer_sec": 2393,
-        "viewers": 2
+        "viewer_sec": 4175,
+        "viewers": 4
       },
       "monthly": {
         "2026-11": {
@@ -7627,6 +7631,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-09T18:20:44Z",
+  "updated_at": "2026-12-09T18:30:38Z",
   "viewers_since": "2026-11-02"
 }
