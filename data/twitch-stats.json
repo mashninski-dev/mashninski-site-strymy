@@ -253,15 +253,15 @@
         "categories": [
           {
             "game": "Silver Pines",
-            "sec": 9476
+            "sec": 9943
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2234,3600,3600,42,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-09T12:00:42Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2234,3600,3600,509,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-09T12:08:29Z",
         "started_at": "2026-12-09T09:22:46Z",
         "stream_id": "317443915606",
-        "viewer_sec": 127958,
-        "viewers": 17
+        "viewer_sec": 136130,
+        "viewers": 18
       },
       "monthly": {
         "2026-11": {
@@ -1370,20 +1370,7 @@
           "2026-12-01": 257
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "sec": 12984
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2142,3600,3600,3600,42,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-09T12:00:42Z",
-        "started_at": "2026-12-09T08:24:18Z",
-        "stream_id": "319733536486",
-        "viewer_sec": 86599,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1424,8 +1411,8 @@
         "2026-12": {
           "categories": {
             "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
-              "launches": 1,
-              "minutes": 198
+              "launches": 2,
+              "minutes": 421
             },
             "The Long Dark": {
               "launches": 2,
@@ -1436,13 +1423,26 @@
               "minutes": 178
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,120,240,240,186,13,0,0,0,0,0,0,0,0],
-          "launches": 4,
-          "minutes": 800,
-          "viewer_minutes": 6273
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,156,300,300,246,20,0,0,0,0,0,0,0,0],
+          "launches": 5,
+          "minutes": 1023,
+          "viewer_minutes": 7747
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+              "minutes": 223
+            }
+          ],
+          "ended_at": "2026-12-09T12:06:54Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,36,60,60,60,7,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-09T08:24:18Z",
+          "viewer_minutes": 1474,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -1704,14 +1704,14 @@
         "categories": [
           {
             "game": "The Outlast Trials",
-            "sec": 8953
+            "sec": 9420
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,1711,3600,3600,42,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-09T12:00:42Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,1711,3600,3600,509,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-09T12:08:29Z",
         "started_at": "2026-12-09T09:31:29Z",
         "stream_id": "319673400421",
-        "viewer_sec": 13097,
+        "viewer_sec": 14965,
         "viewers": 4
       },
       "monthly": {},
@@ -4190,14 +4190,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 99529
+            "sec": 99996
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,3642,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-09T12:00:42Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,4109,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-09T12:08:29Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 110110,
+        "viewer_sec": 110577,
         "viewers": 1
       },
       "monthly": {
@@ -4484,14 +4484,14 @@
         "categories": [
           {
             "game": "Crisol: Theater of Idols",
-            "sec": 2780
+            "sec": 3247
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2738,42,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-09T12:00:42Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2738,509,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-09T12:08:29Z",
         "started_at": "2026-12-09T11:14:22Z",
         "stream_id": "319545096295",
-        "viewer_sec": 51322,
+        "viewer_sec": 60662,
         "viewers": 20
       },
       "monthly": {
@@ -7480,6 +7480,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-09T12:00:42Z",
+  "updated_at": "2026-12-09T12:08:29Z",
   "viewers_since": "2026-11-02"
 }

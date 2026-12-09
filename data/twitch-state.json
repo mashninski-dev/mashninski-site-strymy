@@ -326,7 +326,7 @@
         "since": "2026-12-09T09:22:46Z",
         "stream_id": "317443915606",
         "title": "Б'ем сцены і лезем у каналізацыю, звычайны дзень вар'ята. Silver Pines",
-        "viewers": 17
+        "viewers": 18
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -1199,6 +1199,21 @@
       "display_name": "DzedMaksim",
       "history": [
         {
+          "duration_min": 223,
+          "ended_at": "2026-12-09T12:06:54Z",
+          "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "source": "vod",
+          "started_at": "2026-12-09T08:24:18Z",
+          "stream_id": "319733536486",
+          "title": "5# Шпацыры па Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
+          "vod": {
+            "gone": false,
+            "id": "2953649270",
+            "seen_at": "2026-12-09T12:08:31Z",
+            "url": "https://www.twitch.tv/videos/2953649270"
+          }
+        },
+        {
           "duration_min": 228,
           "ended_at": "2026-12-08T12:13:17Z",
           "game": "The Long Dark",
@@ -1482,44 +1497,29 @@
             "seen_at": "2026-11-04T11:46:44Z",
             "url": "https://www.twitch.tv/videos/2919172764"
           }
-        },
-        {
-          "duration_min": 232,
-          "ended_at": "2026-11-03T11:56:09Z",
-          "game": "The Long Dark",
-          "source": "vod",
-          "started_at": "2026-11-03T08:03:53Z",
-          "stream_id": "319186465765",
-          "title": "#2 Iron Road DLC. Адпраўленне з Зоны Запусцення.  |🪓The Long Dark беларуская мова",
-          "vod": {
-            "gone": false,
-            "id": "2918287091",
-            "seen_at": "2026-11-03T11:57:45Z",
-            "url": "https://www.twitch.tv/videos/2918287091"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 228,
-        "ended_at": "2026-12-08T12:13:17Z",
-        "game": "The Long Dark",
+        "duration_min": 223,
+        "ended_at": "2026-12-09T12:06:54Z",
+        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
         "source": "vod",
-        "started_at": "2026-12-08T08:25:32Z",
-        "stream_id": "319659833957",
-        "title": "92# Руплівы картограф. Ваўчыная гара. Дзень 520+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
+        "started_at": "2026-12-09T08:24:18Z",
+        "stream_id": "319733536486",
+        "title": "5# Шпацыры па Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
         "vod": {
           "gone": false,
-          "id": "2952733402",
-          "seen_at": "2026-12-08T12:14:51Z",
-          "url": "https://www.twitch.tv/videos/2952733402"
+          "id": "2953649270",
+          "seen_at": "2026-12-09T12:08:31Z",
+          "url": "https://www.twitch.tv/videos/2953649270"
         }
       },
       "live": {
-        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-        "since": "2026-12-09T08:24:18Z",
-        "stream_id": "319733536486",
-        "title": "5# Шпацыры па Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
-        "viewers": 5
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -5942,5 +5942,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-09T12:00:42Z"
+  "updated_at": "2026-12-09T12:08:29Z"
 }
