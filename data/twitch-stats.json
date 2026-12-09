@@ -1700,22 +1700,36 @@
           "2026-12-01": 78
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Outlast Trials",
-            "sec": 13750
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,1711,3600,3600,3600,1239,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-09T13:20:39Z",
-        "started_at": "2026-12-09T09:31:29Z",
-        "stream_id": "319673400421",
-        "viewer_sec": 27089,
-        "viewers": 4
+      "in_progress": null,
+      "monthly": {
+        "2026-12": {
+          "categories": {
+            "The Outlast Trials": {
+              "launches": 1,
+              "minutes": 233
+            }
+          },
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,29,60,60,60,25,0,0,0,0,0,0,0],
+          "launches": 1,
+          "minutes": 233,
+          "viewer_minutes": 468
+        }
       },
-      "monthly": {},
-      "recent_sessions": []
+      "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Outlast Trials",
+              "minutes": 233
+            }
+          ],
+          "ended_at": "2026-12-09T13:24:56Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,29,60,60,60,25,0,0,0,0,0,0,0],
+          "started_at": "2026-12-09T09:31:29Z",
+          "viewer_minutes": 468,
+          "viewers_last": 4
+        }
+      ]
     },
     "impani4": {
       "followers": {
@@ -4190,14 +4204,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 104326
+            "sec": 104682
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,4839,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-09T13:20:39Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,5195,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-09T13:26:35Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 114907,
+        "viewer_sec": 115263,
         "viewers": 1
       },
       "monthly": {
@@ -4484,15 +4498,15 @@
         "categories": [
           {
             "game": "Crisol: Theater of Idols",
-            "sec": 7577
+            "sec": 7933
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2738,3600,1239,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-09T13:20:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2738,3600,1595,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-09T13:26:35Z",
         "started_at": "2026-12-09T11:14:22Z",
         "stream_id": "319545096295",
-        "viewer_sec": 183138,
-        "viewers": 38
+        "viewer_sec": 196488,
+        "viewers": 37
       },
       "monthly": {
         "2026-11": {
@@ -7480,6 +7494,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-09T13:20:39Z",
+  "updated_at": "2026-12-09T13:26:35Z",
   "viewers_since": "2026-11-02"
 }
