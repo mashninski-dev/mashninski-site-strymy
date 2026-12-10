@@ -294,15 +294,15 @@
         "categories": [
           {
             "game": "MOUSE: P.I. For Hire",
-            "sec": 4525
+            "sec": 5004
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2680,1845,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T10:30:45Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2680,2324,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T10:38:44Z",
         "started_at": "2026-12-10T09:15:20Z",
         "stream_id": "317413541973",
-        "viewer_sec": 66043,
-        "viewers": 19
+        "viewer_sec": 75623,
+        "viewers": 21
       },
       "monthly": {
         "2026-11": {
@@ -1805,14 +1805,14 @@
         "categories": [
           {
             "game": "The Outlast Trials",
-            "sec": 5428
+            "sec": 5907
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,3583,1845,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T10:30:45Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,3583,2324,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T10:38:44Z",
         "started_at": "2026-12-10T09:00:17Z",
         "stream_id": "319556336231",
-        "viewer_sec": 5398,
+        "viewer_sec": 5877,
         "viewers": 1
       },
       "monthly": {
@@ -4369,14 +4369,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 7721
+            "sec": 8200
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,3600,1845,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T10:30:45Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,3600,2324,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T10:38:44Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 8163,
+        "viewer_sec": 8642,
         "viewers": 1
       },
       "monthly": {
@@ -4659,7 +4659,20 @@
           "2026-12-01": 955
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Crisol: Theater of Idols",
+            "sec": 39
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,39,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T10:38:44Z",
+        "started_at": "2026-12-10T10:38:05Z",
+        "stream_id": "319746567014",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7710,6 +7723,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T10:30:45Z",
+  "updated_at": "2026-12-10T10:38:44Z",
   "viewers_since": "2026-11-02"
 }
