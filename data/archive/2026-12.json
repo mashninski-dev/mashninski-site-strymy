@@ -856,14 +856,18 @@
         "Darkness Under My Bed": {
           "launches": 2,
           "minutes": 284
+        },
+        "Just Chatting": {
+          "launches": 1,
+          "minutes": 129
         }
       },
       "display_name": "Nine_Ravens_Cemetery",
       "followers_end": null,
       "followers_start": 313,
-      "hours": [100,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,10,478,480],
-      "launches": 9,
-      "minutes": 1205,
+      "hours": [111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,10,536,540],
+      "launches": 10,
+      "minutes": 1334,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:06:12Z",
       "sessions": [
@@ -920,9 +924,15 @@
           "ended_at": "2026-12-09T21:17:04Z",
           "started_at": "2026-12-09T19:00:24Z",
           "viewer_minutes": 1345
+        },
+        {
+          "duration_min": 129,
+          "ended_at": "2026-12-10T21:10:38Z",
+          "started_at": "2026-12-10T19:01:58Z",
+          "viewer_minutes": 1318
         }
       ],
-      "viewer_minutes": 11479
+      "viewer_minutes": 12797
     },
     "radyjo_holas": {
       "added_at": "2026-09-11",
@@ -1520,5 +1530,5 @@
       "viewer_minutes": 731
     }
   },
-  "updated_at": "2026-12-10T20:37:05Z"
+  "updated_at": "2026-12-10T21:12:25Z"
 }
