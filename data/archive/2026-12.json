@@ -43,7 +43,7 @@
       "started_at": "2026-12-02T19:30:54Z"
     },
     "77f69207-d023-4a7b-9754-f56bab6d7701": {
-      "ended_at": null,
+      "ended_at": "2026-12-10T20:08:00Z",
       "games": [
         "Species: Unknown"
       ],
@@ -337,6 +337,10 @@
           "launches": 2,
           "minutes": 421
         },
+        "Species: Unknown": {
+          "launches": 1,
+          "minutes": 135
+        },
         "The Long Dark": {
           "launches": 2,
           "minutes": 424
@@ -349,9 +353,9 @@
       "display_name": "DzedMaksim",
       "followers_end": null,
       "followers_start": 257,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,156,300,300,246,20,0,0,0,0,0,0,0,0],
-      "launches": 5,
-      "minutes": 1023,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,156,300,300,246,20,0,0,0,0,8,60,60,6],
+      "launches": 6,
+      "minutes": 1158,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T12:02:34Z",
       "sessions": [
@@ -384,9 +388,15 @@
           "ended_at": "2026-12-09T12:06:54Z",
           "started_at": "2026-12-09T08:24:18Z",
           "viewer_minutes": 1474
+        },
+        {
+          "duration_min": 135,
+          "ended_at": "2026-12-10T20:06:25Z",
+          "started_at": "2026-12-10T17:51:45Z",
+          "viewer_minutes": 227
         }
       ],
-      "viewer_minutes": 7747
+      "viewer_minutes": 7974
     },
     "evildive": {
       "added_at": "2026-09-11",
@@ -1291,6 +1301,10 @@
           "launches": 5,
           "minutes": 430
         },
+        "Species: Unknown": {
+          "launches": 1,
+          "minutes": 140
+        },
         "The Painscreek Killings": {
           "launches": 1,
           "minutes": 197
@@ -1299,9 +1313,9 @@
       "display_name": "Ucenamescy",
       "followers_end": null,
       "followers_start": 162,
-      "hours": [171,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,120],
-      "launches": 5,
-      "minutes": 629,
+      "hours": [171,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,110,127],
+      "launches": 6,
+      "minutes": 769,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T22:02:04Z",
       "sessions": [
@@ -1334,9 +1348,15 @@
           "ended_at": "2026-12-09T21:08:44Z",
           "started_at": "2026-12-09T21:08:40Z",
           "viewer_minutes": 0
+        },
+        {
+          "duration_min": 140,
+          "ended_at": "2026-12-10T20:07:09Z",
+          "started_at": "2026-12-10T17:47:09Z",
+          "viewer_minutes": 541
         }
       ],
-      "viewer_minutes": 4784
+      "viewer_minutes": 5325
     },
     "ulaadzik": {
       "added_at": "2026-09-11",
@@ -1490,5 +1510,5 @@
       "viewer_minutes": 731
     }
   },
-  "updated_at": "2026-12-10T19:08:51Z"
+  "updated_at": "2026-12-10T20:08:00Z"
 }

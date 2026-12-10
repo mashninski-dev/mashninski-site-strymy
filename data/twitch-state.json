@@ -1199,6 +1199,21 @@
       "display_name": "DzedMaksim",
       "history": [
         {
+          "duration_min": 135,
+          "ended_at": "2026-12-10T20:06:25Z",
+          "game": "Species: Unknown",
+          "source": "vod",
+          "started_at": "2026-12-10T17:51:45Z",
+          "stream_id": "319561529831",
+          "title": "Кааператыўны жахасьцік з @Ucenamescy @shagrael_by | Species: Unkown беларуская мова",
+          "vod": {
+            "gone": false,
+            "id": "2954868177",
+            "seen_at": "2026-12-10T20:08:03Z",
+            "url": "https://www.twitch.tv/videos/2954868177"
+          }
+        },
+        {
           "duration_min": 223,
           "ended_at": "2026-12-09T12:06:54Z",
           "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
@@ -1482,44 +1497,29 @@
             "seen_at": "2026-11-05T11:49:23Z",
             "url": "https://www.twitch.tv/videos/2920078181"
           }
-        },
-        {
-          "duration_min": 198,
-          "ended_at": "2026-11-04T11:44:39Z",
-          "game": "Crysis 3",
-          "source": "vod",
-          "started_at": "2026-11-04T08:27:05Z",
-          "stream_id": "319259888358",
-          "title": "2# Альфа-цэфа на кансервы!| Crysis 3 беларуская мова",
-          "vod": {
-            "gone": false,
-            "id": "2919172764",
-            "seen_at": "2026-11-04T11:46:44Z",
-            "url": "https://www.twitch.tv/videos/2919172764"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 223,
-        "ended_at": "2026-12-09T12:06:54Z",
-        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+        "duration_min": 135,
+        "ended_at": "2026-12-10T20:06:25Z",
+        "game": "Species: Unknown",
         "source": "vod",
-        "started_at": "2026-12-09T08:24:18Z",
-        "stream_id": "319733536486",
-        "title": "5# Шпацыры па Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
+        "started_at": "2026-12-10T17:51:45Z",
+        "stream_id": "319561529831",
+        "title": "Кааператыўны жахасьцік з @Ucenamescy @shagrael_by | Species: Unkown беларуская мова",
         "vod": {
           "gone": false,
-          "id": "2953649270",
-          "seen_at": "2026-12-09T12:08:31Z",
-          "url": "https://www.twitch.tv/videos/2953649270"
+          "id": "2954868177",
+          "seen_at": "2026-12-10T20:08:03Z",
+          "url": "https://www.twitch.tv/videos/2954868177"
         }
       },
       "live": {
-        "game": "Species: Unknown",
-        "since": "2026-12-10T17:51:45Z",
-        "stream_id": "319561529831",
-        "title": "Кааператыўны жахасьцік з @Ucenamescy @shagrael_by | Species: Unkown беларуская мова",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -3683,7 +3683,7 @@
         "since": "2026-12-10T19:01:58Z",
         "stream_id": "317417800533",
         "title": "Джонні Мнемонік",
-        "viewers": 9
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5132,6 +5132,21 @@
       "display_name": "Ucenamescy",
       "history": [
         {
+          "duration_min": 140,
+          "ended_at": "2026-12-10T20:07:09Z",
+          "game": "Species: Unknown",
+          "source": "vod",
+          "started_at": "2026-12-10T17:47:09Z",
+          "stream_id": "319561458407",
+          "title": "Космо Малпа ◉ Species Unknown",
+          "vod": {
+            "gone": false,
+            "id": "2954864575",
+            "seen_at": "2026-12-10T20:08:03Z",
+            "url": "https://www.twitch.tv/videos/2954864575"
+          }
+        },
+        {
           "duration_min": 216,
           "ended_at": "2026-12-10T00:44:51Z",
           "game": "Counter-Strike",
@@ -5415,44 +5430,29 @@
             "seen_at": "2026-11-15T21:30:17Z",
             "url": "https://www.twitch.tv/videos/2929812592"
           }
-        },
-        {
-          "duration_min": 134,
-          "ended_at": "2026-11-13T21:00:20Z",
-          "game": "Silver Pines",
-          "source": "vod",
-          "started_at": "2026-11-13T18:45:50Z",
-          "stream_id": "319198172135",
-          "title": "Царкоўны Культ ◉ Silver Pines",
-          "vod": {
-            "gone": false,
-            "id": "2927814443",
-            "seen_at": "2026-11-13T21:00:54Z",
-            "url": "https://www.twitch.tv/videos/2927814443"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 216,
-        "ended_at": "2026-12-10T00:44:51Z",
-        "game": "Counter-Strike",
+        "duration_min": 140,
+        "ended_at": "2026-12-10T20:07:09Z",
+        "game": "Species: Unknown",
         "source": "vod",
-        "started_at": "2026-12-09T21:08:31Z",
-        "stream_id": "319552276839",
-        "title": "Кыс-Кыс ◉ CS",
+        "started_at": "2026-12-10T17:47:09Z",
+        "stream_id": "319561458407",
+        "title": "Космо Малпа ◉ Species Unknown",
         "vod": {
           "gone": false,
-          "id": "2954124254",
-          "seen_at": "2026-12-10T00:46:32Z",
-          "url": "https://www.twitch.tv/videos/2954124254"
+          "id": "2954864575",
+          "seen_at": "2026-12-10T20:08:03Z",
+          "url": "https://www.twitch.tv/videos/2954864575"
         }
       },
       "live": {
-        "game": "Species: Unknown",
-        "since": "2026-12-10T17:47:09Z",
-        "stream_id": "319561458407",
-        "title": "Космо Малпа ◉ Species Unknown",
-        "viewers": 5
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -5977,5 +5977,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-10T20:00:47Z"
+  "updated_at": "2026-12-10T20:08:00Z"
 }

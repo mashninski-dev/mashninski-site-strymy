@@ -120,7 +120,7 @@
       "started_at": "2026-11-09T18:19:53Z"
     },
     "77f69207-d023-4a7b-9754-f56bab6d7701": {
-      "ended_at": null,
+      "ended_at": "2026-12-10T20:08:00Z",
       "games": [
         "Species: Unknown"
       ],
@@ -1483,20 +1483,7 @@
           "2026-12-01": 257
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Species: Unknown",
-            "sec": 7742
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,495,3600,3600,47],
-        "last_seen_at": "2026-12-10T20:00:47Z",
-        "started_at": "2026-12-10T17:51:45Z",
-        "stream_id": "319561529831",
-        "viewer_sec": 12615,
-        "viewers": 3
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1540,6 +1527,10 @@
               "launches": 2,
               "minutes": 421
             },
+            "Species: Unknown": {
+              "launches": 1,
+              "minutes": 135
+            },
             "The Long Dark": {
               "launches": 2,
               "minutes": 424
@@ -1549,13 +1540,26 @@
               "minutes": 178
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,156,300,300,246,20,0,0,0,0,0,0,0,0],
-          "launches": 5,
-          "minutes": 1023,
-          "viewer_minutes": 7747
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,156,300,300,246,20,0,0,0,0,8,60,60,6],
+          "launches": 6,
+          "minutes": 1158,
+          "viewer_minutes": 7974
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Species: Unknown",
+              "minutes": 135
+            }
+          ],
+          "ended_at": "2026-12-10T20:06:25Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,60,60,6],
+          "started_at": "2026-12-10T17:51:45Z",
+          "viewer_minutes": 227,
+          "viewers_last": 3
+        },
         {
           "categories": [
             {
@@ -3110,14 +3114,14 @@
         "categories": [
           {
             "game": "Twisted Metal III",
-            "sec": 6511
+            "sec": 6944
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2864,3600,47],
-        "last_seen_at": "2026-12-10T20:00:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2864,3600,480],
+        "last_seen_at": "2026-12-10T20:08:00Z",
         "started_at": "2026-12-10T18:12:16Z",
         "stream_id": "317417305941",
-        "viewer_sec": 24229,
+        "viewer_sec": 26394,
         "viewers": 5
       },
       "monthly": {
@@ -3882,15 +3886,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 3529
+            "sec": 3962
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3482,47],
-        "last_seen_at": "2026-12-10T20:00:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3482,480],
+        "last_seen_at": "2026-12-10T20:08:00Z",
         "started_at": "2026-12-10T19:01:58Z",
         "stream_id": "317417800533",
-        "viewer_sec": 23453,
-        "viewers": 9
+        "viewer_sec": 27566,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -4407,14 +4411,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 41923
+            "sec": 42356
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,47],
-        "last_seen_at": "2026-12-10T20:00:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,480],
+        "last_seen_at": "2026-12-10T20:08:00Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 61800,
+        "viewer_sec": 62233,
         "viewers": 1
       },
       "monthly": {
@@ -5126,14 +5130,14 @@
         "categories": [
           {
             "game": "Species: Unknown",
-            "sec": 8337
+            "sec": 8770
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1090,3600,3600,47],
-        "last_seen_at": "2026-12-10T20:00:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1090,3600,3600,480],
+        "last_seen_at": "2026-12-10T20:08:00Z",
         "started_at": "2026-12-10T17:41:50Z",
         "stream_id": "319690911845",
-        "viewer_sec": 78844,
+        "viewer_sec": 83174,
         "viewers": 10
       },
       "monthly": {
@@ -6543,20 +6547,7 @@
           "2026-12-01": 162
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Species: Unknown",
-            "sec": 8018
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,771,3600,3600,47],
-        "last_seen_at": "2026-12-10T20:00:47Z",
-        "started_at": "2026-12-10T17:47:09Z",
-        "stream_id": "319561458407",
-        "viewer_sec": 30521,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6600,18 +6591,35 @@
               "launches": 5,
               "minutes": 430
             },
+            "Species: Unknown": {
+              "launches": 1,
+              "minutes": 140
+            },
             "The Painscreek Killings": {
               "launches": 1,
               "minutes": 197
             }
           },
-          "hours": [171,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,120],
-          "launches": 5,
-          "minutes": 629,
-          "viewer_minutes": 4784
+          "hours": [171,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,110,127],
+          "launches": 6,
+          "minutes": 769,
+          "viewer_minutes": 5325
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Species: Unknown",
+              "minutes": 140
+            }
+          ],
+          "ended_at": "2026-12-10T20:07:09Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,60,7],
+          "started_at": "2026-12-10T17:47:09Z",
+          "viewer_minutes": 541,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -7783,6 +7791,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T20:00:47Z",
+  "updated_at": "2026-12-10T20:08:00Z",
   "viewers_since": "2026-11-02"
 }
