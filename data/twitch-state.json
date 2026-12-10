@@ -326,7 +326,7 @@
         "since": "2026-12-10T09:15:20Z",
         "stream_id": "317413541973",
         "title": "Што ні гульня, паўсюль каналізацыя. MOUSE: P.I. For Hire",
-        "viewers": 17
+        "viewers": 33
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -3922,6 +3922,21 @@
       "display_name": "Rudzi_Belarus",
       "history": [
         {
+          "duration_min": 131,
+          "ended_at": "2026-12-10T12:49:19Z",
+          "game": "Crisol: Theater of Idols",
+          "source": "vod",
+          "started_at": "2026-12-10T10:38:05Z",
+          "stream_id": "319746567014",
+          "title": "Страляем крывёю, б'ёмся са статуямі, ваюем з багамі. Шыза ў Crisol: Theater of Idols.",
+          "vod": {
+            "gone": false,
+            "id": "2954613347",
+            "seen_at": "2026-12-10T12:51:08Z",
+            "url": "https://www.twitch.tv/videos/2954613347"
+          }
+        },
+        {
           "duration_min": 132,
           "ended_at": "2026-12-09T13:26:37Z",
           "game": "Crisol: Theater of Idols",
@@ -4205,44 +4220,29 @@
             "seen_at": "2026-11-18T13:18:42Z",
             "url": "https://www.twitch.tv/videos/2932215992"
           }
-        },
-        {
-          "duration_min": 137,
-          "ended_at": "2026-11-17T13:28:10Z",
-          "game": "Chants of Sennaar",
-          "source": "vod",
-          "started_at": "2026-11-17T11:11:00Z",
-          "stream_id": "319359326053",
-          "title": "Зноў лінгвістычныя задачкі! Chants of Sennaar (бел.пераклад). Выбар гледачоў",
-          "vod": {
-            "gone": false,
-            "id": "2931309578",
-            "seen_at": "2026-11-17T13:29:58Z",
-            "url": "https://www.twitch.tv/videos/2931309578"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 132,
-        "ended_at": "2026-12-09T13:26:37Z",
+        "duration_min": 131,
+        "ended_at": "2026-12-10T12:49:19Z",
         "game": "Crisol: Theater of Idols",
         "source": "vod",
-        "started_at": "2026-12-09T11:14:22Z",
-        "stream_id": "319545096295",
-        "title": "Іспанскі шутар з вялізнымі лялькамі? Пагналі глядзець! Crimsol: Theater of Idols",
+        "started_at": "2026-12-10T10:38:05Z",
+        "stream_id": "319746567014",
+        "title": "Страляем крывёю, б'ёмся са статуямі, ваюем з багамі. Шыза ў Crisol: Theater of Idols.",
         "vod": {
           "gone": false,
-          "id": "2953710372",
-          "seen_at": "2026-12-09T13:28:12Z",
-          "url": "https://www.twitch.tv/videos/2953710372"
+          "id": "2954613347",
+          "seen_at": "2026-12-10T12:51:08Z",
+          "url": "https://www.twitch.tv/videos/2954613347"
         }
       },
       "live": {
-        "game": "Crisol: Theater of Idols",
-        "since": "2026-12-10T10:38:05Z",
-        "stream_id": "319746567014",
-        "title": "Страляем крывёю, б'ёмся са статуямі, ваюем з багамі. Шыза ў Crisol: Theater of Idols.",
-        "viewers": 30
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5982,5 +5982,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-10T12:40:37Z"
+  "updated_at": "2026-12-10T12:51:08Z"
 }
