@@ -43,7 +43,7 @@
       "started_at": "2026-12-02T19:30:54Z"
     },
     "f0d695c0-2b85-4f2d-869f-8b17b9ef67dc": {
-      "ended_at": null,
+      "ended_at": "2026-12-10T00:46:31Z",
       "games": [
         "Counter-Strike"
       ],
@@ -1227,8 +1227,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Counter-Strike": {
-          "launches": 4,
-          "minutes": 214
+          "launches": 5,
+          "minutes": 430
         },
         "The Painscreek Killings": {
           "launches": 1,
@@ -1238,9 +1238,9 @@
       "display_name": "Ucenamescy",
       "followers_end": null,
       "followers_start": 162,
-      "hours": [120,118,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,120],
-      "launches": 4,
-      "minutes": 413,
+      "hours": [171,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,120],
+      "launches": 5,
+      "minutes": 629,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T22:02:04Z",
       "sessions": [
@@ -1263,13 +1263,19 @@
           "viewer_minutes": 1998
         },
         {
+          "duration_min": 216,
+          "ended_at": "2026-12-10T00:44:51Z",
+          "started_at": "2026-12-09T21:08:31Z",
+          "viewer_minutes": 1227
+        },
+        {
           "duration_min": 1,
           "ended_at": "2026-12-09T21:08:44Z",
           "started_at": "2026-12-09T21:08:40Z",
           "viewer_minutes": 0
         }
       ],
-      "viewer_minutes": 3557
+      "viewer_minutes": 4784
     },
     "ulaadzik": {
       "added_at": "2026-09-11",
@@ -1411,5 +1417,5 @@
       "viewer_minutes": 698
     }
   },
-  "updated_at": "2026-12-09T21:20:39Z"
+  "updated_at": "2026-12-10T00:46:31Z"
 }

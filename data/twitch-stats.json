@@ -196,7 +196,7 @@
       "started_at": "2026-11-16T17:54:08Z"
     },
     "f0d695c0-2b85-4f2d-869f-8b17b9ef67dc": {
-      "ended_at": null,
+      "ended_at": "2026-12-10T00:46:31Z",
       "games": [
         "Counter-Strike"
       ],
@@ -4330,14 +4330,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 145133
+            "sec": 145478
           }
         ],
-        "hours_sec": [7200,7200,7200,6046,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-10T00:40:46Z",
+        "hours_sec": [7200,7200,7200,6391,3600,3600,3600,3600,3600,3600,3600,5887,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-10T00:46:31Z",
         "started_at": "2026-12-08T08:21:53Z",
         "stream_id": "319659817317",
-        "viewer_sec": 176565,
+        "viewer_sec": 176910,
         "viewers": 1
       },
       "monthly": {
@@ -5049,15 +5049,15 @@
         "categories": [
           {
             "game": "Counter-Strike",
-            "sec": 16746
+            "sec": 17091
           }
         ],
-        "hours_sec": [3600,3600,3600,2446,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3500],
-        "last_seen_at": "2026-12-10T00:40:46Z",
+        "hours_sec": [3600,3600,3600,2791,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3500],
+        "last_seen_at": "2026-12-10T00:46:31Z",
         "started_at": "2026-12-09T20:01:40Z",
         "stream_id": "319551373927",
-        "viewer_sec": 207288,
-        "viewers": 12
+        "viewer_sec": 212463,
+        "viewers": 18
       },
       "monthly": {
         "2026-11": {
@@ -6479,20 +6479,7 @@
           "2026-12-01": 162
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Counter-Strike",
-            "sec": 12735
-          }
-        ],
-        "hours_sec": [3089,3600,3600,2446,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T00:40:46Z",
-        "started_at": "2026-12-09T21:08:31Z",
-        "stream_id": "319552276839",
-        "viewer_sec": 71908,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6533,18 +6520,18 @@
         "2026-12": {
           "categories": {
             "Counter-Strike": {
-              "launches": 4,
-              "minutes": 214
+              "launches": 5,
+              "minutes": 430
             },
             "The Painscreek Killings": {
               "launches": 1,
               "minutes": 197
             }
           },
-          "hours": [120,118,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,120],
-          "launches": 4,
-          "minutes": 413,
-          "viewer_minutes": 3557
+          "hours": [171,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,120],
+          "launches": 5,
+          "minutes": 629,
+          "viewer_minutes": 4784
         }
       },
       "recent_sessions": [
@@ -6560,6 +6547,19 @@
           "started_at": "2026-12-09T21:08:40Z",
           "viewer_minutes": 0,
           "viewers_last": 0
+        },
+        {
+          "categories": [
+            {
+              "game": "Counter-Strike",
+              "minutes": 216
+            }
+          ],
+          "ended_at": "2026-12-10T00:44:51Z",
+          "hours": [51,60,60,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-09T21:08:31Z",
+          "viewer_minutes": 1227,
+          "viewers_last": 7
         },
         {
           "categories": [
@@ -7680,6 +7680,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T00:40:46Z",
+  "updated_at": "2026-12-10T00:46:31Z",
   "viewers_since": "2026-11-02"
 }
