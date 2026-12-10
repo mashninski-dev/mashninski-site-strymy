@@ -290,7 +290,20 @@
           "2026-12-01": 1312
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "MOUSE: P.I. For Hire",
+            "sec": 32
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,32,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T09:15:52Z",
+        "started_at": "2026-12-10T09:15:20Z",
+        "stream_id": "317413541973",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1792,15 +1805,15 @@
         "categories": [
           {
             "game": "The Outlast Trials",
-            "sec": 620
+            "sec": 935
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,620,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T09:10:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,935,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T09:15:52Z",
         "started_at": "2026-12-10T09:00:17Z",
         "stream_id": "319556336231",
-        "viewer_sec": 286,
-        "viewers": 1
+        "viewer_sec": 758,
+        "viewers": 2
       },
       "monthly": {
         "2026-12": {
@@ -4356,14 +4369,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 2913
+            "sec": 3228
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,637,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T09:10:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,952,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T09:15:52Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 2913,
+        "viewer_sec": 3228,
         "viewers": 1
       },
       "monthly": {
@@ -7697,6 +7710,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T09:10:37Z",
+  "updated_at": "2026-12-10T09:15:52Z",
   "viewers_since": "2026-11-02"
 }
