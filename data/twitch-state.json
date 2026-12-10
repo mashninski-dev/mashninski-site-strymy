@@ -1519,7 +1519,7 @@
         "since": "2026-12-10T17:51:45Z",
         "stream_id": "319561529831",
         "title": "Кааператыўны жахасьцік з @Ucenamescy @shagrael_by | Species: Unkown беларуская мова",
-        "viewers": 3
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -3107,7 +3107,7 @@
         "since": "2026-12-10T18:12:16Z",
         "stream_id": "317417305941",
         "title": "[BLR] Рэтра чацвер. Гнуты метал 3",
-        "viewers": 1
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4569,7 +4569,7 @@
         "since": "2026-12-10T17:41:50Z",
         "stream_id": "319690911845",
         "title": "Чоп-чоп від Іринка подруга",
-        "viewers": 8
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5527,6 +5527,16 @@
       "display_name": "watafakablr",
       "history": [
         {
+          "duration_min": 177,
+          "ended_at": "2026-12-10T18:48:29Z",
+          "game": "The Elder Scrolls V: Skyrim",
+          "source": "observed",
+          "started_at": "2026-12-10T15:51:16Z",
+          "stream_id": "317508775252",
+          "title": "🔥#7 SKYRIM у KATAFAKI новы сябр у СКАЙРЫМЕ 🥰@watafakablr",
+          "vod": null
+        },
+        {
           "duration_min": 278,
           "ended_at": "2026-12-05T21:09:34Z",
           "game": "The Elder Scrolls V: Skyrim",
@@ -5715,39 +5725,24 @@
           "stream_id": "317294239316",
           "title": "🔥ДЭРМАКРАТЫ вызваляюць чцжыродныя планеты ад генома + СЛУХАЕМ вашу музыку🥰@watafakablr",
           "vod": null
-        },
-        {
-          "duration_min": 223,
-          "ended_at": "2026-11-08T20:07:38Z",
-          "game": "Broforce",
-          "source": "vod",
-          "started_at": "2026-11-08T16:24:53Z",
-          "stream_id": "317273437268",
-          "title": "🔥BRO FORCE БЕЛАРУСКІЯ БРО РАТУЮЦЬ ПЛАНЕТУ🥰@watafakablr",
-          "vod": {
-            "gone": false,
-            "id": "2923243954",
-            "seen_at": "2026-11-10T15:10:42Z",
-            "url": "https://www.twitch.tv/videos/2923243954"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 278,
-        "ended_at": "2026-12-05T21:09:34Z",
+        "duration_min": 177,
+        "ended_at": "2026-12-10T18:48:29Z",
         "game": "The Elder Scrolls V: Skyrim",
         "source": "observed",
-        "started_at": "2026-12-05T16:31:53Z",
-        "stream_id": "317419177558",
-        "title": "🔥#6 SKYRIM і Ваш KATAFAKA зноў разам 🥰@watafakablr",
+        "started_at": "2026-12-10T15:51:16Z",
+        "stream_id": "317508775252",
+        "title": "🔥#7 SKYRIM у KATAFAKI новы сябр у СКАЙРЫМЕ 🥰@watafakablr",
         "vod": null
       },
       "live": {
-        "game": "The Elder Scrolls V: Skyrim",
-        "since": "2026-12-10T15:51:16Z",
-        "stream_id": "317508775252",
-        "title": "🔥#7 SKYRIM у KATAFAKI новы сябр у СКАЙРЫМЕ 🥰@watafakablr",
-        "viewers": 5
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5982,5 +5977,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-10T18:40:51Z"
+  "updated_at": "2026-12-10T18:48:29Z"
 }
