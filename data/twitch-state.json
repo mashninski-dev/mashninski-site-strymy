@@ -3107,7 +3107,7 @@
         "since": "2026-12-10T18:12:16Z",
         "stream_id": "317417305941",
         "title": "[BLR] Рэтра чацвер. Гнуты метал 3",
-        "viewers": 5
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3683,7 +3683,7 @@
         "since": "2026-12-10T19:01:58Z",
         "stream_id": "317417800533",
         "title": "Джонні Мнемонік",
-        "viewers": 0
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5452,7 +5452,7 @@
         "since": "2026-12-10T17:47:09Z",
         "stream_id": "319561458407",
         "title": "Космо Малпа ◉ Species Unknown",
-        "viewers": 5
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -5754,6 +5754,16 @@
       "display_name": "yozas_gubka",
       "history": [
         {
+          "duration_min": 81,
+          "ended_at": "2026-12-10T19:08:51Z",
+          "game": "Escape from Tarkov",
+          "source": "observed",
+          "started_at": "2026-12-10T17:47:22Z",
+          "stream_id": "319751184742",
+          "title": "Збягаю з Таркава з мальцамі (падарожжа у Лес цудаў)",
+          "vod": null
+        },
+        {
           "duration_min": 99,
           "ended_at": "2026-12-07T19:33:36Z",
           "game": "Escape from Tarkov",
@@ -5942,34 +5952,24 @@
           "stream_id": "319510076518",
           "title": "Збягаю з Таркава сола",
           "vod": null
-        },
-        {
-          "duration_min": 25,
-          "ended_at": "2026-11-22T07:29:25Z",
-          "game": "Escape from Tarkov",
-          "source": "observed",
-          "started_at": "2026-11-22T07:04:45Z",
-          "stream_id": "319509962982",
-          "title": "Збягаю з Таркава сола",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 99,
-        "ended_at": "2026-12-07T19:33:36Z",
+        "duration_min": 81,
+        "ended_at": "2026-12-10T19:08:51Z",
         "game": "Escape from Tarkov",
         "source": "observed",
-        "started_at": "2026-12-07T17:54:32Z",
-        "stream_id": "317490160212",
-        "title": "Збягаю з Таркава з мальцамі (трэцяя змена на Заводзе)",
+        "started_at": "2026-12-10T17:47:22Z",
+        "stream_id": "319751184742",
+        "title": "Збягаю з Таркава з мальцамі (падарожжа у Лес цудаў)",
         "vod": null
       },
       "live": {
-        "game": "Escape from Tarkov",
-        "since": "2026-12-10T17:47:22Z",
-        "stream_id": "319751184742",
-        "title": "Збягаю з Таркава з мальцамі (падарожжа у Лес цудаў)",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -5977,5 +5977,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-10T19:02:31Z"
+  "updated_at": "2026-12-10T19:08:51Z"
 }
