@@ -294,14 +294,14 @@
         "categories": [
           {
             "game": "MOUSE: P.I. For Hire",
-            "sec": 6930
+            "sec": 7379
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2680,3600,650,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T11:10:50Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2680,3600,1099,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T11:18:19Z",
         "started_at": "2026-12-10T09:15:20Z",
         "stream_id": "317413541973",
-        "viewer_sec": 110336,
+        "viewer_sec": 118418,
         "viewers": 18
       },
       "monthly": {
@@ -1801,35 +1801,35 @@
           "2026-12-01": 78
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Outlast Trials",
-            "sec": 7833
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,3583,3600,650,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T11:10:50Z",
-        "started_at": "2026-12-10T09:00:17Z",
-        "stream_id": "319556336231",
-        "viewer_sec": 7803,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
             "The Outlast Trials": {
-              "launches": 1,
-              "minutes": 233
+              "launches": 2,
+              "minutes": 369
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,29,60,60,60,25,0,0,0,0,0,0,0],
-          "launches": 1,
-          "minutes": 233,
-          "viewer_minutes": 468
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,89,120,77,60,25,0,0,0,0,0,0,0],
+          "launches": 2,
+          "minutes": 369,
+          "viewer_minutes": 604
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Outlast Trials",
+              "minutes": 136
+            }
+          ],
+          "ended_at": "2026-12-10T11:16:31Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,60,60,17,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-10T09:00:17Z",
+          "viewer_minutes": 136,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -4369,14 +4369,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 10126
+            "sec": 10575
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,3600,3600,650,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T11:10:50Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,3600,3600,1099,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T11:18:19Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 10568,
+        "viewer_sec": 11017,
         "viewers": 1
       },
       "monthly": {
@@ -4663,15 +4663,15 @@
         "categories": [
           {
             "game": "Crisol: Theater of Idols",
-            "sec": 1965
+            "sec": 2414
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,1315,650,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T11:10:50Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,1315,1099,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T11:18:19Z",
         "started_at": "2026-12-10T10:38:05Z",
         "stream_id": "319746567014",
-        "viewer_sec": 24040,
-        "viewers": 18
+        "viewer_sec": 32346,
+        "viewers": 19
       },
       "monthly": {
         "2026-11": {
@@ -7723,6 +7723,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T11:10:50Z",
+  "updated_at": "2026-12-10T11:18:19Z",
   "viewers_since": "2026-11-02"
 }

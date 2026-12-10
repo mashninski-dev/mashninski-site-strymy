@@ -1531,6 +1531,21 @@
       "display_name": "evildive",
       "history": [
         {
+          "duration_min": 136,
+          "ended_at": "2026-12-10T11:16:31Z",
+          "game": "The Outlast Trials",
+          "source": "vod",
+          "started_at": "2026-12-10T09:00:17Z",
+          "stream_id": "319556336231",
+          "title": "[eng/ua/by] Праект «Цэрбер». Глядзім новы сезон!",
+          "vod": {
+            "gone": false,
+            "id": "2954579132",
+            "seen_at": "2026-12-10T11:18:19Z",
+            "url": "https://www.twitch.tv/videos/2954579132"
+          }
+        },
+        {
           "duration_min": 233,
           "ended_at": "2026-12-09T13:24:56Z",
           "game": "The Outlast Trials",
@@ -1562,26 +1577,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 233,
-        "ended_at": "2026-12-09T13:24:56Z",
+        "duration_min": 136,
+        "ended_at": "2026-12-10T11:16:31Z",
         "game": "The Outlast Trials",
         "source": "vod",
-        "started_at": "2026-12-09T09:31:29Z",
-        "stream_id": "319673400421",
+        "started_at": "2026-12-10T09:00:17Z",
+        "stream_id": "319556336231",
         "title": "[eng/ua/by] Праект «Цэрбер». Глядзім новы сезон!",
         "vod": {
           "gone": false,
-          "id": "2953672075",
-          "seen_at": "2026-12-09T13:26:36Z",
-          "url": "https://www.twitch.tv/videos/2953672075"
+          "id": "2954579132",
+          "seen_at": "2026-12-10T11:18:19Z",
+          "url": "https://www.twitch.tv/videos/2954579132"
         }
       },
       "live": {
-        "game": "The Outlast Trials",
-        "since": "2026-12-10T09:00:17Z",
-        "stream_id": "319556336231",
-        "title": "[eng/ua/by] Праект «Цэрбер». Глядзім новы сезон!",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7c4b240-9260-45c6-b278-bee76f116471-profile_image-300x300.png",
@@ -4227,7 +4242,7 @@
         "since": "2026-12-10T10:38:05Z",
         "stream_id": "319746567014",
         "title": "Страляем крывёю, б'ёмся са статуямі, ваюем з багамі. Шыза ў Crisol: Theater of Idols.",
-        "viewers": 18
+        "viewers": 19
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -5967,5 +5982,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-10T11:00:45Z"
+  "updated_at": "2026-12-10T11:18:19Z"
 }
