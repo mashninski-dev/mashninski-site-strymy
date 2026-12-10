@@ -3022,19 +3022,6 @@
           "started_at": "2026-11-11T19:25:07Z",
           "viewer_minutes": 6,
           "viewers_last": 1
-        },
-        {
-          "categories": [
-            {
-              "game": "The Witcher 3: Wild Hunt Remastered",
-              "minutes": 172
-            }
-          ],
-          "ended_at": "2026-11-09T15:39:23Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,60,39,0,0,0,0,0],
-          "started_at": "2026-11-09T12:47:03Z",
-          "viewer_minutes": 2789,
-          "viewers_last": 19
         }
       ]
     },
@@ -4356,15 +4343,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 25723
+            "sec": 26326
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,3600,3600,3600,3600,3600,3600,1847,0,0,0,0,0],
-        "last_seen_at": "2026-12-10T15:30:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,3600,3600,3600,3600,3600,3600,2450,0,0,0,0,0],
+        "last_seen_at": "2026-12-10T15:40:50Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 45299,
-        "viewers": 2
+        "viewer_sec": 46203,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -7680,6 +7667,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T15:30:47Z",
+  "updated_at": "2026-12-10T15:40:50Z",
   "viewers_since": "2026-11-02"
 }
