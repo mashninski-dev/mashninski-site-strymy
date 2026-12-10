@@ -94,31 +94,6 @@
       ],
       "started_at": "2026-12-02T19:30:54Z"
     },
-    "76656faa-2b41-4f93-9527-644593a17664": {
-      "ended_at": "2026-11-09T23:44:22Z",
-      "games": [
-        "How to Fish"
-      ],
-      "host_id": "890636706",
-      "participants": [
-        {
-          "id": "890636706",
-          "login": "mihas_gareza",
-          "name": "Mihas_Gareza"
-        },
-        {
-          "id": "694310267",
-          "login": "shagrael_by",
-          "name": "ShagraeL_BY"
-        },
-        {
-          "id": "837601083",
-          "login": "ucenamescy",
-          "name": "Ucenamescy"
-        }
-      ],
-      "started_at": "2026-11-09T18:19:53Z"
-    },
     "77f69207-d023-4a7b-9754-f56bab6d7701": {
       "ended_at": "2026-12-10T20:08:00Z",
       "games": [
@@ -3579,19 +3554,6 @@
           "started_at": "2026-11-10T18:20:10Z",
           "viewer_minutes": 844,
           "viewers_last": 5
-        },
-        {
-          "categories": [
-            {
-              "game": "How to Fish",
-              "minutes": 332
-            }
-          ],
-          "ended_at": "2026-11-09T23:42:50Z",
-          "hours": [60,60,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,60,60],
-          "started_at": "2026-11-09T18:11:08Z",
-          "viewer_minutes": 732,
-          "viewers_last": 4
         }
       ]
     },
@@ -4406,14 +4368,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 55125
+            "sec": 55713
           }
         ],
-        "hours_sec": [3600,3600,2449,0,0,0,0,0,0,0,0,2276,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-10T23:40:49Z",
+        "hours_sec": [3600,3600,3037,0,0,0,0,0,0,0,0,2276,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-10T23:50:37Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 75002,
+        "viewer_sec": 75590,
         "viewers": 1
       },
       "monthly": {
@@ -5125,15 +5087,15 @@
         "categories": [
           {
             "game": "Species: Unknown",
-            "sec": 21539
+            "sec": 22127
           }
         ],
-        "hours_sec": [3600,3600,2449,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1090,3600,3600,3600],
-        "last_seen_at": "2026-12-10T23:40:49Z",
+        "hours_sec": [3600,3600,3037,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1090,3600,3600,3600],
+        "last_seen_at": "2026-12-10T23:50:37Z",
         "started_at": "2026-12-10T17:41:50Z",
         "stream_id": "319690911845",
-        "viewer_sec": 284484,
-        "viewers": 14
+        "viewer_sec": 293010,
+        "viewers": 15
       },
       "monthly": {
         "2026-11": {
@@ -6912,19 +6874,6 @@
           "started_at": "2026-11-10T19:02:18Z",
           "viewer_minutes": 1726,
           "viewers_last": 10
-        },
-        {
-          "categories": [
-            {
-              "game": "How to Fish",
-              "minutes": 323
-            }
-          ],
-          "ended_at": "2026-11-09T23:43:30Z",
-          "hours": [60,60,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,60,60],
-          "started_at": "2026-11-09T18:20:50Z",
-          "viewer_minutes": 2312,
-          "viewers_last": 6
         }
       ]
     },
@@ -7787,6 +7736,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T23:40:49Z",
+  "updated_at": "2026-12-10T23:50:37Z",
   "viewers_since": "2026-11-02"
 }
