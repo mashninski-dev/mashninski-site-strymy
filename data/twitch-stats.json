@@ -3110,20 +3110,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Twisted Metal III",
-            "sec": 8301
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2864,3600,1837],
-        "last_seen_at": "2026-12-10T20:30:37Z",
-        "started_at": "2026-12-10T18:12:16Z",
-        "stream_id": "317417305941",
-        "viewer_sec": 35298,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3227,18 +3214,35 @@
               "launches": 1,
               "minutes": 131
             },
+            "Twisted Metal III": {
+              "launches": 1,
+              "minutes": 143
+            },
             "Untitled Goose Game": {
               "launches": 1,
               "minutes": 238
             }
           },
-          "hours": [63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,326,408,295],
-          "launches": 7,
-          "minutes": 1113,
-          "viewer_minutes": 5426
+          "hours": [63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,374,468,330],
+          "launches": 8,
+          "minutes": 1256,
+          "viewer_minutes": 6048
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Twisted Metal III",
+              "minutes": 143
+            }
+          ],
+          "ended_at": "2026-12-10T20:35:26Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,60,35],
+          "started_at": "2026-12-10T18:12:16Z",
+          "viewer_minutes": 622,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -3886,14 +3890,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 5319
+            "sec": 5707
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3482,1837],
-        "last_seen_at": "2026-12-10T20:30:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3482,2225],
+        "last_seen_at": "2026-12-10T20:37:05Z",
         "started_at": "2026-12-10T19:01:58Z",
         "stream_id": "317417800533",
-        "viewer_sec": 44194,
+        "viewer_sec": 48850,
         "viewers": 12
       },
       "monthly": {
@@ -4411,14 +4415,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 43713
+            "sec": 44101
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1837],
-        "last_seen_at": "2026-12-10T20:30:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2276,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2225],
+        "last_seen_at": "2026-12-10T20:37:05Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 63590,
+        "viewer_sec": 63978,
         "viewers": 1
       },
       "monthly": {
@@ -5130,15 +5134,15 @@
         "categories": [
           {
             "game": "Species: Unknown",
-            "sec": 10127
+            "sec": 10515
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1090,3600,3600,1837],
-        "last_seen_at": "2026-12-10T20:30:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1090,3600,3600,2225],
+        "last_seen_at": "2026-12-10T20:37:05Z",
         "started_at": "2026-12-10T17:41:50Z",
         "stream_id": "319690911845",
-        "viewer_sec": 97672,
-        "viewers": 12
+        "viewer_sec": 102522,
+        "viewers": 13
       },
       "monthly": {
         "2026-11": {
@@ -7791,6 +7795,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T20:30:37Z",
+  "updated_at": "2026-12-10T20:37:05Z",
   "viewers_since": "2026-11-02"
 }
