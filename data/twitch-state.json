@@ -4569,7 +4569,7 @@
         "since": "2026-12-10T17:41:50Z",
         "stream_id": "319690911845",
         "title": "Чоп-чоп від Іринка подруга",
-        "viewers": 0
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5448,11 +5448,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Species: Unknown",
+        "since": "2026-12-10T17:47:09Z",
+        "stream_id": "319561458407",
+        "title": "Космо Малпа ◉ Species Unknown",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -5747,7 +5747,7 @@
         "since": "2026-12-10T15:51:16Z",
         "stream_id": "317508775252",
         "title": "🔥#7 SKYRIM у KATAFAKI новы сябр у СКАЙРЫМЕ 🥰@watafakablr",
-        "viewers": 13
+        "viewers": 11
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5970,11 +5970,11 @@
         "vod": null
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Escape from Tarkov",
+        "since": "2026-12-10T17:47:22Z",
+        "stream_id": "319751184742",
+        "title": "Збягаю з Таркава з мальцамі (трэцяя змена на Заводзе)",
+        "viewers": 0
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -5982,5 +5982,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-10T17:42:26Z"
+  "updated_at": "2026-12-10T17:47:40Z"
 }
