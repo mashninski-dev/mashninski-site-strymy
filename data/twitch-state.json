@@ -1759,6 +1759,16 @@
       "display_name": "Kryvichanka",
       "history": [
         {
+          "duration_min": 44,
+          "ended_at": "2026-12-11T22:03:05Z",
+          "game": "Fable III",
+          "source": "observed",
+          "started_at": "2026-12-11T21:18:55Z",
+          "stream_id": "320231817303",
+          "title": "#Hot cakes🦫🦫🦫 часінку",
+          "vod": null
+        },
+        {
           "duration_min": 123,
           "ended_at": "2026-12-11T19:40:46Z",
           "game": "Stardew Valley",
@@ -1947,34 +1957,24 @@
           "stream_id": "318562891608",
           "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
           "vod": null
-        },
-        {
-          "duration_min": 9,
-          "ended_at": "2026-10-26T18:57:48Z",
-          "game": "Assassin's Creed Shadows",
-          "source": "observed",
-          "started_at": "2026-10-26T18:49:12Z",
-          "stream_id": "318463886936",
-          "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 123,
-        "ended_at": "2026-12-11T19:40:46Z",
-        "game": "Stardew Valley",
+        "duration_min": 44,
+        "ended_at": "2026-12-11T22:03:05Z",
+        "game": "Fable III",
         "source": "observed",
-        "started_at": "2026-12-11T17:38:11Z",
-        "stream_id": "318069219831",
+        "started_at": "2026-12-11T21:18:55Z",
+        "stream_id": "320231817303",
         "title": "#Hot cakes🦫🦫🦫 часінку",
         "vod": null
       },
       "live": {
-        "game": "Fable III",
-        "since": "2026-12-11T21:18:55Z",
-        "stream_id": "320231817303",
-        "title": "#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -6002,5 +6002,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T22:00:43Z"
+  "updated_at": "2026-12-11T22:03:05Z"
 }
