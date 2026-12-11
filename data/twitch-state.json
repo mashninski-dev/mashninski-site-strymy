@@ -6,6 +6,21 @@
       "display_name": "AngryRalef",
       "history": [
         {
+          "duration_min": 204,
+          "ended_at": "2026-12-11T12:36:41Z",
+          "game": "Beyond Good & Evil",
+          "source": "vod",
+          "started_at": "2026-12-11T09:12:54Z",
+          "stream_id": "319568588391",
+          "title": "Ляцім у космас! Альбо, як атрымаецца. Beyond Good & Evil",
+          "vod": {
+            "gone": false,
+            "id": "2955489457",
+            "seen_at": "2026-12-11T12:38:19Z",
+            "url": "https://www.twitch.tv/videos/2955489457"
+          }
+        },
+        {
           "duration_min": 220,
           "ended_at": "2026-12-10T12:55:18Z",
           "game": "MOUSE: P.I. For Hire",
@@ -289,44 +304,29 @@
             "seen_at": "2026-11-16T12:58:57Z",
             "url": "https://www.twitch.tv/videos/2930382535"
           }
-        },
-        {
-          "duration_min": 224,
-          "ended_at": "2026-11-13T12:51:19Z",
-          "game": "Empire: Total War",
-          "source": "vod",
-          "started_at": "2026-11-13T09:07:05Z",
-          "stream_id": "317257768022",
-          "title": "Рэч Паспалітая ўсё яшчэ бароніцца! Empire: Total War",
-          "vod": {
-            "gone": false,
-            "id": "2927472050",
-            "seen_at": "2026-11-13T12:52:53Z",
-            "url": "https://www.twitch.tv/videos/2927472050"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 220,
-        "ended_at": "2026-12-10T12:55:18Z",
-        "game": "MOUSE: P.I. For Hire",
+        "duration_min": 204,
+        "ended_at": "2026-12-11T12:36:41Z",
+        "game": "Beyond Good & Evil",
         "source": "vod",
-        "started_at": "2026-12-10T09:15:20Z",
-        "stream_id": "317413541973",
-        "title": "Што ні гульня, паўсюль каналізацыя. MOUSE: P.I. For Hire",
+        "started_at": "2026-12-11T09:12:54Z",
+        "stream_id": "319568588391",
+        "title": "Ляцім у космас! Альбо, як атрымаецца. Beyond Good & Evil",
         "vod": {
           "gone": false,
-          "id": "2954584504",
-          "seen_at": "2026-12-10T12:57:00Z",
-          "url": "https://www.twitch.tv/videos/2954584504"
+          "id": "2955489457",
+          "seen_at": "2026-12-11T12:38:19Z",
+          "url": "https://www.twitch.tv/videos/2955489457"
         }
       },
       "live": {
-        "game": "Beyond Good & Evil",
-        "since": "2026-12-11T09:12:54Z",
-        "stream_id": "319568588391",
-        "title": "Ляцім у космас! Альбо, як атрымаецца. Beyond Good & Evil",
-        "viewers": 19
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -3910,7 +3910,7 @@
         "since": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 16
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -5977,5 +5977,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T12:30:45Z"
+  "updated_at": "2026-12-11T12:38:18Z"
 }
