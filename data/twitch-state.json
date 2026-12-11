@@ -2475,6 +2475,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 1,
+          "ended_at": "2026-12-11T17:53:06Z",
+          "game": "Ancient Cities",
+          "source": "vod",
+          "started_at": "2026-12-11T17:51:46Z",
+          "stream_id": "319763780070",
+          "title": "пераможца галасавання · беларуская мова",
+          "vod": {
+            "gone": false,
+            "id": "2955785466",
+            "seen_at": "2026-12-11T17:54:46Z",
+            "url": "https://www.twitch.tv/videos/2955785466"
+          }
+        },
+        {
           "duration_min": 76,
           "ended_at": "2026-12-09T19:03:26Z",
           "game": "The Witcher 3: Wild Hunt Remastered",
@@ -2758,44 +2773,29 @@
             "seen_at": "2026-11-07T13:19:59Z",
             "url": "https://www.twitch.tv/videos/2921986112"
           }
-        },
-        {
-          "duration_min": 210,
-          "ended_at": "2026-11-06T20:09:58Z",
-          "game": "Fear & Hunger 2: Termina",
-          "source": "vod",
-          "started_at": "2026-11-06T16:40:28Z",
-          "stream_id": "319292945766",
-          "title": "Працягваем",
-          "vod": {
-            "gone": false,
-            "id": "2921236756",
-            "seen_at": "2026-11-06T20:10:24Z",
-            "url": "https://www.twitch.tv/videos/2921236756"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 76,
-        "ended_at": "2026-12-09T19:03:26Z",
-        "game": "The Witcher 3: Wild Hunt Remastered",
+        "duration_min": 1,
+        "ended_at": "2026-12-11T17:53:06Z",
+        "game": "Ancient Cities",
         "source": "vod",
-        "started_at": "2026-12-09T17:47:16Z",
-        "stream_id": "319678592229",
-        "title": "Чыловы геймінг · перакладаю Fear and Hunger",
+        "started_at": "2026-12-11T17:51:46Z",
+        "stream_id": "319763780070",
+        "title": "пераможца галасавання · беларуская мова",
         "vod": {
           "gone": false,
-          "id": "2953954471",
-          "seen_at": "2026-12-09T19:05:05Z",
-          "url": "https://www.twitch.tv/videos/2953954471"
+          "id": "2955785466",
+          "seen_at": "2026-12-11T17:54:46Z",
+          "url": "https://www.twitch.tv/videos/2955785466"
         }
       },
       "live": {
         "game": "Ancient Cities",
-        "since": "2026-12-11T17:51:46Z",
-        "stream_id": "319763780070",
+        "since": "2026-12-11T17:53:48Z",
+        "stream_id": "319763811046",
         "title": "пераможца галасавання · беларуская мова",
-        "viewers": 0
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -5997,5 +5997,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T17:52:51Z"
+  "updated_at": "2026-12-11T17:54:45Z"
 }

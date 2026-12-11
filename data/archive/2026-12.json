@@ -702,6 +702,10 @@
     "mashninski": {
       "added_at": "2026-09-11",
       "categories": {
+        "Ancient Cities": {
+          "launches": 1,
+          "minutes": 1
+        },
         "ELDEN RING": {
           "launches": 2,
           "minutes": 246
@@ -718,9 +722,9 @@
       "display_name": "mashninski",
       "followers_end": null,
       "followers_start": 192,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,60,72,105,120,154,120,3,0],
-      "launches": 6,
-      "minutes": 650,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,60,72,105,120,155,120,3,0],
+      "launches": 7,
+      "minutes": 651,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:21:21Z",
       "sessions": [
@@ -759,6 +763,12 @@
           "ended_at": "2026-12-09T19:03:26Z",
           "started_at": "2026-12-09T17:47:16Z",
           "viewer_minutes": 522
+        },
+        {
+          "duration_min": 1,
+          "ended_at": "2026-12-11T17:53:06Z",
+          "started_at": "2026-12-11T17:51:46Z",
+          "viewer_minutes": 0
         }
       ],
       "viewer_minutes": 4339
@@ -1625,5 +1635,5 @@
       "viewer_minutes": 748
     }
   },
-  "updated_at": "2026-12-11T17:52:51Z"
+  "updated_at": "2026-12-11T17:54:45Z"
 }
