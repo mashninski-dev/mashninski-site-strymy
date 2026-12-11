@@ -88,7 +88,7 @@
       "started_at": "2026-12-09T21:16:08Z"
     },
     "f6feb357-2d5f-4492-b28d-104aa34023fb": {
-      "ended_at": null,
+      "ended_at": "2026-12-11T04:23:55Z",
       "games": [
         "The Game Awards"
       ],
@@ -255,16 +255,16 @@
           "minutes": 310
         },
         "The Game Awards": {
-          "launches": 1,
-          "minutes": 80
+          "launches": 2,
+          "minutes": 316
         }
       },
       "display_name": "Bel_Asch",
       "followers_end": null,
       "followers_start": 218,
-      "hours": [53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,97,169,178,135,129,120],
-      "launches": 8,
-      "minutes": 886,
+      "hours": [53,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,97,169,178,135,129,120],
+      "launches": 9,
+      "minutes": 1122,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-29T14:16:17Z",
       "sessions": [
@@ -315,9 +315,15 @@
           "ended_at": "2026-12-09T18:30:01Z",
           "started_at": "2026-12-09T17:02:29Z",
           "viewer_minutes": 413
+        },
+        {
+          "duration_min": 236,
+          "ended_at": "2026-12-11T04:23:07Z",
+          "started_at": "2026-12-11T00:27:08Z",
+          "viewer_minutes": 1031
         }
       ],
-      "viewer_minutes": 4161
+      "viewer_minutes": 5192
     },
     "dzed_ahey": {
       "added_at": "2026-09-11",
@@ -1150,6 +1156,14 @@
           "launches": 2,
           "minutes": 1136
         },
+        "Species: Unknown": {
+          "launches": 1,
+          "minutes": 439
+        },
+        "The Game Awards": {
+          "launches": 1,
+          "minutes": 201
+        },
         "The Witcher 3: Wild Hunt Remastered": {
           "launches": 2,
           "minutes": 966
@@ -1158,9 +1172,9 @@
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1048,
-      "hours": [420,420,420,369,302,220,180,67,0,0,0,0,0,0,0,0,0,45,60,60,94,204,353,418],
-      "launches": 7,
-      "minutes": 3631,
+      "hours": [480,480,480,429,362,280,240,89,0,0,0,0,0,0,0,0,0,45,60,60,112,264,413,478],
+      "launches": 8,
+      "minutes": 4271,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -1205,9 +1219,15 @@
           "ended_at": "2026-12-10T02:03:50Z",
           "started_at": "2026-12-09T20:01:40Z",
           "viewer_minutes": 4563
+        },
+        {
+          "duration_min": 640,
+          "ended_at": "2026-12-11T04:22:20Z",
+          "started_at": "2026-12-10T17:41:50Z",
+          "viewer_minutes": 8046
         }
       ],
-      "viewer_minutes": 47694
+      "viewer_minutes": 55740
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -1571,5 +1591,5 @@
       "viewer_minutes": 731
     }
   },
-  "updated_at": "2026-12-11T04:22:22Z"
+  "updated_at": "2026-12-11T04:23:55Z"
 }

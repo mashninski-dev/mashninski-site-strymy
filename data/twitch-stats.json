@@ -216,7 +216,7 @@
       "started_at": "2026-12-09T21:16:08Z"
     },
     "f6feb357-2d5f-4492-b28d-104aa34023fb": {
-      "ended_at": null,
+      "ended_at": "2026-12-11T04:23:55Z",
       "games": [
         "The Game Awards"
       ],
@@ -1024,20 +1024,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Game Awards",
-            "sec": 14114
-          }
-        ],
-        "hours_sec": [0,0,0,1972,3600,3600,3600,1342,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-11T04:22:22Z",
-        "started_at": "2026-12-11T00:27:08Z",
-        "stream_id": "319566411623",
-        "viewer_sec": 61802,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1078,17 +1065,30 @@
               "minutes": 310
             },
             "The Game Awards": {
-              "launches": 1,
-              "minutes": 80
+              "launches": 2,
+              "minutes": 316
             }
           },
-          "hours": [53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,97,169,178,135,129,120],
-          "launches": 8,
-          "minutes": 886,
-          "viewer_minutes": 4161
+          "hours": [53,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,97,169,178,135,129,120],
+          "launches": 9,
+          "minutes": 1122,
+          "viewer_minutes": 5192
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Game Awards",
+              "minutes": 236
+            }
+          ],
+          "ended_at": "2026-12-11T04:23:07Z",
+          "hours": [0,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-11T00:27:08Z",
+          "viewer_minutes": 1031,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -4423,14 +4423,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 72018
+            "sec": 72111
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,1342,0,0,0,2276,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-11T04:22:22Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,1435,0,0,0,2276,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-11T04:23:55Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 91895,
+        "viewer_sec": 91988,
         "viewers": 1
       },
       "monthly": {
@@ -5138,24 +5138,7 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Species: Unknown",
-            "sec": 26327
-          },
-          {
-            "game": "The Game Awards",
-            "sec": 12105
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,1342,0,0,0,0,0,0,0,0,0,0,0,0,1090,3600,3600,3600],
-        "last_seen_at": "2026-12-11T04:22:22Z",
-        "started_at": "2026-12-10T17:41:50Z",
-        "stream_id": "319690911845",
-        "viewer_sec": 482810,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5243,18 +5226,43 @@
               "launches": 2,
               "minutes": 1136
             },
+            "Species: Unknown": {
+              "launches": 1,
+              "minutes": 439
+            },
+            "The Game Awards": {
+              "launches": 1,
+              "minutes": 201
+            },
             "The Witcher 3: Wild Hunt Remastered": {
               "launches": 2,
               "minutes": 966
             }
           },
-          "hours": [420,420,420,369,302,220,180,67,0,0,0,0,0,0,0,0,0,45,60,60,94,204,353,418],
-          "launches": 7,
-          "minutes": 3631,
-          "viewer_minutes": 47694
+          "hours": [480,480,480,429,362,280,240,89,0,0,0,0,0,0,0,0,0,45,60,60,112,264,413,478],
+          "launches": 8,
+          "minutes": 4271,
+          "viewer_minutes": 55740
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Species: Unknown",
+              "minutes": 439
+            },
+            {
+              "game": "The Game Awards",
+              "minutes": 201
+            }
+          ],
+          "ended_at": "2026-12-11T04:22:20Z",
+          "hours": [60,60,60,60,60,60,60,22,0,0,0,0,0,0,0,0,0,0,0,0,18,60,60,60],
+          "started_at": "2026-12-10T17:41:50Z",
+          "viewer_minutes": 8046,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -7778,6 +7786,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-11T04:22:22Z",
+  "updated_at": "2026-12-11T04:23:55Z",
   "viewers_since": "2026-11-02"
 }
