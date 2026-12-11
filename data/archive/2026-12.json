@@ -377,16 +377,16 @@
           "minutes": 424
         },
         "The Witcher 3: Wild Hunt Remastered": {
-          "launches": 1,
-          "minutes": 178
+          "launches": 2,
+          "minutes": 392
         }
       },
       "display_name": "DzedMaksim",
       "followers_end": null,
       "followers_start": 257,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,156,300,300,246,20,0,0,0,0,8,60,60,6],
-      "launches": 6,
-      "minutes": 1158,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,198,360,360,298,20,0,0,0,0,8,60,60,6],
+      "launches": 7,
+      "minutes": 1372,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T12:02:34Z",
       "sessions": [
@@ -425,9 +425,15 @@
           "ended_at": "2026-12-10T20:06:25Z",
           "started_at": "2026-12-10T17:51:45Z",
           "viewer_minutes": 227
+        },
+        {
+          "duration_min": 214,
+          "ended_at": "2026-12-11T11:52:16Z",
+          "started_at": "2026-12-11T08:18:00Z",
+          "viewer_minutes": 991
         }
       ],
-      "viewer_minutes": 7974
+      "viewer_minutes": 8965
     },
     "evildive": {
       "added_at": "2026-09-11",
@@ -1591,5 +1597,5 @@
       "viewer_minutes": 731
     }
   },
-  "updated_at": "2026-12-11T04:23:55Z"
+  "updated_at": "2026-12-11T11:53:57Z"
 }

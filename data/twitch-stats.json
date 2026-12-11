@@ -319,14 +319,14 @@
         "categories": [
           {
             "game": "Beyond Good & Evil",
-            "sec": 9472
+            "sec": 9663
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2826,3600,3046,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-11T11:50:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2826,3600,3237,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-11T11:53:57Z",
         "started_at": "2026-12-11T09:12:54Z",
         "stream_id": "319568588391",
-        "viewer_sec": 135659,
+        "viewer_sec": 139097,
         "viewers": 18
       },
       "monthly": {
@@ -1509,20 +1509,7 @@
           "2026-12-01": 257
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 12766
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2520,3600,3600,3046,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-11T11:50:46Z",
-        "started_at": "2026-12-11T08:18:00Z",
-        "stream_id": "319568288103",
-        "viewer_sec": 58971,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1575,17 +1562,30 @@
               "minutes": 424
             },
             "The Witcher 3: Wild Hunt Remastered": {
-              "launches": 1,
-              "minutes": 178
+              "launches": 2,
+              "minutes": 392
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,156,300,300,246,20,0,0,0,0,8,60,60,6],
-          "launches": 6,
-          "minutes": 1158,
-          "viewer_minutes": 7974
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,198,360,360,298,20,0,0,0,0,8,60,60,6],
+          "launches": 7,
+          "minutes": 1372,
+          "viewer_minutes": 8965
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Witcher 3: Wild Hunt Remastered",
+              "minutes": 214
+            }
+          ],
+          "ended_at": "2026-12-11T11:52:16Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,42,60,60,52,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-11T08:18:00Z",
+          "viewer_minutes": 991,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -1873,15 +1873,15 @@
         "categories": [
           {
             "game": "The Outlast Trials",
-            "sec": 2062
+            "sec": 2253
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2062,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-11T11:50:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2253,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-11T11:53:57Z",
         "started_at": "2026-12-11T11:16:24Z",
         "stream_id": "319759574758",
-        "viewer_sec": 4012,
-        "viewers": 4
+        "viewer_sec": 4680,
+        "viewers": 3
       },
       "monthly": {
         "2026-12": {
@@ -4462,14 +4462,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 98922
+            "sec": 99113
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5876,7200,7200,6646,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-11T11:50:46Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5876,7200,7200,6837,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-11T11:53:57Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 122609,
+        "viewer_sec": 122800,
         "viewers": 1
       },
       "monthly": {
@@ -7825,6 +7825,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-11T11:50:46Z",
+  "updated_at": "2026-12-11T11:53:57Z",
   "viewers_since": "2026-11-02"
 }
