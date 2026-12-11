@@ -754,15 +754,15 @@
         "categories": [
           {
             "game": "Tropico 6",
-            "sec": 5893
+            "sec": 6163
           }
         ],
-        "hours_sec": [39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2254,3600],
-        "last_seen_at": "2026-12-11T21:00:39Z",
+        "hours_sec": [309,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2254,3600],
+        "last_seen_at": "2026-12-11T21:05:09Z",
         "started_at": "2026-12-11T19:22:26Z",
         "stream_id": "319765381990",
-        "viewer_sec": 19272,
-        "viewers": 6
+        "viewer_sec": 20757,
+        "viewers": 5
       },
       "monthly": {
         "2026-11": {
@@ -1041,15 +1041,15 @@
         "categories": [
           {
             "game": "Resident Evil Code: Veronica X HD",
-            "sec": 11126
+            "sec": 11396
           }
         ],
-        "hours_sec": [39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,287,3600,3600,3600],
-        "last_seen_at": "2026-12-11T21:00:39Z",
+        "hours_sec": [309,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,287,3600,3600,3600],
+        "last_seen_at": "2026-12-11T21:05:09Z",
         "started_at": "2026-12-11T17:55:13Z",
         "stream_id": "319703830373",
-        "viewer_sec": 36427,
-        "viewers": 4
+        "viewer_sec": 37642,
+        "viewers": 5
       },
       "monthly": {
         "2026-11": {
@@ -3218,20 +3218,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Hollow Knight: Silksong",
-            "sec": 10794
-          }
-        ],
-        "hours_sec": [39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3555,3600,3600],
-        "last_seen_at": "2026-12-11T21:00:39Z",
-        "started_at": "2026-12-11T18:00:45Z",
-        "stream_id": "319703958501",
-        "viewer_sec": 34119,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3319,6 +3306,10 @@
               "launches": 2,
               "minutes": 267
             },
+            "Hollow Knight: Silksong": {
+              "launches": 1,
+              "minutes": 183
+            },
             "Human: Fall Flat": {
               "launches": 1,
               "minutes": 36
@@ -3348,13 +3339,26 @@
               "minutes": 238
             }
           },
-          "hours": [63,0,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,22,374,468,330],
-          "launches": 9,
-          "minutes": 1490,
-          "viewer_minutes": 6491
+          "hours": [66,0,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,22,433,528,390],
+          "launches": 10,
+          "minutes": 1673,
+          "viewer_minutes": 7062
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Hollow Knight: Silksong",
+              "minutes": 183
+            }
+          ],
+          "ended_at": "2026-12-11T21:03:28Z",
+          "hours": [3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,60,60],
+          "started_at": "2026-12-11T18:00:45Z",
+          "viewer_minutes": 571,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -3998,20 +4002,7 @@
           "2026-12-01": 313
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Art",
-            "sec": 7250
-          }
-        ],
-        "hours_sec": [39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,3600,3600],
-        "last_seen_at": "2026-12-11T21:00:39Z",
-        "started_at": "2026-12-11T18:59:49Z",
-        "stream_id": "319705086053",
-        "viewer_sec": 56649,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4052,8 +4043,8 @@
         "2026-12": {
           "categories": {
             "Art": {
-              "launches": 7,
-              "minutes": 921
+              "launches": 8,
+              "minutes": 1046
             },
             "Darkness Under My Bed": {
               "launches": 2,
@@ -4064,13 +4055,26 @@
               "minutes": 129
             }
           },
-          "hours": [111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,10,536,540],
-          "launches": 10,
-          "minutes": 1334,
-          "viewer_minutes": 12797
+          "hours": [115,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,10,596,600],
+          "launches": 11,
+          "minutes": 1459,
+          "viewer_minutes": 13768
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Art",
+              "minutes": 125
+            }
+          ],
+          "ended_at": "2026-12-11T21:04:23Z",
+          "hours": [4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,60],
+          "started_at": "2026-12-11T18:59:49Z",
+          "viewer_minutes": 971,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -4531,14 +4535,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 131915
+            "sec": 132185
           }
         ],
-        "hours_sec": [3639,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5876,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-11T21:00:39Z",
+        "hours_sec": [3909,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5876,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-11T21:05:09Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 175940,
+        "viewer_sec": 176210,
         "viewers": 1
       },
       "monthly": {
@@ -5250,14 +5254,14 @@
         "categories": [
           {
             "game": "Demonologist",
-            "sec": 2059
+            "sec": 2329
           }
         ],
-        "hours_sec": [39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2020],
-        "last_seen_at": "2026-12-11T21:00:39Z",
+        "hours_sec": [309,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2020],
+        "last_seen_at": "2026-12-11T21:05:09Z",
         "started_at": "2026-12-11T20:26:20Z",
         "stream_id": "319576819815",
-        "viewer_sec": 9800,
+        "viewer_sec": 14660,
         "viewers": 18
       },
       "monthly": {
@@ -7947,6 +7951,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-11T21:00:39Z",
+  "updated_at": "2026-12-11T21:05:09Z",
   "viewers_since": "2026-11-02"
 }

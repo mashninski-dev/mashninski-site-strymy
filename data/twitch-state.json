@@ -658,7 +658,7 @@
         "since": "2026-12-11T19:22:26Z",
         "stream_id": "319765381990",
         "title": "Будуем Свабоду з калючым дротам ды вышкамі з аўтаматчыкамі))",
-        "viewers": 6
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -985,7 +985,7 @@
         "since": "2026-12-11T17:55:13Z",
         "stream_id": "319703830373",
         "title": "Вэскер шмэскер атрымае па дупе 🥾 | Resident Evil Code: Veronica X",
-        "viewers": 4
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -2807,6 +2807,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 183,
+          "ended_at": "2026-12-11T21:03:28Z",
+          "game": "Hollow Knight: Silksong",
+          "source": "vod",
+          "started_at": "2026-12-11T18:00:45Z",
+          "stream_id": "319703958501",
+          "title": "[BLR] Хтось сказаў Сілксонг?",
+          "vod": {
+            "gone": false,
+            "id": "2955794422",
+            "seen_at": "2026-12-11T21:05:10Z",
+            "url": "https://www.twitch.tv/videos/2955794422"
+          }
+        },
+        {
           "duration_min": 234,
           "ended_at": "2026-12-11T04:20:05Z",
           "game": "The Game Awards",
@@ -3090,44 +3105,29 @@
             "seen_at": "2026-11-19T21:22:43Z",
             "url": "https://www.twitch.tv/videos/2933966112"
           }
-        },
-        {
-          "duration_min": 176,
-          "ended_at": "2026-11-18T20:51:41Z",
-          "game": "Grand Theft Auto: Vice City - The Definitive Edition",
-          "source": "vod",
-          "started_at": "2026-11-18T17:55:56Z",
-          "stream_id": "319262289511",
-          "title": "[BLR] Уступаем у новую эпоху GTA VI. Спідранім GTA VIce city",
-          "vod": {
-            "gone": false,
-            "id": "2932532423",
-            "seen_at": "2026-11-18T20:53:21Z",
-            "url": "https://www.twitch.tv/videos/2932532423"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 234,
-        "ended_at": "2026-12-11T04:20:05Z",
-        "game": "The Game Awards",
+        "duration_min": 183,
+        "ended_at": "2026-12-11T21:03:28Z",
+        "game": "Hollow Knight: Silksong",
         "source": "vod",
-        "started_at": "2026-12-11T00:26:33Z",
-        "stream_id": "319696066149",
-        "title": "[BLR] Гядзім TGA разам",
+        "started_at": "2026-12-11T18:00:45Z",
+        "stream_id": "319703958501",
+        "title": "[BLR] Хтось сказаў Сілксонг?",
         "vod": {
           "gone": false,
-          "id": "2955198592",
-          "seen_at": "2026-12-11T04:22:23Z",
-          "url": "https://www.twitch.tv/videos/2955198592"
+          "id": "2955794422",
+          "seen_at": "2026-12-11T21:05:10Z",
+          "url": "https://www.twitch.tv/videos/2955794422"
         }
       },
       "live": {
-        "game": "Hollow Knight: Silksong",
-        "since": "2026-12-11T18:00:45Z",
-        "stream_id": "319703958501",
-        "title": "[BLR] Хтось сказаў Сілксонг?",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3382,6 +3382,21 @@
       "description": "За творчасць без ші-гаўна. Штодзённыя мастацкія стрымы, па выхадных - гульні.",
       "display_name": "Nine_Ravens_Cemetery",
       "history": [
+        {
+          "duration_min": 125,
+          "ended_at": "2026-12-11T21:04:23Z",
+          "game": "Art",
+          "source": "vod",
+          "started_at": "2026-12-11T18:59:49Z",
+          "stream_id": "319705086053",
+          "title": "Пятнішка",
+          "vod": {
+            "gone": false,
+            "id": "2955848438",
+            "seen_at": "2026-12-11T21:05:10Z",
+            "url": "https://www.twitch.tv/videos/2955848438"
+          }
+        },
         {
           "duration_min": 129,
           "ended_at": "2026-12-10T21:10:38Z",
@@ -3666,44 +3681,29 @@
             "seen_at": "2026-11-22T21:20:38Z",
             "url": "https://www.twitch.tv/videos/2937576012"
           }
-        },
-        {
-          "duration_min": 222,
-          "ended_at": "2026-11-21T22:07:55Z",
-          "game": "STAR WARS: Galactic Racer",
-          "source": "vod",
-          "started_at": "2026-11-21T18:25:43Z",
-          "stream_id": "317322459094",
-          "title": "Хайповая навінка, спартыўны сімулятар",
-          "vod": {
-            "gone": false,
-            "id": "2936385234",
-            "seen_at": "2026-11-21T22:09:41Z",
-            "url": "https://www.twitch.tv/videos/2936385234"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 129,
-        "ended_at": "2026-12-10T21:10:38Z",
-        "game": "Just Chatting",
+        "duration_min": 125,
+        "ended_at": "2026-12-11T21:04:23Z",
+        "game": "Art",
         "source": "vod",
-        "started_at": "2026-12-10T19:01:58Z",
-        "stream_id": "317417800533",
-        "title": "Джонні Мнемонік",
+        "started_at": "2026-12-11T18:59:49Z",
+        "stream_id": "319705086053",
+        "title": "Пятнішка",
         "vod": {
           "gone": false,
-          "id": "2954928591",
-          "seen_at": "2026-12-10T21:12:26Z",
-          "url": "https://www.twitch.tv/videos/2954928591"
+          "id": "2955848438",
+          "seen_at": "2026-12-11T21:05:10Z",
+          "url": "https://www.twitch.tv/videos/2955848438"
         }
       },
       "live": {
-        "game": "Art",
-        "since": "2026-12-11T18:59:49Z",
-        "stream_id": "319705086053",
-        "title": "Пятнішка",
-        "viewers": 7
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5997,5 +5997,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T21:00:39Z"
+  "updated_at": "2026-12-11T21:05:09Z"
 }

@@ -796,6 +796,10 @@
           "launches": 2,
           "minutes": 267
         },
+        "Hollow Knight: Silksong": {
+          "launches": 1,
+          "minutes": 183
+        },
         "Human: Fall Flat": {
           "launches": 1,
           "minutes": 36
@@ -828,9 +832,9 @@
       "display_name": "Mihas_Gareza",
       "followers_end": null,
       "followers_start": 206,
-      "hours": [63,0,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,22,374,468,330],
-      "launches": 9,
-      "minutes": 1490,
+      "hours": [66,0,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,22,433,528,390],
+      "launches": 10,
+      "minutes": 1673,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:22:17Z",
       "sessions": [
@@ -887,9 +891,15 @@
           "ended_at": "2026-12-11T04:20:05Z",
           "started_at": "2026-12-11T00:26:33Z",
           "viewer_minutes": 443
+        },
+        {
+          "duration_min": 183,
+          "ended_at": "2026-12-11T21:03:28Z",
+          "started_at": "2026-12-11T18:00:45Z",
+          "viewer_minutes": 571
         }
       ],
-      "viewer_minutes": 6491
+      "viewer_minutes": 7062
     },
     "ms_bahiema": {
       "added_at": "2026-09-11",
@@ -947,8 +957,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Art": {
-          "launches": 7,
-          "minutes": 921
+          "launches": 8,
+          "minutes": 1046
         },
         "Darkness Under My Bed": {
           "launches": 2,
@@ -962,9 +972,9 @@
       "display_name": "Nine_Ravens_Cemetery",
       "followers_end": null,
       "followers_start": 313,
-      "hours": [111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,10,536,540],
-      "launches": 10,
-      "minutes": 1334,
+      "hours": [115,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,10,596,600],
+      "launches": 11,
+      "minutes": 1459,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:06:12Z",
       "sessions": [
@@ -1027,9 +1037,15 @@
           "ended_at": "2026-12-10T21:10:38Z",
           "started_at": "2026-12-10T19:01:58Z",
           "viewer_minutes": 1318
+        },
+        {
+          "duration_min": 125,
+          "ended_at": "2026-12-11T21:04:23Z",
+          "started_at": "2026-12-11T18:59:49Z",
+          "viewer_minutes": 971
         }
       ],
-      "viewer_minutes": 12797
+      "viewer_minutes": 13768
     },
     "radyjo_holas": {
       "added_at": "2026-09-11",
@@ -1659,5 +1675,5 @@
       "viewer_minutes": 821
     }
   },
-  "updated_at": "2026-12-11T20:57:24Z"
+  "updated_at": "2026-12-11T21:05:09Z"
 }
