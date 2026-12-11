@@ -980,7 +980,7 @@
         "since": "2026-12-11T00:27:08Z",
         "stream_id": "319566411623",
         "title": "Гульнявы Оскар без iнтрыгi 🤷‍♀️ | The Game Awards 2026",
-        "viewers": 2
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -2787,6 +2787,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 234,
+          "ended_at": "2026-12-11T04:20:05Z",
+          "game": "The Game Awards",
+          "source": "vod",
+          "started_at": "2026-12-11T00:26:33Z",
+          "stream_id": "319696066149",
+          "title": "[BLR] Гядзім TGA разам",
+          "vod": {
+            "gone": false,
+            "id": "2955198592",
+            "seen_at": "2026-12-11T04:22:23Z",
+            "url": "https://www.twitch.tv/videos/2955198592"
+          }
+        },
+        {
           "duration_min": 143,
           "ended_at": "2026-12-10T20:35:26Z",
           "game": "Twisted Metal III",
@@ -3070,44 +3085,29 @@
             "seen_at": "2026-11-18T20:53:21Z",
             "url": "https://www.twitch.tv/videos/2932532423"
           }
-        },
-        {
-          "duration_min": 206,
-          "ended_at": "2026-11-17T21:31:00Z",
-          "game": "Poppy Playtime: Chapter 2 - Fly in a Web",
-          "source": "vod",
-          "started_at": "2026-11-17T18:05:09Z",
-          "stream_id": "319440362214",
-          "title": "[BLR] Індзі аўторак. Робім платыну ў Хагі Вагі 2.",
-          "vod": {
-            "gone": false,
-            "id": "2931564119",
-            "seen_at": "2026-11-17T21:32:42Z",
-            "url": "https://www.twitch.tv/videos/2931564119"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 143,
-        "ended_at": "2026-12-10T20:35:26Z",
-        "game": "Twisted Metal III",
+        "duration_min": 234,
+        "ended_at": "2026-12-11T04:20:05Z",
+        "game": "The Game Awards",
         "source": "vod",
-        "started_at": "2026-12-10T18:12:16Z",
-        "stream_id": "317417305941",
-        "title": "[BLR] Рэтра чацвер. Гнуты метал 3",
+        "started_at": "2026-12-11T00:26:33Z",
+        "stream_id": "319696066149",
+        "title": "[BLR] Гядзім TGA разам",
         "vod": {
           "gone": false,
-          "id": "2954887007",
-          "seen_at": "2026-12-10T20:37:06Z",
-          "url": "https://www.twitch.tv/videos/2954887007"
+          "id": "2955198592",
+          "seen_at": "2026-12-11T04:22:23Z",
+          "url": "https://www.twitch.tv/videos/2955198592"
         }
       },
       "live": {
-        "game": "The Game Awards",
-        "since": "2026-12-11T00:26:33Z",
-        "stream_id": "319696066149",
-        "title": "[BLR] Гядзім TGA разам",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4569,7 +4569,7 @@
         "since": "2026-12-10T17:41:50Z",
         "stream_id": "319690911845",
         "title": "ГТА эвордс DROPS on від Іринка подруга",
-        "viewers": 9
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5977,5 +5977,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T04:20:41Z"
+  "updated_at": "2026-12-11T04:22:22Z"
 }
