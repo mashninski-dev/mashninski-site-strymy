@@ -103,6 +103,11 @@
           "id": "890636706",
           "login": "mihas_gareza",
           "name": "Mihas_Gareza"
+        },
+        {
+          "id": "694310267",
+          "login": "shagrael_by",
+          "name": "ShagraeL_BY"
         }
       ],
       "started_at": "2026-12-11T00:30:38Z"
@@ -1550,5 +1555,5 @@
       "viewer_minutes": 731
     }
   },
-  "updated_at": "2026-12-11T00:30:47Z"
+  "updated_at": "2026-12-11T01:00:37Z"
 }
