@@ -976,11 +976,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "The Game Awards",
+        "since": "2026-12-11T00:27:08Z",
+        "stream_id": "319566411623",
+        "title": "Гульнявы Оскар без iнтрыгi 🤷‍♀️ | The Game Awards 2026",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -1949,7 +1949,7 @@
         "since": "2026-12-10T23:55:12Z",
         "stream_id": "318063811063",
         "title": "#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 3
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -5977,5 +5977,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T00:26:59Z"
+  "updated_at": "2026-12-11T00:27:40Z"
 }
