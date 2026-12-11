@@ -980,7 +980,7 @@
         "since": "2026-12-11T00:27:08Z",
         "stream_id": "319566411623",
         "title": "Гульнявы Оскар без iнтрыгi 🤷‍♀️ | The Game Awards 2026",
-        "viewers": 7
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -1734,6 +1734,16 @@
       "display_name": "Kryvichanka",
       "history": [
         {
+          "duration_min": 128,
+          "ended_at": "2026-12-11T02:03:14Z",
+          "game": "Stardew Valley",
+          "source": "observed",
+          "started_at": "2026-12-10T23:55:12Z",
+          "stream_id": "318063811063",
+          "title": "#Hot cakes🦫🦫🦫 часінку",
+          "vod": null
+        },
+        {
           "duration_min": 110,
           "ended_at": "2026-12-10T05:47:30Z",
           "game": "Stardew Valley",
@@ -1922,34 +1932,24 @@
           "stream_id": "319684674135",
           "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
           "vod": null
-        },
-        {
-          "duration_min": 131,
-          "ended_at": "2026-10-23T22:38:30Z",
-          "game": "Assassin's Creed Shadows",
-          "source": "observed",
-          "started_at": "2026-10-23T20:27:04Z",
-          "stream_id": "317724039287",
-          "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 110,
-        "ended_at": "2026-12-10T05:47:30Z",
+        "duration_min": 128,
+        "ended_at": "2026-12-11T02:03:14Z",
         "game": "Stardew Valley",
         "source": "observed",
-        "started_at": "2026-12-10T03:57:37Z",
-        "stream_id": "318830332632",
+        "started_at": "2026-12-10T23:55:12Z",
+        "stream_id": "318063811063",
         "title": "#Hot cakes🦫🦫🦫 часінку",
         "vod": null
       },
       "live": {
-        "game": "Stardew Valley",
-        "since": "2026-12-10T23:55:12Z",
-        "stream_id": "318063811063",
-        "title": "#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 2
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -5977,5 +5977,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T02:00:51Z"
+  "updated_at": "2026-12-11T02:03:14Z"
 }
