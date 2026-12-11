@@ -658,7 +658,7 @@
         "since": "2026-12-11T19:22:26Z",
         "stream_id": "319765381990",
         "title": "Будуем Свабоду з калючым дротам ды вышкамі з аўтаматчыкамі))",
-        "viewers": 5
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -669,6 +669,21 @@
       "description": "Ты не нічога не бачыў/ла.",
       "display_name": "Bel_Asch",
       "history": [
+        {
+          "duration_min": 196,
+          "ended_at": "2026-12-11T21:11:26Z",
+          "game": "Resident Evil Code: Veronica X HD",
+          "source": "vod",
+          "started_at": "2026-12-11T17:55:13Z",
+          "stream_id": "319703830373",
+          "title": "Вэскер шмэскер атрымае па дупе 🥾 | Resident Evil Code: Veronica X",
+          "vod": {
+            "gone": false,
+            "id": "2955788368",
+            "seen_at": "2026-12-11T21:12:59Z",
+            "url": "https://www.twitch.tv/videos/2955788368"
+          }
+        },
         {
           "duration_min": 1,
           "ended_at": "2026-12-11T17:51:21Z",
@@ -953,39 +968,29 @@
             "seen_at": "2026-11-05T19:20:33Z",
             "url": "https://www.twitch.tv/videos/2920400996"
           }
-        },
-        {
-          "duration_min": 135,
-          "ended_at": "2026-10-31T20:47:26Z",
-          "game": "Just Chatting",
-          "source": "observed",
-          "started_at": "2026-10-31T18:32:23Z",
-          "stream_id": "319157747045",
-          "title": "Хэллоўінаўскі кінпрагляд 🎃 | «Зброя» 2025",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 1,
-        "ended_at": "2026-12-11T17:51:21Z",
+        "duration_min": 196,
+        "ended_at": "2026-12-11T21:11:26Z",
         "game": "Resident Evil Code: Veronica X HD",
         "source": "vod",
-        "started_at": "2026-12-11T17:50:02Z",
-        "stream_id": "319763746918",
-        "title": "Stream via RTMP (OBS, Vmix, Zoom) with Restream",
+        "started_at": "2026-12-11T17:55:13Z",
+        "stream_id": "319703830373",
+        "title": "Вэскер шмэскер атрымае па дупе 🥾 | Resident Evil Code: Veronica X",
         "vod": {
           "gone": false,
-          "id": "2955783993",
-          "seen_at": "2026-12-11T17:52:51Z",
-          "url": "https://www.twitch.tv/videos/2955783993"
+          "id": "2955788368",
+          "seen_at": "2026-12-11T21:12:59Z",
+          "url": "https://www.twitch.tv/videos/2955788368"
         }
       },
       "live": {
-        "game": "Resident Evil Code: Veronica X HD",
-        "since": "2026-12-11T17:55:13Z",
-        "stream_id": "319703830373",
-        "title": "Вэскер шмэскер атрымае па дупе 🥾 | Resident Evil Code: Veronica X",
-        "viewers": 10
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -5997,5 +6002,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T21:10:50Z"
+  "updated_at": "2026-12-11T21:12:58Z"
 }

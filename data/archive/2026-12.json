@@ -261,8 +261,8 @@
           "minutes": 496
         },
         "Resident Evil Code: Veronica X HD": {
-          "launches": 3,
-          "minutes": 311
+          "launches": 4,
+          "minutes": 507
         },
         "The Game Awards": {
           "launches": 2,
@@ -272,9 +272,9 @@
       "display_name": "Bel_Asch",
       "followers_end": null,
       "followers_start": 218,
-      "hours": [53,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,97,169,179,135,129,120],
-      "launches": 10,
-      "minutes": 1123,
+      "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,97,169,184,195,189,180],
+      "launches": 11,
+      "minutes": 1319,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-29T14:16:17Z",
       "sessions": [
@@ -337,9 +337,15 @@
           "ended_at": "2026-12-11T17:51:21Z",
           "started_at": "2026-12-11T17:50:02Z",
           "viewer_minutes": 0
+        },
+        {
+          "duration_min": 196,
+          "ended_at": "2026-12-11T21:11:26Z",
+          "started_at": "2026-12-11T17:55:13Z",
+          "viewer_minutes": 673
         }
       ],
-      "viewer_minutes": 5192
+      "viewer_minutes": 5865
     },
     "dzed_ahey": {
       "added_at": "2026-09-11",
@@ -1675,5 +1681,5 @@
       "viewer_minutes": 821
     }
   },
-  "updated_at": "2026-12-11T21:05:09Z"
+  "updated_at": "2026-12-11T21:12:58Z"
 }
