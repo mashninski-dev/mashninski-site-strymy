@@ -1024,20 +1024,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Resident Evil Code: Veronica X HD",
-            "sec": 51
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,51,0,0,0],
-        "last_seen_at": "2026-12-11T17:50:53Z",
-        "started_at": "2026-12-11T17:50:02Z",
-        "stream_id": "319763746918",
-        "viewer_sec": 0,
-        "viewers": 0
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1074,21 +1061,34 @@
               "minutes": 496
             },
             "Resident Evil Code: Veronica X HD": {
-              "launches": 2,
-              "minutes": 310
+              "launches": 3,
+              "minutes": 311
             },
             "The Game Awards": {
               "launches": 2,
               "minutes": 316
             }
           },
-          "hours": [53,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,97,169,178,135,129,120],
-          "launches": 9,
-          "minutes": 1122,
+          "hours": [53,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,97,169,179,135,129,120],
+          "launches": 10,
+          "minutes": 1123,
           "viewer_minutes": 5192
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Resident Evil Code: Veronica X HD",
+              "minutes": 1
+            }
+          ],
+          "ended_at": "2026-12-11T17:51:21Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],
+          "started_at": "2026-12-11T17:50:02Z",
+          "viewer_minutes": 0,
+          "viewers_last": 0
+        },
         {
           "categories": [
             {
@@ -2119,15 +2119,15 @@
         "categories": [
           {
             "game": "Stardew Valley",
-            "sec": 762
+            "sec": 880
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,762,0,0,0],
-        "last_seen_at": "2026-12-11T17:50:53Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,880,0,0,0],
+        "last_seen_at": "2026-12-11T17:52:51Z",
         "started_at": "2026-12-11T17:38:11Z",
         "stream_id": "318069219831",
-        "viewer_sec": 1617,
-        "viewers": 4
+        "viewer_sec": 2148,
+        "viewers": 5
       },
       "monthly": {
         "2026-11": {
@@ -2824,7 +2824,20 @@
           "2026-12-01": 192
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Ancient Cities",
+            "sec": 65
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65,0,0,0],
+        "last_seen_at": "2026-12-11T17:52:51Z",
+        "started_at": "2026-12-11T17:51:46Z",
+        "stream_id": "319763780070",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4449,14 +4462,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 120529
+            "sec": 120647
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5876,7200,7200,7200,7200,7200,7200,7200,7200,6653,3600,3600,3600],
-        "last_seen_at": "2026-12-11T17:50:53Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5876,7200,7200,7200,7200,7200,7200,7200,7200,6771,3600,3600,3600],
+        "last_seen_at": "2026-12-11T17:52:51Z",
         "started_at": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
-        "viewer_sec": 164554,
+        "viewer_sec": 164672,
         "viewers": 1
       },
       "monthly": {
@@ -7434,14 +7447,14 @@
         "categories": [
           {
             "game": "Escape from Tarkov",
-            "sec": 1630
+            "sec": 1748
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1630,0,0,0],
-        "last_seen_at": "2026-12-11T17:50:53Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1748,0,0,0],
+        "last_seen_at": "2026-12-11T17:52:51Z",
         "started_at": "2026-12-11T17:23:43Z",
         "stream_id": "319703274085",
-        "viewer_sec": 1630,
+        "viewer_sec": 1748,
         "viewers": 1
       },
       "monthly": {
@@ -7838,6 +7851,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-11T17:50:53Z",
+  "updated_at": "2026-12-11T17:52:51Z",
   "viewers_since": "2026-11-02"
 }

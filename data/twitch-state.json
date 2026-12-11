@@ -670,6 +670,21 @@
       "display_name": "Bel_Asch",
       "history": [
         {
+          "duration_min": 1,
+          "ended_at": "2026-12-11T17:51:21Z",
+          "game": "Resident Evil Code: Veronica X HD",
+          "source": "vod",
+          "started_at": "2026-12-11T17:50:02Z",
+          "stream_id": "319763746918",
+          "title": "Stream via RTMP (OBS, Vmix, Zoom) with Restream",
+          "vod": {
+            "gone": false,
+            "id": "2955783993",
+            "seen_at": "2026-12-11T17:52:51Z",
+            "url": "https://www.twitch.tv/videos/2955783993"
+          }
+        },
+        {
           "duration_min": 236,
           "ended_at": "2026-12-11T04:23:07Z",
           "game": "The Game Awards",
@@ -948,39 +963,29 @@
           "stream_id": "319157747045",
           "title": "Хэллоўінаўскі кінпрагляд 🎃 | «Зброя» 2025",
           "vod": null
-        },
-        {
-          "duration_min": 5,
-          "ended_at": "2026-10-31T18:32:23Z",
-          "game": "Just Chatting",
-          "source": "observed",
-          "started_at": "2026-10-31T18:27:49Z",
-          "stream_id": "319157680741",
-          "title": "Хэллоўінаўскі кінпрагляд 🎃 | «Зброя» 2025",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 236,
-        "ended_at": "2026-12-11T04:23:07Z",
-        "game": "The Game Awards",
+        "duration_min": 1,
+        "ended_at": "2026-12-11T17:51:21Z",
+        "game": "Resident Evil Code: Veronica X HD",
         "source": "vod",
-        "started_at": "2026-12-11T00:27:08Z",
-        "stream_id": "319566411623",
-        "title": "Гульнявы Оскар без iнтрыгi 🤷‍♀️ | The Game Awards 2026",
+        "started_at": "2026-12-11T17:50:02Z",
+        "stream_id": "319763746918",
+        "title": "Stream via RTMP (OBS, Vmix, Zoom) with Restream",
         "vod": {
           "gone": false,
-          "id": "2955199294",
-          "seen_at": "2026-12-11T04:23:56Z",
-          "url": "https://www.twitch.tv/videos/2955199294"
+          "id": "2955783993",
+          "seen_at": "2026-12-11T17:52:51Z",
+          "url": "https://www.twitch.tv/videos/2955783993"
         }
       },
       "live": {
-        "game": "Resident Evil Code: Veronica X HD",
-        "since": "2026-12-11T17:50:02Z",
-        "stream_id": "319763746918",
-        "title": "Stream via RTMP (OBS, Vmix, Zoom) with Restream",
-        "viewers": 0
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -1964,7 +1969,7 @@
         "since": "2026-12-11T17:38:11Z",
         "stream_id": "318069219831",
         "title": "#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 4
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -2786,11 +2791,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Ancient Cities",
+        "since": "2026-12-11T17:51:46Z",
+        "stream_id": "319763780070",
+        "title": "пераможца галасавання · беларуская мова",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -5992,5 +5997,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T17:50:37Z"
+  "updated_at": "2026-12-11T17:52:51Z"
 }
