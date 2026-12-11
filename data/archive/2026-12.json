@@ -86,6 +86,26 @@
         }
       ],
       "started_at": "2026-12-09T21:16:08Z"
+    },
+    "f6feb357-2d5f-4492-b28d-104aa34023fb": {
+      "ended_at": null,
+      "games": [
+        "The Game Awards"
+      ],
+      "host_id": "59274150",
+      "participants": [
+        {
+          "id": "59274150",
+          "login": "bel_asch",
+          "name": "Bel_Asch"
+        },
+        {
+          "id": "890636706",
+          "login": "mihas_gareza",
+          "name": "Mihas_Gareza"
+        }
+      ],
+      "started_at": "2026-12-11T00:30:38Z"
     }
   },
   "month": "2026-12",
@@ -1530,5 +1550,5 @@
       "viewer_minutes": 731
     }
   },
-  "updated_at": "2026-12-10T21:12:25Z"
+  "updated_at": "2026-12-11T00:30:47Z"
 }
