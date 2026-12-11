@@ -322,11 +322,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Beyond Good & Evil",
+        "since": "2026-12-11T09:12:54Z",
+        "stream_id": "319568588391",
+        "title": "Ляцім у космас! Альбо, як атрымаецца. Beyond Good & Evil",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -1519,7 +1519,7 @@
         "since": "2026-12-11T08:18:00Z",
         "stream_id": "319568288103",
         "title": "#21 Геральт - бадзяга | The Witcher 3 Remastered беларуская мова",
-        "viewers": 5
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -3910,7 +3910,7 @@
         "since": "2026-12-10T08:22:04Z",
         "stream_id": "319685170277",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -5977,5 +5977,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T09:00:52Z"
+  "updated_at": "2026-12-11T09:13:39Z"
 }
