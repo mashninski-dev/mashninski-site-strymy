@@ -1754,6 +1754,16 @@
       "display_name": "Kryvichanka",
       "history": [
         {
+          "duration_min": 123,
+          "ended_at": "2026-12-11T19:40:46Z",
+          "game": "Stardew Valley",
+          "source": "observed",
+          "started_at": "2026-12-11T17:38:11Z",
+          "stream_id": "318069219831",
+          "title": "#Hot cakes🦫🦫🦫 часінку",
+          "vod": null
+        },
+        {
           "duration_min": 128,
           "ended_at": "2026-12-11T02:03:14Z",
           "game": "Stardew Valley",
@@ -1942,34 +1952,24 @@
           "stream_id": "318463886936",
           "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
           "vod": null
-        },
-        {
-          "duration_min": 45,
-          "ended_at": "2026-10-24T19:30:59Z",
-          "game": "Assassin's Creed Shadows",
-          "source": "observed",
-          "started_at": "2026-10-24T18:45:35Z",
-          "stream_id": "319684674135",
-          "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 128,
-        "ended_at": "2026-12-11T02:03:14Z",
+        "duration_min": 123,
+        "ended_at": "2026-12-11T19:40:46Z",
         "game": "Stardew Valley",
         "source": "observed",
-        "started_at": "2026-12-10T23:55:12Z",
-        "stream_id": "318063811063",
+        "started_at": "2026-12-11T17:38:11Z",
+        "stream_id": "318069219831",
         "title": "#Hot cakes🦫🦫🦫 часінку",
         "vod": null
       },
       "live": {
-        "game": "Stardew Valley",
-        "since": "2026-12-11T17:38:11Z",
-        "stream_id": "318069219831",
-        "title": "#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 5
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -2795,7 +2795,7 @@
         "since": "2026-12-11T17:53:48Z",
         "stream_id": "319763811046",
         "title": "пераможца галасавання · беларуская мова",
-        "viewers": 13
+        "viewers": 11
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -3703,7 +3703,7 @@
         "since": "2026-12-11T18:59:49Z",
         "stream_id": "319705086053",
         "title": "Пятнішка",
-        "viewers": 5
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5997,5 +5997,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T19:30:39Z"
+  "updated_at": "2026-12-11T19:40:46Z"
 }
