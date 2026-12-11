@@ -1531,6 +1531,21 @@
       "display_name": "evildive",
       "history": [
         {
+          "duration_min": 207,
+          "ended_at": "2026-12-11T14:43:27Z",
+          "game": "The Outlast Trials",
+          "source": "vod",
+          "started_at": "2026-12-11T11:16:24Z",
+          "stream_id": "319759574758",
+          "title": "[eng/ua/by] Фарм навагодняга івенту і іншае. Праект «Цэрбер». Сезон 8",
+          "vod": {
+            "gone": false,
+            "id": "2955534465",
+            "seen_at": "2026-12-11T14:45:04Z",
+            "url": "https://www.twitch.tv/videos/2955534465"
+          }
+        },
+        {
           "duration_min": 136,
           "ended_at": "2026-12-10T11:16:31Z",
           "game": "The Outlast Trials",
@@ -1577,26 +1592,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 136,
-        "ended_at": "2026-12-10T11:16:31Z",
+        "duration_min": 207,
+        "ended_at": "2026-12-11T14:43:27Z",
         "game": "The Outlast Trials",
         "source": "vod",
-        "started_at": "2026-12-10T09:00:17Z",
-        "stream_id": "319556336231",
-        "title": "[eng/ua/by] Праект «Цэрбер». Глядзім новы сезон!",
+        "started_at": "2026-12-11T11:16:24Z",
+        "stream_id": "319759574758",
+        "title": "[eng/ua/by] Фарм навагодняга івенту і іншае. Праект «Цэрбер». Сезон 8",
         "vod": {
           "gone": false,
-          "id": "2954579132",
-          "seen_at": "2026-12-10T11:18:19Z",
-          "url": "https://www.twitch.tv/videos/2954579132"
+          "id": "2955534465",
+          "seen_at": "2026-12-11T14:45:04Z",
+          "url": "https://www.twitch.tv/videos/2955534465"
         }
       },
       "live": {
-        "game": "The Outlast Trials",
-        "since": "2026-12-11T11:16:24Z",
-        "stream_id": "319759574758",
-        "title": "[eng/ua/by] Фарм навагодняга івенту і іншае. Праект «Цэрбер». Сезон 8",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7c4b240-9260-45c6-b278-bee76f116471-profile_image-300x300.png",
@@ -5977,5 +5992,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T14:30:53Z"
+  "updated_at": "2026-12-11T14:45:03Z"
 }
