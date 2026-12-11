@@ -338,6 +338,21 @@
       "display_name": "annigilatormg42",
       "history": [
         {
+          "duration_min": 184,
+          "ended_at": "2026-12-11T22:26:10Z",
+          "game": "Tropico 6",
+          "source": "vod",
+          "started_at": "2026-12-11T19:22:26Z",
+          "stream_id": "319765381990",
+          "title": "Будуем Свабоду з калючым дротам ды вышкамі з аўтаматчыкамі))",
+          "vod": {
+            "gone": false,
+            "id": "2955871081",
+            "seen_at": "2026-12-11T22:27:51Z",
+            "url": "https://www.twitch.tv/videos/2955871081"
+          }
+        },
+        {
           "duration_min": 181,
           "ended_at": "2026-12-08T21:53:38Z",
           "game": "Red Dead Redemption II",
@@ -621,44 +636,29 @@
             "seen_at": "2026-10-27T21:56:43Z",
             "url": "https://www.twitch.tv/videos/2912414892"
           }
-        },
-        {
-          "duration_min": 210,
-          "ended_at": "2026-10-25T18:19:59Z",
-          "game": "Total War: WARHAMMER III",
-          "source": "vod",
-          "started_at": "2026-10-25T14:50:12Z",
-          "stream_id": "318944400871",
-          "title": "Працягваем гуляць за нашу Цёмную Прыгажуню, і магчыма пазней паспрабуем штосці новае)",
-          "vod": {
-            "gone": false,
-            "id": "2910472750",
-            "seen_at": "2026-10-25T18:21:34Z",
-            "url": "https://www.twitch.tv/videos/2910472750"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 181,
-        "ended_at": "2026-12-08T21:53:38Z",
-        "game": "Red Dead Redemption II",
+        "duration_min": 184,
+        "ended_at": "2026-12-11T22:26:10Z",
+        "game": "Tropico 6",
         "source": "vod",
-        "started_at": "2026-12-08T18:52:19Z",
-        "stream_id": "319728058854",
-        "title": "Шукаем ды намацваем амерыканскую мару на Дзікам Захадзе)",
+        "started_at": "2026-12-11T19:22:26Z",
+        "stream_id": "319765381990",
+        "title": "Будуем Свабоду з калючым дротам ды вышкамі з аўтаматчыкамі))",
         "vod": {
           "gone": false,
-          "id": "2953093361",
-          "seen_at": "2026-12-08T21:55:26Z",
-          "url": "https://www.twitch.tv/videos/2953093361"
+          "id": "2955871081",
+          "seen_at": "2026-12-11T22:27:51Z",
+          "url": "https://www.twitch.tv/videos/2955871081"
         }
       },
       "live": {
-        "game": "Tropico 6",
-        "since": "2026-12-11T19:22:26Z",
-        "stream_id": "319765381990",
-        "title": "Будуем Свабоду з калючым дротам ды вышкамі з аўтаматчыкамі))",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -4594,7 +4594,7 @@
         "since": "2026-12-11T20:26:20Z",
         "stream_id": "319576819815",
         "title": "[СКРЫМЕРЫ ЎКЛЮЧАНЫ] І шо тут від Іринка подруга",
-        "viewers": 15
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6002,5 +6002,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-11T22:20:44Z"
+  "updated_at": "2026-12-11T22:27:51Z"
 }
