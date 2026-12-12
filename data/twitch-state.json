@@ -6005,11 +6005,11 @@
         "vod": null
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Escape from Tarkov",
+        "since": "2026-12-12T16:29:24Z",
+        "stream_id": "319718164709",
+        "title": "Збягаю з Таркава з мальцамі (квэсты на Маяку)",
+        "viewers": 0
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -6017,5 +6017,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-12T16:20:38Z"
+  "updated_at": "2026-12-12T16:29:54Z"
 }
