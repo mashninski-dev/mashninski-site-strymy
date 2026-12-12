@@ -2858,20 +2858,7 @@
           "2026-12-01": 192
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "ELDEN RING",
-            "sec": 7013
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,977,3600,2436,0,0,0,0,0],
-        "last_seen_at": "2026-12-12T15:40:36Z",
-        "started_at": "2026-12-12T13:43:43Z",
-        "stream_id": "319774745830",
-        "viewer_sec": 40271,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2912,8 +2899,8 @@
               "minutes": 183
             },
             "ELDEN RING": {
-              "launches": 2,
-              "minutes": 246
+              "launches": 3,
+              "minutes": 364
             },
             "Just Chatting": {
               "launches": 2,
@@ -2924,13 +2911,26 @@
               "minutes": 182
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,60,72,105,120,161,180,63,56],
-          "launches": 8,
-          "minutes": 833,
-          "viewer_minutes": 6301
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,76,132,146,120,161,180,63,56],
+          "launches": 9,
+          "minutes": 951,
+          "viewer_minutes": 6977
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "ELDEN RING",
+              "minutes": 118
+            }
+          ],
+          "ended_at": "2026-12-12T15:41:13Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,60,41,0,0,0,0,0],
+          "started_at": "2026-12-12T13:43:43Z",
+          "viewer_minutes": 676,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -4530,14 +4530,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 26301
+            "sec": 26451
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2265,3600,3600,3600,3600,3600,3600,2436,0,0,0,0,0],
-        "last_seen_at": "2026-12-12T15:40:36Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2265,3600,3600,3600,3600,3600,3600,2586,0,0,0,0,0],
+        "last_seen_at": "2026-12-12T15:43:06Z",
         "started_at": "2026-12-12T08:22:15Z",
         "stream_id": "319771609190",
-        "viewer_sec": 30199,
+        "viewer_sec": 30349,
         "viewers": 1
       },
       "monthly": {
@@ -7075,8 +7075,8 @@
     },
     "watafakablr": {
       "followers": {
-        "changed_at": "2026-12-05T18:20:48Z",
-        "count": 486,
+        "changed_at": "2026-12-12T15:43:06Z",
+        "count": 487,
         "daily": {
           "2026-11-12": 476,
           "2026-11-13": 478,
@@ -7120,15 +7120,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim",
-            "sec": 2245
+            "sec": 2395
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2245,0,0,0,0,0],
-        "last_seen_at": "2026-12-12T15:40:36Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2395,0,0,0,0,0],
+        "last_seen_at": "2026-12-12T15:43:06Z",
         "started_at": "2026-12-12T15:03:11Z",
         "stream_id": "317522709460",
-        "viewer_sec": 10630,
-        "viewers": 5
+        "viewer_sec": 11530,
+        "viewers": 7
       },
       "monthly": {
         "2026-11": {
@@ -7911,6 +7911,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T15:40:36Z",
+  "updated_at": "2026-12-12T15:43:06Z",
   "viewers_since": "2026-11-02"
 }
