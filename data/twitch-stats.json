@@ -4456,14 +4456,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 47903
+            "sec": 48338
           }
         ],
-        "hours_sec": [2438,0,0,0,0,0,0,0,0,0,0,2265,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-12T21:40:38Z",
+        "hours_sec": [2873,0,0,0,0,0,0,0,0,0,0,2265,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-12T21:47:53Z",
         "started_at": "2026-12-12T08:22:15Z",
         "stream_id": "319771609190",
-        "viewer_sec": 55810,
+        "viewer_sec": 56245,
         "viewers": 1
       },
       "monthly": {
@@ -6539,20 +6539,7 @@
           "2026-12-01": 162
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Hollow Knight: Silksong",
-            "sec": 11598
-          }
-        ],
-        "hours_sec": [2438,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1960,3600,3600],
-        "last_seen_at": "2026-12-12T21:40:38Z",
-        "started_at": "2026-12-12T18:27:20Z",
-        "stream_id": "319589619559",
-        "viewer_sec": 106121,
-        "viewers": 17
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6596,6 +6583,10 @@
               "launches": 5,
               "minutes": 430
             },
+            "Hollow Knight: Silksong": {
+              "launches": 1,
+              "minutes": 199
+            },
             "Species: Unknown": {
               "launches": 1,
               "minutes": 140
@@ -6605,13 +6596,26 @@
               "minutes": 197
             }
           },
-          "hours": [171,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,110,127],
-          "launches": 6,
-          "minutes": 769,
-          "viewer_minutes": 5325
+          "hours": [217,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,93,170,187],
+          "launches": 7,
+          "minutes": 968,
+          "viewer_minutes": 7191
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Hollow Knight: Silksong",
+              "minutes": 199
+            }
+          ],
+          "ended_at": "2026-12-12T21:46:20Z",
+          "hours": [46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,60,60],
+          "started_at": "2026-12-12T18:27:20Z",
+          "viewer_minutes": 1866,
+          "viewers_last": 17
+        },
         {
           "categories": [
             {
@@ -7825,6 +7829,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T21:40:38Z",
+  "updated_at": "2026-12-12T21:47:53Z",
   "viewers_since": "2026-11-02"
 }

@@ -1526,6 +1526,10 @@
           "launches": 5,
           "minutes": 430
         },
+        "Hollow Knight: Silksong": {
+          "launches": 1,
+          "minutes": 199
+        },
         "Species: Unknown": {
           "launches": 1,
           "minutes": 140
@@ -1538,9 +1542,9 @@
       "display_name": "Ucenamescy",
       "followers_end": null,
       "followers_start": 162,
-      "hours": [171,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,110,127],
-      "launches": 6,
-      "minutes": 769,
+      "hours": [217,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,93,170,187],
+      "launches": 7,
+      "minutes": 968,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T22:02:04Z",
       "sessions": [
@@ -1579,9 +1583,15 @@
           "ended_at": "2026-12-10T20:07:09Z",
           "started_at": "2026-12-10T17:47:09Z",
           "viewer_minutes": 541
+        },
+        {
+          "duration_min": 199,
+          "ended_at": "2026-12-12T21:46:20Z",
+          "started_at": "2026-12-12T18:27:20Z",
+          "viewer_minutes": 1866
         }
       ],
-      "viewer_minutes": 5325
+      "viewer_minutes": 7191
     },
     "ulaadzik": {
       "added_at": "2026-09-11",
@@ -1765,5 +1775,5 @@
       "viewer_minutes": 1001
     }
   },
-  "updated_at": "2026-12-12T21:25:08Z"
+  "updated_at": "2026-12-12T21:47:53Z"
 }

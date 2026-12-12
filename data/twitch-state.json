@@ -5187,6 +5187,21 @@
       "display_name": "Ucenamescy",
       "history": [
         {
+          "duration_min": 199,
+          "ended_at": "2026-12-12T21:46:20Z",
+          "game": "Hollow Knight: Silksong",
+          "source": "vod",
+          "started_at": "2026-12-12T18:27:20Z",
+          "stream_id": "319589619559",
+          "title": "Мора Смутку ◉ Hollow Knight: Silksong",
+          "vod": {
+            "gone": false,
+            "id": "2956839201",
+            "seen_at": "2026-12-12T21:47:54Z",
+            "url": "https://www.twitch.tv/videos/2956839201"
+          }
+        },
+        {
           "duration_min": 140,
           "ended_at": "2026-12-10T20:07:09Z",
           "game": "Species: Unknown",
@@ -5470,44 +5485,29 @@
             "seen_at": "2026-11-16T18:03:50Z",
             "url": "https://www.twitch.tv/videos/2930670044"
           }
-        },
-        {
-          "duration_min": 194,
-          "ended_at": "2026-11-15T21:28:33Z",
-          "game": "Games + Demos",
-          "source": "vod",
-          "started_at": "2026-11-15T18:14:23Z",
-          "stream_id": "319225525479",
-          "title": "Карбанара Тэйлс ◉ The Carbonara Tales",
-          "vod": {
-            "gone": false,
-            "id": "2929812592",
-            "seen_at": "2026-11-15T21:30:17Z",
-            "url": "https://www.twitch.tv/videos/2929812592"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 140,
-        "ended_at": "2026-12-10T20:07:09Z",
-        "game": "Species: Unknown",
+        "duration_min": 199,
+        "ended_at": "2026-12-12T21:46:20Z",
+        "game": "Hollow Knight: Silksong",
         "source": "vod",
-        "started_at": "2026-12-10T17:47:09Z",
-        "stream_id": "319561458407",
-        "title": "Космо Малпа ◉ Species Unknown",
+        "started_at": "2026-12-12T18:27:20Z",
+        "stream_id": "319589619559",
+        "title": "Мора Смутку ◉ Hollow Knight: Silksong",
         "vod": {
           "gone": false,
-          "id": "2954864575",
-          "seen_at": "2026-12-10T20:08:03Z",
-          "url": "https://www.twitch.tv/videos/2954864575"
+          "id": "2956839201",
+          "seen_at": "2026-12-12T21:47:54Z",
+          "url": "https://www.twitch.tv/videos/2956839201"
         }
       },
       "live": {
-        "game": "Hollow Knight: Silksong",
-        "since": "2026-12-12T18:27:20Z",
-        "stream_id": "319589619559",
-        "title": "Мора Смутку ◉ Hollow Knight: Silksong",
-        "viewers": 17
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -6032,5 +6032,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-12T21:40:38Z"
+  "updated_at": "2026-12-12T21:47:53Z"
 }
