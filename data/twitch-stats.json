@@ -1393,15 +1393,15 @@
         "categories": [
           {
             "game": "7 Days to Die",
-            "sec": 37
+            "sec": 282
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,0,0,0,0,0],
-        "last_seen_at": "2026-12-12T15:46:34Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,282,0,0,0,0,0],
+        "last_seen_at": "2026-12-12T15:50:39Z",
         "started_at": "2026-12-12T15:45:57Z",
         "stream_id": "319776510694",
-        "viewer_sec": 0,
-        "viewers": 0
+        "viewer_sec": 122,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -4543,14 +4543,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 26659
+            "sec": 26904
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2265,3600,3600,3600,3600,3600,3600,2794,0,0,0,0,0],
-        "last_seen_at": "2026-12-12T15:46:34Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2265,3600,3600,3600,3600,3600,3600,3039,0,0,0,0,0],
+        "last_seen_at": "2026-12-12T15:50:39Z",
         "started_at": "2026-12-12T08:22:15Z",
         "stream_id": "319771609190",
-        "viewer_sec": 30557,
+        "viewer_sec": 30802,
         "viewers": 1
       },
       "monthly": {
@@ -6019,19 +6019,6 @@
           "started_at": "2026-11-11T17:06:15Z",
           "viewer_minutes": 352,
           "viewers_last": 2
-        },
-        {
-          "categories": [
-            {
-              "game": "Red Dead Redemption II",
-              "minutes": 193
-            }
-          ],
-          "ended_at": "2026-11-11T15:49:48Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,60,60,50,0,0,0,0,0],
-          "started_at": "2026-11-11T12:36:35Z",
-          "viewer_minutes": 1191,
-          "viewers_last": 9
         }
       ]
     },
@@ -7133,15 +7120,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim",
-            "sec": 2603
+            "sec": 2848
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2603,0,0,0,0,0],
-        "last_seen_at": "2026-12-12T15:46:34Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2848,0,0,0,0,0],
+        "last_seen_at": "2026-12-12T15:50:39Z",
         "started_at": "2026-12-12T15:03:11Z",
         "stream_id": "317522709460",
-        "viewer_sec": 12778,
-        "viewers": 5
+        "viewer_sec": 14125,
+        "viewers": 6
       },
       "monthly": {
         "2026-11": {
@@ -7924,6 +7911,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T15:46:34Z",
+  "updated_at": "2026-12-12T15:50:39Z",
   "viewers_since": "2026-11-02"
 }
