@@ -5497,7 +5497,7 @@
           "stream_id": "317419622868",
           "title": "[BEL] не гуляю ў GTA VI",
           "vod": {
-            "gone": false,
+            "gone": true,
             "id": "2942474804",
             "seen_at": "2026-11-27T21:20:39Z",
             "url": "https://www.twitch.tv/videos/2942474804"
@@ -5528,7 +5528,7 @@
         "stream_id": "317419622868",
         "title": "[BEL] не гуляю ў GTA VI",
         "vod": {
-          "gone": false,
+          "gone": true,
           "id": "2942474804",
           "seen_at": "2026-11-27T21:20:39Z",
           "url": "https://www.twitch.tv/videos/2942474804"
@@ -6002,5 +6002,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-12T04:24:21Z"
+  "updated_at": "2026-12-12T06:00:38Z"
 }
