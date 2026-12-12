@@ -4517,14 +4517,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 18503
+            "sec": 19103
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2265,3600,3600,3600,3600,1838,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-12T13:30:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2265,3600,3600,3600,3600,2438,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-12T13:40:38Z",
         "started_at": "2026-12-12T08:22:15Z",
         "stream_id": "319771609190",
-        "viewer_sec": 22401,
+        "viewer_sec": 23001,
         "viewers": 1
       },
       "monthly": {
@@ -6486,23 +6486,6 @@
           "started_at": "2026-11-16T10:42:22Z",
           "viewer_minutes": 2453,
           "viewers_last": 9
-        },
-        {
-          "categories": [
-            {
-              "game": "Just Chatting",
-              "minutes": 46
-            },
-            {
-              "game": "Slay the Spire II",
-              "minutes": 162
-            }
-          ],
-          "ended_at": "2026-11-11T13:39:41Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,48,60,60,40,0,0,0,0,0,0,0],
-          "started_at": "2026-11-11T10:11:52Z",
-          "viewer_minutes": 1699,
-          "viewers_last": 12
         }
       ]
     },
@@ -7902,6 +7885,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T13:30:38Z",
+  "updated_at": "2026-12-12T13:40:38Z",
   "viewers_since": "2026-11-02"
 }
