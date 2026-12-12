@@ -3738,7 +3738,7 @@
         "since": "2026-12-12T18:56:38Z",
         "stream_id": "317524816084",
         "title": "\"Піліпка\" - беларускі пойнт-н-клік",
-        "viewers": 10
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5507,7 +5507,7 @@
         "since": "2026-12-12T18:27:20Z",
         "stream_id": "319589619559",
         "title": "Мора Смутку ◉ Hollow Knight: Silksong",
-        "viewers": 11
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -5809,6 +5809,16 @@
       "display_name": "yozas_gubka",
       "history": [
         {
+          "duration_min": 188,
+          "ended_at": "2026-12-12T19:37:54Z",
+          "game": "Escape from Tarkov",
+          "source": "observed",
+          "started_at": "2026-12-12T16:29:24Z",
+          "stream_id": "319718164709",
+          "title": "Збягаю з Таркава з мальцамі (выходныя на Заводзе)",
+          "vod": null
+        },
+        {
           "duration_min": 50,
           "ended_at": "2026-12-11T19:26:43Z",
           "game": "Escape from Tarkov",
@@ -5997,34 +6007,24 @@
           "stream_id": "317289739733",
           "title": "Збягаю з Таркава з мальцамі ў паці",
           "vod": null
-        },
-        {
-          "duration_min": 64,
-          "ended_at": "2026-11-22T13:43:20Z",
-          "game": "Escape from Tarkov",
-          "source": "observed",
-          "started_at": "2026-11-22T12:39:35Z",
-          "stream_id": "319442020709",
-          "title": "Збягаю з Таркава сола (фарм Кілы на лоў скіле)",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 50,
-        "ended_at": "2026-12-11T19:26:43Z",
+        "duration_min": 188,
+        "ended_at": "2026-12-12T19:37:54Z",
         "game": "Escape from Tarkov",
         "source": "observed",
-        "started_at": "2026-12-11T18:36:33Z",
-        "stream_id": "319704628325",
-        "title": "Збягаю з Таркава з мальцамі (рашаем пытанні на Мытні)",
+        "started_at": "2026-12-12T16:29:24Z",
+        "stream_id": "319718164709",
+        "title": "Збягаю з Таркава з мальцамі (выходныя на Заводзе)",
         "vod": null
       },
       "live": {
-        "game": "Escape from Tarkov",
-        "since": "2026-12-12T16:29:24Z",
-        "stream_id": "319718164709",
-        "title": "Збягаю з Таркава з мальцамі (выходныя на Заводзе)",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -6032,5 +6032,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-12T19:30:48Z"
+  "updated_at": "2026-12-12T19:37:54Z"
 }

@@ -3197,19 +3197,6 @@
           "started_at": "2026-11-11T19:34:39Z",
           "viewer_minutes": 26,
           "viewers_last": 3
-        },
-        {
-          "categories": [
-            {
-              "game": "ELDEN RING",
-              "minutes": 9
-            }
-          ],
-          "ended_at": "2026-11-11T19:33:47Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0],
-          "started_at": "2026-11-11T19:25:07Z",
-          "viewer_minutes": 6,
-          "viewers_last": 1
         }
       ]
     },
@@ -4031,15 +4018,15 @@
         "categories": [
           {
             "game": "Games + Demos",
-            "sec": 2050
+            "sec": 2476
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,202,1848,0],
-        "last_seen_at": "2026-12-12T19:30:48Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,202,2274,0],
+        "last_seen_at": "2026-12-12T19:37:54Z",
         "started_at": "2026-12-12T18:56:38Z",
         "stream_id": "317524816084",
-        "viewer_sec": 12803,
-        "viewers": 10
+        "viewer_sec": 16850,
+        "viewers": 9
       },
       "monthly": {
         "2026-11": {
@@ -4560,14 +4547,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 40113
+            "sec": 40539
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2265,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1848,0],
-        "last_seen_at": "2026-12-12T19:30:48Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2265,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2274,0],
+        "last_seen_at": "2026-12-12T19:37:54Z",
         "started_at": "2026-12-12T08:22:15Z",
         "stream_id": "319771609190",
-        "viewer_sec": 48020,
+        "viewer_sec": 48446,
         "viewers": 1
       },
       "monthly": {
@@ -6660,15 +6647,15 @@
         "categories": [
           {
             "game": "Hollow Knight: Silksong",
-            "sec": 3808
+            "sec": 4234
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1960,1848,0],
-        "last_seen_at": "2026-12-12T19:30:48Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1960,2274,0],
+        "last_seen_at": "2026-12-12T19:37:54Z",
         "started_at": "2026-12-12T18:27:20Z",
         "stream_id": "319589619559",
-        "viewer_sec": 27456,
-        "viewers": 11
+        "viewer_sec": 31503,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -7520,20 +7507,7 @@
           "2026-12-01": 14
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Escape from Tarkov",
-            "sec": 10884
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1836,3600,3600,1848,0],
-        "last_seen_at": "2026-12-12T19:30:48Z",
-        "started_at": "2026-12-12T16:29:24Z",
-        "stream_id": "319718164709",
-        "viewer_sec": 10393,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7550,17 +7524,30 @@
         "2026-12": {
           "categories": {
             "Escape from Tarkov": {
-              "launches": 10,
-              "minutes": 910
+              "launches": 11,
+              "minutes": 1098
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,252,420,214,0],
-          "launches": 10,
-          "minutes": 910,
-          "viewer_minutes": 821
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56,312,480,252,0],
+          "launches": 11,
+          "minutes": 1098,
+          "viewer_minutes": 1001
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Escape from Tarkov",
+              "minutes": 188
+            }
+          ],
+          "ended_at": "2026-12-12T19:37:54Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,31,60,60,38,0],
+          "started_at": "2026-12-12T16:29:24Z",
+          "viewer_minutes": 180,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -7954,6 +7941,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T19:30:48Z",
+  "updated_at": "2026-12-12T19:37:54Z",
   "viewers_since": "2026-11-02"
 }
