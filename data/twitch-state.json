@@ -3418,6 +3418,21 @@
       "display_name": "Nine_Ravens_Cemetery",
       "history": [
         {
+          "duration_min": 147,
+          "ended_at": "2026-12-12T21:23:20Z",
+          "game": "Games + Demos",
+          "source": "vod",
+          "started_at": "2026-12-12T18:56:38Z",
+          "stream_id": "317524816084",
+          "title": "\"Піліпка\" - беларускі пойнт-н-клік",
+          "vod": {
+            "gone": false,
+            "id": "2956866616",
+            "seen_at": "2026-12-12T21:25:09Z",
+            "url": "https://www.twitch.tv/videos/2956866616"
+          }
+        },
+        {
           "duration_min": 125,
           "ended_at": "2026-12-11T21:04:23Z",
           "game": "Art",
@@ -3701,44 +3716,29 @@
             "seen_at": "2026-11-23T21:10:50Z",
             "url": "https://www.twitch.tv/videos/2938596440"
           }
-        },
-        {
-          "duration_min": 160,
-          "ended_at": "2026-11-22T21:20:06Z",
-          "game": "Games + Demos",
-          "source": "vod",
-          "started_at": "2026-11-22T18:40:09Z",
-          "stream_id": "319448274277",
-          "title": "Бурзікі, пацукі і іншыя дэмкі",
-          "vod": {
-            "gone": false,
-            "id": "2937576012",
-            "seen_at": "2026-11-22T21:20:38Z",
-            "url": "https://www.twitch.tv/videos/2937576012"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 125,
-        "ended_at": "2026-12-11T21:04:23Z",
-        "game": "Art",
+        "duration_min": 147,
+        "ended_at": "2026-12-12T21:23:20Z",
+        "game": "Games + Demos",
         "source": "vod",
-        "started_at": "2026-12-11T18:59:49Z",
-        "stream_id": "319705086053",
-        "title": "Пятнішка",
+        "started_at": "2026-12-12T18:56:38Z",
+        "stream_id": "317524816084",
+        "title": "\"Піліпка\" - беларускі пойнт-н-клік",
         "vod": {
           "gone": false,
-          "id": "2955848438",
-          "seen_at": "2026-12-11T21:05:10Z",
-          "url": "https://www.twitch.tv/videos/2955848438"
+          "id": "2956866616",
+          "seen_at": "2026-12-12T21:25:09Z",
+          "url": "https://www.twitch.tv/videos/2956866616"
         }
       },
       "live": {
-        "game": "Games + Demos",
-        "since": "2026-12-12T18:56:38Z",
-        "stream_id": "317524816084",
-        "title": "\"Піліпка\" - беларускі пойнт-н-клік",
-        "viewers": 12
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5507,7 +5507,7 @@
         "since": "2026-12-12T18:27:20Z",
         "stream_id": "319589619559",
         "title": "Мора Смутку ◉ Hollow Knight: Silksong",
-        "viewers": 11
+        "viewers": 15
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -6032,5 +6032,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-12T21:20:47Z"
+  "updated_at": "2026-12-12T21:25:08Z"
 }
