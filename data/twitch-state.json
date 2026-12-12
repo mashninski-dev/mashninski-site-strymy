@@ -4279,6 +4279,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 476,
+          "ended_at": "2026-12-12T04:22:40Z",
+          "game": "Path of Exile 2",
+          "source": "vod",
+          "started_at": "2026-12-11T20:26:20Z",
+          "stream_id": "319576819815",
+          "title": "І шо тут від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2955929848",
+            "seen_at": "2026-12-12T04:24:21Z",
+            "url": "https://www.twitch.tv/videos/2955929848"
+          }
+        },
+        {
           "duration_min": 640,
           "ended_at": "2026-12-11T04:22:20Z",
           "game": "The Game Awards",
@@ -4557,44 +4572,29 @@
             "seen_at": "2026-11-19T04:36:16Z",
             "url": "https://www.twitch.tv/videos/2932531851"
           }
-        },
-        {
-          "duration_min": 511,
-          "ended_at": "2026-11-18T02:41:57Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-11-17T18:10:37Z",
-          "stream_id": "319364253925",
-          "title": "Вядзьмарымся. Навіград (бел. лакалізацыя) від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2931568708",
-            "seen_at": "2026-11-18T02:43:32Z",
-            "url": "https://www.twitch.tv/videos/2931568708"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 640,
-        "ended_at": "2026-12-11T04:22:20Z",
-        "game": "The Game Awards",
+        "duration_min": 476,
+        "ended_at": "2026-12-12T04:22:40Z",
+        "game": "Path of Exile 2",
         "source": "vod",
-        "started_at": "2026-12-10T17:41:50Z",
-        "stream_id": "319690911845",
-        "title": "ГТА эвордс DROPS on від Іринка подруга",
+        "started_at": "2026-12-11T20:26:20Z",
+        "stream_id": "319576819815",
+        "title": "І шо тут від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2954860401",
-          "seen_at": "2026-12-11T04:23:56Z",
-          "url": "https://www.twitch.tv/videos/2954860401"
+          "id": "2955929848",
+          "seen_at": "2026-12-12T04:24:21Z",
+          "url": "https://www.twitch.tv/videos/2955929848"
         }
       },
       "live": {
-        "game": "Path of Exile 2",
-        "since": "2026-12-11T20:26:20Z",
-        "stream_id": "319576819815",
-        "title": "І шо тут від Іринка подруга",
-        "viewers": 14
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6002,5 +6002,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-12T04:10:49Z"
+  "updated_at": "2026-12-12T04:24:21Z"
 }
