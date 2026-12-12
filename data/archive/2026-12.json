@@ -360,6 +360,10 @@
     "dzed_ahey": {
       "added_at": "2026-09-11",
       "categories": {
+        "7 Days to Die": {
+          "launches": 1,
+          "minutes": 128
+        },
         "Alan Wake II": {
           "launches": 2,
           "minutes": 66
@@ -372,9 +376,9 @@
       "display_name": "Dzed_Ahey",
       "followers_end": null,
       "followers_start": 55,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,35,54],
-      "launches": 2,
-      "minutes": 89,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14,60,54,0,35,54],
+      "launches": 3,
+      "minutes": 217,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-28T12:44:10Z",
       "sessions": [
@@ -389,9 +393,15 @@
           "ended_at": "2026-12-07T20:54:11Z",
           "started_at": "2026-12-07T19:35:05Z",
           "viewer_minutes": 495
+        },
+        {
+          "duration_min": 128,
+          "ended_at": "2026-12-12T17:54:24Z",
+          "started_at": "2026-12-12T15:45:57Z",
+          "viewer_minutes": 483
         }
       ],
-      "viewer_minutes": 515
+      "viewer_minutes": 998
     },
     "dzedmaksim": {
       "added_at": "2026-09-11",
@@ -1739,5 +1749,5 @@
       "viewer_minutes": 821
     }
   },
-  "updated_at": "2026-12-12T17:49:25Z"
+  "updated_at": "2026-12-12T17:56:08Z"
 }
