@@ -4799,6 +4799,16 @@
       "display_name": "stableChaotic",
       "history": [
         {
+          "duration_min": 33,
+          "ended_at": "2026-12-13T03:11:36Z",
+          "game": "Just Chatting",
+          "source": "observed",
+          "started_at": "2026-12-13T02:38:41Z",
+          "stream_id": "319595445607",
+          "title": "iMafia - Станцыя Кастрычнiцкая 2026",
+          "vod": null
+        },
+        {
           "duration_min": 139,
           "ended_at": "2026-12-08T06:00:46Z",
           "game": "Just Chatting",
@@ -4880,21 +4890,21 @@
         }
       ],
       "last_stream": {
-        "duration_min": 139,
-        "ended_at": "2026-12-08T06:00:46Z",
+        "duration_min": 33,
+        "ended_at": "2026-12-13T03:11:36Z",
         "game": "Just Chatting",
         "source": "observed",
-        "started_at": "2026-12-08T03:41:33Z",
-        "stream_id": "319530345063",
+        "started_at": "2026-12-13T02:38:41Z",
+        "stream_id": "319595445607",
         "title": "iMafia - Станцыя Кастрычнiцкая 2026",
         "vod": null
       },
       "live": {
         "game": "Just Chatting",
-        "since": "2026-12-13T02:38:41Z",
-        "stream_id": "319595445607",
+        "since": "2026-12-13T03:11:36Z",
+        "stream_id": "319784284006",
         "title": "iMafia - Станцыя Кастрычнiцкая 2026",
-        "viewers": 1
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/26ae586b-12b1-4087-9731-3c9655fe874f-profile_image-300x300.png",
@@ -6032,5 +6042,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-13T03:00:47Z"
+  "updated_at": "2026-12-13T03:12:04Z"
 }
