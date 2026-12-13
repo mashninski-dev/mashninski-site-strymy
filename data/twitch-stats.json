@@ -4456,14 +4456,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 75509
+            "sec": 75757
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,1244,0,0,2265,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-13T05:20:44Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,1492,0,0,2265,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-13T05:24:52Z",
         "started_at": "2026-12-12T08:22:15Z",
         "stream_id": "319771609190",
-        "viewer_sec": 90264,
+        "viewer_sec": 90512,
         "viewers": 1
       },
       "monthly": {
@@ -5948,20 +5948,7 @@
           "2026-12-01": 15
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Just Chatting",
-            "sec": 7574
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,2730,3600,1244,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-13T05:20:44Z",
-        "started_at": "2026-12-13T03:14:30Z",
-        "stream_id": "319784295142",
-        "viewer_sec": 15366,
-        "viewers": 2
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5978,17 +5965,30 @@
         "2026-12": {
           "categories": {
             "Just Chatting": {
-              "launches": 4,
-              "minutes": 279
+              "launches": 5,
+              "minutes": 409
             }
           },
-          "hours": [0,0,0,0,0,21,33,104,120,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-          "launches": 4,
-          "minutes": 279,
-          "viewer_minutes": 487
+          "hours": [0,0,0,0,0,21,79,164,145,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "launches": 5,
+          "minutes": 409,
+          "viewer_minutes": 751
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 130
+            }
+          ],
+          "ended_at": "2026-12-13T05:24:52Z",
+          "hours": [0,0,0,0,0,0,46,60,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-13T03:14:30Z",
+          "viewer_minutes": 264,
+          "viewers_last": 2
+        },
         {
           "categories": [
             {
@@ -7851,6 +7851,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-13T05:20:44Z",
+  "updated_at": "2026-12-13T05:24:52Z",
   "viewers_since": "2026-11-02"
 }

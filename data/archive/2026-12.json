@@ -1407,16 +1407,16 @@
       "added_at": "2026-10-24",
       "categories": {
         "Just Chatting": {
-          "launches": 4,
-          "minutes": 279
+          "launches": 5,
+          "minutes": 409
         }
       },
       "display_name": "stableChaotic",
       "followers_end": null,
       "followers_start": 15,
-      "hours": [0,0,0,0,0,21,33,104,120,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-      "launches": 4,
-      "minutes": 279,
+      "hours": [0,0,0,0,0,21,79,164,145,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      "launches": 5,
+      "minutes": 409,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-23T06:09:02Z",
       "sessions": [
@@ -1443,9 +1443,15 @@
           "ended_at": "2026-12-13T03:14:33Z",
           "started_at": "2026-12-13T03:11:36Z",
           "viewer_minutes": 2
+        },
+        {
+          "duration_min": 130,
+          "ended_at": "2026-12-13T05:24:52Z",
+          "started_at": "2026-12-13T03:14:30Z",
+          "viewer_minutes": 264
         }
       ],
-      "viewer_minutes": 487
+      "viewer_minutes": 751
     },
     "thelelyskek": {
       "added_at": "2026-11-05",
@@ -1787,5 +1793,5 @@
       "viewer_minutes": 1001
     }
   },
-  "updated_at": "2026-12-13T03:14:33Z"
+  "updated_at": "2026-12-13T05:24:52Z"
 }
