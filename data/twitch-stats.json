@@ -2349,19 +2349,6 @@
           "started_at": "2026-11-12T21:32:55Z",
           "viewer_minutes": 238,
           "viewers_last": 3
-        },
-        {
-          "categories": [
-            {
-              "game": "Stardew Valley",
-              "minutes": 100
-            }
-          ],
-          "ended_at": "2026-11-12T19:02:44Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,60,3,0],
-          "started_at": "2026-11-12T17:22:45Z",
-          "viewer_minutes": 214,
-          "viewers_last": 1
         }
       ]
     },
@@ -3156,14 +3143,14 @@
         "categories": [
           {
             "game": "Cronos: The New Dawn",
-            "sec": 3042
+            "sec": 3186
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3004,38,0],
-        "last_seen_at": "2026-12-13T19:00:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3004,182,0],
+        "last_seen_at": "2026-12-13T19:03:02Z",
         "started_at": "2026-12-13T18:09:56Z",
         "stream_id": "317439541077",
-        "viewer_sec": 16569,
+        "viewer_sec": 17289,
         "viewers": 5
       },
       "monthly": {
@@ -3927,15 +3914,15 @@
         "categories": [
           {
             "game": "Rusty Lake Hotel",
-            "sec": 1321
+            "sec": 1465
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1283,38,0],
-        "last_seen_at": "2026-12-13T19:00:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1283,182,0],
+        "last_seen_at": "2026-12-13T19:03:02Z",
         "started_at": "2026-12-13T18:38:37Z",
         "stream_id": "317439773525",
-        "viewer_sec": 3377,
-        "viewers": 5
+        "viewer_sec": 4457,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -4460,14 +4447,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 124703
+            "sec": 124847
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5865,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,3638,3600],
-        "last_seen_at": "2026-12-13T19:00:38Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5865,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,3782,3600],
+        "last_seen_at": "2026-12-13T19:03:02Z",
         "started_at": "2026-12-12T08:22:15Z",
         "stream_id": "319771609190",
-        "viewer_sec": 141254,
+        "viewer_sec": 141398,
         "viewers": 1
       },
       "monthly": {
@@ -5153,15 +5140,15 @@
         "categories": [
           {
             "game": "Stuck on Me",
-            "sec": 1501
+            "sec": 1645
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1463,38,0],
-        "last_seen_at": "2026-12-13T19:00:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1463,182,0],
+        "last_seen_at": "2026-12-13T19:03:02Z",
         "started_at": "2026-12-13T18:35:37Z",
         "stream_id": "319792604518",
-        "viewer_sec": 8857,
-        "viewers": 12
+        "viewer_sec": 10657,
+        "viewers": 13
       },
       "monthly": {
         "2026-11": {
@@ -7046,24 +7033,7 @@
           "2026-12-01": 482
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Elder Scrolls V: Skyrim - Special Edition",
-            "sec": 1647
-          },
-          {
-            "game": "Batman: Arkham Asylum",
-            "sec": 11392
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2201,3600,3600,3600,38,0],
-        "last_seen_at": "2026-12-13T19:00:38Z",
-        "started_at": "2026-12-13T15:23:19Z",
-        "stream_id": "317530340820",
-        "viewer_sec": 129714,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7100,25 +7070,46 @@
         "2026-12": {
           "categories": {
             "Batman: Arkham Asylum": {
-              "launches": 2,
-              "minutes": 443
+              "launches": 3,
+              "minutes": 635
             },
             "The Elder Scrolls V: Skyrim": {
               "launches": 7,
               "minutes": 1334
+            },
+            "The Elder Scrolls V: Skyrim - Special Edition": {
+              "launches": 1,
+              "minutes": 27
             },
             "WARDOGS": {
               "launches": 1,
               "minutes": 196
             }
           },
-          "hours": [66,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,60,1,105,295,349,318,260,137],
-          "launches": 10,
-          "minutes": 1973,
-          "viewer_minutes": 17277
+          "hours": [66,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,60,1,142,355,409,378,263,137],
+          "launches": 11,
+          "minutes": 2193,
+          "viewer_minutes": 19456
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Elder Scrolls V: Skyrim - Special Edition",
+              "minutes": 27
+            },
+            {
+              "game": "Batman: Arkham Asylum",
+              "minutes": 192
+            }
+          ],
+          "ended_at": "2026-12-13T19:03:02Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,60,60,60,3,0],
+          "started_at": "2026-12-13T15:23:19Z",
+          "viewer_minutes": 2179,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -7872,6 +7863,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-13T19:00:38Z",
+  "updated_at": "2026-12-13T19:03:02Z",
   "viewers_since": "2026-11-02"
 }
