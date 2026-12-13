@@ -2806,24 +2806,7 @@
           "2026-12-01": 192
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Heavy Rain",
-            "sec": 4087
-          },
-          {
-            "game": "ELDEN RING",
-            "sec": 2645
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1703,3600,1429,0,0,0,0,0],
-        "last_seen_at": "2026-12-13T15:23:49Z",
-        "started_at": "2026-12-13T13:31:37Z",
-        "stream_id": "319600183015",
-        "viewer_sec": 51988,
-        "viewers": 9
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2864,8 +2847,12 @@
               "minutes": 183
             },
             "ELDEN RING": {
-              "launches": 3,
-              "minutes": 364
+              "launches": 4,
+              "minutes": 413
+            },
+            "Heavy Rain": {
+              "launches": 1,
+              "minutes": 68
             },
             "Just Chatting": {
               "launches": 2,
@@ -2876,13 +2863,30 @@
               "minutes": 182
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,76,132,146,120,161,180,63,56],
-          "launches": 9,
-          "minutes": 951,
-          "viewer_minutes": 6977
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,104,192,175,120,161,180,63,56],
+          "launches": 10,
+          "minutes": 1068,
+          "viewer_minutes": 7888
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Heavy Rain",
+              "minutes": 68
+            },
+            {
+              "game": "ELDEN RING",
+              "minutes": 49
+            }
+          ],
+          "ended_at": "2026-12-13T15:28:47Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,60,29,0,0,0,0,0],
+          "started_at": "2026-12-13T13:31:37Z",
+          "viewer_minutes": 911,
+          "viewers_last": 9
+        },
         {
           "categories": [
             {
@@ -4443,14 +4447,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 111694
+            "sec": 112085
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5865,7200,7200,7200,7200,7200,7200,5029,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-13T15:23:49Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5865,7200,7200,7200,7200,7200,7200,5420,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-13T15:30:20Z",
         "started_at": "2026-12-12T08:22:15Z",
         "stream_id": "319771609190",
-        "viewer_sec": 126449,
+        "viewer_sec": 126840,
         "viewers": 1
       },
       "monthly": {
@@ -7033,15 +7037,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim - Special Edition",
-            "sec": 30
+            "sec": 421
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30,0,0,0,0,0],
-        "last_seen_at": "2026-12-13T15:23:49Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,421,0,0,0,0,0],
+        "last_seen_at": "2026-12-13T15:30:20Z",
         "started_at": "2026-12-13T15:23:19Z",
         "stream_id": "317530340820",
-        "viewer_sec": 0,
-        "viewers": 0
+        "viewer_sec": 1564,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -7851,6 +7855,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-13T15:23:49Z",
+  "updated_at": "2026-12-13T15:30:20Z",
   "viewers_since": "2026-11-02"
 }

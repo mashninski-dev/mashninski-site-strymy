@@ -2525,6 +2525,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 117,
+          "ended_at": "2026-12-13T15:28:47Z",
+          "game": "ELDEN RING",
+          "source": "vod",
+          "started_at": "2026-12-13T13:31:37Z",
+          "stream_id": "319600183015",
+          "title": "паскудны маёнтак",
+          "vod": {
+            "gone": false,
+            "id": "2957613770",
+            "seen_at": "2026-12-13T15:30:21Z",
+            "url": "https://www.twitch.tv/videos/2957613770"
+          }
+        },
+        {
           "duration_min": 118,
           "ended_at": "2026-12-12T15:41:13Z",
           "game": "ELDEN RING",
@@ -2808,44 +2823,29 @@
             "seen_at": "2026-11-11T19:43:55Z",
             "url": "https://www.twitch.tv/videos/2926073479"
           }
-        },
-        {
-          "duration_min": 9,
-          "ended_at": "2026-11-11T19:33:47Z",
-          "game": "ELDEN RING",
-          "source": "vod",
-          "started_at": "2026-11-11T19:25:07Z",
-          "stream_id": "319362148838",
-          "title": "Ляніва фармім рэсурсы",
-          "vod": {
-            "gone": false,
-            "id": "2926064684",
-            "seen_at": "2026-11-11T19:35:35Z",
-            "url": "https://www.twitch.tv/videos/2926064684"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 118,
-        "ended_at": "2026-12-12T15:41:13Z",
+        "duration_min": 117,
+        "ended_at": "2026-12-13T15:28:47Z",
         "game": "ELDEN RING",
         "source": "vod",
-        "started_at": "2026-12-12T13:43:43Z",
-        "stream_id": "319774745830",
-        "title": "Шоркаемся без асаблівай мэты",
+        "started_at": "2026-12-13T13:31:37Z",
+        "stream_id": "319600183015",
+        "title": "паскудны маёнтак",
         "vod": {
           "gone": false,
-          "id": "2956606874",
-          "seen_at": "2026-12-12T15:43:06Z",
-          "url": "https://www.twitch.tv/videos/2956606874"
+          "id": "2957613770",
+          "seen_at": "2026-12-13T15:30:21Z",
+          "url": "https://www.twitch.tv/videos/2957613770"
         }
       },
       "live": {
-        "game": "ELDEN RING",
-        "since": "2026-12-13T13:31:37Z",
-        "stream_id": "319600183015",
-        "title": "паскудны маёнтак",
-        "viewers": 9
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -5842,7 +5842,7 @@
         "since": "2026-12-13T15:23:19Z",
         "stream_id": "317530340820",
         "title": "🔥А ВОСЬ І СКАЙРЫМ 🥰@watafakablr",
-        "viewers": 0
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6077,5 +6077,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-13T15:23:49Z"
+  "updated_at": "2026-12-13T15:30:20Z"
 }

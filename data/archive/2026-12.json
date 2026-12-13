@@ -761,8 +761,12 @@
           "minutes": 183
         },
         "ELDEN RING": {
-          "launches": 3,
-          "minutes": 364
+          "launches": 4,
+          "minutes": 413
+        },
+        "Heavy Rain": {
+          "launches": 1,
+          "minutes": 68
         },
         "Just Chatting": {
           "launches": 2,
@@ -776,9 +780,9 @@
       "display_name": "mashninski",
       "followers_end": null,
       "followers_start": 192,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,76,132,146,120,161,180,63,56],
-      "launches": 9,
-      "minutes": 951,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,104,192,175,120,161,180,63,56],
+      "launches": 10,
+      "minutes": 1068,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:21:21Z",
       "sessions": [
@@ -835,9 +839,15 @@
           "ended_at": "2026-12-12T15:41:13Z",
           "started_at": "2026-12-12T13:43:43Z",
           "viewer_minutes": 676
+        },
+        {
+          "duration_min": 117,
+          "ended_at": "2026-12-13T15:28:47Z",
+          "started_at": "2026-12-13T13:31:37Z",
+          "viewer_minutes": 911
         }
       ],
-      "viewer_minutes": 6977
+      "viewer_minutes": 7888
     },
     "mihas_gareza": {
       "added_at": "2026-09-11",
@@ -1805,5 +1815,5 @@
       "viewer_minutes": 1001
     }
   },
-  "updated_at": "2026-12-13T14:39:44Z"
+  "updated_at": "2026-12-13T15:30:20Z"
 }
