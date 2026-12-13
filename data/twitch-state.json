@@ -1002,6 +1002,21 @@
       "display_name": "Dzed_Ahey",
       "history": [
         {
+          "duration_min": 84,
+          "ended_at": "2026-12-13T14:38:11Z",
+          "game": "7 Days to Die",
+          "source": "vod",
+          "started_at": "2026-12-13T13:13:44Z",
+          "stream_id": "317472877142",
+          "title": "Крывавы месяц у 7 Days to Die!",
+          "vod": {
+            "gone": false,
+            "id": "2957602405",
+            "seen_at": "2026-12-13T14:39:44Z",
+            "url": "https://www.twitch.tv/videos/2957602405"
+          }
+        },
+        {
           "duration_min": 128,
           "ended_at": "2026-12-12T17:54:24Z",
           "game": "7 Days to Die",
@@ -1193,26 +1208,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 128,
-        "ended_at": "2026-12-12T17:54:24Z",
+        "duration_min": 84,
+        "ended_at": "2026-12-13T14:38:11Z",
         "game": "7 Days to Die",
         "source": "vod",
-        "started_at": "2026-12-12T15:45:57Z",
-        "stream_id": "319776510694",
-        "title": "Выжываем на хардкоры у Days to Die",
+        "started_at": "2026-12-13T13:13:44Z",
+        "stream_id": "317472877142",
+        "title": "Крывавы месяц у 7 Days to Die!",
         "vod": {
           "gone": false,
-          "id": "2956696586",
-          "seen_at": "2026-12-12T17:56:08Z",
-          "url": "https://www.twitch.tv/videos/2956696586"
+          "id": "2957602405",
+          "seen_at": "2026-12-13T14:39:44Z",
+          "url": "https://www.twitch.tv/videos/2957602405"
         }
       },
       "live": {
-        "game": "7 Days to Die",
-        "since": "2026-12-13T13:13:44Z",
-        "stream_id": "317472877142",
-        "title": "Крывавы месяц у 7 Days to Die!",
-        "viewers": 7
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8b3e18b5-6d45-4af2-9abb-eec6eb3a1264-profile_image-300x300.png",
@@ -2826,11 +2841,11 @@
         }
       },
       "live": {
-        "game": "Heavy Rain",
+        "game": "ELDEN RING",
         "since": "2026-12-13T13:31:37Z",
         "stream_id": "319600183015",
-        "title": "нейкі дэтэктыў, нічога не ведаю пра яго",
-        "viewers": 9
+        "title": "паскудны маёнтак",
+        "viewers": 14
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -6062,5 +6077,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-13T14:30:37Z"
+  "updated_at": "2026-12-13T14:39:44Z"
 }
