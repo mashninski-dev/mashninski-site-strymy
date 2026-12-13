@@ -3853,20 +3853,7 @@
           "2026-12-01": 313
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Rusty Lake Hotel",
-            "sec": 8523
-          }
-        ],
-        "hours_sec": [40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1283,3600,3600],
-        "last_seen_at": "2026-12-13T21:00:40Z",
-        "started_at": "2026-12-13T18:38:37Z",
-        "stream_id": "317439773525",
-        "viewer_sec": 64627,
-        "viewers": 10
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3921,15 +3908,32 @@
             "Just Chatting": {
               "launches": 1,
               "minutes": 129
+            },
+            "Rusty Lake Hotel": {
+              "launches": 1,
+              "minutes": 147
             }
           },
-          "hours": [138,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,13,656,660],
-          "launches": 12,
-          "minutes": 1606,
-          "viewer_minutes": 15180
+          "hours": [143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,34,716,720],
+          "launches": 13,
+          "minutes": 1753,
+          "viewer_minutes": 16303
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Rusty Lake Hotel",
+              "minutes": 147
+            }
+          ],
+          "ended_at": "2026-12-13T21:05:19Z",
+          "hours": [5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,60,60],
+          "started_at": "2026-12-13T18:38:37Z",
+          "viewer_minutes": 1123,
+          "viewers_last": 10
+        },
         {
           "categories": [
             {
@@ -4390,14 +4394,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 131905
+            "sec": 132289
           }
         ],
-        "hours_sec": [3640,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5865,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-13T21:00:40Z",
+        "hours_sec": [4024,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5865,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-13T21:07:04Z",
         "started_at": "2026-12-12T08:22:15Z",
         "stream_id": "319771609190",
-        "viewer_sec": 148456,
+        "viewer_sec": 148840,
         "viewers": 1
       },
       "monthly": {
@@ -5083,15 +5087,15 @@
         "categories": [
           {
             "game": "Stuck on Me",
-            "sec": 8703
+            "sec": 9087
           }
         ],
-        "hours_sec": [40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1463,3600,3600],
-        "last_seen_at": "2026-12-13T21:00:40Z",
+        "hours_sec": [424,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1463,3600,3600],
+        "last_seen_at": "2026-12-13T21:07:04Z",
         "started_at": "2026-12-13T18:35:37Z",
         "stream_id": "319792604518",
-        "viewer_sec": 98125,
-        "viewers": 16
+        "viewer_sec": 103501,
+        "viewers": 12
       },
       "monthly": {
         "2026-11": {
@@ -7303,19 +7307,6 @@
           "started_at": "2026-11-13T16:43:44Z",
           "viewer_minutes": 2474,
           "viewers_last": 9
-        },
-        {
-          "categories": [
-            {
-              "game": "WARDOGS",
-              "minutes": 225
-            }
-          ],
-          "ended_at": "2026-11-12T21:05:30Z",
-          "hours": [6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,60,60,60],
-          "started_at": "2026-11-12T17:20:30Z",
-          "viewer_minutes": 1839,
-          "viewers_last": 9
         }
       ]
     },
@@ -7794,6 +7785,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-13T21:00:40Z",
+  "updated_at": "2026-12-13T21:07:04Z",
   "viewers_since": "2026-11-02"
 }

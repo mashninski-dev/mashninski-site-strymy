@@ -1049,14 +1049,18 @@
         "Just Chatting": {
           "launches": 1,
           "minutes": 129
+        },
+        "Rusty Lake Hotel": {
+          "launches": 1,
+          "minutes": 147
         }
       },
       "display_name": "Nine_Ravens_Cemetery",
       "followers_end": null,
       "followers_start": 313,
-      "hours": [138,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,13,656,660],
-      "launches": 12,
-      "minutes": 1606,
+      "hours": [143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,34,716,720],
+      "launches": 13,
+      "minutes": 1753,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:06:12Z",
       "sessions": [
@@ -1131,9 +1135,15 @@
           "ended_at": "2026-12-12T21:23:20Z",
           "started_at": "2026-12-12T18:56:38Z",
           "viewer_minutes": 1412
+        },
+        {
+          "duration_min": 147,
+          "ended_at": "2026-12-13T21:05:19Z",
+          "started_at": "2026-12-13T18:38:37Z",
+          "viewer_minutes": 1123
         }
       ],
-      "viewer_minutes": 15180
+      "viewer_minutes": 16303
     },
     "radyjo_holas": {
       "added_at": "2026-09-11",
@@ -1839,5 +1849,5 @@
       "viewer_minutes": 1001
     }
   },
-  "updated_at": "2026-12-13T20:08:43Z"
+  "updated_at": "2026-12-13T21:07:04Z"
 }

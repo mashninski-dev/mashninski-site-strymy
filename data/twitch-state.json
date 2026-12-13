@@ -3434,6 +3434,21 @@
       "history": [
         {
           "duration_min": 147,
+          "ended_at": "2026-12-13T21:05:19Z",
+          "game": "Rusty Lake Hotel",
+          "source": "vod",
+          "started_at": "2026-12-13T18:38:37Z",
+          "stream_id": "317439773525",
+          "title": "Іржавы гатэль",
+          "vod": {
+            "gone": false,
+            "id": "2957861721",
+            "seen_at": "2026-12-13T21:07:05Z",
+            "url": "https://www.twitch.tv/videos/2957861721"
+          }
+        },
+        {
+          "duration_min": 147,
           "ended_at": "2026-12-12T21:23:20Z",
           "game": "Games + Demos",
           "source": "vod",
@@ -3716,44 +3731,29 @@
             "seen_at": "2026-11-24T21:07:10Z",
             "url": "https://www.twitch.tv/videos/2939579435"
           }
-        },
-        {
-          "duration_min": 128,
-          "ended_at": "2026-11-23T21:08:52Z",
-          "game": "Art",
-          "source": "vod",
-          "started_at": "2026-11-23T19:00:53Z",
-          "stream_id": "319462426725",
-          "title": "Рубаем Петрыка",
-          "vod": {
-            "gone": true,
-            "id": "2938596440",
-            "seen_at": "2026-11-23T21:10:50Z",
-            "url": "https://www.twitch.tv/videos/2938596440"
-          }
         }
       ],
       "last_stream": {
         "duration_min": 147,
-        "ended_at": "2026-12-12T21:23:20Z",
-        "game": "Games + Demos",
+        "ended_at": "2026-12-13T21:05:19Z",
+        "game": "Rusty Lake Hotel",
         "source": "vod",
-        "started_at": "2026-12-12T18:56:38Z",
-        "stream_id": "317524816084",
-        "title": "\"Піліпка\" - беларускі пойнт-н-клік",
+        "started_at": "2026-12-13T18:38:37Z",
+        "stream_id": "317439773525",
+        "title": "Іржавы гатэль",
         "vod": {
           "gone": false,
-          "id": "2956866616",
-          "seen_at": "2026-12-12T21:25:09Z",
-          "url": "https://www.twitch.tv/videos/2956866616"
+          "id": "2957861721",
+          "seen_at": "2026-12-13T21:07:05Z",
+          "url": "https://www.twitch.tv/videos/2957861721"
         }
       },
       "live": {
-        "game": "Rusty Lake Hotel",
-        "since": "2026-12-13T18:38:37Z",
-        "stream_id": "317439773525",
-        "title": "Іржавы гатэль",
-        "viewers": 10
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4639,7 +4639,7 @@
         "since": "2026-12-13T18:35:37Z",
         "stream_id": "319792604518",
         "title": "Майндгеймзы від Іринка подруга",
-        "viewers": 16
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6087,5 +6087,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-13T21:00:40Z"
+  "updated_at": "2026-12-13T21:07:04Z"
 }
