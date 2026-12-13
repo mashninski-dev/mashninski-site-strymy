@@ -856,6 +856,10 @@
           "launches": 1,
           "minutes": 147
         },
+        "Cronos: The New Dawn": {
+          "launches": 1,
+          "minutes": 61
+        },
         "Grand Theft Auto: Vice City - The Definitive Edition": {
           "launches": 2,
           "minutes": 267
@@ -871,6 +875,10 @@
         "STAR WARS: Galactic Racer": {
           "launches": 1,
           "minutes": 128
+        },
+        "Santa's Shop Tidy Up": {
+          "launches": 1,
+          "minutes": 56
         },
         "The Game Awards": {
           "launches": 1,
@@ -896,9 +904,9 @@
       "display_name": "Mihas_Gareza",
       "followers_end": null,
       "followers_start": 206,
-      "hours": [66,0,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,22,433,528,390],
-      "launches": 10,
-      "minutes": 1673,
+      "hours": [66,0,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,22,483,588,397],
+      "launches": 11,
+      "minutes": 1790,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:22:17Z",
       "sessions": [
@@ -961,9 +969,15 @@
           "ended_at": "2026-12-11T21:03:28Z",
           "started_at": "2026-12-11T18:00:45Z",
           "viewer_minutes": 571
+        },
+        {
+          "duration_min": 117,
+          "ended_at": "2026-12-13T20:07:09Z",
+          "started_at": "2026-12-13T18:09:56Z",
+          "viewer_minutes": 571
         }
       ],
-      "viewer_minutes": 7062
+      "viewer_minutes": 7633
     },
     "ms_bahiema": {
       "added_at": "2026-09-11",
@@ -1825,5 +1839,5 @@
       "viewer_minutes": 1001
     }
   },
-  "updated_at": "2026-12-13T19:10:45Z"
+  "updated_at": "2026-12-13T20:08:43Z"
 }

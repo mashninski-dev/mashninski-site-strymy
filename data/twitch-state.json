@@ -2857,6 +2857,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 117,
+          "ended_at": "2026-12-13T20:07:09Z",
+          "game": "Santa's Shop Tidy Up",
+          "source": "vod",
+          "started_at": "2026-12-13T18:09:56Z",
+          "stream_id": "317439541077",
+          "title": "[BLR] Нядзельны трыял. 2 гульні па гадзіне",
+          "vod": {
+            "gone": false,
+            "id": "2957835991",
+            "seen_at": "2026-12-13T20:08:45Z",
+            "url": "https://www.twitch.tv/videos/2957835991"
+          }
+        },
+        {
           "duration_min": 183,
           "ended_at": "2026-12-11T21:03:28Z",
           "game": "Hollow Knight: Silksong",
@@ -3140,44 +3155,29 @@
             "seen_at": "2026-11-20T21:03:44Z",
             "url": "https://www.twitch.tv/videos/2935191276"
           }
-        },
-        {
-          "duration_min": 183,
-          "ended_at": "2026-11-19T21:20:46Z",
-          "game": "Serious Sam 3: BFE",
-          "source": "vod",
-          "started_at": "2026-11-19T18:18:10Z",
-          "stream_id": "317266966997",
-          "title": "[BLR] Рэтра чацвер. Робім платыну ў сур'ёзным Сэме",
-          "vod": {
-            "gone": false,
-            "id": "2933966112",
-            "seen_at": "2026-11-19T21:22:43Z",
-            "url": "https://www.twitch.tv/videos/2933966112"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 183,
-        "ended_at": "2026-12-11T21:03:28Z",
-        "game": "Hollow Knight: Silksong",
+        "duration_min": 117,
+        "ended_at": "2026-12-13T20:07:09Z",
+        "game": "Santa's Shop Tidy Up",
         "source": "vod",
-        "started_at": "2026-12-11T18:00:45Z",
-        "stream_id": "319703958501",
-        "title": "[BLR] Хтось сказаў Сілксонг?",
+        "started_at": "2026-12-13T18:09:56Z",
+        "stream_id": "317439541077",
+        "title": "[BLR] Нядзельны трыял. 2 гульні па гадзіне",
         "vod": {
           "gone": false,
-          "id": "2955794422",
-          "seen_at": "2026-12-11T21:05:10Z",
-          "url": "https://www.twitch.tv/videos/2955794422"
+          "id": "2957835991",
+          "seen_at": "2026-12-13T20:08:45Z",
+          "url": "https://www.twitch.tv/videos/2957835991"
         }
       },
       "live": {
-        "game": "Santa's Shop Tidy Up",
-        "since": "2026-12-13T18:09:56Z",
-        "stream_id": "317439541077",
-        "title": "[BLR] Нядзельны трыял. 2 гульні па гадзіне",
-        "viewers": 5
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3753,7 +3753,7 @@
         "since": "2026-12-13T18:38:37Z",
         "stream_id": "317439773525",
         "title": "Іржавы гатэль",
-        "viewers": 6
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4639,7 +4639,7 @@
         "since": "2026-12-13T18:35:37Z",
         "stream_id": "319792604518",
         "title": "Майндгеймзы від Іринка подруга",
-        "viewers": 12
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6087,5 +6087,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-13T20:00:44Z"
+  "updated_at": "2026-12-13T20:08:43Z"
 }

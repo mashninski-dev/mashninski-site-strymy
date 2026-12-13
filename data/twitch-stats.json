@@ -3139,24 +3139,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Cronos: The New Dawn",
-            "sec": 3649
-          },
-          {
-            "game": "Santa's Shop Tidy Up",
-            "sec": 2999
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3004,3600,44],
-        "last_seen_at": "2026-12-13T20:00:44Z",
-        "started_at": "2026-12-13T18:09:56Z",
-        "stream_id": "317439541077",
-        "viewer_sec": 32346,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3240,6 +3223,10 @@
               "launches": 1,
               "minutes": 147
             },
+            "Cronos: The New Dawn": {
+              "launches": 1,
+              "minutes": 61
+            },
             "Grand Theft Auto: Vice City - The Definitive Edition": {
               "launches": 2,
               "minutes": 267
@@ -3255,6 +3242,10 @@
             "STAR WARS: Galactic Racer": {
               "launches": 1,
               "minutes": 128
+            },
+            "Santa's Shop Tidy Up": {
+              "launches": 1,
+              "minutes": 56
             },
             "The Game Awards": {
               "launches": 1,
@@ -3277,13 +3268,30 @@
               "minutes": 238
             }
           },
-          "hours": [66,0,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,22,433,528,390],
-          "launches": 10,
-          "minutes": 1673,
-          "viewer_minutes": 7062
+          "hours": [66,0,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,22,483,588,397],
+          "launches": 11,
+          "minutes": 1790,
+          "viewer_minutes": 7633
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Cronos: The New Dawn",
+              "minutes": 61
+            },
+            {
+              "game": "Santa's Shop Tidy Up",
+              "minutes": 56
+            }
+          ],
+          "ended_at": "2026-12-13T20:07:09Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,60,7],
+          "started_at": "2026-12-13T18:09:56Z",
+          "viewer_minutes": 571,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -3918,15 +3926,15 @@
         "categories": [
           {
             "game": "Rusty Lake Hotel",
-            "sec": 4927
+            "sec": 5406
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1283,3600,44],
-        "last_seen_at": "2026-12-13T20:00:44Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1283,3600,523],
+        "last_seen_at": "2026-12-13T20:08:43Z",
         "started_at": "2026-12-13T18:38:37Z",
         "stream_id": "317439773525",
-        "viewer_sec": 31182,
-        "viewers": 6
+        "viewer_sec": 34535,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -4451,14 +4459,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 128309
+            "sec": 128788
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5865,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,3644],
-        "last_seen_at": "2026-12-13T20:00:44Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5865,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4123],
+        "last_seen_at": "2026-12-13T20:08:43Z",
         "started_at": "2026-12-12T08:22:15Z",
         "stream_id": "319771609190",
-        "viewer_sec": 144860,
+        "viewer_sec": 145339,
         "viewers": 1
       },
       "monthly": {
@@ -5144,15 +5152,15 @@
         "categories": [
           {
             "game": "Stuck on Me",
-            "sec": 5107
+            "sec": 5586
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1463,3600,44],
-        "last_seen_at": "2026-12-13T20:00:44Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1463,3600,523],
+        "last_seen_at": "2026-12-13T20:08:43Z",
         "started_at": "2026-12-13T18:35:37Z",
         "stream_id": "319792604518",
-        "viewer_sec": 52210,
-        "viewers": 12
+        "viewer_sec": 57479,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -7867,6 +7875,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-13T20:00:44Z",
+  "updated_at": "2026-12-13T20:08:43Z",
   "viewers_since": "2026-11-02"
 }
