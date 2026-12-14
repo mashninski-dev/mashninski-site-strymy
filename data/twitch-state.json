@@ -4329,6 +4329,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 245,
+          "ended_at": "2026-12-14T22:55:42Z",
+          "game": "Legend of Grimrock",
+          "source": "vod",
+          "started_at": "2026-12-14T18:51:11Z",
+          "stream_id": "317446537301",
+          "title": "Блукаем від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2958756004",
+            "seen_at": "2026-12-14T22:57:55Z",
+            "url": "https://www.twitch.tv/videos/2958756004"
+          }
+        },
+        {
           "duration_min": 447,
           "ended_at": "2026-12-14T02:02:17Z",
           "game": "Demonologist",
@@ -4607,44 +4622,29 @@
           "stream_id": "319324671335",
           "title": "Нібы як 3 гадавіна афілэйту (ай донт ноў ват ту ду эдзішн) від Іринка подруга",
           "vod": null
-        },
-        {
-          "duration_min": 597,
-          "ended_at": "2026-11-21T01:21:35Z",
-          "game": "Outlast II",
-          "source": "vod",
-          "started_at": "2026-11-20T15:24:25Z",
-          "stream_id": "319410537445",
-          "title": "[СКРЫМЕРЫ ЎКЛЮЧАНЫ] Час жахаў від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2934995790",
-            "seen_at": "2026-11-21T01:23:21Z",
-            "url": "https://www.twitch.tv/videos/2934995790"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 447,
-        "ended_at": "2026-12-14T02:02:17Z",
-        "game": "Demonologist",
+        "duration_min": 245,
+        "ended_at": "2026-12-14T22:55:42Z",
+        "game": "Legend of Grimrock",
         "source": "vod",
-        "started_at": "2026-12-13T18:35:37Z",
-        "stream_id": "319792604518",
-        "title": "Майндгеймзы від Іринка подруга",
+        "started_at": "2026-12-14T18:51:11Z",
+        "stream_id": "317446537301",
+        "title": "Блукаем від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2957858965",
-          "seen_at": "2026-12-14T02:04:03Z",
-          "url": "https://www.twitch.tv/videos/2957858965"
+          "id": "2958756004",
+          "seen_at": "2026-12-14T22:57:55Z",
+          "url": "https://www.twitch.tv/videos/2958756004"
         }
       },
       "live": {
-        "game": "Legend of Grimrock",
-        "since": "2026-12-14T18:51:11Z",
-        "stream_id": "317446537301",
-        "title": "Блукаем від Іринка подруга",
-        "viewers": 26
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6087,5 +6087,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-14T22:50:46Z"
+  "updated_at": "2026-12-14T22:57:55Z"
 }

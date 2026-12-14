@@ -1357,8 +1357,8 @@
           "minutes": 336
         },
         "Legend of Grimrock": {
-          "launches": 2,
-          "minutes": 614
+          "launches": 3,
+          "minutes": 859
         },
         "Path of Exile 2": {
           "launches": 1,
@@ -1388,9 +1388,9 @@
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1048,
-      "hours": [600,600,600,549,482,342,300,112,0,0,0,0,0,0,0,0,0,45,60,60,112,288,473,572],
-      "launches": 10,
-      "minutes": 5194,
+      "hours": [660,656,600,549,482,342,300,112,0,0,0,0,0,0,0,0,0,45,60,60,112,297,533,632],
+      "launches": 11,
+      "minutes": 5439,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -1453,9 +1453,15 @@
           "ended_at": "2026-12-14T02:02:17Z",
           "started_at": "2026-12-13T18:35:37Z",
           "viewer_minutes": 7192
+        },
+        {
+          "duration_min": 245,
+          "ended_at": "2026-12-14T22:55:42Z",
+          "started_at": "2026-12-14T18:51:11Z",
+          "viewer_minutes": 4154
         }
       ],
-      "viewer_minutes": 69935
+      "viewer_minutes": 74089
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -1899,5 +1905,5 @@
       "viewer_minutes": 1001
     }
   },
-  "updated_at": "2026-12-14T22:48:09Z"
+  "updated_at": "2026-12-14T22:57:55Z"
 }
