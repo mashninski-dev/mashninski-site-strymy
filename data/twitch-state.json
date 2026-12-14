@@ -6,6 +6,21 @@
       "display_name": "AngryRalef",
       "history": [
         {
+          "duration_min": 183,
+          "ended_at": "2026-12-14T13:00:50Z",
+          "game": "Silver Pines",
+          "source": "vod",
+          "started_at": "2026-12-14T09:58:15Z",
+          "stream_id": "319610985191",
+          "title": "Над горадам. Месца дзе знікла Эліс. Silver Pines",
+          "vod": {
+            "gone": false,
+            "id": "2958441534",
+            "seen_at": "2026-12-14T13:02:39Z",
+            "url": "https://www.twitch.tv/videos/2958441534"
+          }
+        },
+        {
           "duration_min": 204,
           "ended_at": "2026-12-11T12:36:41Z",
           "game": "Beyond Good & Evil",
@@ -289,44 +304,29 @@
             "seen_at": "2026-11-17T13:00:41Z",
             "url": "https://www.twitch.tv/videos/2931263613"
           }
-        },
-        {
-          "duration_min": 226,
-          "ended_at": "2026-11-16T12:57:22Z",
-          "game": "Nancy Drew: Shadow at the Water's Edge",
-          "source": "vod",
-          "started_at": "2026-11-16T09:11:07Z",
-          "stream_id": "319346718181",
-          "title": "Нэнсі Дрю ў Японіі. Nancy Drew: Shadow at the Water's Edge",
-          "vod": {
-            "gone": false,
-            "id": "2930382535",
-            "seen_at": "2026-11-16T12:58:57Z",
-            "url": "https://www.twitch.tv/videos/2930382535"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 204,
-        "ended_at": "2026-12-11T12:36:41Z",
-        "game": "Beyond Good & Evil",
+        "duration_min": 183,
+        "ended_at": "2026-12-14T13:00:50Z",
+        "game": "Silver Pines",
         "source": "vod",
-        "started_at": "2026-12-11T09:12:54Z",
-        "stream_id": "319568588391",
-        "title": "Ляцім у космас! Альбо, як атрымаецца. Beyond Good & Evil",
+        "started_at": "2026-12-14T09:58:15Z",
+        "stream_id": "319610985191",
+        "title": "Над горадам. Месца дзе знікла Эліс. Silver Pines",
         "vod": {
           "gone": false,
-          "id": "2955489457",
-          "seen_at": "2026-12-11T12:38:19Z",
-          "url": "https://www.twitch.tv/videos/2955489457"
+          "id": "2958441534",
+          "seen_at": "2026-12-14T13:02:39Z",
+          "url": "https://www.twitch.tv/videos/2958441534"
         }
       },
       "live": {
-        "game": "Silver Pines",
-        "since": "2026-12-14T09:58:15Z",
-        "stream_id": "319610985191",
-        "title": "Над горадам. Месца дзе знікла Эліс. Silver Pines",
-        "viewers": 15
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -3980,7 +3980,7 @@
         "since": "2026-12-14T08:22:26Z",
         "stream_id": "319741223653",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 11
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -6087,5 +6087,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-14T12:40:46Z"
+  "updated_at": "2026-12-14T13:02:39Z"
 }

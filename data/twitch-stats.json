@@ -259,20 +259,7 @@
           "2026-12-01": 1312
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Silver Pines",
-            "sec": 10946
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,105,3600,3600,3600,41,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-14T13:00:41Z",
-        "started_at": "2026-12-14T09:58:15Z",
-        "stream_id": "319610985191",
-        "viewer_sec": 156908,
-        "viewers": 15
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -357,17 +344,30 @@
               "minutes": 205
             },
             "Silver Pines": {
-              "launches": 5,
-              "minutes": 1002
+              "launches": 6,
+              "minutes": 1185
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,391,530,480,402,22,0,0,0,0,0,0,0],
-          "launches": 9,
-          "minutes": 1826,
-          "viewer_minutes": 30053
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,393,590,540,462,23,0,0,0,0,0,0,0],
+          "launches": 10,
+          "minutes": 2009,
+          "viewer_minutes": 32671
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Silver Pines",
+              "minutes": 183
+            }
+          ],
+          "ended_at": "2026-12-14T13:00:50Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,2,60,60,60,1,0,0,0,0,0,0,0],
+          "started_at": "2026-12-14T09:58:15Z",
+          "viewer_minutes": 2618,
+          "viewers_last": 15
+        },
         {
           "categories": [
             {
@@ -4368,15 +4368,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 16695
+            "sec": 16813
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2254,3600,3600,3600,3600,41,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-14T13:00:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2254,3600,3600,3600,3600,159,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-14T13:02:39Z",
         "started_at": "2026-12-14T08:22:26Z",
         "stream_id": "319741223653",
-        "viewer_sec": 17290,
-        "viewers": 1
+        "viewer_sec": 17998,
+        "viewers": 11
       },
       "monthly": {
         "2026-11": {
@@ -7750,6 +7750,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-14T13:00:41Z",
+  "updated_at": "2026-12-14T13:02:39Z",
   "viewers_since": "2026-11-02"
 }

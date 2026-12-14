@@ -131,16 +131,16 @@
           "minutes": 205
         },
         "Silver Pines": {
-          "launches": 5,
-          "minutes": 1002
+          "launches": 6,
+          "minutes": 1185
         }
       },
       "display_name": "AngryRalef",
       "followers_end": null,
       "followers_start": 1312,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,391,530,480,402,22,0,0,0,0,0,0,0],
-      "launches": 9,
-      "minutes": 1826,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,393,590,540,462,23,0,0,0,0,0,0,0],
+      "launches": 10,
+      "minutes": 2009,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T12:51:14Z",
       "sessions": [
@@ -197,9 +197,15 @@
           "ended_at": "2026-12-11T12:36:41Z",
           "started_at": "2026-12-11T09:12:54Z",
           "viewer_minutes": 3182
+        },
+        {
+          "duration_min": 183,
+          "ended_at": "2026-12-14T13:00:50Z",
+          "started_at": "2026-12-14T09:58:15Z",
+          "viewer_minutes": 2618
         }
       ],
-      "viewer_minutes": 30053
+      "viewer_minutes": 32671
     },
     "annigilatormg42": {
       "added_at": "2026-09-11",
@@ -1865,5 +1871,5 @@
       "viewer_minutes": 1001
     }
   },
-  "updated_at": "2026-12-14T08:23:38Z"
+  "updated_at": "2026-12-14T13:02:39Z"
 }
