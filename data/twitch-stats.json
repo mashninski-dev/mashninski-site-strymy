@@ -3682,20 +3682,7 @@
           "2026-12-01": 165
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Silver Palace",
-            "sec": 12098
-          }
-        ],
-        "hours_sec": [3600,2447,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2451,3600],
-        "last_seen_at": "2026-12-14T22:40:47Z",
-        "started_at": "2026-12-14T19:19:09Z",
-        "stream_id": "316475358826",
-        "viewer_sec": 64117,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3726,15 +3713,32 @@
             "DragonSword: Awakening": {
               "launches": 1,
               "minutes": 170
+            },
+            "Silver Palace": {
+              "launches": 1,
+              "minutes": 209
             }
           },
-          "hours": [60,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,60],
-          "launches": 1,
-          "minutes": 170,
-          "viewer_minutes": 370
+          "hours": [120,49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,90,120],
+          "launches": 2,
+          "minutes": 379,
+          "viewer_minutes": 1475
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Silver Palace",
+              "minutes": 209
+            }
+          ],
+          "ended_at": "2026-12-14T22:48:09Z",
+          "hours": [60,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,41,60],
+          "started_at": "2026-12-14T19:19:09Z",
+          "viewer_minutes": 1105,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -4338,14 +4342,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 51501
+            "sec": 51943
           }
         ],
-        "hours_sec": [3600,2447,0,0,0,0,0,0,0,0,0,2254,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-14T22:40:47Z",
+        "hours_sec": [3600,2889,0,0,0,0,0,0,0,0,0,2254,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-14T22:48:09Z",
         "started_at": "2026-12-14T08:22:26Z",
         "stream_id": "319741223653",
-        "viewer_sec": 63297,
+        "viewer_sec": 63739,
         "viewers": 1
       },
       "monthly": {
@@ -5018,15 +5022,15 @@
         "categories": [
           {
             "game": "Legend of Grimrock",
-            "sec": 13776
+            "sec": 14218
           }
         ],
-        "hours_sec": [3600,2447,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,529,3600,3600],
-        "last_seen_at": "2026-12-14T22:40:47Z",
+        "hours_sec": [3600,2889,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,529,3600,3600],
+        "last_seen_at": "2026-12-14T22:48:09Z",
         "started_at": "2026-12-14T18:51:11Z",
         "stream_id": "317446537301",
-        "viewer_sec": 228838,
-        "viewers": 20
+        "viewer_sec": 237899,
+        "viewers": 21
       },
       "monthly": {
         "2026-11": {
@@ -7708,6 +7712,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-14T22:40:47Z",
+  "updated_at": "2026-12-14T22:48:09Z",
   "viewers_since": "2026-11-02"
 }
