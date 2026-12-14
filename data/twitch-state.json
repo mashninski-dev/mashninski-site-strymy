@@ -3766,6 +3766,16 @@
       "history": [
         {
           "duration_min": 2880,
+          "ended_at": "2026-12-14T08:22:26Z",
+          "game": "Just Chatting",
+          "source": "observed",
+          "started_at": "2026-12-12T08:22:15Z",
+          "stream_id": "319771609190",
+          "title": "Беларускі кантэнт — хутка навіны пра праэкт",
+          "vod": null
+        },
+        {
+          "duration_min": 2880,
           "ended_at": "2026-12-12T08:22:15Z",
           "game": "Just Chatting",
           "source": "observed",
@@ -3953,32 +3963,22 @@
           "stream_id": "319086022887",
           "title": "Беларускі кантэнт — хутка навіны пра праэкт",
           "vod": null
-        },
-        {
-          "duration_min": 2548,
-          "ended_at": "2026-11-05T02:22:01Z",
-          "game": "Just Chatting",
-          "source": "observed",
-          "started_at": "2026-11-03T07:54:26Z",
-          "stream_id": "319247739110",
-          "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-          "vod": null
         }
       ],
       "last_stream": {
         "duration_min": 2880,
-        "ended_at": "2026-12-12T08:22:15Z",
+        "ended_at": "2026-12-14T08:22:26Z",
         "game": "Just Chatting",
         "source": "observed",
-        "started_at": "2026-12-10T08:22:04Z",
-        "stream_id": "319685170277",
+        "started_at": "2026-12-12T08:22:15Z",
+        "stream_id": "319771609190",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
         "vod": null
       },
       "live": {
         "game": "Just Chatting",
-        "since": "2026-12-12T08:22:15Z",
-        "stream_id": "319771609190",
+        "since": "2026-12-14T08:22:26Z",
+        "stream_id": "319741223653",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
         "viewers": 1
       },
@@ -6087,5 +6087,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-14T02:04:01Z"
+  "updated_at": "2026-12-14T08:23:38Z"
 }
