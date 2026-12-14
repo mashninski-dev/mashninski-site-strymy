@@ -259,7 +259,20 @@
           "2026-12-01": 1312
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Silver Pines",
+            "sec": 32
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,32,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-14T09:58:47Z",
+        "started_at": "2026-12-14T09:58:15Z",
+        "stream_id": "319610985191",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4368,14 +4381,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 5298
+            "sec": 5781
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2254,3044,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-14T09:50:44Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2254,3527,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-14T09:58:47Z",
         "started_at": "2026-12-14T08:22:26Z",
         "stream_id": "319741223653",
-        "viewer_sec": 5893,
+        "viewer_sec": 6376,
         "viewers": 1
       },
       "monthly": {
@@ -7750,6 +7763,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-14T09:50:44Z",
+  "updated_at": "2026-12-14T09:58:47Z",
   "viewers_since": "2026-11-02"
 }

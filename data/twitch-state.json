@@ -322,11 +322,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Silver Pines",
+        "since": "2026-12-14T09:58:15Z",
+        "stream_id": "319610985191",
+        "title": "Над горадам. Месца дзе знікла Эліс. Silver Pines",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -6087,5 +6087,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-14T09:10:38Z"
+  "updated_at": "2026-12-14T09:58:47Z"
 }
