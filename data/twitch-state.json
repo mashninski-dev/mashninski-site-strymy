@@ -658,7 +658,7 @@
         "since": "2026-12-14T18:48:54Z",
         "stream_id": "319803817190",
         "title": "Змагаемся за жыццёвы прастор для нашай Шыпячай Прыгажуні)",
-        "viewers": 3
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -3421,7 +3421,7 @@
         "since": "2026-12-14T19:19:09Z",
         "stream_id": "316475358826",
         "title": "Гульнявы вечар | Спрабуем новую гачу",
-        "viewers": 0
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/053d6304-575f-448b-96c8-eb55a9bfd99d-profile_image-300x300.png",
@@ -3753,7 +3753,7 @@
         "since": "2026-12-14T18:59:18Z",
         "stream_id": "319617161063",
         "title": "Святло і цемра",
-        "viewers": 9
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4639,7 +4639,7 @@
         "since": "2026-12-14T18:51:11Z",
         "stream_id": "317446537301",
         "title": "Блукаем від Іринка подруга",
-        "viewers": 9
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5627,6 +5627,16 @@
       "display_name": "watafakablr",
       "history": [
         {
+          "duration_min": 152,
+          "ended_at": "2026-12-14T19:31:04Z",
+          "game": "Batman: Arkham Asylum",
+          "source": "observed",
+          "started_at": "2026-12-14T16:58:49Z",
+          "stream_id": "317445637077",
+          "title": "🔥А ВОСЬ І БЭТМАН 🥰@watafakablr",
+          "vod": null
+        },
+        {
           "duration_min": 218,
           "ended_at": "2026-12-13T19:01:28Z",
           "game": "Batman: Arkham Asylum",
@@ -5820,39 +5830,24 @@
           "stream_id": "317267503958",
           "title": "🔥І ЗНОЎ ПАДПРАЦОЎВАЯ БЯСПЛАТНА QA 🥰@watafakablr",
           "vod": null
-        },
-        {
-          "duration_min": 192,
-          "ended_at": "2026-11-14T13:40:28Z",
-          "game": "Black Mesa",
-          "source": "observed",
-          "started_at": "2026-11-14T10:28:39Z",
-          "stream_id": "317265598422",
-          "title": "🔥#1 РАЗДЕЛ НОВЫ HALF - LIFE 2 БАЧЫЎ ТАКОЕ?🥰@watafakablr",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 218,
-        "ended_at": "2026-12-13T19:01:28Z",
+        "duration_min": 152,
+        "ended_at": "2026-12-14T19:31:04Z",
         "game": "Batman: Arkham Asylum",
-        "source": "vod",
-        "started_at": "2026-12-13T15:23:19Z",
-        "stream_id": "317530340820",
-        "title": "🔥А ВОСЬ І БЭТМАН 🥰@watafakablr",
-        "vod": {
-          "gone": false,
-          "id": "2957693369",
-          "seen_at": "2026-12-13T19:10:45Z",
-          "url": "https://www.twitch.tv/videos/2957693369"
-        }
-      },
-      "live": {
-        "game": "Batman: Arkham Asylum",
-        "since": "2026-12-14T16:58:49Z",
+        "source": "observed",
+        "started_at": "2026-12-14T16:58:49Z",
         "stream_id": "317445637077",
         "title": "🔥А ВОСЬ І БЭТМАН 🥰@watafakablr",
-        "viewers": 16
+        "vod": null
+      },
+      "live": {
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6087,5 +6082,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-14T19:20:37Z"
+  "updated_at": "2026-12-14T19:31:04Z"
 }

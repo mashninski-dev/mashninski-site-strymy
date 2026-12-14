@@ -685,15 +685,15 @@
         "categories": [
           {
             "game": "Total War: WARHAMMER III",
-            "sec": 1903
+            "sec": 2530
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,666,1237,0],
-        "last_seen_at": "2026-12-14T19:20:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,666,1864,0],
+        "last_seen_at": "2026-12-14T19:31:04Z",
         "started_at": "2026-12-14T18:48:54Z",
         "stream_id": "319803817190",
-        "viewer_sec": 4758,
-        "viewers": 3
+        "viewer_sec": 7579,
+        "viewers": 6
       },
       "monthly": {
         "2026-11": {
@@ -2280,19 +2280,6 @@
           "started_at": "2026-11-13T23:11:52Z",
           "viewer_minutes": 140,
           "viewers_last": 3
-        },
-        {
-          "categories": [
-            {
-              "game": "CONTROL Resonant",
-              "minutes": 104
-            }
-          ],
-          "ended_at": "2026-11-13T19:20:57Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,60,21,0],
-          "started_at": "2026-11-13T17:36:27Z",
-          "viewer_minutes": 270,
-          "viewers_last": 2
         }
       ]
     },
@@ -3712,15 +3699,15 @@
         "categories": [
           {
             "game": "Silver Palace",
-            "sec": 88
+            "sec": 715
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,88,0],
-        "last_seen_at": "2026-12-14T19:20:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,715,0],
+        "last_seen_at": "2026-12-14T19:31:04Z",
         "started_at": "2026-12-14T19:19:09Z",
         "stream_id": "316475358826",
-        "viewer_sec": 0,
-        "viewers": 0
+        "viewer_sec": 313,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -3857,15 +3844,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 1279
+            "sec": 1906
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,1237,0],
-        "last_seen_at": "2026-12-14T19:20:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,1864,0],
+        "last_seen_at": "2026-12-14T19:31:04Z",
         "started_at": "2026-12-14T18:59:18Z",
         "stream_id": "319617161063",
-        "viewer_sec": 5758,
-        "viewers": 9
+        "viewer_sec": 11087,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -4394,14 +4381,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 39491
+            "sec": 40118
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2254,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1237,0],
-        "last_seen_at": "2026-12-14T19:20:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2254,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1864,0],
+        "last_seen_at": "2026-12-14T19:31:04Z",
         "started_at": "2026-12-14T08:22:26Z",
         "stream_id": "319741223653",
-        "viewer_sec": 50096,
+        "viewer_sec": 50723,
         "viewers": 1
       },
       "monthly": {
@@ -5074,15 +5061,15 @@
         "categories": [
           {
             "game": "Legend of Grimrock",
-            "sec": 1766
+            "sec": 2393
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,529,1237,0],
-        "last_seen_at": "2026-12-14T19:20:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,529,1864,0],
+        "last_seen_at": "2026-12-14T19:31:04Z",
         "started_at": "2026-12-14T18:51:11Z",
         "stream_id": "317446537301",
-        "viewer_sec": 12777,
-        "viewers": 9
+        "viewer_sec": 19674,
+        "viewers": 13
       },
       "monthly": {
         "2026-11": {
@@ -6958,20 +6945,7 @@
           "2026-12-01": 482
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Batman: Arkham Asylum",
-            "sec": 8508
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,71,3600,3600,1237,0],
-        "last_seen_at": "2026-12-14T19:20:37Z",
-        "started_at": "2026-12-14T16:58:49Z",
-        "stream_id": "317445637077",
-        "viewer_sec": 107308,
-        "viewers": 16
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7008,8 +6982,8 @@
         "2026-12": {
           "categories": {
             "Batman: Arkham Asylum": {
-              "launches": 3,
-              "minutes": 633
+              "launches": 4,
+              "minutes": 785
             },
             "The Elder Scrolls V: Skyrim": {
               "launches": 7,
@@ -7024,13 +6998,26 @@
               "minutes": 196
             }
           },
-          "hours": [66,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,60,1,142,355,409,378,261,137],
-          "launches": 11,
-          "minutes": 2191,
-          "viewer_minutes": 19445
+          "hours": [66,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,60,1,142,356,469,438,292,137],
+          "launches": 12,
+          "minutes": 2343,
+          "viewer_minutes": 21401
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Batman: Arkham Asylum",
+              "minutes": 152
+            }
+          ],
+          "ended_at": "2026-12-14T19:31:04Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,60,60,31,0],
+          "started_at": "2026-12-14T16:58:49Z",
+          "viewer_minutes": 1956,
+          "viewers_last": 16
+        },
         {
           "categories": [
             {
@@ -7789,6 +7776,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-14T19:20:37Z",
+  "updated_at": "2026-12-14T19:31:04Z",
   "viewers_since": "2026-11-02"
 }

@@ -1690,8 +1690,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Batman: Arkham Asylum": {
-          "launches": 3,
-          "minutes": 633
+          "launches": 4,
+          "minutes": 785
         },
         "The Elder Scrolls V: Skyrim": {
           "launches": 7,
@@ -1709,9 +1709,9 @@
       "display_name": "watafakablr",
       "followers_end": null,
       "followers_start": 482,
-      "hours": [66,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,60,1,142,355,409,378,261,137],
-      "launches": 11,
-      "minutes": 2191,
+      "hours": [66,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,60,1,142,356,469,438,292,137],
+      "launches": 12,
+      "minutes": 2343,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T20:10:37Z",
       "sessions": [
@@ -1780,9 +1780,15 @@
           "ended_at": "2026-12-13T19:01:28Z",
           "started_at": "2026-12-13T15:23:19Z",
           "viewer_minutes": 2168
+        },
+        {
+          "duration_min": 152,
+          "ended_at": "2026-12-14T19:31:04Z",
+          "started_at": "2026-12-14T16:58:49Z",
+          "viewer_minutes": 1956
         }
       ],
-      "viewer_minutes": 19445
+      "viewer_minutes": 21401
     },
     "yozas_gubka": {
       "added_at": "2026-11-16",
@@ -1871,5 +1877,5 @@
       "viewer_minutes": 1001
     }
   },
-  "updated_at": "2026-12-14T13:02:39Z"
+  "updated_at": "2026-12-14T19:31:04Z"
 }
