@@ -681,20 +681,7 @@
           "2026-12-01": 61
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Total War: WARHAMMER III",
-            "sec": 7307
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,666,3600,3041],
-        "last_seen_at": "2026-12-14T20:50:41Z",
-        "started_at": "2026-12-14T18:48:54Z",
-        "stream_id": "319803817190",
-        "viewer_sec": 50157,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -735,21 +722,34 @@
               "minutes": 334
             },
             "Total War: WARHAMMER III": {
-              "launches": 2,
-              "minutes": 277
+              "launches": 3,
+              "minutes": 399
             },
             "Tropico 6": {
               "launches": 1,
               "minutes": 184
             }
           },
-          "hours": [174,60,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,75,116,164,217],
-          "launches": 5,
-          "minutes": 967,
-          "viewer_minutes": 4554
+          "hours": [174,60,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,75,127,224,268],
+          "launches": 6,
+          "minutes": 1089,
+          "viewer_minutes": 5393
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Total War: WARHAMMER III",
+              "minutes": 122
+            }
+          ],
+          "ended_at": "2026-12-14T20:51:19Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,60,51],
+          "started_at": "2026-12-14T18:48:54Z",
+          "viewer_minutes": 839,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -3699,14 +3699,14 @@
         "categories": [
           {
             "game": "Silver Palace",
-            "sec": 5492
+            "sec": 5626
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2451,3041],
-        "last_seen_at": "2026-12-14T20:50:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2451,3175],
+        "last_seen_at": "2026-12-14T20:52:55Z",
         "started_at": "2026-12-14T19:19:09Z",
         "stream_id": "316475358826",
-        "viewer_sec": 10711,
+        "viewer_sec": 11247,
         "viewers": 4
       },
       "monthly": {
@@ -3831,14 +3831,14 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 6683
+            "sec": 6817
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,3600,3041],
-        "last_seen_at": "2026-12-14T20:50:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,3600,3175],
+        "last_seen_at": "2026-12-14T20:52:55Z",
         "started_at": "2026-12-14T18:59:18Z",
         "stream_id": "319617161063",
-        "viewer_sec": 51689,
+        "viewer_sec": 52761,
         "viewers": 8
       },
       "monthly": {
@@ -4368,14 +4368,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 44895
+            "sec": 45029
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2254,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3041],
-        "last_seen_at": "2026-12-14T20:50:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2254,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3175],
+        "last_seen_at": "2026-12-14T20:52:55Z",
         "started_at": "2026-12-14T08:22:26Z",
         "stream_id": "319741223653",
-        "viewer_sec": 55500,
+        "viewer_sec": 55634,
         "viewers": 1
       },
       "monthly": {
@@ -5048,15 +5048,15 @@
         "categories": [
           {
             "game": "Legend of Grimrock",
-            "sec": 7170
+            "sec": 7304
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,529,3600,3041],
-        "last_seen_at": "2026-12-14T20:50:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,529,3600,3175],
+        "last_seen_at": "2026-12-14T20:52:55Z",
         "started_at": "2026-12-14T18:51:11Z",
         "stream_id": "317446537301",
-        "viewer_sec": 97823,
-        "viewers": 17
+        "viewer_sec": 100168,
+        "viewers": 18
       },
       "monthly": {
         "2026-11": {
@@ -7763,6 +7763,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-14T20:50:41Z",
+  "updated_at": "2026-12-14T20:52:55Z",
   "viewers_since": "2026-11-02"
 }
