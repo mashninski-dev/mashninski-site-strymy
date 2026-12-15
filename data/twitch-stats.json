@@ -3078,20 +3078,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Amnesia: The Bunker",
-            "sec": 10645
-          }
-        ],
-        "hours_sec": [124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3321,3600,3600],
-        "last_seen_at": "2026-12-15T21:02:04Z",
-        "started_at": "2026-12-15T18:04:39Z",
-        "stream_id": "319814550630",
-        "viewer_sec": 57634,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3172,8 +3159,8 @@
         "2026-12": {
           "categories": {
             "Amnesia: The Bunker": {
-              "launches": 1,
-              "minutes": 147
+              "launches": 2,
+              "minutes": 330
             },
             "Cronos: The New Dawn": {
               "launches": 1,
@@ -3220,13 +3207,26 @@
               "minutes": 238
             }
           },
-          "hours": [66,0,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,22,483,588,397],
-          "launches": 11,
-          "minutes": 1790,
-          "viewer_minutes": 7633
+          "hours": [74,0,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,22,538,648,457],
+          "launches": 12,
+          "minutes": 1973,
+          "viewer_minutes": 8634
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Amnesia: The Bunker",
+              "minutes": 183
+            }
+          ],
+          "ended_at": "2026-12-15T21:07:48Z",
+          "hours": [8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,60,60],
+          "started_at": "2026-12-15T18:04:39Z",
+          "viewer_minutes": 1001,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -4389,14 +4389,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 68960
+            "sec": 69397
           }
         ],
-        "hours_sec": [124,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-15T21:02:04Z",
+        "hours_sec": [561,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-15T21:09:21Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 104109,
+        "viewer_sec": 104546,
         "viewers": 1
       },
       "monthly": {
@@ -5099,15 +5099,15 @@
         "categories": [
           {
             "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 6133
+            "sec": 6570
           }
         ],
-        "hours_sec": [124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2409,3600],
-        "last_seen_at": "2026-12-15T21:02:04Z",
+        "hours_sec": [561,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2409,3600],
+        "last_seen_at": "2026-12-15T21:09:21Z",
         "started_at": "2026-12-15T19:19:51Z",
         "stream_id": "317546174676",
-        "viewer_sec": 44371,
-        "viewers": 10
+        "viewer_sec": 48522,
+        "viewers": 9
       },
       "monthly": {
         "2026-11": {
@@ -7790,6 +7790,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T21:02:04Z",
+  "updated_at": "2026-12-15T21:09:21Z",
   "viewers_since": "2026-11-02"
 }
