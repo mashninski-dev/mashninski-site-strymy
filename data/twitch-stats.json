@@ -1817,35 +1817,39 @@
           "2026-12-01": 78
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "System Shock 2: 25th Anniversary Remaster",
-            "sec": 5583
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,3600,1950,0,0,0,0],
-        "last_seen_at": "2026-12-15T16:32:30Z",
-        "started_at": "2026-12-15T14:59:27Z",
-        "stream_id": "319626241767",
-        "viewer_sec": 7267,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
+            "System Shock 2: 25th Anniversary Remaster": {
+              "launches": 1,
+              "minutes": 98
+            },
             "The Outlast Trials": {
               "launches": 5,
               "minutes": 908
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,23,60,120,207,131,121,120,85,43,0,0,0,0,0,0],
-          "launches": 5,
-          "minutes": 908,
-          "viewer_minutes": 1726
+          "hours": [0,0,0,0,0,0,0,0,0,23,60,120,207,131,121,120,85,44,60,37,0,0,0,0],
+          "launches": 6,
+          "minutes": 1006,
+          "viewer_minutes": 1852
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "System Shock 2: 25th Anniversary Remaster",
+              "minutes": 98
+            }
+          ],
+          "ended_at": "2026-12-15T16:37:12Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,60,37,0,0,0,0],
+          "started_at": "2026-12-15T14:59:27Z",
+          "viewer_minutes": 126,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -2741,14 +2745,14 @@
         "categories": [
           {
             "game": "Clair Obscur: Expedition 33",
-            "sec": 1737
+            "sec": 2122
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1737,0,0,0,0],
-        "last_seen_at": "2026-12-15T16:32:30Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2122,0,0,0,0],
+        "last_seen_at": "2026-12-15T16:38:55Z",
         "started_at": "2026-12-15T16:03:33Z",
         "stream_id": "319812815078",
-        "viewer_sec": 6990,
+        "viewer_sec": 9685,
         "viewers": 7
       },
       "monthly": {
@@ -4368,14 +4372,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 52786
+            "sec": 53171
           }
         ],
-        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1950,0,0,0,0],
-        "last_seen_at": "2026-12-15T16:32:30Z",
+        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2335,0,0,0,0],
+        "last_seen_at": "2026-12-15T16:38:55Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 85943,
+        "viewer_sec": 86713,
         "viewers": 2
       },
       "monthly": {
@@ -6923,15 +6927,15 @@
         "categories": [
           {
             "game": "Batman: Arkham Asylum",
-            "sec": 2143
+            "sec": 2528
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,193,1950,0,0,0,0],
-        "last_seen_at": "2026-12-15T16:32:30Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,193,2335,0,0,0,0],
+        "last_seen_at": "2026-12-15T16:38:55Z",
         "started_at": "2026-12-15T15:56:47Z",
         "stream_id": "317487472982",
-        "viewer_sec": 13144,
-        "viewers": 12
+        "viewer_sec": 17379,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -7308,11 +7312,11 @@
         "categories": [
           {
             "game": "Escape from Tarkov",
-            "sec": 34
+            "sec": 419
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,0,0,0],
-        "last_seen_at": "2026-12-15T16:32:30Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,419,0,0,0,0],
+        "last_seen_at": "2026-12-15T16:38:55Z",
         "started_at": "2026-12-15T16:31:56Z",
         "stream_id": "317487749846",
         "viewer_sec": 0,
@@ -7751,6 +7755,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T16:32:30Z",
+  "updated_at": "2026-12-15T16:38:55Z",
   "viewers_since": "2026-11-02"
 }

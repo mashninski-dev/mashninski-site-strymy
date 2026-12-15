@@ -504,6 +504,10 @@
     "evildive": {
       "added_at": "2026-09-11",
       "categories": {
+        "System Shock 2: 25th Anniversary Remaster": {
+          "launches": 1,
+          "minutes": 98
+        },
         "The Outlast Trials": {
           "launches": 5,
           "minutes": 908
@@ -512,9 +516,9 @@
       "display_name": "evildive",
       "followers_end": null,
       "followers_start": 78,
-      "hours": [0,0,0,0,0,0,0,0,0,23,60,120,207,131,121,120,85,43,0,0,0,0,0,0],
-      "launches": 5,
-      "minutes": 908,
+      "hours": [0,0,0,0,0,0,0,0,0,23,60,120,207,131,121,120,85,44,60,37,0,0,0,0],
+      "launches": 6,
+      "minutes": 1006,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-09-23T09:23:59Z",
       "sessions": [
@@ -547,9 +551,15 @@
           "ended_at": "2026-12-15T10:10:49Z",
           "started_at": "2026-12-15T08:00:11Z",
           "viewer_minutes": 295
+        },
+        {
+          "duration_min": 98,
+          "ended_at": "2026-12-15T16:37:12Z",
+          "started_at": "2026-12-15T14:59:27Z",
+          "viewer_minutes": 126
         }
       ],
-      "viewer_minutes": 1726
+      "viewer_minutes": 1852
     },
     "impani4": {
       "added_at": "2026-10-03",
@@ -1939,5 +1949,5 @@
       "viewer_minutes": 1001
     }
   },
-  "updated_at": "2026-12-15T13:20:58Z"
+  "updated_at": "2026-12-15T16:38:55Z"
 }
