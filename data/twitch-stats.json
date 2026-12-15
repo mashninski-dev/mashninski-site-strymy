@@ -1821,14 +1821,14 @@
         "categories": [
           {
             "game": "System Shock 2: 25th Anniversary Remaster",
-            "sec": 3674
+            "sec": 3878
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,3600,41,0,0,0,0],
-        "last_seen_at": "2026-12-15T16:00:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,3600,245,0,0,0,0],
+        "last_seen_at": "2026-12-15T16:04:05Z",
         "started_at": "2026-12-15T14:59:27Z",
         "stream_id": "319626241767",
-        "viewer_sec": 4556,
+        "viewer_sec": 5168,
         "viewers": 3
       },
       "monthly": {
@@ -2737,7 +2737,20 @@
           "2026-12-01": 192
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Clair Obscur: Expedition 33",
+            "sec": 32
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,0,0,0,0],
+        "last_seen_at": "2026-12-15T16:04:05Z",
+        "started_at": "2026-12-15T16:03:33Z",
+        "stream_id": "319812815078",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4355,14 +4368,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 50877
+            "sec": 51081
           }
         ],
-        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,41,0,0,0,0],
-        "last_seen_at": "2026-12-15T16:00:41Z",
+        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,245,0,0,0,0],
+        "last_seen_at": "2026-12-15T16:04:05Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 82526,
+        "viewer_sec": 82730,
         "viewers": 1
       },
       "monthly": {
@@ -6910,15 +6923,15 @@
         "categories": [
           {
             "game": "Batman: Arkham Asylum",
-            "sec": 234
+            "sec": 438
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,193,41,0,0,0,0],
-        "last_seen_at": "2026-12-15T16:00:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,193,245,0,0,0,0],
+        "last_seen_at": "2026-12-15T16:04:05Z",
         "started_at": "2026-12-15T15:56:47Z",
         "stream_id": "317487472982",
-        "viewer_sec": 292,
-        "viewers": 3
+        "viewer_sec": 1210,
+        "viewers": 6
       },
       "monthly": {
         "2026-11": {
@@ -7725,6 +7738,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T16:00:41Z",
+  "updated_at": "2026-12-15T16:04:05Z",
   "viewers_since": "2026-11-02"
 }
