@@ -4329,14 +4329,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 5280
+            "sec": 5882
           }
         ],
-        "hours_sec": [0,0,0,0,436,3600,1244,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-15T03:20:44Z",
+        "hours_sec": [0,0,0,0,436,3600,1846,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-15T03:30:46Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 5280,
+        "viewer_sec": 5882,
         "viewers": 1
       },
       "monthly": {
@@ -5552,23 +5552,6 @@
           "started_at": "2026-11-14T17:27:18Z",
           "viewer_minutes": 7301,
           "viewers_last": 10
-        },
-        {
-          "categories": [
-            {
-              "game": "Outlast",
-              "minutes": 266
-            },
-            {
-              "game": "The Witcher 3: Wild Hunt Remastered",
-              "minutes": 286
-            }
-          ],
-          "ended_at": "2026-11-14T03:26:47Z",
-          "hours": [60,60,60,60,60,60,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,60,60],
-          "started_at": "2026-11-13T18:14:57Z",
-          "viewer_minutes": 5604,
-          "viewers_last": 5
         }
       ]
     },
@@ -7725,6 +7708,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T03:20:44Z",
+  "updated_at": "2026-12-15T03:30:46Z",
   "viewers_since": "2026-11-02"
 }
