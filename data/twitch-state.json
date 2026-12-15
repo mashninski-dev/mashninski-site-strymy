@@ -4338,11 +4338,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Frostpunk",
+        "since": "2026-12-15T11:02:00Z",
+        "stream_id": "319809914086",
+        "title": "Абагрэў хутар, абагрэю і горад у апакаліпсіс! Frostpunk 1 (бел. лакалізацыя)",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6112,5 +6112,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-15T10:50:37Z"
+  "updated_at": "2026-12-15T11:02:34Z"
 }
