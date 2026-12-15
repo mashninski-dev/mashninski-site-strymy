@@ -1817,7 +1817,20 @@
           "2026-12-01": 78
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "The Outlast Trials",
+            "sec": 34
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,34,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-15T08:00:45Z",
+        "started_at": "2026-12-15T08:00:11Z",
+        "stream_id": "319808914022",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-12": {
           "categories": {
@@ -4329,14 +4342,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 21483
+            "sec": 22081
           }
         ],
-        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3047,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-15T07:50:47Z",
+        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,45,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-15T08:00:45Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 21483,
+        "viewer_sec": 22081,
         "viewers": 1
       },
       "monthly": {
@@ -7695,6 +7708,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T07:50:47Z",
+  "updated_at": "2026-12-15T08:00:45Z",
   "viewers_since": "2026-11-02"
 }
