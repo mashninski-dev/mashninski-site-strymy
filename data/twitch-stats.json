@@ -2732,15 +2732,15 @@
         "categories": [
           {
             "game": "Clair Obscur: Expedition 33",
-            "sec": 7054
+            "sec": 7248
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3387,3600,67,0,0],
-        "last_seen_at": "2026-12-15T18:01:07Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3387,3600,261,0,0],
+        "last_seen_at": "2026-12-15T18:04:21Z",
         "started_at": "2026-12-15T16:03:33Z",
         "stream_id": "319812815078",
-        "viewer_sec": 55278,
-        "viewers": 16
+        "viewer_sec": 58188,
+        "viewers": 14
       },
       "monthly": {
         "2026-11": {
@@ -4359,14 +4359,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 58103
+            "sec": 58297
           }
         ],
-        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,67,0,0],
-        "last_seen_at": "2026-12-15T18:01:07Z",
+        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,261,0,0],
+        "last_seen_at": "2026-12-15T18:04:21Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 93252,
+        "viewer_sec": 93446,
         "viewers": 1
       },
       "monthly": {
@@ -6446,15 +6446,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 2013
+            "sec": 2207
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1946,67,0,0],
-        "last_seen_at": "2026-12-15T18:01:07Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1946,261,0,0],
+        "last_seen_at": "2026-12-15T18:04:21Z",
         "started_at": "2026-12-15T17:27:34Z",
         "stream_id": "319628129511",
-        "viewer_sec": 6555,
-        "viewers": 8
+        "viewer_sec": 8010,
+        "viewers": 7
       },
       "monthly": {
         "2026-11": {
@@ -7308,20 +7308,7 @@
           "2026-12-01": 14
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Escape from Tarkov",
-            "sec": 5351
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1684,3600,67,0,0],
-        "last_seen_at": "2026-12-15T18:01:07Z",
-        "started_at": "2026-12-15T16:31:56Z",
-        "stream_id": "317487749846",
-        "viewer_sec": 2720,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7338,17 +7325,30 @@
         "2026-12": {
           "categories": {
             "Escape from Tarkov": {
-              "launches": 11,
-              "minutes": 1098
+              "launches": 12,
+              "minutes": 1190
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56,312,480,252,0],
-          "launches": 11,
-          "minutes": 1098,
-          "viewer_minutes": 1001
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,84,372,484,252,0],
+          "launches": 12,
+          "minutes": 1190,
+          "viewer_minutes": 1050
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Escape from Tarkov",
+              "minutes": 92
+            }
+          ],
+          "ended_at": "2026-12-15T18:04:21Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,60,4,0,0],
+          "started_at": "2026-12-15T16:31:56Z",
+          "viewer_minutes": 49,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -7755,6 +7755,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T18:01:07Z",
+  "updated_at": "2026-12-15T18:04:21Z",
   "viewers_since": "2026-11-02"
 }
