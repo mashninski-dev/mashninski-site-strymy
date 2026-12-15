@@ -326,7 +326,7 @@
         "since": "2026-12-15T09:21:08Z",
         "stream_id": "319754362469",
         "title": "Уокеру зусім блага. Падаецца, мы на правільным шляху. Silver Pines",
-        "viewers": 18
+        "viewers": 19
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -1571,6 +1571,21 @@
       "display_name": "evildive",
       "history": [
         {
+          "duration_min": 131,
+          "ended_at": "2026-12-15T10:10:49Z",
+          "game": "The Outlast Trials",
+          "source": "vod",
+          "started_at": "2026-12-15T08:00:11Z",
+          "stream_id": "319808914022",
+          "title": "[eng/ua/by] Фарм навагодняга івенту і іншае. Праект «Цэрбер». Сезон 8",
+          "vod": {
+            "gone": false,
+            "id": "2959297869",
+            "seen_at": "2026-12-15T10:12:27Z",
+            "url": "https://www.twitch.tv/videos/2959297869"
+          }
+        },
+        {
           "duration_min": 201,
           "ended_at": "2026-12-12T09:57:33Z",
           "game": "The Outlast Trials",
@@ -1647,26 +1662,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 201,
-        "ended_at": "2026-12-12T09:57:33Z",
+        "duration_min": 131,
+        "ended_at": "2026-12-15T10:10:49Z",
         "game": "The Outlast Trials",
         "source": "vod",
-        "started_at": "2026-12-12T06:36:52Z",
-        "stream_id": "319771010022",
+        "started_at": "2026-12-15T08:00:11Z",
+        "stream_id": "319808914022",
         "title": "[eng/ua/by] Фарм навагодняга івенту і іншае. Праект «Цэрбер». Сезон 8",
         "vod": {
           "gone": false,
-          "id": "2956400347",
-          "seen_at": "2026-12-12T09:59:14Z",
-          "url": "https://www.twitch.tv/videos/2956400347"
+          "id": "2959297869",
+          "seen_at": "2026-12-15T10:12:27Z",
+          "url": "https://www.twitch.tv/videos/2959297869"
         }
       },
       "live": {
-        "game": "The Outlast Trials",
-        "since": "2026-12-15T08:00:11Z",
-        "stream_id": "319808914022",
-        "title": "[eng/ua/by] Фарм навагодняга івенту і іншае. Праект «Цэрбер». Сезон 8",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7c4b240-9260-45c6-b278-bee76f116471-profile_image-300x300.png",
@@ -6097,5 +6112,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-15T10:10:46Z"
+  "updated_at": "2026-12-15T10:12:27Z"
 }

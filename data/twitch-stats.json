@@ -263,15 +263,15 @@
         "categories": [
           {
             "game": "Silver Pines",
-            "sec": 2978
+            "sec": 3079
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2332,646,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-15T10:10:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2332,747,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-15T10:12:27Z",
         "started_at": "2026-12-15T09:21:08Z",
         "stream_id": "319754362469",
-        "viewer_sec": 34047,
-        "viewers": 18
+        "viewer_sec": 35915,
+        "viewers": 19
       },
       "monthly": {
         "2026-11": {
@@ -1830,35 +1830,35 @@
           "2026-12-01": 78
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Outlast Trials",
-            "sec": 7835
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,3589,3600,646,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-15T10:10:46Z",
-        "started_at": "2026-12-15T08:00:11Z",
-        "stream_id": "319808914022",
-        "viewer_sec": 17747,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
             "The Outlast Trials": {
-              "launches": 4,
-              "minutes": 777
+              "launches": 5,
+              "minutes": 908
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,23,60,60,147,120,121,120,85,43,0,0,0,0,0,0],
-          "launches": 4,
-          "minutes": 777,
-          "viewer_minutes": 1431
+          "hours": [0,0,0,0,0,0,0,0,0,23,60,120,207,131,121,120,85,43,0,0,0,0,0,0],
+          "launches": 5,
+          "minutes": 908,
+          "viewer_minutes": 1726
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Outlast Trials",
+              "minutes": 131
+            }
+          ],
+          "ended_at": "2026-12-15T10:10:49Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,60,60,11,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-15T08:00:11Z",
+          "viewer_minutes": 295,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -4355,14 +4355,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 29882
+            "sec": 29983
           }
         ],
-        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,646,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-15T10:10:46Z",
+        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,747,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-15T10:12:27Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 32878,
+        "viewer_sec": 32979,
         "viewers": 1
       },
       "monthly": {
@@ -7708,6 +7708,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T10:10:46Z",
+  "updated_at": "2026-12-15T10:12:27Z",
   "viewers_since": "2026-11-02"
 }
