@@ -4329,14 +4329,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 14282
+            "sec": 14881
           }
         ],
-        "hours_sec": [0,0,0,0,436,3600,3600,3600,3046,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-15T05:50:46Z",
+        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-15T06:00:45Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 14282,
+        "viewer_sec": 14881,
         "viewers": 1
       },
       "monthly": {
@@ -5939,19 +5939,6 @@
           "started_at": "2026-11-17T23:52:55Z",
           "viewer_minutes": 0,
           "viewers_last": 0
-        },
-        {
-          "categories": [
-            {
-              "game": "Just Chatting",
-              "minutes": 88
-            }
-          ],
-          "ended_at": "2026-11-14T05:59:25Z",
-          "hours": [0,0,0,0,0,0,0,28,59,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-          "started_at": "2026-11-14T04:31:48Z",
-          "viewer_minutes": 93,
-          "viewers_last": 1
         }
       ]
     },
@@ -7708,6 +7695,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T05:50:46Z",
+  "updated_at": "2026-12-15T06:00:45Z",
   "viewers_since": "2026-11-02"
 }
