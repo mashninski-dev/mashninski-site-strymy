@@ -2875,7 +2875,7 @@
         "since": "2026-12-15T16:03:33Z",
         "stream_id": "319812815078",
         "title": "вуле ву куше авек муа?",
-        "viewers": 10
+        "viewers": 16
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -5597,7 +5597,7 @@
         "since": "2026-12-15T17:27:34Z",
         "stream_id": "319628129511",
         "title": "Шпацыр - слухаем падкаст ◉ Just Chatting",
-        "viewers": 4
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -5671,6 +5671,16 @@
       "description": "Тут мы бавімся ў гульні , слухаем музыку ды размаўляем 😉                                                                                                                              ",
       "display_name": "watafakablr",
       "history": [
+        {
+          "duration_min": 124,
+          "ended_at": "2026-12-15T18:00:40Z",
+          "game": "Batman: Arkham Asylum",
+          "source": "observed",
+          "started_at": "2026-12-15T15:56:47Z",
+          "stream_id": "317487472982",
+          "title": "🔥МОЙ ГЕНДАР КАЖАН 🥰@watafakablr",
+          "vod": null
+        },
         {
           "duration_min": 152,
           "ended_at": "2026-12-14T19:31:04Z",
@@ -5865,34 +5875,24 @@
           "stream_id": "317236402645",
           "title": "🔥#2 ПЕРШАЕ ПРАХОДЖАННЕ + А 21.30 ГЛЯДЗІМ КІНО ЯКОЕ АГУЧЫЎ БУЛЬБА І ХАМЯЧОК 🥰@watafakablr",
           "vod": null
-        },
-        {
-          "duration_min": 316,
-          "ended_at": "2026-11-14T20:34:50Z",
-          "game": "WARDOGS",
-          "source": "observed",
-          "started_at": "2026-11-14T15:19:12Z",
-          "stream_id": "317267503958",
-          "title": "🔥І ЗНОЎ ПАДПРАЦОЎВАЯ БЯСПЛАТНА QA 🥰@watafakablr",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 152,
-        "ended_at": "2026-12-14T19:31:04Z",
+        "duration_min": 124,
+        "ended_at": "2026-12-15T18:00:40Z",
         "game": "Batman: Arkham Asylum",
         "source": "observed",
-        "started_at": "2026-12-14T16:58:49Z",
-        "stream_id": "317445637077",
-        "title": "🔥А ВОСЬ І БЭТМАН 🥰@watafakablr",
+        "started_at": "2026-12-15T15:56:47Z",
+        "stream_id": "317487472982",
+        "title": "🔥МОЙ ГЕНДАР КАЖАН 🥰@watafakablr",
         "vod": null
       },
       "live": {
-        "game": "Batman: Arkham Asylum",
-        "since": "2026-12-15T15:56:47Z",
-        "stream_id": "317487472982",
-        "title": "🔥МОЙ ГЕНДАР КАЖАН 🥰@watafakablr",
-        "viewers": 12
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6127,5 +6127,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-15T17:50:47Z"
+  "updated_at": "2026-12-15T18:00:40Z"
 }
