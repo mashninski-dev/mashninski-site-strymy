@@ -2555,6 +2555,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 154,
+          "ended_at": "2026-12-15T18:37:23Z",
+          "game": "Clair Obscur: Expedition 33",
+          "source": "vod",
+          "started_at": "2026-12-15T16:03:33Z",
+          "stream_id": "319812815078",
+          "title": "вуле ву куше авек муа?",
+          "vod": {
+            "gone": false,
+            "id": "2959522304",
+            "seen_at": "2026-12-15T18:39:02Z",
+            "url": "https://www.twitch.tv/videos/2959522304"
+          }
+        },
+        {
           "duration_min": 117,
           "ended_at": "2026-12-13T15:28:47Z",
           "game": "ELDEN RING",
@@ -2838,44 +2853,29 @@
             "seen_at": "2026-11-11T21:41:18Z",
             "url": "https://www.twitch.tv/videos/2926083922"
           }
-        },
-        {
-          "duration_min": 8,
-          "ended_at": "2026-11-11T19:42:19Z",
-          "game": "ELDEN RING",
-          "source": "vod",
-          "started_at": "2026-11-11T19:34:39Z",
-          "stream_id": "319362316006",
-          "title": "Ляніва фармім рэсурсы",
-          "vod": {
-            "gone": false,
-            "id": "2926073479",
-            "seen_at": "2026-11-11T19:43:55Z",
-            "url": "https://www.twitch.tv/videos/2926073479"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 117,
-        "ended_at": "2026-12-13T15:28:47Z",
-        "game": "ELDEN RING",
+        "duration_min": 154,
+        "ended_at": "2026-12-15T18:37:23Z",
+        "game": "Clair Obscur: Expedition 33",
         "source": "vod",
-        "started_at": "2026-12-13T13:31:37Z",
-        "stream_id": "319600183015",
-        "title": "паскудны маёнтак",
+        "started_at": "2026-12-15T16:03:33Z",
+        "stream_id": "319812815078",
+        "title": "вуле ву куше авек муа?",
         "vod": {
           "gone": false,
-          "id": "2957613770",
-          "seen_at": "2026-12-13T15:30:21Z",
-          "url": "https://www.twitch.tv/videos/2957613770"
+          "id": "2959522304",
+          "seen_at": "2026-12-15T18:39:02Z",
+          "url": "https://www.twitch.tv/videos/2959522304"
         }
       },
       "live": {
-        "game": "Clair Obscur: Expedition 33",
-        "since": "2026-12-15T16:03:33Z",
-        "stream_id": "319812815078",
-        "title": "вуле ву куше авек муа?",
-        "viewers": 13
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -5597,7 +5597,7 @@
         "since": "2026-12-15T17:27:34Z",
         "stream_id": "319628129511",
         "title": "Шпацыр - слухаем падкаст ◉ Just Chatting",
-        "viewers": 7
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -6127,5 +6127,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-15T18:30:45Z"
+  "updated_at": "2026-12-15T18:39:02Z"
 }
