@@ -3207,7 +3207,7 @@
         "since": "2026-12-15T18:04:39Z",
         "stream_id": "319814550630",
         "title": "[BLR] Індзі аўторак. Амнэзія. Бункер",
-        "viewers": 7
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3798,7 +3798,7 @@
         "since": "2026-12-15T18:58:19Z",
         "stream_id": "319760768485",
         "title": "У святле штосьці варушыцца",
-        "viewers": 9
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4684,7 +4684,7 @@
         "since": "2026-12-15T19:19:51Z",
         "stream_id": "317546174676",
         "title": "Дабіваем мэйн-сторы від Іринка подруга",
-        "viewers": 3
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5277,6 +5277,21 @@
       "display_name": "Ucenamescy",
       "history": [
         {
+          "duration_min": 151,
+          "ended_at": "2026-12-15T19:58:24Z",
+          "game": "Just Chatting",
+          "source": "vod",
+          "started_at": "2026-12-15T17:27:34Z",
+          "stream_id": "319628129511",
+          "title": "Шпацыр - слухаем падкаст ◉ Just Chatting",
+          "vod": {
+            "gone": false,
+            "id": "2959584584",
+            "seen_at": "2026-12-15T20:00:12Z",
+            "url": "https://www.twitch.tv/videos/2959584584"
+          }
+        },
+        {
           "duration_min": 199,
           "ended_at": "2026-12-12T21:46:20Z",
           "game": "Hollow Knight: Silksong",
@@ -5560,44 +5575,29 @@
             "seen_at": "2026-11-16T22:22:28Z",
             "url": "https://www.twitch.tv/videos/2930670044"
           }
-        },
-        {
-          "duration_min": 1,
-          "ended_at": "2026-11-16T18:03:50Z",
-          "game": "How to Fish",
-          "source": "vod",
-          "started_at": "2026-11-16T18:03:47Z",
-          "stream_id": "319427701222",
-          "title": "Рыбакі ◉ How To Fish",
-          "vod": {
-            "gone": false,
-            "id": "2930670044",
-            "seen_at": "2026-11-16T18:03:50Z",
-            "url": "https://www.twitch.tv/videos/2930670044"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 199,
-        "ended_at": "2026-12-12T21:46:20Z",
-        "game": "Hollow Knight: Silksong",
+        "duration_min": 151,
+        "ended_at": "2026-12-15T19:58:24Z",
+        "game": "Just Chatting",
         "source": "vod",
-        "started_at": "2026-12-12T18:27:20Z",
-        "stream_id": "319589619559",
-        "title": "Мора Смутку ◉ Hollow Knight: Silksong",
+        "started_at": "2026-12-15T17:27:34Z",
+        "stream_id": "319628129511",
+        "title": "Шпацыр - слухаем падкаст ◉ Just Chatting",
         "vod": {
           "gone": false,
-          "id": "2956839201",
-          "seen_at": "2026-12-12T21:47:54Z",
-          "url": "https://www.twitch.tv/videos/2956839201"
+          "id": "2959584584",
+          "seen_at": "2026-12-15T20:00:12Z",
+          "url": "https://www.twitch.tv/videos/2959584584"
         }
       },
       "live": {
-        "game": "Just Chatting",
-        "since": "2026-12-15T17:27:34Z",
-        "stream_id": "319628129511",
-        "title": "Шпацыр - слухаем падкаст ◉ Just Chatting",
-        "viewers": 13
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -6127,5 +6127,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-15T19:50:44Z"
+  "updated_at": "2026-12-15T20:00:10Z"
 }
