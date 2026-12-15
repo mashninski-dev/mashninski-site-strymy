@@ -4684,7 +4684,7 @@
         "since": "2026-12-15T19:19:51Z",
         "stream_id": "317546174676",
         "title": "Дабіваем мэйн-сторы від Іринка подруга",
-        "viewers": 19
+        "viewers": 17
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5277,6 +5277,21 @@
       "display_name": "Ucenamescy",
       "history": [
         {
+          "duration_min": 84,
+          "ended_at": "2026-12-15T22:52:08Z",
+          "game": "Hollow Knight: Silksong",
+          "source": "vod",
+          "started_at": "2026-12-15T21:28:38Z",
+          "stream_id": "319817325670",
+          "title": "Даследваем Выспы ◉ Hollow Knight Silksong Sea of Sorrow",
+          "vod": {
+            "gone": false,
+            "id": "2959783433",
+            "seen_at": "2026-12-15T22:53:57Z",
+            "url": "https://www.twitch.tv/videos/2959783433"
+          }
+        },
+        {
           "duration_min": 151,
           "ended_at": "2026-12-15T19:58:24Z",
           "game": "Just Chatting",
@@ -5560,44 +5575,29 @@
             "seen_at": "2026-11-18T21:15:33Z",
             "url": "https://www.twitch.tv/videos/2932559446"
           }
-        },
-        {
-          "duration_min": 258,
-          "ended_at": "2026-11-16T22:21:58Z",
-          "game": "How to Fish",
-          "source": "vod",
-          "started_at": "2026-11-16T18:03:38Z",
-          "stream_id": "319427701222",
-          "title": "Рыбакі ◉ How To Fish",
-          "vod": {
-            "gone": false,
-            "id": "2930670044",
-            "seen_at": "2026-11-16T22:22:28Z",
-            "url": "https://www.twitch.tv/videos/2930670044"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 151,
-        "ended_at": "2026-12-15T19:58:24Z",
-        "game": "Just Chatting",
+        "duration_min": 84,
+        "ended_at": "2026-12-15T22:52:08Z",
+        "game": "Hollow Knight: Silksong",
         "source": "vod",
-        "started_at": "2026-12-15T17:27:34Z",
-        "stream_id": "319628129511",
-        "title": "Шпацыр - слухаем падкаст ◉ Just Chatting",
+        "started_at": "2026-12-15T21:28:38Z",
+        "stream_id": "319817325670",
+        "title": "Даследваем Выспы ◉ Hollow Knight Silksong Sea of Sorrow",
         "vod": {
           "gone": false,
-          "id": "2959584584",
-          "seen_at": "2026-12-15T20:00:12Z",
-          "url": "https://www.twitch.tv/videos/2959584584"
+          "id": "2959783433",
+          "seen_at": "2026-12-15T22:53:57Z",
+          "url": "https://www.twitch.tv/videos/2959783433"
         }
       },
       "live": {
-        "game": "Hollow Knight: Silksong",
-        "since": "2026-12-15T21:28:38Z",
-        "stream_id": "319817325670",
-        "title": "Даследваем Выспы ◉ Hollow Knight Silksong Sea of Sorrow",
-        "viewers": 7
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -6127,5 +6127,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-15T22:40:49Z"
+  "updated_at": "2026-12-15T22:53:56Z"
 }

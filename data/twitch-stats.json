@@ -4376,14 +4376,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 75474
+            "sec": 75672
           }
         ],
-        "hours_sec": [3600,3038,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-15T22:50:38Z",
+        "hours_sec": [3600,3236,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-15T22:53:56Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 110623,
+        "viewer_sec": 110821,
         "viewers": 1
       },
       "monthly": {
@@ -5086,15 +5086,15 @@
         "categories": [
           {
             "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 12647
+            "sec": 12845
           }
         ],
-        "hours_sec": [3600,3038,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2409,3600],
-        "last_seen_at": "2026-12-15T22:50:38Z",
+        "hours_sec": [3600,3236,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2409,3600],
+        "last_seen_at": "2026-12-15T22:53:56Z",
         "started_at": "2026-12-15T19:19:51Z",
         "stream_id": "317546174676",
-        "viewer_sec": 133186,
-        "viewers": 19
+        "viewer_sec": 136750,
+        "viewers": 17
       },
       "monthly": {
         "2026-11": {
@@ -6472,20 +6472,7 @@
           "2026-12-01": 162
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Hollow Knight: Silksong",
-            "sec": 4920
-          }
-        ],
-        "hours_sec": [1882,3038,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-15T22:50:38Z",
-        "started_at": "2026-12-15T21:28:38Z",
-        "stream_id": "319817325670",
-        "viewer_sec": 36369,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6530,8 +6517,8 @@
               "minutes": 430
             },
             "Hollow Knight: Silksong": {
-              "launches": 1,
-              "minutes": 199
+              "launches": 2,
+              "minutes": 283
             },
             "Just Chatting": {
               "launches": 1,
@@ -6546,13 +6533,26 @@
               "minutes": 197
             }
           },
-          "hours": [217,178,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,153,228,187],
-          "launches": 8,
-          "minutes": 1119,
-          "viewer_minutes": 8483
+          "hours": [248,230,64,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,153,228,187],
+          "launches": 9,
+          "minutes": 1203,
+          "viewer_minutes": 9099
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Hollow Knight: Silksong",
+              "minutes": 84
+            }
+          ],
+          "ended_at": "2026-12-15T22:52:08Z",
+          "hours": [31,52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-15T21:28:38Z",
+          "viewer_minutes": 616,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -7790,6 +7790,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T22:50:38Z",
+  "updated_at": "2026-12-15T22:53:56Z",
   "viewers_since": "2026-11-02"
 }
