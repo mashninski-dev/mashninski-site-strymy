@@ -4355,15 +4355,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 40673
+            "sec": 41294
           }
         ],
-        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,637,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-15T13:10:37Z",
+        "hours_sec": [0,0,0,0,436,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1258,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-15T13:20:58Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 43669,
-        "viewers": 1
+        "viewer_sec": 54226,
+        "viewers": 33
       },
       "monthly": {
         "2026-11": {
@@ -4658,20 +4658,7 @@
           "2026-12-01": 955
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Frostpunk",
-            "sec": 7717
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,3480,3600,637,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-15T13:10:37Z",
-        "started_at": "2026-12-15T11:02:00Z",
-        "stream_id": "319809914086",
-        "viewer_sec": 247773,
-        "viewers": 44
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4711,6 +4698,10 @@
               "launches": 7,
               "minutes": 124
             },
+            "Frostpunk": {
+              "launches": 1,
+              "minutes": 137
+            },
             "GeoGuessr": {
               "launches": 1,
               "minutes": 120
@@ -4720,13 +4711,26 @@
               "minutes": 360
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,76,378,343,79,0,0,0,0,0,0,0],
-          "launches": 14,
-          "minutes": 877,
-          "viewer_minutes": 21579
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,76,436,403,98,0,0,0,0,0,0,0],
+          "launches": 15,
+          "minutes": 1014,
+          "viewer_minutes": 26090
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Frostpunk",
+              "minutes": 137
+            }
+          ],
+          "ended_at": "2026-12-15T13:19:17Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,60,19,0,0,0,0,0,0,0],
+          "started_at": "2026-12-15T11:02:00Z",
+          "viewer_minutes": 4511,
+          "viewers_last": 44
+        },
         {
           "categories": [
             {
@@ -7721,6 +7725,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T13:10:37Z",
+  "updated_at": "2026-12-15T13:20:58Z",
   "viewers_since": "2026-11-02"
 }
