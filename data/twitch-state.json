@@ -6,6 +6,21 @@
       "display_name": "AngryRalef",
       "history": [
         {
+          "duration_min": 168,
+          "ended_at": "2026-12-15T12:09:17Z",
+          "game": "Silver Pines",
+          "source": "vod",
+          "started_at": "2026-12-15T09:21:08Z",
+          "stream_id": "319754362469",
+          "title": "Уокеру зусім блага. Падаецца, мы на правільным шляху. Silver Pines",
+          "vod": {
+            "gone": false,
+            "id": "2959324809",
+            "seen_at": "2026-12-15T12:10:54Z",
+            "url": "https://www.twitch.tv/videos/2959324809"
+          }
+        },
+        {
           "duration_min": 183,
           "ended_at": "2026-12-14T13:00:50Z",
           "game": "Silver Pines",
@@ -289,44 +304,29 @@
             "seen_at": "2026-11-18T12:56:14Z",
             "url": "https://www.twitch.tv/videos/2932171027"
           }
-        },
-        {
-          "duration_min": 235,
-          "ended_at": "2026-11-17T13:00:15Z",
-          "game": "The Blood of Dawnwalker",
-          "source": "vod",
-          "started_at": "2026-11-17T09:05:29Z",
-          "stream_id": "319243904999",
-          "title": "Сярэднявечны вампір на заходзе сонца. The Blood of Dawnwalker",
-          "vod": {
-            "gone": false,
-            "id": "2931263613",
-            "seen_at": "2026-11-17T13:00:41Z",
-            "url": "https://www.twitch.tv/videos/2931263613"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 183,
-        "ended_at": "2026-12-14T13:00:50Z",
+        "duration_min": 168,
+        "ended_at": "2026-12-15T12:09:17Z",
         "game": "Silver Pines",
         "source": "vod",
-        "started_at": "2026-12-14T09:58:15Z",
-        "stream_id": "319610985191",
-        "title": "Над горадам. Месца дзе знікла Эліс. Silver Pines",
+        "started_at": "2026-12-15T09:21:08Z",
+        "stream_id": "319754362469",
+        "title": "Уокеру зусім блага. Падаецца, мы на правільным шляху. Silver Pines",
         "vod": {
           "gone": false,
-          "id": "2958441534",
-          "seen_at": "2026-12-14T13:02:39Z",
-          "url": "https://www.twitch.tv/videos/2958441534"
+          "id": "2959324809",
+          "seen_at": "2026-12-15T12:10:54Z",
+          "url": "https://www.twitch.tv/videos/2959324809"
         }
       },
       "live": {
-        "game": "Silver Pines",
-        "since": "2026-12-15T09:21:08Z",
-        "stream_id": "319754362469",
-        "title": "Уокеру зусім блага. Падаецца, мы на правільным шляху. Silver Pines",
-        "viewers": 14
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -4342,7 +4342,7 @@
         "since": "2026-12-15T11:02:00Z",
         "stream_id": "319809914086",
         "title": "Абагрэў хутар, абагрэю і горад у апакаліпсіс! Frostpunk 1 (бел. лакалізацыя)",
-        "viewers": 31
+        "viewers": 38
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6112,5 +6112,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-15T12:00:46Z"
+  "updated_at": "2026-12-15T12:10:54Z"
 }
