@@ -2407,24 +2407,7 @@
           "2026-12-01": 658
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Grand Theft Auto VI",
-            "sec": 3206
-          },
-          {
-            "game": "Battlefield 6",
-            "sec": 6720
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3289,3600,3037],
-        "last_seen_at": "2026-12-16T20:50:37Z",
-        "started_at": "2026-12-16T18:05:11Z",
-        "stream_id": "317552176596",
-        "viewer_sec": 58832,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2456,18 +2439,39 @@
         },
         "2026-12": {
           "categories": {
+            "Battlefield 6": {
+              "launches": 1,
+              "minutes": 117
+            },
             "Grand Theft Auto VI": {
-              "launches": 2,
-              "minutes": 359
+              "launches": 3,
+              "minutes": 412
             }
           },
-          "hours": [120,93,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,93],
-          "launches": 2,
-          "minutes": 359,
-          "viewer_minutes": 4012
+          "hours": [120,93,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,112,149],
+          "launches": 3,
+          "minutes": 529,
+          "viewer_minutes": 5022
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Grand Theft Auto VI",
+              "minutes": 53
+            },
+            {
+              "game": "Battlefield 6",
+              "minutes": 117
+            }
+          ],
+          "ended_at": "2026-12-16T20:55:31Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,60,56],
+          "started_at": "2026-12-16T18:05:11Z",
+          "viewer_minutes": 1010,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -3129,15 +3133,15 @@
         "categories": [
           {
             "game": "Hollow Knight: Silksong",
-            "sec": 9799
+            "sec": 10196
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3162,3600,3037],
-        "last_seen_at": "2026-12-16T20:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3162,3600,3434],
+        "last_seen_at": "2026-12-16T20:57:14Z",
         "started_at": "2026-12-16T18:07:18Z",
         "stream_id": "317494889174",
-        "viewer_sec": 39349,
-        "viewers": 4
+        "viewer_sec": 41731,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -3899,14 +3903,14 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 6632
+            "sec": 7029
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3595,3037],
-        "last_seen_at": "2026-12-16T20:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3595,3434],
+        "last_seen_at": "2026-12-16T20:57:14Z",
         "started_at": "2026-12-16T19:00:05Z",
         "stream_id": "317460785237",
-        "viewer_sec": 61694,
+        "viewer_sec": 65664,
         "viewers": 10
       },
       "monthly": {
@@ -4415,14 +4419,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 154673
+            "sec": 155070
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,4036,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6637],
-        "last_seen_at": "2026-12-16T20:50:37Z",
+        "hours_sec": [3600,3600,3600,3600,4036,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7034],
+        "last_seen_at": "2026-12-16T20:57:14Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 205666,
+        "viewer_sec": 206063,
         "viewers": 1
       },
       "monthly": {
@@ -5138,15 +5142,15 @@
         "categories": [
           {
             "game": "Counter-Strike",
-            "sec": 5843
+            "sec": 6240
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2806,3037],
-        "last_seen_at": "2026-12-16T20:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2806,3434],
+        "last_seen_at": "2026-12-16T20:57:14Z",
         "started_at": "2026-12-16T19:13:14Z",
         "stream_id": "319827348710",
-        "viewer_sec": 47053,
-        "viewers": 8
+        "viewer_sec": 50626,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -7821,6 +7825,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-16T20:50:37Z",
+  "updated_at": "2026-12-16T20:57:14Z",
   "viewers_since": "2026-11-02"
 }
