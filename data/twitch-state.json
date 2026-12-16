@@ -1239,6 +1239,21 @@
       "display_name": "DzedMaksim",
       "history": [
         {
+          "duration_min": 124,
+          "ended_at": "2026-12-16T11:47:48Z",
+          "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "source": "vod",
+          "started_at": "2026-12-16T09:43:50Z",
+          "stream_id": "319767412965",
+          "title": "6# Шпацыры па Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
+          "vod": {
+            "gone": false,
+            "id": "2960229950",
+            "seen_at": "2026-12-16T11:49:26Z",
+            "url": "https://www.twitch.tv/videos/2960229950"
+          }
+        },
+        {
           "duration_min": 214,
           "ended_at": "2026-12-11T11:52:16Z",
           "game": "The Witcher 3: Wild Hunt Remastered",
@@ -1522,44 +1537,29 @@
             "seen_at": "2026-11-10T12:09:01Z",
             "url": "https://www.twitch.tv/videos/2924759024"
           }
-        },
-        {
-          "duration_min": 232,
-          "ended_at": "2026-11-06T11:49:27Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-11-06T07:57:42Z",
-          "stream_id": "319222356453",
-          "title": "#17 Дадатковыя задачы і пытальнікі Навіграда | The Witcher 3 Remastered беларуская мова",
-          "vod": {
-            "gone": false,
-            "id": "2920967790",
-            "seen_at": "2026-11-06T11:50:58Z",
-            "url": "https://www.twitch.tv/videos/2920967790"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 214,
-        "ended_at": "2026-12-11T11:52:16Z",
-        "game": "The Witcher 3: Wild Hunt Remastered",
+        "duration_min": 124,
+        "ended_at": "2026-12-16T11:47:48Z",
+        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
         "source": "vod",
-        "started_at": "2026-12-11T08:18:00Z",
-        "stream_id": "319568288103",
-        "title": "#21 Геральт - бадзяга | The Witcher 3 Remastered беларуская мова",
+        "started_at": "2026-12-16T09:43:50Z",
+        "stream_id": "319767412965",
+        "title": "6# Шпацыры па Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
         "vod": {
           "gone": false,
-          "id": "2955471004",
-          "seen_at": "2026-12-11T11:53:58Z",
-          "url": "https://www.twitch.tv/videos/2955471004"
+          "id": "2960229950",
+          "seen_at": "2026-12-16T11:49:26Z",
+          "url": "https://www.twitch.tv/videos/2960229950"
         }
       },
       "live": {
-        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-        "since": "2026-12-16T09:43:50Z",
-        "stream_id": "319767412965",
-        "title": "6# Шпацыры па Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
-        "viewers": 5
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -4372,7 +4372,7 @@
         "since": "2026-12-16T10:58:59Z",
         "stream_id": "319635822823",
         "title": "Іспанскія лялькаводы! Крывавы варушняк! Crisol: Theater of Idols",
-        "viewers": 16
+        "viewers": 21
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6147,5 +6147,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-16T11:40:46Z"
+  "updated_at": "2026-12-16T11:49:25Z"
 }

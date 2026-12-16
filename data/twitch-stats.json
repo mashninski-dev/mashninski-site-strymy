@@ -263,14 +263,14 @@
         "categories": [
           {
             "game": "Yooka-Laylee and the Impossible Lair",
-            "sec": 8055
+            "sec": 8574
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2009,3600,2446,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-16T11:40:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2009,3600,2965,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-16T11:49:25Z",
         "started_at": "2026-12-16T09:26:31Z",
         "stream_id": "317548965076",
-        "viewer_sec": 115633,
+        "viewer_sec": 123418,
         "viewers": 15
       },
       "monthly": {
@@ -1500,20 +1500,7 @@
           "2026-12-01": 257
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "sec": 7016
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,970,3600,2446,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-16T11:40:46Z",
-        "started_at": "2026-12-16T09:43:50Z",
-        "stream_id": "319767412965",
-        "viewer_sec": 35786,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1554,8 +1541,8 @@
         "2026-12": {
           "categories": {
             "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
-              "launches": 2,
-              "minutes": 421
+              "launches": 3,
+              "minutes": 545
             },
             "Species: Unknown": {
               "launches": 1,
@@ -1570,13 +1557,26 @@
               "minutes": 392
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,198,360,360,298,20,0,0,0,0,8,60,60,6],
-          "launches": 7,
-          "minutes": 1372,
-          "viewer_minutes": 8965
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,198,376,420,346,20,0,0,0,0,8,60,60,6],
+          "launches": 8,
+          "minutes": 1496,
+          "viewer_minutes": 9597
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+              "minutes": 124
+            }
+          ],
+          "ended_at": "2026-12-16T11:47:48Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,16,60,48,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-16T09:43:50Z",
+          "viewer_minutes": 632,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -4428,14 +4428,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 121682
+            "sec": 122201
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,4036,7200,7200,7200,7200,7200,7200,7200,7200,7200,6046,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-16T11:40:46Z",
+        "hours_sec": [3600,3600,3600,3600,4036,7200,7200,7200,7200,7200,7200,7200,7200,7200,6565,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-16T11:49:25Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 157431,
+        "viewer_sec": 157950,
         "viewers": 1
       },
       "monthly": {
@@ -4735,15 +4735,15 @@
         "categories": [
           {
             "game": "Crisol: Theater of Idols",
-            "sec": 2507
+            "sec": 3026
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,61,2446,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-16T11:40:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,61,2965,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-16T11:49:25Z",
         "started_at": "2026-12-16T10:58:59Z",
         "stream_id": "319635822823",
-        "viewer_sec": 31361,
-        "viewers": 16
+        "viewer_sec": 40962,
+        "viewers": 21
       },
       "monthly": {
         "2026-11": {
@@ -7838,6 +7838,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-16T11:40:46Z",
+  "updated_at": "2026-12-16T11:49:25Z",
   "viewers_since": "2026-11-02"
 }
