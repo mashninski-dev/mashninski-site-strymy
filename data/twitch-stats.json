@@ -4389,14 +4389,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 94075
+            "sec": 94586
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,4036,7200,7200,3639,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-16T04:00:39Z",
+        "hours_sec": [3600,3600,3600,3600,4036,7200,7200,4150,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-16T04:09:10Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 129224,
+        "viewer_sec": 129735,
         "viewers": 1
       },
       "monthly": {
@@ -5095,20 +5095,7 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 31248
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2409,3600],
-        "last_seen_at": "2026-12-16T04:00:39Z",
-        "started_at": "2026-12-15T19:19:51Z",
-        "stream_id": "317546174676",
-        "viewer_sec": 326571,
-        "viewers": 9
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5217,17 +5204,30 @@
               "minutes": 201
             },
             "The Witcher 3: Wild Hunt Remastered": {
-              "launches": 2,
-              "minutes": 966
+              "launches": 3,
+              "minutes": 1494
             }
           },
-          "hours": [660,656,600,549,482,342,300,112,0,0,0,0,0,0,0,0,0,45,60,60,112,297,533,632],
-          "launches": 11,
-          "minutes": 5439,
-          "viewer_minutes": 74089
+          "hours": [720,716,660,609,542,402,360,120,0,0,0,0,0,0,0,0,0,45,60,60,112,297,573,692],
+          "launches": 12,
+          "minutes": 5967,
+          "viewer_minutes": 79594
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Witcher 3: Wild Hunt Remastered",
+              "minutes": 528
+            }
+          ],
+          "ended_at": "2026-12-16T04:07:31Z",
+          "hours": [60,60,60,60,60,60,60,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,60],
+          "started_at": "2026-12-15T19:19:51Z",
+          "viewer_minutes": 5505,
+          "viewers_last": 9
+        },
         {
           "categories": [
             {
@@ -7803,6 +7803,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-16T04:00:39Z",
+  "updated_at": "2026-12-16T04:09:10Z",
   "viewers_since": "2026-11-02"
 }
