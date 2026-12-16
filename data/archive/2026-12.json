@@ -509,16 +509,16 @@
           "minutes": 98
         },
         "The Outlast Trials": {
-          "launches": 5,
-          "minutes": 908
+          "launches": 6,
+          "minutes": 1032
         }
       },
       "display_name": "evildive",
       "followers_end": null,
       "followers_start": 78,
-      "hours": [0,0,0,0,0,0,0,0,0,23,60,120,207,131,121,120,85,44,60,37,0,0,0,0],
-      "launches": 6,
-      "minutes": 1006,
+      "hours": [0,0,0,0,0,0,0,0,0,23,81,180,250,131,121,120,85,44,60,37,0,0,0,0],
+      "launches": 7,
+      "minutes": 1130,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-09-23T09:23:59Z",
       "sessions": [
@@ -557,9 +557,15 @@
           "ended_at": "2026-12-15T16:37:12Z",
           "started_at": "2026-12-15T14:59:27Z",
           "viewer_minutes": 126
+        },
+        {
+          "duration_min": 124,
+          "ended_at": "2026-12-16T09:42:58Z",
+          "started_at": "2026-12-16T07:39:23Z",
+          "viewer_minutes": 148
         }
       ],
-      "viewer_minutes": 1852
+      "viewer_minutes": 2000
     },
     "impani4": {
       "added_at": "2026-10-03",
@@ -2011,5 +2017,5 @@
       "viewer_minutes": 1050
     }
   },
-  "updated_at": "2026-12-16T04:09:10Z"
+  "updated_at": "2026-12-16T09:44:43Z"
 }
