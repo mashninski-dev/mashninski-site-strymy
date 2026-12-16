@@ -2060,11 +2060,11 @@
         "vod": null
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Fable III",
+        "since": "2026-12-16T21:10:46Z",
+        "stream_id": "320292286679",
+        "title": "#Hot cakes🦫🦫🦫 часінку",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -3222,7 +3222,7 @@
         "since": "2026-12-16T18:07:18Z",
         "stream_id": "317494889174",
         "title": "[BLR] Сілксонг. Мора смутку",
-        "viewers": 8
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -6147,5 +6147,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-16T21:10:44Z"
+  "updated_at": "2026-12-16T21:11:25Z"
 }
