@@ -2424,14 +2424,18 @@
         "categories": [
           {
             "game": "Grand Theft Auto VI",
-            "sec": 2726
+            "sec": 3206
+          },
+          {
+            "game": "Battlefield 6",
+            "sec": 0
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2726,0,0],
-        "last_seen_at": "2026-12-16T18:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3206,0,0],
+        "last_seen_at": "2026-12-16T18:58:37Z",
         "started_at": "2026-12-16T18:05:11Z",
         "stream_id": "317552176596",
-        "viewer_sec": 15735,
+        "viewer_sec": 19095,
         "viewers": 7
       },
       "monthly": {
@@ -3138,14 +3142,14 @@
         "categories": [
           {
             "game": "Hollow Knight: Silksong",
-            "sec": 2599
+            "sec": 3079
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2599,0,0],
-        "last_seen_at": "2026-12-16T18:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3079,0,0],
+        "last_seen_at": "2026-12-16T18:58:37Z",
         "started_at": "2026-12-16T18:07:18Z",
         "stream_id": "317494889174",
-        "viewer_sec": 11650,
+        "viewer_sec": 14050,
         "viewers": 5
       },
       "monthly": {
@@ -4445,14 +4449,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 147473
+            "sec": 147953
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,4036,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6637,3600,3600],
-        "last_seen_at": "2026-12-16T18:50:37Z",
+        "hours_sec": [3600,3600,3600,3600,4036,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7117,3600,3600],
+        "last_seen_at": "2026-12-16T18:58:37Z",
         "started_at": "2026-12-15T01:52:44Z",
         "stream_id": "319752337253",
-        "viewer_sec": 198466,
+        "viewer_sec": 198946,
         "viewers": 1
       },
       "monthly": {
@@ -7395,20 +7399,7 @@
           "2026-12-01": 14
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Escape from Tarkov",
-            "sec": 8610
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1973,3600,3037,0,0],
-        "last_seen_at": "2026-12-16T18:50:37Z",
-        "started_at": "2026-12-16T16:27:07Z",
-        "stream_id": "319771205989",
-        "viewer_sec": 9051,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7425,17 +7416,30 @@
         "2026-12": {
           "categories": {
             "Escape from Tarkov": {
-              "launches": 12,
-              "minutes": 1190
+              "launches": 13,
+              "minutes": 1342
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,84,372,484,252,0],
-          "launches": 12,
-          "minutes": 1190,
-          "viewer_minutes": 1050
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,117,432,543,252,0],
+          "launches": 13,
+          "minutes": 1342,
+          "viewer_minutes": 1209
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Escape from Tarkov",
+              "minutes": 152
+            }
+          ],
+          "ended_at": "2026-12-16T18:58:37Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,60,59,0,0],
+          "started_at": "2026-12-16T16:27:07Z",
+          "viewer_minutes": 159,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -7855,6 +7859,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-16T18:50:37Z",
+  "updated_at": "2026-12-16T18:58:37Z",
   "viewers_since": "2026-11-02"
 }

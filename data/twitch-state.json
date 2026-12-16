@@ -2410,10 +2410,10 @@
         }
       },
       "live": {
-        "game": "Grand Theft Auto VI",
+        "game": "Battlefield 6",
         "since": "2026-12-16T18:05:11Z",
         "stream_id": "317552176596",
-        "title": "GTA VI па-беларуску! Дзень 7 Тэст з Remote Play",
+        "title": "BOTTLEFIELD проста праходзім BOTTLEPASS",
         "viewers": 7
       },
       "missing_runs": 0,
@@ -5924,6 +5924,16 @@
       "display_name": "yozas_gubka",
       "history": [
         {
+          "duration_min": 152,
+          "ended_at": "2026-12-16T18:58:37Z",
+          "game": "Escape from Tarkov",
+          "source": "observed",
+          "started_at": "2026-12-16T16:27:07Z",
+          "stream_id": "319771205989",
+          "title": "DROPS! Збягаю з Таркава з мальцамі (у Лес па грыбы)",
+          "vod": null
+        },
+        {
           "duration_min": 92,
           "ended_at": "2026-12-15T18:04:21Z",
           "game": "Escape from Tarkov",
@@ -6112,34 +6122,24 @@
           "stream_id": "319475376741",
           "title": "Збягаю з Таркава сола (караценькі падруб каб глянуць патч)",
           "vod": null
-        },
-        {
-          "duration_min": 105,
-          "ended_at": "2026-11-23T19:33:47Z",
-          "game": "Escape from Tarkov",
-          "source": "observed",
-          "started_at": "2026-11-23T17:48:43Z",
-          "stream_id": "319531207654",
-          "title": "Збягаю з Таркава з мальцамі ў паці",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 92,
-        "ended_at": "2026-12-15T18:04:21Z",
+        "duration_min": 152,
+        "ended_at": "2026-12-16T18:58:37Z",
         "game": "Escape from Tarkov",
         "source": "observed",
-        "started_at": "2026-12-15T16:31:56Z",
-        "stream_id": "317487749846",
-        "title": "Збягаю з Таркава з мальцамі (трэцяя змена на Заводзе)",
+        "started_at": "2026-12-16T16:27:07Z",
+        "stream_id": "319771205989",
+        "title": "DROPS! Збягаю з Таркава з мальцамі (у Лес па грыбы)",
         "vod": null
       },
       "live": {
-        "game": "Escape from Tarkov",
-        "since": "2026-12-16T16:27:07Z",
-        "stream_id": "319771205989",
-        "title": "DROPS! Збягаю з Таркава з мальцамі (у Лес па грыбы)",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -6147,5 +6147,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-16T18:50:37Z"
+  "updated_at": "2026-12-16T18:58:37Z"
 }
