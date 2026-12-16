@@ -6,6 +6,21 @@
       "display_name": "AngryRalef",
       "history": [
         {
+          "duration_min": 208,
+          "ended_at": "2026-12-16T12:54:18Z",
+          "game": "Yooka-Laylee and the Impossible Lair",
+          "source": "vod",
+          "started_at": "2026-12-16T09:26:31Z",
+          "stream_id": "317548965076",
+          "title": "Першае ўражанне ад абноўленай Yooka-Laylee and the Impossible Lair",
+          "vod": {
+            "gone": false,
+            "id": "2960223943",
+            "seen_at": "2026-12-16T12:55:53Z",
+            "url": "https://www.twitch.tv/videos/2960223943"
+          }
+        },
+        {
           "duration_min": 168,
           "ended_at": "2026-12-15T12:09:17Z",
           "game": "Silver Pines",
@@ -289,44 +304,29 @@
             "seen_at": "2026-11-19T12:55:12Z",
             "url": "https://www.twitch.tv/videos/2933506510"
           }
-        },
-        {
-          "duration_min": 225,
-          "ended_at": "2026-11-18T12:54:26Z",
-          "game": "Might and Magic IX",
-          "source": "vod",
-          "started_at": "2026-11-18T09:09:32Z",
-          "stream_id": "317340638548",
-          "title": "Больш моцы і больш магіі. Might and Magic IX",
-          "vod": {
-            "gone": false,
-            "id": "2932171027",
-            "seen_at": "2026-11-18T12:56:14Z",
-            "url": "https://www.twitch.tv/videos/2932171027"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 168,
-        "ended_at": "2026-12-15T12:09:17Z",
-        "game": "Silver Pines",
+        "duration_min": 208,
+        "ended_at": "2026-12-16T12:54:18Z",
+        "game": "Yooka-Laylee and the Impossible Lair",
         "source": "vod",
-        "started_at": "2026-12-15T09:21:08Z",
-        "stream_id": "319754362469",
-        "title": "Уокеру зусім блага. Падаецца, мы на правільным шляху. Silver Pines",
+        "started_at": "2026-12-16T09:26:31Z",
+        "stream_id": "317548965076",
+        "title": "Першае ўражанне ад абноўленай Yooka-Laylee and the Impossible Lair",
         "vod": {
           "gone": false,
-          "id": "2959324809",
-          "seen_at": "2026-12-15T12:10:54Z",
-          "url": "https://www.twitch.tv/videos/2959324809"
+          "id": "2960223943",
+          "seen_at": "2026-12-16T12:55:53Z",
+          "url": "https://www.twitch.tv/videos/2960223943"
         }
       },
       "live": {
-        "game": "Yooka-Laylee and the Impossible Lair",
-        "since": "2026-12-16T09:26:31Z",
-        "stream_id": "317548965076",
-        "title": "Першае ўражанне ад абноўленай Yooka-Laylee and the Impossible Lair",
-        "viewers": 17
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -4372,7 +4372,7 @@
         "since": "2026-12-16T10:58:59Z",
         "stream_id": "319635822823",
         "title": "Іспанскія лялькаводы! Крывавы варушняк! Crisol: Theater of Idols",
-        "viewers": 23
+        "viewers": 38
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6147,5 +6147,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-16T12:50:44Z"
+  "updated_at": "2026-12-16T12:55:53Z"
 }

@@ -133,14 +133,18 @@
         "Silver Pines": {
           "launches": 7,
           "minutes": 1353
+        },
+        "Yooka-Laylee and the Impossible Lair": {
+          "launches": 1,
+          "minutes": 208
         }
       },
       "display_name": "AngryRalef",
       "followers_end": null,
       "followers_start": 1312,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,432,650,600,471,23,0,0,0,0,0,0,0],
-      "launches": 11,
-      "minutes": 2177,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,465,710,660,525,23,0,0,0,0,0,0,0],
+      "launches": 12,
+      "minutes": 2385,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T12:51:14Z",
       "sessions": [
@@ -209,9 +213,15 @@
           "ended_at": "2026-12-15T12:09:17Z",
           "started_at": "2026-12-15T09:21:08Z",
           "viewer_minutes": 2636
+        },
+        {
+          "duration_min": 208,
+          "ended_at": "2026-12-16T12:54:18Z",
+          "started_at": "2026-12-16T09:26:31Z",
+          "viewer_minutes": 3147
         }
       ],
-      "viewer_minutes": 35307
+      "viewer_minutes": 38454
     },
     "annigilatormg42": {
       "added_at": "2026-09-11",
@@ -2023,5 +2033,5 @@
       "viewer_minutes": 1050
     }
   },
-  "updated_at": "2026-12-16T11:49:25Z"
+  "updated_at": "2026-12-16T12:55:53Z"
 }
