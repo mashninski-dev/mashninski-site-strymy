@@ -3493,6 +3493,21 @@
       "display_name": "Nine_Ravens_Cemetery",
       "history": [
         {
+          "duration_min": 143,
+          "ended_at": "2026-12-16T21:23:22Z",
+          "game": "Art",
+          "source": "vod",
+          "started_at": "2026-12-16T19:00:05Z",
+          "stream_id": "317460785237",
+          "title": "Мантажнае варушэнне",
+          "vod": {
+            "gone": false,
+            "id": "2960560351",
+            "seen_at": "2026-12-16T21:24:59Z",
+            "url": "https://www.twitch.tv/videos/2960560351"
+          }
+        },
+        {
           "duration_min": 122,
           "ended_at": "2026-12-15T21:00:11Z",
           "game": "Art",
@@ -3776,44 +3791,29 @@
             "seen_at": "2026-11-27T21:00:51Z",
             "url": "https://www.twitch.tv/videos/2942470811"
           }
-        },
-        {
-          "duration_min": 126,
-          "ended_at": "2026-11-26T21:01:02Z",
-          "game": "Art",
-          "source": "vod",
-          "started_at": "2026-11-26T18:55:25Z",
-          "stream_id": "317317898837",
-          "title": "\"Ў-ў-ў!..\" - Вые Петрык",
-          "vod": {
-            "gone": false,
-            "id": "2941552879",
-            "seen_at": "2026-11-26T21:02:53Z",
-            "url": "https://www.twitch.tv/videos/2941552879"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 122,
-        "ended_at": "2026-12-15T21:00:11Z",
+        "duration_min": 143,
+        "ended_at": "2026-12-16T21:23:22Z",
         "game": "Art",
         "source": "vod",
-        "started_at": "2026-12-15T18:58:19Z",
-        "stream_id": "319760768485",
-        "title": "У святле штосьці варушыцца",
+        "started_at": "2026-12-16T19:00:05Z",
+        "stream_id": "317460785237",
+        "title": "Мантажнае варушэнне",
         "vod": {
           "gone": false,
-          "id": "2959659004",
-          "seen_at": "2026-12-15T21:00:50Z",
-          "url": "https://www.twitch.tv/videos/2959659004"
+          "id": "2960560351",
+          "seen_at": "2026-12-16T21:24:59Z",
+          "url": "https://www.twitch.tv/videos/2960560351"
         }
       },
       "live": {
-        "game": "Art",
-        "since": "2026-12-16T19:00:05Z",
-        "stream_id": "317460785237",
-        "title": "Мантажнае варушэнне",
-        "viewers": 11
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4704,7 +4704,7 @@
         "since": "2026-12-16T19:13:14Z",
         "stream_id": "319827348710",
         "title": "КыС-КыС від Іринка подруга",
-        "viewers": 13
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6147,5 +6147,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-16T21:20:37Z"
+  "updated_at": "2026-12-16T21:24:59Z"
 }
