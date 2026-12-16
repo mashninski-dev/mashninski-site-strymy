@@ -6135,11 +6135,11 @@
         "vod": null
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Escape from Tarkov",
+        "since": "2026-12-16T16:27:07Z",
+        "stream_id": "319771205989",
+        "title": "DROPS! Збягаю з Таркава з мальцамі (трэцяя змена на Заводзе)",
+        "viewers": 0
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -6147,5 +6147,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-16T15:10:43Z"
+  "updated_at": "2026-12-16T16:27:36Z"
 }
