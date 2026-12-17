@@ -1559,7 +1559,7 @@
         "since": "2026-12-17T08:24:09Z",
         "stream_id": "319780151525",
         "title": "93# Руплівы картограф. Ваўчыная гара. Дзень 525+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
-        "viewers": 8
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -1570,6 +1570,16 @@
       "description": null,
       "display_name": "evildive",
       "history": [
+        {
+          "duration_min": 66,
+          "ended_at": "2026-12-17T10:29:51Z",
+          "game": "The Outlast Trials",
+          "source": "observed",
+          "started_at": "2026-12-17T09:23:53Z",
+          "stream_id": "319780516709",
+          "title": "[eng/ua/by] Праект «Цэрбер». Сезон 8",
+          "vod": null
+        },
         {
           "duration_min": 124,
           "ended_at": "2026-12-16T09:42:58Z",
@@ -1692,26 +1702,21 @@
         }
       ],
       "last_stream": {
-        "duration_min": 124,
-        "ended_at": "2026-12-16T09:42:58Z",
+        "duration_min": 66,
+        "ended_at": "2026-12-17T10:29:51Z",
         "game": "The Outlast Trials",
-        "source": "vod",
-        "started_at": "2026-12-16T07:39:23Z",
-        "stream_id": "319766680805",
-        "title": "[eng/ua/by] Праект «Цэрбер». Сезон 8",
-        "vod": {
-          "gone": false,
-          "id": "2960187662",
-          "seen_at": "2026-12-16T09:44:44Z",
-          "url": "https://www.twitch.tv/videos/2960187662"
-        }
-      },
-      "live": {
-        "game": "The Outlast Trials",
-        "since": "2026-12-17T09:23:53Z",
+        "source": "observed",
+        "started_at": "2026-12-17T09:23:53Z",
         "stream_id": "319780516709",
         "title": "[eng/ua/by] Праект «Цэрбер». Сезон 8",
-        "viewers": 1
+        "vod": null
+      },
+      "live": {
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7c4b240-9260-45c6-b278-bee76f116471-profile_image-300x300.png",
@@ -4372,7 +4377,7 @@
         "since": "2026-12-17T09:35:31Z",
         "stream_id": "319780595173",
         "title": "Іспанскі Рэзідэнт.  Лупцуемся, вырашаем загадкі. Crisol: Theater of Idols",
-        "viewers": 28
+        "viewers": 34
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6147,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-17T10:20:37Z"
+  "updated_at": "2026-12-17T10:29:51Z"
 }
