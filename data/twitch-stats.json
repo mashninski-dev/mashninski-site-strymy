@@ -2123,20 +2123,7 @@
           "2026-12-01": 147
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Fable III",
-            "sec": 6531
-          }
-        ],
-        "hours_sec": [0,0,0,1092,3600,1839,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-17T02:30:39Z",
-        "started_at": "2026-12-17T00:41:48Z",
-        "stream_id": "318886818008",
-        "viewer_sec": 7502,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2157,21 +2144,34 @@
         "2026-12": {
           "categories": {
             "Fable III": {
-              "launches": 2,
-              "minutes": 156
+              "launches": 3,
+              "minutes": 273
             },
             "Stardew Valley": {
               "launches": 11,
               "minutes": 1285
             }
           },
-          "hours": [150,109,67,151,218,80,28,102,87,0,0,0,0,0,0,0,0,0,0,0,60,167,161,61],
-          "launches": 13,
-          "minutes": 1441,
-          "viewer_minutes": 5253
+          "hours": [150,109,67,169,278,119,28,102,87,0,0,0,0,0,0,0,0,0,0,0,60,167,161,61],
+          "launches": 14,
+          "minutes": 1558,
+          "viewer_minutes": 5386
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Fable III",
+              "minutes": 117
+            }
+          ],
+          "ended_at": "2026-12-17T02:38:40Z",
+          "hours": [0,0,0,18,60,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-17T00:41:48Z",
+          "viewer_minutes": 133,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -4445,14 +4445,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 7303
+            "sec": 7784
           }
         ],
-        "hours_sec": [0,0,0,1864,3600,1839,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-17T02:30:39Z",
+        "hours_sec": [0,0,0,1864,3600,2320,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-17T02:38:40Z",
         "started_at": "2026-12-17T00:28:56Z",
         "stream_id": "319778109285",
-        "viewer_sec": 4496,
+        "viewer_sec": 4977,
         "viewers": 1
       },
       "monthly": {
@@ -5189,14 +5189,14 @@
           },
           {
             "game": "Demonologist",
-            "sec": 9595
+            "sec": 10076
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,1839,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2806,3600],
-        "last_seen_at": "2026-12-17T02:30:39Z",
+        "hours_sec": [3600,3600,3600,3600,3600,2320,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2806,3600],
+        "last_seen_at": "2026-12-17T02:38:40Z",
         "started_at": "2026-12-16T19:13:14Z",
         "stream_id": "319827348710",
-        "viewer_sec": 301877,
+        "viewer_sec": 306206,
         "viewers": 9
       },
       "monthly": {
@@ -7859,6 +7859,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-17T02:30:39Z",
+  "updated_at": "2026-12-17T02:38:40Z",
   "viewers_since": "2026-11-02"
 }

@@ -1849,6 +1849,16 @@
       "display_name": "Kryvichanka",
       "history": [
         {
+          "duration_min": 117,
+          "ended_at": "2026-12-17T02:38:40Z",
+          "game": "Fable III",
+          "source": "observed",
+          "started_at": "2026-12-17T00:41:48Z",
+          "stream_id": "318886818008",
+          "title": "#Hot cakes🦫🦫🦫 часінку",
+          "vod": null
+        },
+        {
           "duration_min": 112,
           "ended_at": "2026-12-16T23:02:22Z",
           "game": "Fable III",
@@ -2037,34 +2047,24 @@
           "stream_id": "318586967384",
           "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
           "vod": null
-        },
-        {
-          "duration_min": 6,
-          "ended_at": "2026-11-10T21:11:23Z",
-          "game": "Stardew Valley",
-          "source": "observed",
-          "started_at": "2026-11-10T21:05:07Z",
-          "stream_id": "317854246647",
-          "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 112,
-        "ended_at": "2026-12-16T23:02:22Z",
+        "duration_min": 117,
+        "ended_at": "2026-12-17T02:38:40Z",
         "game": "Fable III",
         "source": "observed",
-        "started_at": "2026-12-16T21:10:46Z",
-        "stream_id": "320292286679",
+        "started_at": "2026-12-17T00:41:48Z",
+        "stream_id": "318886818008",
         "title": "#Hot cakes🦫🦫🦫 часінку",
         "vod": null
       },
       "live": {
-        "game": "Fable III",
-        "since": "2026-12-17T00:41:48Z",
-        "stream_id": "318886818008",
-        "title": "#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -6147,5 +6147,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-17T02:30:39Z"
+  "updated_at": "2026-12-17T02:38:40Z"
 }
