@@ -3825,6 +3825,16 @@
       "display_name": "radyjo_holas",
       "history": [
         {
+          "duration_min": 2795,
+          "ended_at": "2026-12-17T00:27:54Z",
+          "game": "Just Chatting",
+          "source": "observed",
+          "started_at": "2026-12-15T01:52:44Z",
+          "stream_id": "319752337253",
+          "title": "Беларускі кантэнт — хутка навіны пра праэкт",
+          "vod": null
+        },
+        {
           "duration_min": 5,
           "ended_at": "2026-12-15T01:52:44Z",
           "game": "Just Chatting",
@@ -4013,34 +4023,24 @@
           "stream_id": "319282784101",
           "title": "Беларускі кантэнт — хутка навіны пра праэкт",
           "vod": null
-        },
-        {
-          "duration_min": 2880,
-          "ended_at": "2026-11-11T02:23:03Z",
-          "game": "Just Chatting",
-          "source": "observed",
-          "started_at": "2026-11-09T02:22:52Z",
-          "stream_id": "319328236646",
-          "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 5,
-        "ended_at": "2026-12-15T01:52:44Z",
+        "duration_min": 2795,
+        "ended_at": "2026-12-17T00:27:54Z",
         "game": "Just Chatting",
         "source": "observed",
-        "started_at": "2026-12-15T01:47:21Z",
-        "stream_id": "319752317797",
+        "started_at": "2026-12-15T01:52:44Z",
+        "stream_id": "319752337253",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
         "vod": null
       },
       "live": {
-        "game": "Just Chatting",
-        "since": "2026-12-15T01:52:44Z",
-        "stream_id": "319752337253",
-        "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -4704,7 +4704,7 @@
         "since": "2026-12-16T19:13:14Z",
         "stream_id": "319827348710",
         "title": "Не КыС-КыС від Іринка подруга",
-        "viewers": 15
+        "viewers": 17
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6147,5 +6147,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-17T00:19:47Z"
+  "updated_at": "2026-12-17T00:27:54Z"
 }
