@@ -2907,6 +2907,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 231,
+          "ended_at": "2026-12-17T21:52:31Z",
+          "game": "Twisted Metal 4",
+          "source": "vod",
+          "started_at": "2026-12-17T18:01:51Z",
+          "stream_id": "319839257574",
+          "title": "[BLR] Рэтра чацвер. Гнуты метал 4. Канец гісторыі.",
+          "vod": {
+            "gone": false,
+            "id": "2961392707",
+            "seen_at": "2026-12-17T21:54:20Z",
+            "url": "https://www.twitch.tv/videos/2961392707"
+          }
+        },
+        {
           "duration_min": 187,
           "ended_at": "2026-12-16T21:14:41Z",
           "game": "Hollow Knight: Silksong",
@@ -3190,44 +3205,29 @@
             "seen_at": "2026-11-24T20:44:46Z",
             "url": "https://www.twitch.tv/videos/2939532582"
           }
-        },
-        {
-          "duration_min": 149,
-          "ended_at": "2026-11-23T20:27:30Z",
-          "game": "Grand Theft Auto: Vice City - The Definitive Edition",
-          "source": "vod",
-          "started_at": "2026-11-23T17:58:07Z",
-          "stream_id": "317390901972",
-          "title": "[BLR] Спідранім Вайс Сіці. Мэта - меньш за гадзіну 45",
-          "vod": {
-            "gone": false,
-            "id": "2938536306",
-            "seen_at": "2026-11-23T20:29:17Z",
-            "url": "https://www.twitch.tv/videos/2938536306"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 187,
-        "ended_at": "2026-12-16T21:14:41Z",
-        "game": "Hollow Knight: Silksong",
+        "duration_min": 231,
+        "ended_at": "2026-12-17T21:52:31Z",
+        "game": "Twisted Metal 4",
         "source": "vod",
-        "started_at": "2026-12-16T18:07:18Z",
-        "stream_id": "317494889174",
-        "title": "[BLR] Сілксонг. Мора смутку",
+        "started_at": "2026-12-17T18:01:51Z",
+        "stream_id": "319839257574",
+        "title": "[BLR] Рэтра чацвер. Гнуты метал 4. Канец гісторыі.",
         "vod": {
           "gone": false,
-          "id": "2960518581",
-          "seen_at": "2026-12-16T21:16:31Z",
-          "url": "https://www.twitch.tv/videos/2960518581"
+          "id": "2961392707",
+          "seen_at": "2026-12-17T21:54:20Z",
+          "url": "https://www.twitch.tv/videos/2961392707"
         }
       },
       "live": {
-        "game": "Twisted Metal 4",
-        "since": "2026-12-17T18:01:51Z",
-        "stream_id": "319839257574",
-        "title": "[BLR] Рэтра чацвер. Гнуты метал 4. Канец гісторыі.",
-        "viewers": 7
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4709,7 +4709,7 @@
         "since": "2026-12-17T19:12:24Z",
         "stream_id": "319654422887",
         "title": "iOS vs Android від Іринка подруга",
-        "viewers": 12
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-17T21:50:50Z"
+  "updated_at": "2026-12-17T21:54:20Z"
 }
