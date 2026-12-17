@@ -765,14 +765,18 @@
         "Grand Theft Auto VI": {
           "launches": 3,
           "minutes": 412
+        },
+        "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
+          "launches": 1,
+          "minutes": 188
         }
       },
       "display_name": "lepus81",
       "followers_end": null,
       "followers_start": 658,
-      "hours": [120,93,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,112,149],
-      "launches": 3,
-      "minutes": 529,
+      "hours": [120,93,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,60,60,9,55,112,149],
+      "launches": 4,
+      "minutes": 717,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-26T19:19:15Z",
       "sessions": [
@@ -793,9 +797,15 @@
           "ended_at": "2026-12-16T20:55:31Z",
           "started_at": "2026-12-16T18:05:11Z",
           "viewer_minutes": 1010
+        },
+        {
+          "duration_min": 188,
+          "ended_at": "2026-12-17T17:08:36Z",
+          "started_at": "2026-12-17T14:00:16Z",
+          "viewer_minutes": 1530
         }
       ],
-      "viewer_minutes": 5022
+      "viewer_minutes": 6552
     },
     "lilzorka_": {
       "added_at": "2026-09-11",
@@ -2109,5 +2119,5 @@
       "viewer_minutes": 1209
     }
   },
-  "updated_at": "2026-12-17T12:04:02Z"
+  "updated_at": "2026-12-17T17:10:27Z"
 }
