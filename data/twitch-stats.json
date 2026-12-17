@@ -1482,15 +1482,15 @@
         "categories": [
           {
             "game": "The Long Dark",
-            "sec": 11791
+            "sec": 11916
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2151,3600,3600,2440,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-17T11:40:40Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,2151,3600,3600,2565,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-17T11:42:45Z",
         "started_at": "2026-12-17T08:24:09Z",
         "stream_id": "319780151525",
-        "viewer_sec": 74067,
-        "viewers": 6
+        "viewer_sec": 76192,
+        "viewers": 28
       },
       "monthly": {
         "2026-11": {
@@ -4471,14 +4471,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 40304
+            "sec": 40429
           }
         ],
-        "hours_sec": [0,0,0,1864,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2440,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-17T11:40:40Z",
+        "hours_sec": [0,0,0,1864,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2565,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-17T11:42:45Z",
         "started_at": "2026-12-17T00:28:56Z",
         "stream_id": "319778109285",
-        "viewer_sec": 44112,
+        "viewer_sec": 44237,
         "viewers": 1
       },
       "monthly": {
@@ -4774,20 +4774,7 @@
           "2026-12-01": 955
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Crisol: Theater of Idols",
-            "sec": 7509
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,1469,3600,2440,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-17T11:40:40Z",
-        "started_at": "2026-12-17T09:35:31Z",
-        "stream_id": "319780595173",
-        "viewer_sec": 170218,
-        "viewers": 24
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4820,8 +4807,8 @@
         "2026-12": {
           "categories": {
             "Crisol: Theater of Idols": {
-              "launches": 4,
-              "minutes": 407
+              "launches": 5,
+              "minutes": 533
             },
             "Dead Space 2": {
               "launches": 7,
@@ -4840,13 +4827,26 @@
               "minutes": 360
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,77,496,463,111,0,0,0,0,0,0,0],
-          "launches": 16,
-          "minutes": 1148,
-          "viewer_minutes": 29044
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,137,537,463,111,0,0,0,0,0,0,0],
+          "launches": 17,
+          "minutes": 1274,
+          "viewer_minutes": 31889
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Crisol: Theater of Idols",
+              "minutes": 126
+            }
+          ],
+          "ended_at": "2026-12-17T11:41:01Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,60,41,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-17T09:35:31Z",
+          "viewer_minutes": 2845,
+          "viewers_last": 24
+        },
         {
           "categories": [
             {
@@ -7868,6 +7868,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-17T11:40:40Z",
+  "updated_at": "2026-12-17T11:42:45Z",
   "viewers_since": "2026-11-02"
 }

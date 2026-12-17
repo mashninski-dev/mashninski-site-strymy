@@ -1559,7 +1559,7 @@
         "since": "2026-12-17T08:24:09Z",
         "stream_id": "319780151525",
         "title": "93# Руплівы картограф. Ваўчыная гара. Дзень 525+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
-        "viewers": 6
+        "viewers": 28
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -4057,6 +4057,21 @@
       "display_name": "Rudzi_Belarus",
       "history": [
         {
+          "duration_min": 126,
+          "ended_at": "2026-12-17T11:41:01Z",
+          "game": "Crisol: Theater of Idols",
+          "source": "vod",
+          "started_at": "2026-12-17T09:35:31Z",
+          "stream_id": "319780595173",
+          "title": "Іспанскі Рэзідэнт.  Лупцуемся, вырашаем загадкі. Crisol: Theater of Idols",
+          "vod": {
+            "gone": false,
+            "id": "2961112301",
+            "seen_at": "2026-12-17T11:42:46Z",
+            "url": "https://www.twitch.tv/videos/2961112301"
+          }
+        },
+        {
           "duration_min": 134,
           "ended_at": "2026-12-16T13:13:00Z",
           "game": "Crisol: Theater of Idols",
@@ -4340,44 +4355,29 @@
             "seen_at": "2026-11-25T13:48:57Z",
             "url": "https://www.twitch.tv/videos/2940242999"
           }
-        },
-        {
-          "duration_min": 130,
-          "ended_at": "2026-11-24T13:19:05Z",
-          "game": "Silver Pines",
-          "source": "vod",
-          "started_at": "2026-11-24T11:09:08Z",
-          "stream_id": "319469905253",
-          "title": "Ганяем пенсіянераў па аграгарадку Silver Pines (бел.пераклад), выжывач/гісторыя",
-          "vod": {
-            "gone": false,
-            "id": "2939255780",
-            "seen_at": "2026-11-24T13:21:00Z",
-            "url": "https://www.twitch.tv/videos/2939255780"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 134,
-        "ended_at": "2026-12-16T13:13:00Z",
+        "duration_min": 126,
+        "ended_at": "2026-12-17T11:41:01Z",
         "game": "Crisol: Theater of Idols",
         "source": "vod",
-        "started_at": "2026-12-16T10:58:59Z",
-        "stream_id": "319635822823",
-        "title": "Іспанскія лялькаводы! Крывавы варушняк! Crisol: Theater of Idols",
+        "started_at": "2026-12-17T09:35:31Z",
+        "stream_id": "319780595173",
+        "title": "Іспанскі Рэзідэнт.  Лупцуемся, вырашаем загадкі. Crisol: Theater of Idols",
         "vod": {
           "gone": false,
-          "id": "2960257461",
-          "seen_at": "2026-12-16T13:14:38Z",
-          "url": "https://www.twitch.tv/videos/2960257461"
+          "id": "2961112301",
+          "seen_at": "2026-12-17T11:42:46Z",
+          "url": "https://www.twitch.tv/videos/2961112301"
         }
       },
       "live": {
-        "game": "Crisol: Theater of Idols",
-        "since": "2026-12-17T09:35:31Z",
-        "stream_id": "319780595173",
-        "title": "Іспанскі Рэзідэнт.  Лупцуемся, вырашаем загадкі. Crisol: Theater of Idols",
-        "viewers": 24
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-17T11:40:40Z"
+  "updated_at": "2026-12-17T11:42:45Z"
 }
