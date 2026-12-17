@@ -2446,20 +2446,7 @@
           "2026-12-01": 658
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Grand Theft Auto VI",
-            "sec": 7052
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,415,3600,3037,0],
-        "last_seen_at": "2026-12-17T19:50:37Z",
-        "started_at": "2026-12-17T17:53:05Z",
-        "stream_id": "317558528212",
-        "viewer_sec": 40287,
-        "viewers": 9
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2496,21 +2483,34 @@
               "minutes": 117
             },
             "Grand Theft Auto VI": {
-              "launches": 3,
-              "minutes": 412
+              "launches": 4,
+              "minutes": 534
             },
             "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
               "launches": 1,
               "minutes": 188
             }
           },
-          "hours": [120,93,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,60,60,9,55,112,149],
-          "launches": 4,
-          "minutes": 717,
-          "viewer_minutes": 6552
+          "hours": [120,93,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,60,60,16,115,167,149],
+          "launches": 5,
+          "minutes": 839,
+          "viewer_minutes": 7260
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Grand Theft Auto VI",
+              "minutes": 122
+            }
+          ],
+          "ended_at": "2026-12-17T19:54:38Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,60,55,0],
+          "started_at": "2026-12-17T17:53:05Z",
+          "viewer_minutes": 708,
+          "viewers_last": 9
+        },
         {
           "categories": [
             {
@@ -3202,15 +3202,15 @@
         "categories": [
           {
             "game": "Twisted Metal 4",
-            "sec": 6526
+            "sec": 6867
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3489,3037,0],
-        "last_seen_at": "2026-12-17T19:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3489,3378,0],
+        "last_seen_at": "2026-12-17T19:56:18Z",
         "started_at": "2026-12-17T18:01:51Z",
         "stream_id": "319839257574",
-        "viewer_sec": 23467,
-        "viewers": 6
+        "viewer_sec": 25342,
+        "viewers": 5
       },
       "monthly": {
         "2026-11": {
@@ -3985,15 +3985,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 3188
+            "sec": 3529
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,151,3037,0],
-        "last_seen_at": "2026-12-17T19:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,151,3378,0],
+        "last_seen_at": "2026-12-17T19:56:18Z",
         "started_at": "2026-12-17T18:57:29Z",
         "stream_id": "319654120807",
-        "viewer_sec": 22131,
-        "viewers": 7
+        "viewer_sec": 24347,
+        "viewers": 6
       },
       "monthly": {
         "2026-11": {
@@ -4514,14 +4514,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 69701
+            "sec": 70042
           }
         ],
-        "hours_sec": [0,0,0,1864,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3037,0],
-        "last_seen_at": "2026-12-17T19:50:37Z",
+        "hours_sec": [0,0,0,1864,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3378,0],
+        "last_seen_at": "2026-12-17T19:56:18Z",
         "started_at": "2026-12-17T00:28:56Z",
         "stream_id": "319778109285",
-        "viewer_sec": 73770,
+        "viewer_sec": 74111,
         "viewers": 1
       },
       "monthly": {
@@ -5250,14 +5250,14 @@
         "categories": [
           {
             "game": "PRAGMATA",
-            "sec": 2293
+            "sec": 2634
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2293,0],
-        "last_seen_at": "2026-12-17T19:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2634,0],
+        "last_seen_at": "2026-12-17T19:56:18Z",
         "started_at": "2026-12-17T19:12:24Z",
         "stream_id": "319654422887",
-        "viewer_sec": 17321,
+        "viewer_sec": 20731,
         "viewers": 10
       },
       "monthly": {
@@ -7108,15 +7108,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim - Special Edition",
-            "sec": 11595
+            "sec": 11936
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1358,3600,3600,3037,0],
-        "last_seen_at": "2026-12-17T19:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1358,3600,3600,3378,0],
+        "last_seen_at": "2026-12-17T19:56:18Z",
         "started_at": "2026-12-17T16:37:22Z",
         "stream_id": "317465866069",
-        "viewer_sec": 107027,
-        "viewers": 10
+        "viewer_sec": 111971,
+        "viewers": 19
       },
       "monthly": {
         "2026-11": {
@@ -7933,6 +7933,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-17T19:50:37Z",
+  "updated_at": "2026-12-17T19:56:18Z",
   "viewers_since": "2026-11-02"
 }
