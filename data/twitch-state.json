@@ -2419,7 +2419,7 @@
         "since": "2026-12-17T17:53:05Z",
         "stream_id": "317558528212",
         "title": "GTA VI па-беларуску! Дзень 7",
-        "viewers": 5
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -3227,7 +3227,7 @@
         "since": "2026-12-17T18:01:51Z",
         "stream_id": "319839257574",
         "title": "[BLR] Рэтра чацвер. Гнуты метал 4. Канец гісторыі.",
-        "viewers": 3
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -5917,7 +5917,7 @@
         "since": "2026-12-17T16:37:22Z",
         "stream_id": "317465866069",
         "title": "🔥С К А Й Р Ы М - смачны як ванільнае марозіва 🥰@watafakablr",
-        "viewers": 7
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -5928,6 +5928,16 @@
       "description": "Збягаю з Таркава. Спрабую стрыміць Escape from Tarkov па-беларуску (іншыя гульні магчымыя, але мяне пакуль торкае толькі Таркаў).",
       "display_name": "yozas_gubka",
       "history": [
+        {
+          "duration_min": 76,
+          "ended_at": "2026-12-17T19:05:55Z",
+          "game": "Escape from Tarkov",
+          "source": "observed",
+          "started_at": "2026-12-17T17:50:04Z",
+          "stream_id": "317466517589",
+          "title": "DROPS! Збягаю з Таркава з мальцамі (не Ледаколе музыка іграла)",
+          "vod": null
+        },
         {
           "duration_min": 152,
           "ended_at": "2026-12-16T18:58:37Z",
@@ -6117,34 +6127,24 @@
           "stream_id": "319555028454",
           "title": "Збягаю з Таркава сола (караценькі падруб каб глянуць патч)",
           "vod": null
-        },
-        {
-          "duration_min": 58,
-          "ended_at": "2026-11-24T19:19:01Z",
-          "game": "Escape from Tarkov",
-          "source": "observed",
-          "started_at": "2026-11-24T18:21:06Z",
-          "stream_id": "319475376741",
-          "title": "Збягаю з Таркава сола (караценькі падруб каб глянуць патч)",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 152,
-        "ended_at": "2026-12-16T18:58:37Z",
+        "duration_min": 76,
+        "ended_at": "2026-12-17T19:05:55Z",
         "game": "Escape from Tarkov",
         "source": "observed",
-        "started_at": "2026-12-16T16:27:07Z",
-        "stream_id": "319771205989",
-        "title": "DROPS! Збягаю з Таркава з мальцамі (у Лес па грыбы)",
+        "started_at": "2026-12-17T17:50:04Z",
+        "stream_id": "317466517589",
+        "title": "DROPS! Збягаю з Таркава з мальцамі (не Ледаколе музыка іграла)",
         "vod": null
       },
       "live": {
-        "game": "Escape from Tarkov",
-        "since": "2026-12-17T17:50:04Z",
-        "stream_id": "317466517589",
-        "title": "DROPS! Збягаю з Таркава з мальцамі (не Ледаколе музыка іграла)",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-17T19:00:39Z"
+  "updated_at": "2026-12-17T19:05:55Z"
 }

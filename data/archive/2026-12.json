@@ -2024,16 +2024,16 @@
       "added_at": "2026-11-16",
       "categories": {
         "Escape from Tarkov": {
-          "launches": 13,
-          "minutes": 1342
+          "launches": 14,
+          "minutes": 1418
         }
       },
       "display_name": "yozas_gubka",
       "followers_end": null,
       "followers_start": 14,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,117,432,543,252,0],
-      "launches": 13,
-      "minutes": 1342,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,117,442,603,258,0],
+      "launches": 14,
+      "minutes": 1418,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T18:50:57Z",
       "sessions": [
@@ -2114,10 +2114,16 @@
           "ended_at": "2026-12-16T18:58:37Z",
           "started_at": "2026-12-16T16:27:07Z",
           "viewer_minutes": 159
+        },
+        {
+          "duration_min": 76,
+          "ended_at": "2026-12-17T19:05:55Z",
+          "started_at": "2026-12-17T17:50:04Z",
+          "viewer_minutes": 69
         }
       ],
-      "viewer_minutes": 1209
+      "viewer_minutes": 1278
     }
   },
-  "updated_at": "2026-12-17T17:10:27Z"
+  "updated_at": "2026-12-17T19:05:55Z"
 }
