@@ -1239,6 +1239,21 @@
       "display_name": "DzedMaksim",
       "history": [
         {
+          "duration_min": 218,
+          "ended_at": "2026-12-17T12:02:31Z",
+          "game": "The Long Dark",
+          "source": "vod",
+          "started_at": "2026-12-17T08:24:09Z",
+          "stream_id": "319780151525",
+          "title": "93# Руплівы картограф. Ваўчыная гара. Дзень 525+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
+          "vod": {
+            "gone": false,
+            "id": "2961088219",
+            "seen_at": "2026-12-17T12:04:04Z",
+            "url": "https://www.twitch.tv/videos/2961088219"
+          }
+        },
+        {
           "duration_min": 124,
           "ended_at": "2026-12-16T11:47:48Z",
           "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
@@ -1522,44 +1537,29 @@
             "seen_at": "2026-11-12T11:58:15Z",
             "url": "https://www.twitch.tv/videos/2926584441"
           }
-        },
-        {
-          "duration_min": 250,
-          "ended_at": "2026-11-10T12:07:27Z",
-          "game": "The Long Dark",
-          "source": "vod",
-          "started_at": "2026-11-10T07:57:46Z",
-          "stream_id": "319155252455",
-          "title": "#4 Iron Road DLC. Та дзе ж той цягнік?! Маць яго няхай!!!.  |🪓The Long Dark беларуская мова",
-          "vod": {
-            "gone": false,
-            "id": "2924759024",
-            "seen_at": "2026-11-10T12:09:01Z",
-            "url": "https://www.twitch.tv/videos/2924759024"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 124,
-        "ended_at": "2026-12-16T11:47:48Z",
-        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+        "duration_min": 218,
+        "ended_at": "2026-12-17T12:02:31Z",
+        "game": "The Long Dark",
         "source": "vod",
-        "started_at": "2026-12-16T09:43:50Z",
-        "stream_id": "319767412965",
-        "title": "6# Шпацыры па Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
+        "started_at": "2026-12-17T08:24:09Z",
+        "stream_id": "319780151525",
+        "title": "93# Руплівы картограф. Ваўчыная гара. Дзень 525+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
         "vod": {
           "gone": false,
-          "id": "2960229950",
-          "seen_at": "2026-12-16T11:49:26Z",
-          "url": "https://www.twitch.tv/videos/2960229950"
+          "id": "2961088219",
+          "seen_at": "2026-12-17T12:04:04Z",
+          "url": "https://www.twitch.tv/videos/2961088219"
         }
       },
       "live": {
-        "game": "The Long Dark",
-        "since": "2026-12-17T08:24:09Z",
-        "stream_id": "319780151525",
-        "title": "93# Руплівы картограф. Ваўчыная гара. Дзень 525+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
-        "viewers": 15
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-17T12:00:39Z"
+  "updated_at": "2026-12-17T12:04:02Z"
 }
