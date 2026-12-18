@@ -670,6 +670,21 @@
       "display_name": "Bel_Asch",
       "history": [
         {
+          "duration_min": 183,
+          "ended_at": "2026-12-18T18:23:18Z",
+          "game": "Dragon Age: Inquisition",
+          "source": "vod",
+          "started_at": "2026-12-18T15:19:56Z",
+          "stream_id": "319663946215",
+          "title": "Зіма прыйшла, сыходзім пад зямлю 🪨 | Dragon Age: Inquisition",
+          "vod": {
+            "gone": false,
+            "id": "2962155027",
+            "seen_at": "2026-12-18T18:24:51Z",
+            "url": "https://www.twitch.tv/videos/2962155027"
+          }
+        },
+        {
           "duration_min": 196,
           "ended_at": "2026-12-11T21:11:26Z",
           "game": "Resident Evil Code: Veronica X HD",
@@ -953,44 +968,29 @@
             "seen_at": "2026-11-12T20:46:48Z",
             "url": "https://www.twitch.tv/videos/2926896678"
           }
-        },
-        {
-          "duration_min": 67,
-          "ended_at": "2026-11-05T19:19:04Z",
-          "game": "Looking Up I See Only a Ceiling",
-          "source": "vod",
-          "started_at": "2026-11-05T18:12:23Z",
-          "stream_id": "319096003431",
-          "title": "Беларускі Дэпрэссіўны Стан Моладзі 🩶 | Looking Up I See Only a Ceiling",
-          "vod": {
-            "gone": false,
-            "id": "2920400996",
-            "seen_at": "2026-11-05T19:20:33Z",
-            "url": "https://www.twitch.tv/videos/2920400996"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 196,
-        "ended_at": "2026-12-11T21:11:26Z",
-        "game": "Resident Evil Code: Veronica X HD",
+        "duration_min": 183,
+        "ended_at": "2026-12-18T18:23:18Z",
+        "game": "Dragon Age: Inquisition",
         "source": "vod",
-        "started_at": "2026-12-11T17:55:13Z",
-        "stream_id": "319703830373",
-        "title": "Вэскер шмэскер атрымае па дупе 🥾 | Resident Evil Code: Veronica X",
+        "started_at": "2026-12-18T15:19:56Z",
+        "stream_id": "319663946215",
+        "title": "Зіма прыйшла, сыходзім пад зямлю 🪨 | Dragon Age: Inquisition",
         "vod": {
           "gone": false,
-          "id": "2955788368",
-          "seen_at": "2026-12-11T21:12:59Z",
-          "url": "https://www.twitch.tv/videos/2955788368"
+          "id": "2962155027",
+          "seen_at": "2026-12-18T18:24:51Z",
+          "url": "https://www.twitch.tv/videos/2962155027"
         }
       },
       "live": {
-        "game": "Dragon Age: Inquisition",
-        "since": "2026-12-18T15:19:56Z",
-        "stream_id": "319663946215",
-        "title": "Зіма прыйшла, сыходзім пад зямлю 🪨 | Dragon Age: Inquisition",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -2419,7 +2419,7 @@
         "since": "2026-12-18T15:01:57Z",
         "stream_id": "317564140116",
         "title": "Dishonored па-беларуску!",
-        "viewers": 9
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -3227,7 +3227,7 @@
         "since": "2026-12-18T17:56:06Z",
         "stream_id": "317565737684",
         "title": "[BLR] Сілксонг. Мора Смутку. Хто жыве на дне акіяну?",
-        "viewers": 2
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3486,7 +3486,7 @@
         "since": "2026-12-18T18:03:48Z",
         "stream_id": "316470689385",
         "title": "Гульнявы вечар | Працягваем дэтэктывіць",
-        "viewers": 3
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/053d6304-575f-448b-96c8-eb55a9bfd99d-profile_image-300x300.png",
@@ -5917,7 +5917,7 @@
         "since": "2026-12-18T16:53:23Z",
         "stream_id": "317565141972",
         "title": "🔥С К А Й Р Ы М - смачны як ванільнае марозіва 🥰@watafakablr",
-        "viewers": 12
+        "viewers": 16
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-18T18:20:39Z"
+  "updated_at": "2026-12-18T18:24:50Z"
 }

@@ -955,20 +955,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Dragon Age: Inquisition",
-            "sec": 10918
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2404,3600,3600,1314,0,0],
-        "last_seen_at": "2026-12-18T18:21:54Z",
-        "started_at": "2026-12-18T15:19:56Z",
-        "stream_id": "319663946215",
-        "viewer_sec": 71374,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1001,8 +988,8 @@
         "2026-12": {
           "categories": {
             "Dragon Age: Inquisition": {
-              "launches": 6,
-              "minutes": 496
+              "launches": 7,
+              "minutes": 679
             },
             "Resident Evil Code: Veronica X HD": {
               "launches": 4,
@@ -1013,13 +1000,26 @@
               "minutes": 316
             }
           },
-          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,97,169,184,195,189,180],
-          "launches": 11,
-          "minutes": 1319,
-          "viewer_minutes": 5865
+          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,137,229,244,218,189,180],
+          "launches": 12,
+          "minutes": 1502,
+          "viewer_minutes": 7066
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Dragon Age: Inquisition",
+              "minutes": 183
+            }
+          ],
+          "ended_at": "2026-12-18T18:23:18Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,60,60,23,0,0],
+          "started_at": "2026-12-18T15:19:56Z",
+          "viewer_minutes": 1201,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -2455,15 +2455,15 @@
         "categories": [
           {
             "game": "Dishonored",
-            "sec": 11997
+            "sec": 12173
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3483,3600,3600,1314,0,0],
-        "last_seen_at": "2026-12-18T18:21:54Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3483,3600,3600,1490,0,0],
+        "last_seen_at": "2026-12-18T18:24:50Z",
         "started_at": "2026-12-18T15:01:57Z",
         "stream_id": "317564140116",
-        "viewer_sec": 95916,
-        "viewers": 9
+        "viewer_sec": 97412,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -3263,15 +3263,15 @@
         "categories": [
           {
             "game": "Hollow Knight: Silksong",
-            "sec": 1548
+            "sec": 1724
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,234,1314,0,0],
-        "last_seen_at": "2026-12-18T18:21:54Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,234,1490,0,0],
+        "last_seen_at": "2026-12-18T18:24:50Z",
         "started_at": "2026-12-18T17:56:06Z",
         "stream_id": "317565737684",
-        "viewer_sec": 2310,
-        "viewers": 2
+        "viewer_sec": 2750,
+        "viewers": 3
       },
       "monthly": {
         "2026-11": {
@@ -3914,15 +3914,15 @@
         "categories": [
           {
             "game": "Silver Palace",
-            "sec": 1086
+            "sec": 1262
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1086,0,0],
-        "last_seen_at": "2026-12-18T18:21:54Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1262,0,0],
+        "last_seen_at": "2026-12-18T18:24:50Z",
         "started_at": "2026-12-18T18:03:48Z",
         "stream_id": "316470689385",
-        "viewer_sec": 3052,
-        "viewers": 3
+        "viewer_sec": 3668,
+        "viewers": 4
       },
       "monthly": {
         "2026-11": {
@@ -4579,14 +4579,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 150778
+            "sec": 150954
           }
         ],
-        "hours_sec": [3600,3600,3600,5464,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4914,3600,3600],
-        "last_seen_at": "2026-12-18T18:21:54Z",
+        "hours_sec": [3600,3600,3600,5464,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,5090,3600,3600],
+        "last_seen_at": "2026-12-18T18:24:50Z",
         "started_at": "2026-12-17T00:28:56Z",
         "stream_id": "319778109285",
-        "viewer_sec": 171574,
+        "viewer_sec": 171750,
         "viewers": 1
       },
       "monthly": {
@@ -7134,15 +7134,15 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim - Special Edition",
-            "sec": 5311
+            "sec": 5487
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,397,3600,1314,0,0],
-        "last_seen_at": "2026-12-18T18:21:54Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,397,3600,1490,0,0],
+        "last_seen_at": "2026-12-18T18:24:50Z",
         "started_at": "2026-12-18T16:53:23Z",
         "stream_id": "317565141972",
-        "viewer_sec": 41911,
-        "viewers": 12
+        "viewer_sec": 44375,
+        "viewers": 16
       },
       "monthly": {
         "2026-11": {
@@ -7946,6 +7946,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T18:21:54Z",
+  "updated_at": "2026-12-18T18:24:50Z",
   "viewers_since": "2026-11-02"
 }
