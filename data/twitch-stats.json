@@ -238,15 +238,15 @@
         "categories": [
           {
             "game": "Star Wars Outlaws",
-            "sec": 8448
+            "sec": 8839
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2411,3600,2437,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-18T11:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2411,3600,2828,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-18T11:47:08Z",
         "started_at": "2026-12-18T09:19:49Z",
         "stream_id": "317469793237",
-        "viewer_sec": 111819,
-        "viewers": 15
+        "viewer_sec": 118270,
+        "viewers": 18
       },
       "monthly": {
         "2026-11": {
@@ -1453,20 +1453,7 @@
           "2026-12-01": 257
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 11185
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1548,3600,3600,2437,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-18T11:40:37Z",
-        "started_at": "2026-12-18T08:34:12Z",
-        "stream_id": "319845989862",
-        "viewer_sec": 68927,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1519,17 +1506,30 @@
               "minutes": 642
             },
             "The Witcher 3: Wild Hunt Remastered": {
-              "launches": 2,
-              "minutes": 392
+              "launches": 3,
+              "minutes": 583
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,234,436,480,406,23,0,0,0,0,8,60,60,6],
-          "launches": 9,
-          "minutes": 1714,
-          "viewer_minutes": 11223
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,260,496,540,452,23,0,0,0,0,8,60,60,6],
+          "launches": 10,
+          "minutes": 1905,
+          "viewer_minutes": 12406
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Witcher 3: Wild Hunt Remastered",
+              "minutes": 191
+            }
+          ],
+          "ended_at": "2026-12-18T11:45:33Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,26,60,60,46,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-18T08:34:12Z",
+          "viewer_minutes": 1183,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -4493,14 +4493,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 126701
+            "sec": 127092
           }
         ],
-        "hours_sec": [3600,3600,3600,5464,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6037,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-18T11:40:37Z",
+        "hours_sec": [3600,3600,3600,5464,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6428,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-18T11:47:08Z",
         "started_at": "2026-12-17T00:28:56Z",
         "stream_id": "319778109285",
-        "viewer_sec": 130770,
+        "viewer_sec": 131161,
         "viewers": 1
       },
       "monthly": {
@@ -4804,15 +4804,15 @@
           },
           {
             "game": "Need for Speed: Underground",
-            "sec": 0
+            "sec": 391
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,276,2437,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-18T11:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,276,2828,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-18T11:47:08Z",
         "started_at": "2026-12-18T10:55:24Z",
         "stream_id": "319846823014",
-        "viewer_sec": 61327,
-        "viewers": 25
+        "viewer_sec": 70515,
+        "viewers": 22
       },
       "monthly": {
         "2026-11": {
@@ -7882,6 +7882,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T11:40:37Z",
+  "updated_at": "2026-12-18T11:47:08Z",
   "viewers_since": "2026-11-02"
 }
