@@ -2575,6 +2575,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 16,
+          "ended_at": "2026-12-18T14:29:08Z",
+          "game": "Gothic 1 Remake",
+          "source": "vod",
+          "started_at": "2026-12-18T14:13:08Z",
+          "stream_id": "319848647910",
+          "title": "тэст беларускага перакладу",
+          "vod": {
+            "gone": false,
+            "id": "2962112507",
+            "seen_at": "2026-12-18T14:30:51Z",
+            "url": "https://www.twitch.tv/videos/2962112507"
+          }
+        },
+        {
           "duration_min": 154,
           "ended_at": "2026-12-15T18:37:23Z",
           "game": "Clair Obscur: Expedition 33",
@@ -2858,44 +2873,29 @@
             "seen_at": "2026-11-12T15:39:18Z",
             "url": "https://www.twitch.tv/videos/2926708859"
           }
-        },
-        {
-          "duration_min": 112,
-          "ended_at": "2026-11-11T21:39:41Z",
-          "game": "Just Chatting",
-          "source": "vod",
-          "started_at": "2026-11-11T19:47:11Z",
-          "stream_id": "319362514662",
-          "title": "Стрым налад(",
-          "vod": {
-            "gone": false,
-            "id": "2926083922",
-            "seen_at": "2026-11-11T21:41:18Z",
-            "url": "https://www.twitch.tv/videos/2926083922"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 154,
-        "ended_at": "2026-12-15T18:37:23Z",
-        "game": "Clair Obscur: Expedition 33",
+        "duration_min": 16,
+        "ended_at": "2026-12-18T14:29:08Z",
+        "game": "Gothic 1 Remake",
         "source": "vod",
-        "started_at": "2026-12-15T16:03:33Z",
-        "stream_id": "319812815078",
-        "title": "вуле ву куше авек муа?",
+        "started_at": "2026-12-18T14:13:08Z",
+        "stream_id": "319848647910",
+        "title": "тэст беларускага перакладу",
         "vod": {
           "gone": false,
-          "id": "2959522304",
-          "seen_at": "2026-12-15T18:39:02Z",
-          "url": "https://www.twitch.tv/videos/2959522304"
+          "id": "2962112507",
+          "seen_at": "2026-12-18T14:30:51Z",
+          "url": "https://www.twitch.tv/videos/2962112507"
         }
       },
       "live": {
-        "game": "Gothic 1 Remake",
-        "since": "2026-12-18T14:13:08Z",
-        "stream_id": "319848647910",
-        "title": "тэст беларускага перакладу",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-18T14:20:38Z"
+  "updated_at": "2026-12-18T14:30:50Z"
 }

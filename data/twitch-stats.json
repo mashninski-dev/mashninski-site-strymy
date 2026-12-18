@@ -2827,20 +2827,7 @@
           "2026-12-01": 192
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Gothic 1 Remake",
-            "sec": 450
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,450,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-18T14:20:38Z",
-        "started_at": "2026-12-18T14:13:08Z",
-        "stream_id": "319848647910",
-        "viewer_sec": 631,
-        "viewers": 3
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2888,6 +2875,10 @@
               "launches": 4,
               "minutes": 413
             },
+            "Gothic 1 Remake": {
+              "launches": 1,
+              "minutes": 16
+            },
             "Heavy Rain": {
               "launches": 1,
               "minutes": 68
@@ -2901,13 +2892,26 @@
               "minutes": 182
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,104,192,175,176,221,217,63,56],
-          "launches": 11,
-          "minutes": 1222,
-          "viewer_minutes": 9315
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,104,208,175,176,221,217,63,56],
+          "launches": 12,
+          "minutes": 1238,
+          "viewer_minutes": 9351
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Gothic 1 Remake",
+              "minutes": 16
+            }
+          ],
+          "ended_at": "2026-12-18T14:29:08Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,0,0,0,0,0,0],
+          "started_at": "2026-12-18T14:13:08Z",
+          "viewer_minutes": 36,
+          "viewers_last": 3
+        },
         {
           "categories": [
             {
@@ -4484,14 +4488,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 136302
+            "sec": 136914
           }
         ],
-        "hours_sec": [3600,3600,3600,5464,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4838,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-18T14:20:38Z",
+        "hours_sec": [3600,3600,3600,5464,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,5450,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-18T14:30:50Z",
         "started_at": "2026-12-17T00:28:56Z",
         "stream_id": "319778109285",
-        "viewer_sec": 155767,
+        "viewer_sec": 156379,
         "viewers": 1
       },
       "monthly": {
@@ -7864,6 +7868,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T14:20:38Z",
+  "updated_at": "2026-12-18T14:30:50Z",
   "viewers_since": "2026-11-02"
 }
