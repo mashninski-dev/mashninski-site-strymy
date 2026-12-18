@@ -2575,6 +2575,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 1,
+          "ended_at": "2026-12-18T14:32:19Z",
+          "game": "Gothic 1 Remake",
+          "source": "vod",
+          "started_at": "2026-12-18T14:30:59Z",
+          "stream_id": "319848829798",
+          "title": "тэст беларускага перакладу",
+          "vod": {
+            "gone": false,
+            "id": "2962123177",
+            "seen_at": "2026-12-18T14:34:18Z",
+            "url": "https://www.twitch.tv/videos/2962123177"
+          }
+        },
+        {
           "duration_min": 16,
           "ended_at": "2026-12-18T14:29:08Z",
           "game": "Gothic 1 Remake",
@@ -2858,44 +2873,29 @@
             "seen_at": "2026-11-13T15:22:47Z",
             "url": "https://www.twitch.tv/videos/2927567576"
           }
-        },
-        {
-          "duration_min": 113,
-          "ended_at": "2026-11-12T15:37:34Z",
-          "game": "Fear & Hunger 2: Termina",
-          "source": "vod",
-          "started_at": "2026-11-12T13:44:34Z",
-          "stream_id": "319369700198",
-          "title": "Стрым налад?",
-          "vod": {
-            "gone": false,
-            "id": "2926708859",
-            "seen_at": "2026-11-12T15:39:18Z",
-            "url": "https://www.twitch.tv/videos/2926708859"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 16,
-        "ended_at": "2026-12-18T14:29:08Z",
+        "duration_min": 1,
+        "ended_at": "2026-12-18T14:32:19Z",
         "game": "Gothic 1 Remake",
         "source": "vod",
-        "started_at": "2026-12-18T14:13:08Z",
-        "stream_id": "319848647910",
+        "started_at": "2026-12-18T14:30:59Z",
+        "stream_id": "319848829798",
         "title": "тэст беларускага перакладу",
         "vod": {
           "gone": false,
-          "id": "2962112507",
-          "seen_at": "2026-12-18T14:30:51Z",
-          "url": "https://www.twitch.tv/videos/2962112507"
+          "id": "2962123177",
+          "seen_at": "2026-12-18T14:34:18Z",
+          "url": "https://www.twitch.tv/videos/2962123177"
         }
       },
       "live": {
-        "game": "Gothic 1 Remake",
-        "since": "2026-12-18T14:30:59Z",
-        "stream_id": "319848829798",
-        "title": "тэст беларускага перакладу",
-        "viewers": 0
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-18T14:31:28Z"
+  "updated_at": "2026-12-18T14:34:18Z"
 }

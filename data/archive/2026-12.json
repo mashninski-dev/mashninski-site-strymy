@@ -897,8 +897,8 @@
           "minutes": 413
         },
         "Gothic 1 Remake": {
-          "launches": 1,
-          "minutes": 16
+          "launches": 2,
+          "minutes": 17
         },
         "Heavy Rain": {
           "launches": 1,
@@ -916,9 +916,9 @@
       "display_name": "mashninski",
       "followers_end": null,
       "followers_start": 192,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,104,208,175,176,221,217,63,56],
-      "launches": 12,
-      "minutes": 1238,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,104,209,175,176,221,217,63,56],
+      "launches": 13,
+      "minutes": 1239,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:21:21Z",
       "sessions": [
@@ -993,6 +993,12 @@
           "ended_at": "2026-12-18T14:29:08Z",
           "started_at": "2026-12-18T14:13:08Z",
           "viewer_minutes": 36
+        },
+        {
+          "duration_min": 1,
+          "ended_at": "2026-12-18T14:32:19Z",
+          "started_at": "2026-12-18T14:30:59Z",
+          "viewer_minutes": 0
         }
       ],
       "viewer_minutes": 9351
@@ -2205,5 +2211,5 @@
       "viewer_minutes": 1278
     }
   },
-  "updated_at": "2026-12-18T14:30:50Z"
+  "updated_at": "2026-12-18T14:34:18Z"
 }
