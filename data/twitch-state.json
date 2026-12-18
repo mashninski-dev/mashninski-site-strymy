@@ -4389,6 +4389,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 511,
+          "ended_at": "2026-12-18T03:43:04Z",
+          "game": "PRAGMATA",
+          "source": "vod",
+          "started_at": "2026-12-17T19:12:24Z",
+          "stream_id": "319654422887",
+          "title": "iOS vs Android від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2961450631",
+            "seen_at": "2026-12-18T03:44:41Z",
+            "url": "https://www.twitch.tv/videos/2961450631"
+          }
+        },
+        {
           "duration_min": 507,
           "ended_at": "2026-12-17T03:40:04Z",
           "game": "Demonologist",
@@ -4672,44 +4687,29 @@
             "seen_at": "2026-11-26T01:59:58Z",
             "url": "https://www.twitch.tv/videos/2940560700"
           }
-        },
-        {
-          "duration_min": 488,
-          "ended_at": "2026-11-25T02:47:14Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-11-24T18:39:34Z",
-          "stream_id": "319354889191",
-          "title": "пытальнічкі. Скеліге. (бел.лакалізацыя) від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2939562466",
-            "seen_at": "2026-11-25T02:48:51Z",
-            "url": "https://www.twitch.tv/videos/2939562466"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 507,
-        "ended_at": "2026-12-17T03:40:04Z",
-        "game": "Demonologist",
+        "duration_min": 511,
+        "ended_at": "2026-12-18T03:43:04Z",
+        "game": "PRAGMATA",
         "source": "vod",
-        "started_at": "2026-12-16T19:13:14Z",
-        "stream_id": "319827348710",
-        "title": "Не КыС-КыС від Іринка подруга",
+        "started_at": "2026-12-17T19:12:24Z",
+        "stream_id": "319654422887",
+        "title": "iOS vs Android від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2960572530",
-          "seen_at": "2026-12-17T03:40:39Z",
-          "url": "https://www.twitch.tv/videos/2960572530"
+          "id": "2961450631",
+          "seen_at": "2026-12-18T03:44:41Z",
+          "url": "https://www.twitch.tv/videos/2961450631"
         }
       },
       "live": {
-        "game": "PRAGMATA",
-        "since": "2026-12-17T19:12:24Z",
-        "stream_id": "319654422887",
-        "title": "iOS vs Android від Іринка подруга",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-18T03:40:39Z"
+  "updated_at": "2026-12-18T03:44:40Z"
 }
