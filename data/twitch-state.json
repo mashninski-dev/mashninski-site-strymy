@@ -2907,6 +2907,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 174,
+          "ended_at": "2026-12-18T20:49:48Z",
+          "game": "Hollow Knight: Silksong",
+          "source": "vod",
+          "started_at": "2026-12-18T17:56:06Z",
+          "stream_id": "317565737684",
+          "title": "[BLR] Сілксонг. Мора Смутку. Хто жыве на дне акіяну?",
+          "vod": {
+            "gone": false,
+            "id": "2962270228",
+            "seen_at": "2026-12-18T20:51:33Z",
+            "url": "https://www.twitch.tv/videos/2962270228"
+          }
+        },
+        {
           "duration_min": 231,
           "ended_at": "2026-12-17T21:52:31Z",
           "game": "Twisted Metal 4",
@@ -3190,44 +3205,29 @@
             "seen_at": "2026-11-25T20:30:42Z",
             "url": "https://www.twitch.tv/videos/2940495845"
           }
-        },
-        {
-          "duration_min": 157,
-          "ended_at": "2026-11-24T20:43:04Z",
-          "game": "Untitled Goose Game",
-          "source": "vod",
-          "started_at": "2026-11-24T18:06:03Z",
-          "stream_id": "319354303591",
-          "title": "[BLR] Індзі аўторак. Безыменная гусь-гульня",
-          "vod": {
-            "gone": false,
-            "id": "2939532582",
-            "seen_at": "2026-11-24T20:44:46Z",
-            "url": "https://www.twitch.tv/videos/2939532582"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 231,
-        "ended_at": "2026-12-17T21:52:31Z",
-        "game": "Twisted Metal 4",
+        "duration_min": 174,
+        "ended_at": "2026-12-18T20:49:48Z",
+        "game": "Hollow Knight: Silksong",
         "source": "vod",
-        "started_at": "2026-12-17T18:01:51Z",
-        "stream_id": "319839257574",
-        "title": "[BLR] Рэтра чацвер. Гнуты метал 4. Канец гісторыі.",
+        "started_at": "2026-12-18T17:56:06Z",
+        "stream_id": "317565737684",
+        "title": "[BLR] Сілксонг. Мора Смутку. Хто жыве на дне акіяну?",
         "vod": {
           "gone": false,
-          "id": "2961392707",
-          "seen_at": "2026-12-17T21:54:20Z",
-          "url": "https://www.twitch.tv/videos/2961392707"
+          "id": "2962270228",
+          "seen_at": "2026-12-18T20:51:33Z",
+          "url": "https://www.twitch.tv/videos/2962270228"
         }
       },
       "live": {
-        "game": "Hollow Knight: Silksong",
-        "since": "2026-12-18T17:56:06Z",
-        "stream_id": "317565737684",
-        "title": "[BLR] Сілксонг. Мора Смутку. Хто жыве на дне акіяну?",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3486,7 +3486,7 @@
         "since": "2026-12-18T18:03:48Z",
         "stream_id": "316470689385",
         "title": "Гульнявы вечар | Працягваем дэтэктывіць",
-        "viewers": 1
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/053d6304-575f-448b-96c8-eb55a9bfd99d-profile_image-300x300.png",
@@ -3818,7 +3818,7 @@
         "since": "2026-12-18T18:34:55Z",
         "stream_id": "317509305046",
         "title": "\"Валадар Пярсцёнкаў: Вяртанне Караля\" (2003), 4 гадзіны, рэж.версія",
-        "viewers": 13
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4709,7 +4709,7 @@
         "since": "2026-12-18T19:19:42Z",
         "stream_id": "319800856677",
         "title": "Мажліва апошні вальхейм від Іринка подруга",
-        "viewers": 11
+        "viewers": 14
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5917,7 +5917,7 @@
         "since": "2026-12-18T16:53:23Z",
         "stream_id": "317565141972",
         "title": "🔥С К А Й Р Ы М - смачны як ванільнае марозіва 🥰@watafakablr",
-        "viewers": 9
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-18T20:40:40Z"
+  "updated_at": "2026-12-18T20:51:33Z"
 }
