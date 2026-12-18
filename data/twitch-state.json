@@ -990,7 +990,7 @@
         "since": "2026-12-18T15:19:56Z",
         "stream_id": "319663946215",
         "title": "Зіма прыйшла, сыходзім пад зямлю 🪨 | Dragon Age: Inquisition",
-        "viewers": 4
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -2419,7 +2419,7 @@
         "since": "2026-12-18T15:01:57Z",
         "stream_id": "317564140116",
         "title": "Dishonored па-беларуску!",
-        "viewers": 8
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -2574,6 +2574,21 @@
       "description": "ai enthusiast | hardpain gamer",
       "display_name": "mashninski",
       "history": [
+        {
+          "duration_min": 72,
+          "ended_at": "2026-12-18T15:59:53Z",
+          "game": "Gothic 1 Remake",
+          "source": "vod",
+          "started_at": "2026-12-18T14:48:23Z",
+          "stream_id": "319849008742",
+          "title": "тэст беларускага перакладу",
+          "vod": {
+            "gone": false,
+            "id": "2962133435",
+            "seen_at": "2026-12-18T16:01:31Z",
+            "url": "https://www.twitch.tv/videos/2962133435"
+          }
+        },
         {
           "duration_min": 1,
           "ended_at": "2026-12-18T14:32:19Z",
@@ -2858,44 +2873,29 @@
             "seen_at": "2026-11-24T16:08:39Z",
             "url": "https://www.twitch.tv/videos/2939344257"
           }
-        },
-        {
-          "duration_min": 142,
-          "ended_at": "2026-11-13T15:21:12Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-11-13T12:58:52Z",
-          "stream_id": "319381585382",
-          "title": "Вайбім",
-          "vod": {
-            "gone": false,
-            "id": "2927567576",
-            "seen_at": "2026-11-13T15:22:47Z",
-            "url": "https://www.twitch.tv/videos/2927567576"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 1,
-        "ended_at": "2026-12-18T14:32:19Z",
+        "duration_min": 72,
+        "ended_at": "2026-12-18T15:59:53Z",
         "game": "Gothic 1 Remake",
         "source": "vod",
-        "started_at": "2026-12-18T14:30:59Z",
-        "stream_id": "319848829798",
+        "started_at": "2026-12-18T14:48:23Z",
+        "stream_id": "319849008742",
         "title": "тэст беларускага перакладу",
         "vod": {
           "gone": false,
-          "id": "2962123177",
-          "seen_at": "2026-12-18T14:34:18Z",
-          "url": "https://www.twitch.tv/videos/2962123177"
+          "id": "2962133435",
+          "seen_at": "2026-12-18T16:01:31Z",
+          "url": "https://www.twitch.tv/videos/2962133435"
         }
       },
       "live": {
-        "game": "Gothic 1 Remake",
-        "since": "2026-12-18T14:48:23Z",
-        "stream_id": "319849008742",
-        "title": "тэст беларускага перакладу",
-        "viewers": 6
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-18T15:50:45Z"
+  "updated_at": "2026-12-18T16:01:31Z"
 }
