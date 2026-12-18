@@ -326,7 +326,7 @@
         "since": "2026-12-18T09:19:49Z",
         "stream_id": "317469793237",
         "title": "Анчартед у зорных войнах? Star Wars Outlaws",
-        "viewers": 22
+        "viewers": 21
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -4057,6 +4057,21 @@
       "display_name": "Rudzi_Belarus",
       "history": [
         {
+          "duration_min": 128,
+          "ended_at": "2026-12-18T13:03:46Z",
+          "game": "Need for Speed: Underground",
+          "source": "vod",
+          "started_at": "2026-12-18T10:55:24Z",
+          "stream_id": "319846823014",
+          "title": "Ганяем класіку! NFS Underground",
+          "vod": {
+            "gone": false,
+            "id": "2962010851",
+            "seen_at": "2026-12-18T13:05:29Z",
+            "url": "https://www.twitch.tv/videos/2962010851"
+          }
+        },
+        {
           "duration_min": 126,
           "ended_at": "2026-12-17T11:41:01Z",
           "game": "Crisol: Theater of Idols",
@@ -4340,44 +4355,29 @@
             "seen_at": "2026-11-26T12:40:45Z",
             "url": "https://www.twitch.tv/videos/2941229120"
           }
-        },
-        {
-          "duration_min": 164,
-          "ended_at": "2026-11-25T13:47:02Z",
-          "game": "Silver Pines",
-          "source": "vod",
-          "started_at": "2026-11-25T11:03:10Z",
-          "stream_id": "319483550437",
-          "title": "Прыгоды ў аграгарадку Silver Pines працягваюцца",
-          "vod": {
-            "gone": false,
-            "id": "2940242999",
-            "seen_at": "2026-11-25T13:48:57Z",
-            "url": "https://www.twitch.tv/videos/2940242999"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 126,
-        "ended_at": "2026-12-17T11:41:01Z",
-        "game": "Crisol: Theater of Idols",
+        "duration_min": 128,
+        "ended_at": "2026-12-18T13:03:46Z",
+        "game": "Need for Speed: Underground",
         "source": "vod",
-        "started_at": "2026-12-17T09:35:31Z",
-        "stream_id": "319780595173",
-        "title": "Іспанскі Рэзідэнт.  Лупцуемся, вырашаем загадкі. Crisol: Theater of Idols",
+        "started_at": "2026-12-18T10:55:24Z",
+        "stream_id": "319846823014",
+        "title": "Ганяем класіку! NFS Underground",
         "vod": {
           "gone": false,
-          "id": "2961112301",
-          "seen_at": "2026-12-17T11:42:46Z",
-          "url": "https://www.twitch.tv/videos/2961112301"
+          "id": "2962010851",
+          "seen_at": "2026-12-18T13:05:29Z",
+          "url": "https://www.twitch.tv/videos/2962010851"
         }
       },
       "live": {
-        "game": "Need for Speed: Underground",
-        "since": "2026-12-18T10:55:24Z",
-        "stream_id": "319846823014",
-        "title": "Ганяем класіку! NFS Underground",
-        "viewers": 25
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-18T13:00:39Z"
+  "updated_at": "2026-12-18T13:05:26Z"
 }
