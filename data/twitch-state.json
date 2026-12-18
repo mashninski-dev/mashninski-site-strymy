@@ -1854,6 +1854,16 @@
       "display_name": "Kryvichanka",
       "history": [
         {
+          "duration_min": 36,
+          "ended_at": "2026-12-18T18:20:39Z",
+          "game": "Fable III",
+          "source": "observed",
+          "started_at": "2026-12-18T17:44:58Z",
+          "stream_id": "320313016535",
+          "title": "#Hot cakes🦫🦫🦫 часінку",
+          "vod": null
+        },
+        {
           "duration_min": 117,
           "ended_at": "2026-12-17T02:38:40Z",
           "game": "Fable III",
@@ -2042,34 +2052,24 @@
           "stream_id": "318594747992",
           "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
           "vod": null
-        },
-        {
-          "duration_min": 136,
-          "ended_at": "2026-11-10T23:33:17Z",
-          "game": "CONTROL Resonant",
-          "source": "observed",
-          "started_at": "2026-11-10T21:17:07Z",
-          "stream_id": "318586967384",
-          "title": "#SilentStream#Hot cakes🦫🦫🦫 часінку",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 117,
-        "ended_at": "2026-12-17T02:38:40Z",
+        "duration_min": 36,
+        "ended_at": "2026-12-18T18:20:39Z",
         "game": "Fable III",
         "source": "observed",
-        "started_at": "2026-12-17T00:41:48Z",
-        "stream_id": "318886818008",
+        "started_at": "2026-12-18T17:44:58Z",
+        "stream_id": "320313016535",
         "title": "#Hot cakes🦫🦫🦫 часінку",
         "vod": null
       },
       "live": {
-        "game": "Fable III",
-        "since": "2026-12-18T17:44:58Z",
-        "stream_id": "320313016535",
-        "title": "#Hot cakes🦫🦫🦫 часінку",
-        "viewers": 2
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad2b7c75-ce68-451d-9983-b84b1dd67c16-profile_image-300x300.png",
@@ -2419,7 +2419,7 @@
         "since": "2026-12-18T15:01:57Z",
         "stream_id": "317564140116",
         "title": "Dishonored па-беларуску!",
-        "viewers": 8
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -3486,7 +3486,7 @@
         "since": "2026-12-18T18:03:48Z",
         "stream_id": "316470689385",
         "title": "Гульнявы вечар | Працягваем дэтэктывіць",
-        "viewers": 4
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/053d6304-575f-448b-96c8-eb55a9bfd99d-profile_image-300x300.png",
@@ -5917,7 +5917,7 @@
         "since": "2026-12-18T16:53:23Z",
         "stream_id": "317565141972",
         "title": "🔥С К А Й Р Ы М - смачны як ванільнае марозіва 🥰@watafakablr",
-        "viewers": 13
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6152,5 +6152,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-18T18:10:37Z"
+  "updated_at": "2026-12-18T18:20:39Z"
 }
