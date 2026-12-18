@@ -3873,8 +3873,8 @@
     },
     "mx_oda": {
       "followers": {
-        "changed_at": "2026-12-14T21:38:14Z",
-        "count": 168,
+        "changed_at": "2026-12-18T21:13:58Z",
+        "count": 170,
         "daily": {
           "2026-11-19": 163,
           "2026-11-20": 163,
@@ -3918,15 +3918,15 @@
         "categories": [
           {
             "game": "Silver Palace",
-            "sec": 11209
+            "sec": 11410
           }
         ],
-        "hours_sec": [637,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3372,3600,3600],
-        "last_seen_at": "2026-12-18T21:10:37Z",
+        "hours_sec": [838,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3372,3600,3600],
+        "last_seen_at": "2026-12-18T21:13:58Z",
         "started_at": "2026-12-18T18:03:48Z",
         "stream_id": "316470689385",
-        "viewer_sec": 27346,
-        "viewers": 3
+        "viewer_sec": 28351,
+        "viewers": 7
       },
       "monthly": {
         "2026-11": {
@@ -4067,15 +4067,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 9342
+            "sec": 9543
           }
         ],
-        "hours_sec": [637,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1505,3600,3600],
-        "last_seen_at": "2026-12-18T21:10:37Z",
+        "hours_sec": [838,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1505,3600,3600],
+        "last_seen_at": "2026-12-18T21:13:58Z",
         "started_at": "2026-12-18T18:34:55Z",
         "stream_id": "317509305046",
-        "viewer_sec": 100725,
-        "viewers": 11
+        "viewer_sec": 103036,
+        "viewers": 12
       },
       "monthly": {
         "2026-11": {
@@ -4583,14 +4583,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 160901
+            "sec": 161102
           }
         ],
-        "hours_sec": [4237,3600,3600,5464,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-18T21:10:37Z",
+        "hours_sec": [4438,3600,3600,5464,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-18T21:13:58Z",
         "started_at": "2026-12-17T00:28:56Z",
         "stream_id": "319778109285",
-        "viewer_sec": 181697,
+        "viewer_sec": 181898,
         "viewers": 1
       },
       "monthly": {
@@ -5327,15 +5327,15 @@
         "categories": [
           {
             "game": "Valheim",
-            "sec": 6655
+            "sec": 6856
           }
         ],
-        "hours_sec": [637,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2418,3600],
-        "last_seen_at": "2026-12-18T21:10:37Z",
+        "hours_sec": [838,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2418,3600],
+        "last_seen_at": "2026-12-18T21:13:58Z",
         "started_at": "2026-12-18T19:19:42Z",
         "stream_id": "319800856677",
-        "viewer_sec": 70211,
-        "viewers": 10
+        "viewer_sec": 72321,
+        "viewers": 11
       },
       "monthly": {
         "2026-11": {
@@ -7147,20 +7147,7 @@
           "2026-12-01": 482
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Elder Scrolls V: Skyrim - Special Edition",
-            "sec": 15434
-          }
-        ],
-        "hours_sec": [637,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,397,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-18T21:10:37Z",
-        "started_at": "2026-12-18T16:53:23Z",
-        "stream_id": "317565141972",
-        "viewer_sec": 159410,
-        "viewers": 13
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7205,21 +7192,34 @@
               "minutes": 1334
             },
             "The Elder Scrolls V: Skyrim - Special Edition": {
-              "launches": 2,
-              "minutes": 281
+              "launches": 3,
+              "minutes": 542
             },
             "WARDOGS": {
               "launches": 1,
               "minutes": 196
             }
           },
-          "hours": [66,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,60,1,145,439,589,499,352,188],
-          "launches": 14,
-          "minutes": 2721,
-          "viewer_minutes": 25156
+          "hours": [80,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,60,1,145,446,649,559,412,248],
+          "launches": 15,
+          "minutes": 2982,
+          "viewer_minutes": 27856
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Elder Scrolls V: Skyrim - Special Edition",
+              "minutes": 261
+            }
+          ],
+          "ended_at": "2026-12-18T21:13:58Z",
+          "hours": [14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,60,60,60,60],
+          "started_at": "2026-12-18T16:53:23Z",
+          "viewer_minutes": 2700,
+          "viewers_last": 13
+        },
         {
           "categories": [
             {
@@ -7963,6 +7963,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T21:10:37Z",
+  "updated_at": "2026-12-18T21:13:58Z",
   "viewers_since": "2026-11-02"
 }
