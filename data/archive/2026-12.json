@@ -660,8 +660,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Fable III": {
-          "launches": 4,
-          "minutes": 309
+          "launches": 5,
+          "minutes": 388
         },
         "Stardew Valley": {
           "launches": 11,
@@ -671,9 +671,9 @@
       "display_name": "Kryvichanka",
       "followers_end": null,
       "followers_start": 147,
-      "hours": [150,109,67,169,278,119,28,102,87,0,0,0,0,0,0,0,0,0,0,0,75,188,161,61],
-      "launches": 15,
-      "minutes": 1594,
+      "hours": [150,144,111,169,278,119,28,102,87,0,0,0,0,0,0,0,0,0,0,0,75,188,161,61],
+      "launches": 16,
+      "minutes": 1673,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-14T00:03:19Z",
       "sessions": [
@@ -766,9 +766,15 @@
           "ended_at": "2026-12-18T18:20:39Z",
           "started_at": "2026-12-18T17:44:58Z",
           "viewer_minutes": 65
+        },
+        {
+          "duration_min": 79,
+          "ended_at": "2026-12-18T23:44:14Z",
+          "started_at": "2026-12-18T22:25:29Z",
+          "viewer_minutes": 380
         }
       ],
-      "viewer_minutes": 5451
+      "viewer_minutes": 5831
     },
     "kurisu_illusia": {
       "added_at": "2026-09-11",
@@ -2263,5 +2269,5 @@
       "viewer_minutes": 1278
     }
   },
-  "updated_at": "2026-12-18T23:38:04Z"
+  "updated_at": "2026-12-18T23:44:14Z"
 }
