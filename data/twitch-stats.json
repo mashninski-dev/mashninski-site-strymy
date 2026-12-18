@@ -234,20 +234,7 @@
           "2026-12-01": 1312
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Star Wars Outlaws",
-            "sec": 13537
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2411,3600,3600,3600,326,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-18T13:05:26Z",
-        "started_at": "2026-12-18T09:19:49Z",
-        "stream_id": "317469793237",
-        "viewer_sec": 217434,
-        "viewers": 21
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -335,18 +322,35 @@
               "launches": 7,
               "minutes": 1353
             },
+            "Star Wars Outlaws": {
+              "launches": 1,
+              "minutes": 229
+            },
             "Yooka-Laylee and the Impossible Lair": {
               "launches": 1,
               "minutes": 208
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,465,710,660,525,23,0,0,0,0,0,0,0],
-          "launches": 12,
-          "minutes": 2385,
-          "viewer_minutes": 38454
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,505,770,720,585,32,0,0,0,0,0,0,0],
+          "launches": 13,
+          "minutes": 2614,
+          "viewer_minutes": 42146
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Star Wars Outlaws",
+              "minutes": 229
+            }
+          ],
+          "ended_at": "2026-12-18T13:08:40Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,40,60,60,60,9,0,0,0,0,0,0,0],
+          "started_at": "2026-12-18T09:19:49Z",
+          "viewer_minutes": 3692,
+          "viewers_last": 21
+        },
         {
           "categories": [
             {
@@ -4467,15 +4471,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 131790
+            "sec": 132079
           }
         ],
-        "hours_sec": [3600,3600,3600,5464,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,3926,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-18T13:05:26Z",
+        "hours_sec": [3600,3600,3600,5464,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4215,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-18T13:10:15Z",
         "started_at": "2026-12-17T00:28:56Z",
         "stream_id": "319778109285",
-        "viewer_sec": 135859,
-        "viewers": 1
+        "viewer_sec": 139182,
+        "viewers": 22
       },
       "monthly": {
         "2026-11": {
@@ -7860,6 +7864,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T13:05:26Z",
+  "updated_at": "2026-12-18T13:10:15Z",
   "viewers_since": "2026-11-02"
 }
