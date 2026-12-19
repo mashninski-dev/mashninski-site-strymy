@@ -668,15 +668,15 @@
         "categories": [
           {
             "game": "Empire: Total War",
-            "sec": 7168
+            "sec": 7487
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2248,3600,1320],
-        "last_seen_at": "2026-12-19T20:22:00Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2248,3600,1639],
+        "last_seen_at": "2026-12-19T20:27:19Z",
         "started_at": "2026-12-19T18:22:32Z",
         "stream_id": "319865379174",
-        "viewer_sec": 41131,
-        "viewers": 7
+        "viewer_sec": 43683,
+        "viewers": 9
       },
       "monthly": {
         "2026-11": {
@@ -4080,15 +4080,15 @@
         "categories": [
           {
             "game": "Games + Demos",
-            "sec": 4858
+            "sec": 5177
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3538,1320],
-        "last_seen_at": "2026-12-19T20:22:00Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3538,1639],
+        "last_seen_at": "2026-12-19T20:27:19Z",
         "started_at": "2026-12-19T19:01:02Z",
         "stream_id": "317518235734",
-        "viewer_sec": 41848,
-        "viewers": 11
+        "viewer_sec": 45516,
+        "viewers": 12
       },
       "monthly": {
         "2026-11": {
@@ -4609,14 +4609,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 71572
+            "sec": 71891
           }
         ],
-        "hours_sec": [0,0,0,1852,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1320],
-        "last_seen_at": "2026-12-19T20:22:00Z",
+        "hours_sec": [0,0,0,1852,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1639],
+        "last_seen_at": "2026-12-19T20:27:19Z",
         "started_at": "2026-12-19T00:29:08Z",
         "stream_id": "319671700967",
-        "viewer_sec": 80150,
+        "viewer_sec": 80469,
         "viewers": 1
       },
       "monthly": {
@@ -7108,20 +7108,7 @@
           "2026-12-01": 482
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Elder Scrolls V: Skyrim - Special Edition",
-            "sec": 23767
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,847,3600,3600,3600,3600,3600,3600,1320],
-        "last_seen_at": "2026-12-19T20:22:00Z",
-        "started_at": "2026-12-19T13:45:53Z",
-        "stream_id": "317515350870",
-        "viewer_sec": 237698,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7166,21 +7153,34 @@
               "minutes": 1334
             },
             "The Elder Scrolls V: Skyrim - Special Edition": {
-              "launches": 3,
-              "minutes": 542
+              "launches": 4,
+              "minutes": 943
             },
             "WARDOGS": {
               "launches": 1,
               "minutes": 196
             }
           },
-          "hours": [80,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,60,1,145,446,649,559,412,248],
-          "launches": 15,
-          "minutes": 2982,
-          "viewer_minutes": 27856
+          "hours": [80,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,74,61,205,506,709,619,472,275],
+          "launches": 16,
+          "minutes": 3383,
+          "viewer_minutes": 31855
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Elder Scrolls V: Skyrim - Special Edition",
+              "minutes": 401
+            }
+          ],
+          "ended_at": "2026-12-19T20:27:19Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14,60,60,60,60,60,60,27],
+          "started_at": "2026-12-19T13:45:53Z",
+          "viewer_minutes": 3999,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -7911,6 +7911,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T20:22:00Z",
+  "updated_at": "2026-12-19T20:27:19Z",
   "viewers_since": "2026-11-02"
 }
