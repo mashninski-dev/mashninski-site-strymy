@@ -4570,14 +4570,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 47490
+            "sec": 47830
           }
         ],
-        "hours_sec": [0,0,0,1852,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2438,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-19T13:40:38Z",
+        "hours_sec": [0,0,0,1852,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2778,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-19T13:46:18Z",
         "started_at": "2026-12-19T00:29:08Z",
         "stream_id": "319671700967",
-        "viewer_sec": 55466,
+        "viewer_sec": 55806,
         "viewers": 1
       },
       "monthly": {
@@ -7082,7 +7082,20 @@
           "2026-12-01": 482
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "The Elder Scrolls V: Skyrim - Special Edition",
+            "sec": 25
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-19T13:46:18Z",
+        "started_at": "2026-12-19T13:45:53Z",
+        "stream_id": "317515350870",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7898,6 +7911,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T13:40:38Z",
+  "updated_at": "2026-12-19T13:46:18Z",
   "viewers_since": "2026-11-02"
 }
