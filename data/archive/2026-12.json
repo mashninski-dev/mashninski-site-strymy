@@ -1677,14 +1677,18 @@
         "The Witcher 3: Wild Hunt Remastered": {
           "launches": 3,
           "minutes": 1494
+        },
+        "Valheim": {
+          "launches": 1,
+          "minutes": 502
         }
       },
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1048,
-      "hours": [840,836,780,729,662,522,443,120,0,0,0,0,0,0,0,0,0,45,60,60,112,297,668,812],
-      "launches": 14,
-      "minutes": 6985,
+      "hours": [900,896,840,789,722,582,485,120,0,0,0,0,0,0,0,0,0,45,60,60,112,297,708,872],
+      "launches": 15,
+      "minutes": 7487,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -1771,9 +1775,15 @@
           "ended_at": "2026-12-18T03:43:04Z",
           "started_at": "2026-12-17T19:12:24Z",
           "viewer_minutes": 6251
+        },
+        {
+          "duration_min": 502,
+          "ended_at": "2026-12-19T03:41:52Z",
+          "started_at": "2026-12-18T19:19:42Z",
+          "viewer_minutes": 5830
         }
       ],
-      "viewer_minutes": 91554
+      "viewer_minutes": 97384
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -2275,5 +2285,5 @@
       "viewer_minutes": 1278
     }
   },
-  "updated_at": "2026-12-19T00:30:19Z"
+  "updated_at": "2026-12-19T03:43:27Z"
 }

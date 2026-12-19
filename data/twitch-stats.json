@@ -4583,14 +4583,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 11490
+            "sec": 11659
           }
         ],
-        "hours_sec": [0,0,0,1852,3600,3600,2438,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-19T03:40:38Z",
+        "hours_sec": [0,0,0,1852,3600,3600,2607,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-19T03:43:27Z",
         "started_at": "2026-12-19T00:29:08Z",
         "stream_id": "319671700967",
-        "viewer_sec": 6894,
+        "viewer_sec": 7063,
         "viewers": 1
       },
       "monthly": {
@@ -5336,20 +5336,7 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Valheim",
-            "sec": 30056
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,2438,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2418,3600],
-        "last_seen_at": "2026-12-19T03:40:38Z",
-        "started_at": "2026-12-18T19:19:42Z",
-        "stream_id": "319800856677",
-        "viewer_sec": 349363,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5464,15 +5451,32 @@
             "The Witcher 3: Wild Hunt Remastered": {
               "launches": 3,
               "minutes": 1494
+            },
+            "Valheim": {
+              "launches": 1,
+              "minutes": 502
             }
           },
-          "hours": [840,836,780,729,662,522,443,120,0,0,0,0,0,0,0,0,0,45,60,60,112,297,668,812],
-          "launches": 14,
-          "minutes": 6985,
-          "viewer_minutes": 91554
+          "hours": [900,896,840,789,722,582,485,120,0,0,0,0,0,0,0,0,0,45,60,60,112,297,708,872],
+          "launches": 15,
+          "minutes": 7487,
+          "viewer_minutes": 97384
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Valheim",
+              "minutes": 502
+            }
+          ],
+          "ended_at": "2026-12-19T03:41:52Z",
+          "hours": [60,60,60,60,60,60,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,60],
+          "started_at": "2026-12-18T19:19:42Z",
+          "viewer_minutes": 5830,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -7950,6 +7954,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T03:40:38Z",
+  "updated_at": "2026-12-19T03:43:27Z",
   "viewers_since": "2026-11-02"
 }
