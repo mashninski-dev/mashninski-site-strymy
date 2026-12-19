@@ -3835,6 +3835,16 @@
       "display_name": "radyjo_holas",
       "history": [
         {
+          "duration_min": 2880,
+          "ended_at": "2026-12-19T00:29:08Z",
+          "game": "Just Chatting",
+          "source": "observed",
+          "started_at": "2026-12-17T00:28:56Z",
+          "stream_id": "319778109285",
+          "title": "Беларускі кантэнт — хутка навіны пра праэкт",
+          "vod": null
+        },
+        {
           "duration_min": 2795,
           "ended_at": "2026-12-17T00:27:54Z",
           "game": "Just Chatting",
@@ -4023,34 +4033,24 @@
           "stream_id": "319189769447",
           "title": "Беларускі кантэнт — хутка навіны пра праэкт",
           "vod": null
-        },
-        {
-          "duration_min": 2880,
-          "ended_at": "2026-11-13T02:23:15Z",
-          "game": "Just Chatting",
-          "source": "observed",
-          "started_at": "2026-11-11T02:23:03Z",
-          "stream_id": "319282784101",
-          "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 2795,
-        "ended_at": "2026-12-17T00:27:54Z",
+        "duration_min": 2880,
+        "ended_at": "2026-12-19T00:29:08Z",
         "game": "Just Chatting",
         "source": "observed",
-        "started_at": "2026-12-15T01:52:44Z",
-        "stream_id": "319752337253",
+        "started_at": "2026-12-17T00:28:56Z",
+        "stream_id": "319778109285",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
         "vod": null
       },
       "live": {
         "game": "Just Chatting",
-        "since": "2026-12-17T00:28:56Z",
-        "stream_id": "319778109285",
+        "since": "2026-12-19T00:29:08Z",
+        "stream_id": "319671700967",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -4714,7 +4714,7 @@
         "since": "2026-12-18T19:19:42Z",
         "stream_id": "319800856677",
         "title": "Мажліва апошні вальхейм від Іринка подруга",
-        "viewers": 9
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6157,5 +6157,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-19T00:20:38Z"
+  "updated_at": "2026-12-19T00:30:19Z"
 }
