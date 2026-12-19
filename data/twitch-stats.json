@@ -1800,20 +1800,7 @@
           "2026-12-01": 78
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Outlast Trials",
-            "sec": 9321
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,285,3600,3600,1836,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-19T11:30:36Z",
-        "started_at": "2026-12-19T08:55:15Z",
-        "stream_id": "319674073191",
-        "viewer_sec": 9883,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
@@ -1822,17 +1809,30 @@
               "minutes": 98
             },
             "The Outlast Trials": {
-              "launches": 7,
-              "minutes": 1098
+              "launches": 8,
+              "minutes": 1256
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,23,81,180,286,161,121,120,85,44,60,37,0,0,0,0],
-          "launches": 8,
-          "minutes": 1196,
-          "viewer_minutes": 2051
+          "hours": [0,0,0,0,0,0,0,0,0,23,81,185,346,221,154,120,85,44,60,37,0,0,0,0],
+          "launches": 9,
+          "minutes": 1354,
+          "viewer_minutes": 2218
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Outlast Trials",
+              "minutes": 158
+            }
+          ],
+          "ended_at": "2026-12-19T11:32:55Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,5,60,60,33,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-19T08:55:15Z",
+          "viewer_minutes": 167,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -4596,14 +4596,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 39688
+            "sec": 39920
           }
         ],
-        "hours_sec": [0,0,0,1852,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1836,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-19T11:30:36Z",
+        "hours_sec": [0,0,0,1852,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2068,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-19T11:34:28Z",
         "started_at": "2026-12-19T00:29:08Z",
         "stream_id": "319671700967",
-        "viewer_sec": 43192,
+        "viewer_sec": 43656,
         "viewers": 2
       },
       "monthly": {
@@ -7941,6 +7941,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T11:30:36Z",
+  "updated_at": "2026-12-19T11:34:28Z",
   "viewers_since": "2026-11-02"
 }
