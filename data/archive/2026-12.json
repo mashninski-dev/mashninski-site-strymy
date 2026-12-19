@@ -923,8 +923,8 @@
           "minutes": 183
         },
         "Clair Obscur: Expedition 33": {
-          "launches": 1,
-          "minutes": 154
+          "launches": 2,
+          "minutes": 370
         },
         "ELDEN RING": {
           "launches": 4,
@@ -950,9 +950,9 @@
       "display_name": "mashninski",
       "followers_end": null,
       "followers_start": 192,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,104,221,235,176,221,217,63,56],
-      "launches": 14,
-      "minutes": 1311,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,104,221,289,236,281,258,63,56],
+      "launches": 15,
+      "minutes": 1527,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:21:21Z",
       "sessions": [
@@ -1039,9 +1039,15 @@
           "ended_at": "2026-12-18T15:59:53Z",
           "started_at": "2026-12-18T14:48:23Z",
           "viewer_minutes": 421
+        },
+        {
+          "duration_min": 216,
+          "ended_at": "2026-12-19T18:41:02Z",
+          "started_at": "2026-12-19T15:05:32Z",
+          "viewer_minutes": 1724
         }
       ],
-      "viewer_minutes": 9772
+      "viewer_minutes": 11496
     },
     "mihas_gareza": {
       "added_at": "2026-09-11",
@@ -2291,5 +2297,5 @@
       "viewer_minutes": 1278
     }
   },
-  "updated_at": "2026-12-19T11:34:28Z"
+  "updated_at": "2026-12-19T18:42:50Z"
 }
