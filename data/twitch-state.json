@@ -658,7 +658,7 @@
         "since": "2026-12-19T18:22:32Z",
         "stream_id": "319865379174",
         "title": "Абіраем новы шлях для захопу гэтага Свету)",
-        "viewers": 7
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -3843,7 +3843,7 @@
         "since": "2026-12-19T19:01:02Z",
         "stream_id": "317518235734",
         "title": "Дробныя пойнты і клікі",
-        "viewers": 15
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5643,11 +5643,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Hollow Knight: Silksong",
+        "since": "2026-12-19T21:36:43Z",
+        "stream_id": "319684121191",
+        "title": "Новыя Месцы ◉ Hollow Knight Silksong Sea of Sorrow",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-19T21:30:45Z"
+  "updated_at": "2026-12-19T21:37:19Z"
 }
