@@ -664,20 +664,7 @@
           "2026-12-01": 61
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Empire: Total War",
-            "sec": 13693
-          }
-        ],
-        "hours_sec": [3600,645,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2248,3600,3600],
-        "last_seen_at": "2026-12-19T22:10:45Z",
-        "started_at": "2026-12-19T18:22:32Z",
-        "stream_id": "319865379174",
-        "viewer_sec": 95737,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -710,8 +697,8 @@
         "2026-12": {
           "categories": {
             "Empire: Total War": {
-              "launches": 1,
-              "minutes": 172
+              "launches": 2,
+              "minutes": 408
             },
             "Red Dead Redemption II": {
               "launches": 2,
@@ -726,13 +713,26 @@
               "minutes": 184
             }
           },
-          "hours": [174,60,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,75,127,224,268],
-          "launches": 6,
-          "minutes": 1089,
-          "viewer_minutes": 5393
+          "hours": [234,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,75,164,284,328],
+          "launches": 7,
+          "minutes": 1325,
+          "viewer_minutes": 7053
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Empire: Total War",
+              "minutes": 236
+            }
+          ],
+          "ended_at": "2026-12-19T22:18:47Z",
+          "hours": [60,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,60,60],
+          "started_at": "2026-12-19T18:22:32Z",
+          "viewer_minutes": 1660,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -4063,20 +4063,7 @@
           "2026-12-01": 313
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Games + Demos",
-            "sec": 11383
-          }
-        ],
-        "hours_sec": [3600,645,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3538,3600],
-        "last_seen_at": "2026-12-19T22:10:45Z",
-        "started_at": "2026-12-19T19:01:02Z",
-        "stream_id": "317518235734",
-        "viewer_sec": 129287,
-        "viewers": 9
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4125,8 +4112,8 @@
               "minutes": 284
             },
             "Games + Demos": {
-              "launches": 1,
-              "minutes": 147
+              "launches": 2,
+              "minutes": 345
             },
             "Just Chatting": {
               "launches": 2,
@@ -4137,13 +4124,26 @@
               "minutes": 147
             }
           },
-          "hours": [241,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,65,1016,1020],
-          "launches": 18,
-          "minutes": 2526,
-          "viewer_minutes": 23425
+          "hours": [301,63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,65,1075,1080],
+          "launches": 19,
+          "minutes": 2724,
+          "viewer_minutes": 25651
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Games + Demos",
+              "minutes": 198
+            }
+          ],
+          "ended_at": "2026-12-19T22:18:45Z",
+          "hours": [60,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,60],
+          "started_at": "2026-12-19T19:01:02Z",
+          "viewer_minutes": 2226,
+          "viewers_last": 9
+        },
         {
           "categories": [
             {
@@ -4583,14 +4583,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 78097
+            "sec": 78674
           }
         ],
-        "hours_sec": [3600,645,0,1852,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-19T22:10:45Z",
+        "hours_sec": [3600,1222,0,1852,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-19T22:20:22Z",
         "started_at": "2026-12-19T00:29:08Z",
         "stream_id": "319671700967",
-        "viewer_sec": 86675,
+        "viewer_sec": 87252,
         "viewers": 1
       },
       "monthly": {
@@ -6614,15 +6614,15 @@
         "categories": [
           {
             "game": "Hollow Knight: Silksong",
-            "sec": 2042
+            "sec": 2619
           }
         ],
-        "hours_sec": [1397,645,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-19T22:10:45Z",
+        "hours_sec": [1397,1222,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-19T22:20:22Z",
         "started_at": "2026-12-19T21:36:43Z",
         "stream_id": "319684121191",
-        "viewer_sec": 5420,
-        "viewers": 6
+        "viewer_sec": 8305,
+        "viewers": 4
       },
       "monthly": {
         "2026-11": {
@@ -7885,6 +7885,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T22:10:45Z",
+  "updated_at": "2026-12-19T22:20:22Z",
   "viewers_since": "2026-11-02"
 }
