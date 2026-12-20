@@ -2927,6 +2927,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 191,
+          "ended_at": "2026-12-20T22:07:03Z",
+          "game": "Phantom Blade Zero",
+          "source": "vod",
+          "started_at": "2026-12-20T18:56:22Z",
+          "stream_id": "319829441253",
+          "title": "[BLR] Нядзельны трыял. Лепшая Экшн гульня гэтага года.",
+          "vod": {
+            "gone": false,
+            "id": "2964242854",
+            "seen_at": "2026-12-20T22:08:39Z",
+            "url": "https://www.twitch.tv/videos/2964242854"
+          }
+        },
+        {
           "duration_min": 174,
           "ended_at": "2026-12-18T20:49:48Z",
           "game": "Hollow Knight: Silksong",
@@ -3210,44 +3225,29 @@
             "seen_at": "2026-11-26T20:41:34Z",
             "url": "https://www.twitch.tv/videos/2941509776"
           }
-        },
-        {
-          "duration_min": 177,
-          "ended_at": "2026-11-25T20:29:19Z",
-          "game": "Hell Let Loose",
-          "source": "vod",
-          "started_at": "2026-11-25T17:32:34Z",
-          "stream_id": "319366942951",
-          "title": "[BLR] Каапчык са Слэшарам. Абіраем гульню года",
-          "vod": {
-            "gone": false,
-            "id": "2940495845",
-            "seen_at": "2026-11-25T20:30:42Z",
-            "url": "https://www.twitch.tv/videos/2940495845"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 174,
-        "ended_at": "2026-12-18T20:49:48Z",
-        "game": "Hollow Knight: Silksong",
+        "duration_min": 191,
+        "ended_at": "2026-12-20T22:07:03Z",
+        "game": "Phantom Blade Zero",
         "source": "vod",
-        "started_at": "2026-12-18T17:56:06Z",
-        "stream_id": "317565737684",
-        "title": "[BLR] Сілксонг. Мора Смутку. Хто жыве на дне акіяну?",
+        "started_at": "2026-12-20T18:56:22Z",
+        "stream_id": "319829441253",
+        "title": "[BLR] Нядзельны трыял. Лепшая Экшн гульня гэтага года.",
         "vod": {
           "gone": false,
-          "id": "2962270228",
-          "seen_at": "2026-12-18T20:51:33Z",
-          "url": "https://www.twitch.tv/videos/2962270228"
+          "id": "2964242854",
+          "seen_at": "2026-12-20T22:08:39Z",
+          "url": "https://www.twitch.tv/videos/2964242854"
         }
       },
       "live": {
-        "game": "Phantom Blade Zero",
-        "since": "2026-12-20T18:56:22Z",
-        "stream_id": "319829441253",
-        "title": "[BLR] Нядзельны трыял. Лепшая Экшн гульня гэтага года.",
-        "viewers": 6
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4734,7 +4734,7 @@
         "since": "2026-12-20T18:46:21Z",
         "stream_id": "319695639143",
         "title": "Не пакуты від Іринка подруга",
-        "viewers": 8
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-20T22:00:46Z"
+  "updated_at": "2026-12-20T22:08:38Z"
 }
