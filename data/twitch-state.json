@@ -3247,7 +3247,7 @@
         "since": "2026-12-20T18:56:22Z",
         "stream_id": "319829441253",
         "title": "[BLR] Нядзельны трыял. Лепшая Экшн гульня гэтага года.",
-        "viewers": 6
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4734,7 +4734,7 @@
         "since": "2026-12-20T18:46:21Z",
         "stream_id": "319695639143",
         "title": "Пакуты від Іринка подруга",
-        "viewers": 11
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5722,6 +5722,16 @@
       "display_name": "watafakablr",
       "history": [
         {
+          "duration_min": 317,
+          "ended_at": "2026-12-20T20:00:37Z",
+          "game": "The Elder Scrolls V: Skyrim - Special Edition",
+          "source": "observed",
+          "started_at": "2026-12-20T14:43:46Z",
+          "stream_id": "317580601428",
+          "title": "🔥С К А Й Р Ы М - смачны як ванільнае марозіва 🥰@watafakablr",
+          "vod": null
+        },
+        {
           "duration_min": 401,
           "ended_at": "2026-12-19T20:27:19Z",
           "game": "The Elder Scrolls V: Skyrim - Special Edition",
@@ -5915,34 +5925,24 @@
           "stream_id": "317375909974",
           "title": "🔥#1 SKYRIM у 2К ды на матчынай мове, бачыў такое? 🥰@watafakablr",
           "vod": null
-        },
-        {
-          "duration_min": 65,
-          "ended_at": "2026-11-29T14:05:08Z",
-          "game": "The Elder Scrolls V: Skyrim",
-          "source": "observed",
-          "started_at": "2026-11-29T13:00:29Z",
-          "stream_id": "317431854804",
-          "title": "🔥#1 SKYRIM у 2К ды на матчынай мове, бачыў такое? 🥰@watafakablr",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 401,
-        "ended_at": "2026-12-19T20:27:19Z",
+        "duration_min": 317,
+        "ended_at": "2026-12-20T20:00:37Z",
         "game": "The Elder Scrolls V: Skyrim - Special Edition",
         "source": "observed",
-        "started_at": "2026-12-19T13:45:53Z",
-        "stream_id": "317515350870",
+        "started_at": "2026-12-20T14:43:46Z",
+        "stream_id": "317580601428",
         "title": "🔥С К А Й Р Ы М - смачны як ванільнае марозіва 🥰@watafakablr",
         "vod": null
       },
       "live": {
-        "game": "The Elder Scrolls V: Skyrim - Special Edition",
-        "since": "2026-12-20T14:43:46Z",
-        "stream_id": "317580601428",
-        "title": "🔥С К А Й Р Ы М - смачны як ванільнае марозіва 🥰@watafakablr",
-        "viewers": 10
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-20T19:50:38Z"
+  "updated_at": "2026-12-20T20:00:37Z"
 }

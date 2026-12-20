@@ -655,14 +655,14 @@
         "categories": [
           {
             "game": "Total War: WARHAMMER III",
-            "sec": 10263
+            "sec": 10862
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,3600,3600,3038,0],
-        "last_seen_at": "2026-12-20T19:50:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,3600,3600,3600,37],
+        "last_seen_at": "2026-12-20T20:00:37Z",
         "started_at": "2026-12-20T16:59:35Z",
         "stream_id": "319827442021",
-        "viewer_sec": 45563,
+        "viewer_sec": 49157,
         "viewers": 6
       },
       "monthly": {
@@ -3267,15 +3267,15 @@
         "categories": [
           {
             "game": "Phantom Blade Zero",
-            "sec": 3256
+            "sec": 3855
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,218,3038,0],
-        "last_seen_at": "2026-12-20T19:50:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,218,3600,37],
+        "last_seen_at": "2026-12-20T20:00:37Z",
         "started_at": "2026-12-20T18:56:22Z",
         "stream_id": "319829441253",
-        "viewer_sec": 11988,
-        "viewers": 6
+        "viewer_sec": 14983,
+        "viewers": 4
       },
       "monthly": {
         "2026-11": {
@@ -4054,14 +4054,14 @@
         "categories": [
           {
             "game": "Games + Demos",
-            "sec": 3053
+            "sec": 3652
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,3038,0],
-        "last_seen_at": "2026-12-20T19:50:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,3600,37],
+        "last_seen_at": "2026-12-20T20:00:37Z",
         "started_at": "2026-12-20T18:59:45Z",
         "stream_id": "317582591700",
-        "viewer_sec": 18580,
+        "viewer_sec": 23372,
         "viewers": 8
       },
       "monthly": {
@@ -4583,14 +4583,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 156090
+            "sec": 156689
           }
         ],
-        "hours_sec": [3600,3600,3600,5452,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6638,3600],
-        "last_seen_at": "2026-12-20T19:50:38Z",
+        "hours_sec": [3600,3600,3600,5452,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,3637],
+        "last_seen_at": "2026-12-20T20:00:37Z",
         "started_at": "2026-12-19T00:29:08Z",
         "stream_id": "319671700967",
-        "viewer_sec": 174112,
+        "viewer_sec": 174711,
         "viewers": 1
       },
       "monthly": {
@@ -5310,15 +5310,15 @@
         "categories": [
           {
             "game": "ELDEN RING",
-            "sec": 3857
+            "sec": 4456
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,819,3038,0],
-        "last_seen_at": "2026-12-20T19:50:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,819,3600,37],
+        "last_seen_at": "2026-12-20T20:00:37Z",
         "started_at": "2026-12-20T18:46:21Z",
         "stream_id": "319695639143",
-        "viewer_sec": 30285,
-        "viewers": 11
+        "viewer_sec": 36574,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -7078,20 +7078,7 @@
           "2026-12-01": 482
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Elder Scrolls V: Skyrim - Special Edition",
-            "sec": 18412
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,974,3600,3600,3600,3600,3038,0],
-        "last_seen_at": "2026-12-20T19:50:38Z",
-        "started_at": "2026-12-20T14:43:46Z",
-        "stream_id": "317580601428",
-        "viewer_sec": 201257,
-        "viewers": 10
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7136,21 +7123,34 @@
               "minutes": 1334
             },
             "The Elder Scrolls V: Skyrim - Special Edition": {
-              "launches": 4,
-              "minutes": 943
+              "launches": 5,
+              "minutes": 1260
             },
             "WARDOGS": {
               "launches": 1,
               "minutes": 196
             }
           },
-          "hours": [80,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,74,61,205,506,709,619,472,275],
-          "launches": 16,
-          "minutes": 3383,
-          "viewer_minutes": 31855
+          "hours": [80,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,74,77,265,566,769,679,532,276],
+          "launches": 17,
+          "minutes": 3700,
+          "viewer_minutes": 35309
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Elder Scrolls V: Skyrim - Special Edition",
+              "minutes": 317
+            }
+          ],
+          "ended_at": "2026-12-20T20:00:37Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,60,60,60,60,60,1],
+          "started_at": "2026-12-20T14:43:46Z",
+          "viewer_minutes": 3454,
+          "viewers_last": 10
+        },
         {
           "categories": [
             {
@@ -7868,6 +7868,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-20T19:50:38Z",
+  "updated_at": "2026-12-20T20:00:37Z",
   "viewers_since": "2026-11-02"
 }
