@@ -3523,6 +3523,21 @@
       "display_name": "Nine_Ravens_Cemetery",
       "history": [
         {
+          "duration_min": 132,
+          "ended_at": "2026-12-20T21:11:55Z",
+          "game": "Games + Demos",
+          "source": "vod",
+          "started_at": "2026-12-20T18:59:45Z",
+          "stream_id": "317582591700",
+          "title": "Крывячарнілы і іншыя",
+          "vod": {
+            "gone": false,
+            "id": "2964246477",
+            "seen_at": "2026-12-20T21:13:36Z",
+            "url": "https://www.twitch.tv/videos/2964246477"
+          }
+        },
+        {
           "duration_min": 198,
           "ended_at": "2026-12-19T22:18:45Z",
           "game": "Games + Demos",
@@ -3806,44 +3821,29 @@
             "seen_at": "2026-12-01T21:04:53Z",
             "url": "https://www.twitch.tv/videos/2946375303"
           }
-        },
-        {
-          "duration_min": 130,
-          "ended_at": "2026-11-30T21:06:12Z",
-          "game": "Art",
-          "source": "vod",
-          "started_at": "2026-11-30T18:56:37Z",
-          "stream_id": "319559529317",
-          "title": "Апошні дзень восені",
-          "vod": {
-            "gone": false,
-            "id": "2945460351",
-            "seen_at": "2026-11-30T21:08:12Z",
-            "url": "https://www.twitch.tv/videos/2945460351"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 198,
-        "ended_at": "2026-12-19T22:18:45Z",
+        "duration_min": 132,
+        "ended_at": "2026-12-20T21:11:55Z",
         "game": "Games + Demos",
         "source": "vod",
-        "started_at": "2026-12-19T19:01:02Z",
-        "stream_id": "317518235734",
-        "title": "Дробныя пойнты і клікі",
+        "started_at": "2026-12-20T18:59:45Z",
+        "stream_id": "317582591700",
+        "title": "Крывячарнілы і іншыя",
         "vod": {
           "gone": false,
-          "id": "2963291852",
-          "seen_at": "2026-12-19T22:20:23Z",
-          "url": "https://www.twitch.tv/videos/2963291852"
+          "id": "2964246477",
+          "seen_at": "2026-12-20T21:13:36Z",
+          "url": "https://www.twitch.tv/videos/2964246477"
         }
       },
       "live": {
-        "game": "Games + Demos",
-        "since": "2026-12-20T18:59:45Z",
-        "stream_id": "317582591700",
-        "title": "Крывячарнілы і іншыя",
-        "viewers": 14
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-20T21:11:55Z"
+  "updated_at": "2026-12-20T21:13:36Z"
 }
