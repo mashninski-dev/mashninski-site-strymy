@@ -651,20 +651,7 @@
           "2026-12-01": 61
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Total War: WARHAMMER III",
-            "sec": 14463
-          }
-        ],
-        "hours_sec": [38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-20T21:00:38Z",
-        "started_at": "2026-12-20T16:59:35Z",
-        "stream_id": "319827442021",
-        "viewer_sec": 79669,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -705,21 +692,34 @@
               "minutes": 334
             },
             "Total War: WARHAMMER III": {
-              "launches": 3,
-              "minutes": 399
+              "launches": 4,
+              "minutes": 650
             },
             "Tropico 6": {
               "launches": 1,
               "minutes": 184
             }
           },
-          "hours": [234,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,75,164,284,328],
-          "launches": 7,
-          "minutes": 1325,
-          "viewer_minutes": 7053
+          "hours": [244,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,135,224,344,388],
+          "launches": 8,
+          "minutes": 1576,
+          "viewer_minutes": 8458
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Total War: WARHAMMER III",
+              "minutes": 251
+            }
+          ],
+          "ended_at": "2026-12-20T21:10:15Z",
+          "hours": [10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,60,60,60],
+          "started_at": "2026-12-20T16:59:35Z",
+          "viewer_minutes": 1405,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -3267,15 +3267,15 @@
         "categories": [
           {
             "game": "Phantom Blade Zero",
-            "sec": 7456
+            "sec": 8054
           }
         ],
-        "hours_sec": [38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,218,3600,3600],
-        "last_seen_at": "2026-12-20T21:00:38Z",
+        "hours_sec": [636,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,218,3600,3600],
+        "last_seen_at": "2026-12-20T21:10:36Z",
         "started_at": "2026-12-20T18:56:22Z",
         "stream_id": "319829441253",
-        "viewer_sec": 30014,
-        "viewers": 4
+        "viewer_sec": 33303,
+        "viewers": 7
       },
       "monthly": {
         "2026-11": {
@@ -4054,15 +4054,15 @@
         "categories": [
           {
             "game": "Games + Demos",
-            "sec": 7253
+            "sec": 7851
           }
         ],
-        "hours_sec": [38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,3600,3600],
-        "last_seen_at": "2026-12-20T21:00:38Z",
+        "hours_sec": [636,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,3600,3600],
+        "last_seen_at": "2026-12-20T21:10:36Z",
         "started_at": "2026-12-20T18:59:45Z",
         "stream_id": "317582591700",
-        "viewer_sec": 63219,
-        "viewers": 13
+        "viewer_sec": 71591,
+        "viewers": 15
       },
       "monthly": {
         "2026-11": {
@@ -4520,19 +4520,6 @@
           "started_at": "2026-11-20T18:59:43Z",
           "viewer_minutes": 648,
           "viewers_last": 6
-        },
-        {
-          "categories": [
-            {
-              "game": "Art",
-              "minutes": 129
-            }
-          ],
-          "ended_at": "2026-11-19T21:08:28Z",
-          "hours": [8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,60,60],
-          "started_at": "2026-11-19T18:59:06Z",
-          "viewer_minutes": 1134,
-          "viewers_last": 11
         }
       ]
     },
@@ -4583,14 +4570,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 160290
+            "sec": 160888
           }
         ],
-        "hours_sec": [3638,3600,3600,5452,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-20T21:00:38Z",
+        "hours_sec": [4236,3600,3600,5452,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-20T21:10:36Z",
         "started_at": "2026-12-19T00:29:08Z",
         "stream_id": "319671700967",
-        "viewer_sec": 178312,
+        "viewer_sec": 178910,
         "viewers": 1
       },
       "monthly": {
@@ -5310,15 +5297,19 @@
         "categories": [
           {
             "game": "ELDEN RING",
-            "sec": 8057
+            "sec": 8655
+          },
+          {
+            "game": "Path of Exile 2",
+            "sec": 0
           }
         ],
-        "hours_sec": [38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,819,3600,3600],
-        "last_seen_at": "2026-12-20T21:00:38Z",
+        "hours_sec": [636,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,819,3600,3600],
+        "last_seen_at": "2026-12-20T21:10:36Z",
         "started_at": "2026-12-20T18:46:21Z",
         "stream_id": "319695639143",
-        "viewer_sec": 77064,
-        "viewers": 13
+        "viewer_sec": 84539,
+        "viewers": 12
       },
       "monthly": {
         "2026-11": {
@@ -7868,6 +7859,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-20T21:00:38Z",
+  "updated_at": "2026-12-20T21:10:36Z",
   "viewers_since": "2026-11-02"
 }
