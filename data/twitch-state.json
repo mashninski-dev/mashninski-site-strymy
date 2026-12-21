@@ -326,7 +326,7 @@
         "since": "2026-12-21T09:14:30Z",
         "stream_id": "319701942375",
         "title": "Першыя ўражанні ад Queen's Domain",
-        "viewers": 15
+        "viewers": 16
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -1239,6 +1239,21 @@
       "display_name": "DzedMaksim",
       "history": [
         {
+          "duration_min": 198,
+          "ended_at": "2026-12-21T11:47:09Z",
+          "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "source": "vod",
+          "started_at": "2026-12-21T08:29:26Z",
+          "stream_id": "319886042598",
+          "title": "7# Калядны тыдзень у Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
+          "vod": {
+            "gone": false,
+            "id": "2964767745",
+            "seen_at": "2026-12-21T11:48:43Z",
+            "url": "https://www.twitch.tv/videos/2964767745"
+          }
+        },
+        {
           "duration_min": 191,
           "ended_at": "2026-12-18T11:45:33Z",
           "game": "The Witcher 3: Wild Hunt Remastered",
@@ -1522,44 +1537,29 @@
             "seen_at": "2026-11-17T11:58:44Z",
             "url": "https://www.twitch.tv/videos/2931246106"
           }
-        },
-        {
-          "duration_min": 129,
-          "ended_at": "2026-11-12T20:12:25Z",
-          "game": "Species: Unknown",
-          "source": "vod",
-          "started_at": "2026-11-12T18:03:01Z",
-          "stream_id": "319184485863",
-          "title": "Кааператыўны жахасьцік з @Ucenamescy @shagrael_by | Species: Unkown беларуская мова",
-          "vod": {
-            "gone": false,
-            "id": "2926882620",
-            "seen_at": "2026-11-12T20:14:00Z",
-            "url": "https://www.twitch.tv/videos/2926882620"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 191,
-        "ended_at": "2026-12-18T11:45:33Z",
-        "game": "The Witcher 3: Wild Hunt Remastered",
+        "duration_min": 198,
+        "ended_at": "2026-12-21T11:47:09Z",
+        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
         "source": "vod",
-        "started_at": "2026-12-18T08:34:12Z",
-        "stream_id": "319845989862",
-        "title": "#22 Сёння плывем на Скеліге | The Witcher 3 Remastered беларуская мова",
+        "started_at": "2026-12-21T08:29:26Z",
+        "stream_id": "319886042598",
+        "title": "7# Калядны тыдзень у Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
         "vod": {
           "gone": false,
-          "id": "2961961361",
-          "seen_at": "2026-12-18T11:47:09Z",
-          "url": "https://www.twitch.tv/videos/2961961361"
+          "id": "2964767745",
+          "seen_at": "2026-12-21T11:48:43Z",
+          "url": "https://www.twitch.tv/videos/2964767745"
         }
       },
       "live": {
-        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-        "since": "2026-12-21T08:29:26Z",
-        "stream_id": "319886042598",
-        "title": "7# Калядны тыдзень у Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
-        "viewers": 6
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -4402,7 +4402,7 @@
         "since": "2026-12-21T11:15:15Z",
         "stream_id": "319702767335",
         "title": "Спецыяліст па загадках і пузлах! Crisol: Theater of Idols",
-        "viewers": 25
+        "viewers": 24
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-21T11:40:38Z"
+  "updated_at": "2026-12-21T11:48:42Z"
 }

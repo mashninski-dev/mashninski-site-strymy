@@ -238,15 +238,15 @@
         "categories": [
           {
             "game": "Queen's Domain",
-            "sec": 8768
+            "sec": 9252
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2730,3600,2438,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-21T11:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2730,3600,2922,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-21T11:48:42Z",
         "started_at": "2026-12-21T09:14:30Z",
         "stream_id": "319701942375",
-        "viewer_sec": 132413,
-        "viewers": 15
+        "viewer_sec": 139915,
+        "viewers": 16
       },
       "monthly": {
         "2026-11": {
@@ -1470,20 +1470,7 @@
           "2026-12-01": 257
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "sec": 11472
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1834,3600,3600,2438,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-21T11:40:38Z",
-        "started_at": "2026-12-21T08:29:26Z",
-        "stream_id": "319886042598",
-        "viewer_sec": 90998,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1524,8 +1511,8 @@
         "2026-12": {
           "categories": {
             "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
-              "launches": 3,
-              "minutes": 545
+              "launches": 4,
+              "minutes": 743
             },
             "Species: Unknown": {
               "launches": 1,
@@ -1540,13 +1527,26 @@
               "minutes": 583
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,260,496,540,452,23,0,0,0,0,8,60,60,6],
-          "launches": 10,
-          "minutes": 1905,
-          "viewer_minutes": 12406
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,291,556,600,499,23,0,0,0,0,8,60,60,6],
+          "launches": 11,
+          "minutes": 2103,
+          "viewer_minutes": 13962
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+              "minutes": 198
+            }
+          ],
+          "ended_at": "2026-12-21T11:47:09Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,31,60,60,47,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-21T08:29:26Z",
+          "viewer_minutes": 1556,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -4574,14 +4574,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 40280
+            "sec": 40764
           }
         ],
-        "hours_sec": [0,0,0,1842,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2438,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-21T11:40:38Z",
+        "hours_sec": [0,0,0,1842,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2922,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-21T11:48:42Z",
         "started_at": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
-        "viewer_sec": 30897,
+        "viewer_sec": 31381,
         "viewers": 1
       },
       "monthly": {
@@ -4881,15 +4881,15 @@
         "categories": [
           {
             "game": "Crisol: Theater of Idols",
-            "sec": 1523
+            "sec": 2007
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,1523,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-21T11:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2007,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-21T11:48:42Z",
         "started_at": "2026-12-21T11:15:15Z",
         "stream_id": "319702767335",
-        "viewer_sec": 20917,
-        "viewers": 25
+        "viewer_sec": 32775,
+        "viewers": 24
       },
       "monthly": {
         "2026-11": {
@@ -7867,6 +7867,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-21T11:40:38Z",
+  "updated_at": "2026-12-21T11:48:42Z",
   "viewers_since": "2026-11-02"
 }
