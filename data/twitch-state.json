@@ -2927,6 +2927,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 240,
+          "ended_at": "2026-12-21T22:33:29Z",
+          "game": "The Headliners",
+          "source": "vod",
+          "started_at": "2026-12-21T18:33:06Z",
+          "stream_id": "317532981078",
+          "title": "[BLR] Каапны панядзелак.",
+          "vod": {
+            "gone": false,
+            "id": "2965114352",
+            "seen_at": "2026-12-21T22:34:19Z",
+            "url": "https://www.twitch.tv/videos/2965114352"
+          }
+        },
+        {
           "duration_min": 191,
           "ended_at": "2026-12-20T22:07:03Z",
           "game": "Phantom Blade Zero",
@@ -3210,44 +3225,29 @@
             "seen_at": "2026-11-27T19:56:09Z",
             "url": "https://www.twitch.tv/videos/2942407765"
           }
-        },
-        {
-          "duration_min": 154,
-          "ended_at": "2026-11-26T20:39:49Z",
-          "game": "Serious Sam 3: BFE",
-          "source": "vod",
-          "started_at": "2026-11-26T18:05:30Z",
-          "stream_id": "317355724758",
-          "title": "[BLR] Рэтра Чацвер. Фіналім сур'ёзнага Сэма.",
-          "vod": {
-            "gone": false,
-            "id": "2941509776",
-            "seen_at": "2026-11-26T20:41:34Z",
-            "url": "https://www.twitch.tv/videos/2941509776"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 191,
-        "ended_at": "2026-12-20T22:07:03Z",
-        "game": "Phantom Blade Zero",
+        "duration_min": 240,
+        "ended_at": "2026-12-21T22:33:29Z",
+        "game": "The Headliners",
         "source": "vod",
-        "started_at": "2026-12-20T18:56:22Z",
-        "stream_id": "319829441253",
-        "title": "[BLR] Нядзельны трыял. Лепшая Экшн гульня гэтага года.",
+        "started_at": "2026-12-21T18:33:06Z",
+        "stream_id": "317532981078",
+        "title": "[BLR] Каапны панядзелак.",
         "vod": {
           "gone": false,
-          "id": "2964242854",
-          "seen_at": "2026-12-20T22:08:39Z",
-          "url": "https://www.twitch.tv/videos/2964242854"
+          "id": "2965114352",
+          "seen_at": "2026-12-21T22:34:19Z",
+          "url": "https://www.twitch.tv/videos/2965114352"
         }
       },
       "live": {
-        "game": "The Headliners",
-        "since": "2026-12-21T18:33:06Z",
-        "stream_id": "317532981078",
-        "title": "[BLR] Каапны панядзелак.",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4734,7 +4734,7 @@
         "since": "2026-12-21T18:23:47Z",
         "stream_id": "319892378982",
         "title": "З лапкамі з месца падзей.. від Іринка подруга",
-        "viewers": 11
+        "viewers": 18
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5327,6 +5327,21 @@
       "display_name": "Ucenamescy",
       "history": [
         {
+          "duration_min": 234,
+          "ended_at": "2026-12-21T22:32:39Z",
+          "game": "The Headliners",
+          "source": "vod",
+          "started_at": "2026-12-21T18:38:39Z",
+          "stream_id": "319843172965",
+          "title": "Журфак ◉ The Headliners",
+          "vod": {
+            "gone": false,
+            "id": "2965118872",
+            "seen_at": "2026-12-21T22:34:19Z",
+            "url": "https://www.twitch.tv/videos/2965118872"
+          }
+        },
+        {
           "duration_min": 139,
           "ended_at": "2026-12-19T23:55:43Z",
           "game": "Hollow Knight: Silksong",
@@ -5610,44 +5625,29 @@
             "seen_at": "2026-11-23T22:43:01Z",
             "url": "https://www.twitch.tv/videos/2938637957"
           }
-        },
-        {
-          "duration_min": 142,
-          "ended_at": "2026-11-21T19:40:23Z",
-          "game": "PEAK",
-          "source": "vod",
-          "started_at": "2026-11-21T17:18:03Z",
-          "stream_id": "319429275749",
-          "title": "Чіл Аўт ◉ Peak",
-          "vod": {
-            "gone": false,
-            "id": "2936312190",
-            "seen_at": "2026-11-21T19:42:12Z",
-            "url": "https://www.twitch.tv/videos/2936312190"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 139,
-        "ended_at": "2026-12-19T23:55:43Z",
-        "game": "Hollow Knight: Silksong",
+        "duration_min": 234,
+        "ended_at": "2026-12-21T22:32:39Z",
+        "game": "The Headliners",
         "source": "vod",
-        "started_at": "2026-12-19T21:36:43Z",
-        "stream_id": "319684121191",
-        "title": "Новыя Месцы ◉ Hollow Knight Silksong Sea of Sorrow",
+        "started_at": "2026-12-21T18:38:39Z",
+        "stream_id": "319843172965",
+        "title": "Журфак ◉ The Headliners",
         "vod": {
           "gone": false,
-          "id": "2963429491",
-          "seen_at": "2026-12-19T23:57:15Z",
-          "url": "https://www.twitch.tv/videos/2963429491"
+          "id": "2965118872",
+          "seen_at": "2026-12-21T22:34:19Z",
+          "url": "https://www.twitch.tv/videos/2965118872"
         }
       },
       "live": {
-        "game": "The Headliners",
-        "since": "2026-12-21T18:38:39Z",
-        "stream_id": "319843172965",
-        "title": "Журфак ◉ The Headliners",
-        "viewers": 7
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-21T22:30:39Z"
+  "updated_at": "2026-12-21T22:34:18Z"
 }
