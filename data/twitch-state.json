@@ -2439,7 +2439,7 @@
         "since": "2026-12-21T17:05:25Z",
         "stream_id": "317532151766",
         "title": "Ідзём сваім шляхам па-беларуску!",
-        "viewers": 12
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -3247,7 +3247,7 @@
         "since": "2026-12-21T18:33:06Z",
         "stream_id": "317532981078",
         "title": "[BLR] Каапны панядзелак.",
-        "viewers": 0
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4070,7 +4070,7 @@
         "since": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 3
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -4734,7 +4734,7 @@
         "since": "2026-12-21T18:23:47Z",
         "stream_id": "319892378982",
         "title": "З лапкамі з месца падзей.. від Іринка подруга",
-        "viewers": 8
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5643,11 +5643,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "The Headliners",
+        "since": "2026-12-21T18:38:39Z",
+        "stream_id": "319843172965",
+        "title": "Журфак ◉ The Headliners",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-21T18:33:40Z"
+  "updated_at": "2026-12-21T18:39:12Z"
 }

@@ -68,6 +68,26 @@
       ],
       "started_at": "2026-12-02T19:30:54Z"
     },
+    "6c8e22b1-b94c-4a25-bcd0-f1ad480a5dfd": {
+      "ended_at": null,
+      "games": [
+        "The Headliners"
+      ],
+      "host_id": "694310267",
+      "participants": [
+        {
+          "id": "694310267",
+          "login": "shagrael_by",
+          "name": "ShagraeL_BY"
+        },
+        {
+          "id": "890636706",
+          "login": "mihas_gareza",
+          "name": "Mihas_Gareza"
+        }
+      ],
+      "started_at": "2026-12-21T18:35:35Z"
+    },
     "77f69207-d023-4a7b-9754-f56bab6d7701": {
       "ended_at": "2026-12-10T20:08:00Z",
       "games": [
@@ -2459,15 +2479,15 @@
         "categories": [
           {
             "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "sec": 5295
+            "sec": 5627
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3275,2020,0,0],
-        "last_seen_at": "2026-12-21T18:33:40Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3275,2352,0,0],
+        "last_seen_at": "2026-12-21T18:39:12Z",
         "started_at": "2026-12-21T17:05:25Z",
         "stream_id": "317532151766",
-        "viewer_sec": 54227,
-        "viewers": 12
+        "viewer_sec": 57879,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -3284,15 +3304,15 @@
         "categories": [
           {
             "game": "The Headliners",
-            "sec": 34
+            "sec": 366
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,0,0],
-        "last_seen_at": "2026-12-21T18:33:40Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,366,0,0],
+        "last_seen_at": "2026-12-21T18:39:12Z",
         "started_at": "2026-12-21T18:33:06Z",
         "stream_id": "317532981078",
-        "viewer_sec": 0,
-        "viewers": 0
+        "viewer_sec": 166,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -4591,15 +4611,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 65062
+            "sec": 65394
           }
         ],
-        "hours_sec": [0,0,0,1842,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2020,0,0],
-        "last_seen_at": "2026-12-21T18:33:40Z",
+        "hours_sec": [0,0,0,1842,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2352,0,0],
+        "last_seen_at": "2026-12-21T18:39:12Z",
         "started_at": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
-        "viewer_sec": 74450,
-        "viewers": 3
+        "viewer_sec": 75280,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -5314,15 +5334,15 @@
         "categories": [
           {
             "game": "The Headliners",
-            "sec": 593
+            "sec": 925
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,593,0,0],
-        "last_seen_at": "2026-12-21T18:33:40Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,925,0,0],
+        "last_seen_at": "2026-12-21T18:39:12Z",
         "started_at": "2026-12-21T18:23:47Z",
         "stream_id": "319892378982",
-        "viewer_sec": 2144,
-        "viewers": 8
+        "viewer_sec": 5464,
+        "viewers": 12
       },
       "monthly": {
         "2026-11": {
@@ -6597,7 +6617,20 @@
           "2026-12-01": 162
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "The Headliners",
+            "sec": 33
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,0,0],
+        "last_seen_at": "2026-12-21T18:39:12Z",
+        "started_at": "2026-12-21T18:38:39Z",
+        "stream_id": "319843172965",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7859,6 +7892,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-21T18:33:40Z",
+  "updated_at": "2026-12-21T18:39:12Z",
   "viewers_since": "2026-11-02"
 }
