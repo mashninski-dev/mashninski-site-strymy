@@ -4070,7 +4070,7 @@
         "since": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -4081,6 +4081,21 @@
       "description": "Беларускі стрымер, аглядальнік на YouTube",
       "display_name": "Rudzi_Belarus",
       "history": [
+        {
+          "duration_min": 123,
+          "ended_at": "2026-12-21T13:18:30Z",
+          "game": "Crisol: Theater of Idols",
+          "source": "vod",
+          "started_at": "2026-12-21T11:15:15Z",
+          "stream_id": "319702767335",
+          "title": "Спецыяліст па загадках і пузлах! Crisol: Theater of Idols",
+          "vod": {
+            "gone": false,
+            "id": "2964829900",
+            "seen_at": "2026-12-21T13:20:07Z",
+            "url": "https://www.twitch.tv/videos/2964829900"
+          }
+        },
         {
           "duration_min": 128,
           "ended_at": "2026-12-18T13:03:46Z",
@@ -4365,44 +4380,29 @@
             "seen_at": "2026-11-27T13:13:13Z",
             "url": "https://www.twitch.tv/videos/2942135316"
           }
-        },
-        {
-          "duration_min": 99,
-          "ended_at": "2026-11-26T12:39:01Z",
-          "game": "Chants of Sennaar",
-          "source": "vod",
-          "started_at": "2026-11-26T10:59:55Z",
-          "stream_id": "319376167399",
-          "title": "Магчыма фінальны заход у Chants of Sennaar (бел.пераклад)",
-          "vod": {
-            "gone": false,
-            "id": "2941229120",
-            "seen_at": "2026-11-26T12:40:45Z",
-            "url": "https://www.twitch.tv/videos/2941229120"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 128,
-        "ended_at": "2026-12-18T13:03:46Z",
-        "game": "Need for Speed: Underground",
+        "duration_min": 123,
+        "ended_at": "2026-12-21T13:18:30Z",
+        "game": "Crisol: Theater of Idols",
         "source": "vod",
-        "started_at": "2026-12-18T10:55:24Z",
-        "stream_id": "319846823014",
-        "title": "Ганяем класіку! NFS Underground",
+        "started_at": "2026-12-21T11:15:15Z",
+        "stream_id": "319702767335",
+        "title": "Спецыяліст па загадках і пузлах! Crisol: Theater of Idols",
         "vod": {
           "gone": false,
-          "id": "2962010851",
-          "seen_at": "2026-12-18T13:05:29Z",
-          "url": "https://www.twitch.tv/videos/2962010851"
+          "id": "2964829900",
+          "seen_at": "2026-12-21T13:20:07Z",
+          "url": "https://www.twitch.tv/videos/2964829900"
         }
       },
       "live": {
-        "game": "Crisol: Theater of Idols",
-        "since": "2026-12-21T11:15:15Z",
-        "stream_id": "319702767335",
-        "title": "Спецыяліст па загадках і пузлах! Crisol: Theater of Idols",
-        "viewers": 39
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-21T13:10:37Z"
+  "updated_at": "2026-12-21T13:20:06Z"
 }

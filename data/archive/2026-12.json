@@ -1559,8 +1559,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Crisol: Theater of Idols": {
-          "launches": 6,
-          "minutes": 578
+          "launches": 7,
+          "minutes": 701
         },
         "Dead Space 2": {
           "launches": 7,
@@ -1586,9 +1586,9 @@
       "display_name": "Rudzi_Belarus",
       "followers_end": null,
       "followers_start": 955,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,142,597,523,115,0,0,0,0,0,0,0],
-      "launches": 18,
-      "minutes": 1402,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,142,642,583,133,0,0,0,0,0,0,0],
+      "launches": 19,
+      "minutes": 1525,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T13:10:53Z",
       "sessions": [
@@ -1699,9 +1699,15 @@
           "ended_at": "2026-12-18T13:03:46Z",
           "started_at": "2026-12-18T10:55:24Z",
           "viewer_minutes": 3172
+        },
+        {
+          "duration_min": 123,
+          "ended_at": "2026-12-21T13:18:30Z",
+          "started_at": "2026-12-21T11:15:15Z",
+          "viewer_minutes": 3041
         }
       ],
-      "viewer_minutes": 35061
+      "viewer_minutes": 38102
     },
     "shagrael_by": {
       "added_at": "2026-09-11",
@@ -2381,5 +2387,5 @@
       "viewer_minutes": 1278
     }
   },
-  "updated_at": "2026-12-21T12:56:43Z"
+  "updated_at": "2026-12-21T13:20:06Z"
 }
