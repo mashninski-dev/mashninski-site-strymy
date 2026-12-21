@@ -234,20 +234,7 @@
           "2026-12-01": 1312
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Queen's Domain",
-            "sec": 12978
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2730,3600,3600,3048,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-21T12:50:48Z",
-        "started_at": "2026-12-21T09:14:30Z",
-        "stream_id": "319701942375",
-        "viewer_sec": 204043,
-        "viewers": 15
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -331,6 +318,10 @@
               "launches": 1,
               "minutes": 205
             },
+            "Queen's Domain": {
+              "launches": 1,
+              "minutes": 221
+            },
             "Silver Pines": {
               "launches": 7,
               "minutes": 1353
@@ -344,13 +335,26 @@
               "minutes": 208
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,505,770,720,585,32,0,0,0,0,0,0,0],
-          "launches": 13,
-          "minutes": 2614,
-          "viewer_minutes": 42146
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,551,830,780,640,32,0,0,0,0,0,0,0],
+          "launches": 14,
+          "minutes": 2835,
+          "viewer_minutes": 45611
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Queen's Domain",
+              "minutes": 221
+            }
+          ],
+          "ended_at": "2026-12-21T12:55:08Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,46,60,60,55,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-21T09:14:30Z",
+          "viewer_minutes": 3465,
+          "viewers_last": 15
+        },
         {
           "categories": [
             {
@@ -605,19 +609,6 @@
           "started_at": "2026-11-24T09:12:04Z",
           "viewer_minutes": 2468,
           "viewers_last": 18
-        },
-        {
-          "categories": [
-            {
-              "game": "Airfix: Dogfighter",
-              "minutes": 221
-            }
-          ],
-          "ended_at": "2026-11-20T12:54:44Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,46,60,60,55,0,0,0,0,0,0,0,0],
-          "started_at": "2026-11-20T09:13:42Z",
-          "viewer_minutes": 2990,
-          "viewers_last": 13
         }
       ]
     },
@@ -4561,14 +4552,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 44490
+            "sec": 44845
           }
         ],
-        "hours_sec": [0,0,0,1842,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3048,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-21T12:50:48Z",
+        "hours_sec": [0,0,0,1842,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3403,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-21T12:56:43Z",
         "started_at": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
-        "viewer_sec": 35107,
+        "viewer_sec": 35462,
         "viewers": 1
       },
       "monthly": {
@@ -4868,15 +4859,15 @@
         "categories": [
           {
             "game": "Crisol: Theater of Idols",
-            "sec": 5733
+            "sec": 6088
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2685,3048,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-21T12:50:48Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2685,3403,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-21T12:56:43Z",
         "started_at": "2026-12-21T11:15:15Z",
         "stream_id": "319702767335",
-        "viewer_sec": 125802,
-        "viewers": 24
+        "viewer_sec": 134144,
+        "viewers": 23
       },
       "monthly": {
         "2026-11": {
@@ -7854,6 +7845,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-21T12:50:48Z",
+  "updated_at": "2026-12-21T12:56:43Z",
   "viewers_since": "2026-11-02"
 }
