@@ -831,8 +831,8 @@
           "minutes": 117
         },
         "Dishonored": {
-          "launches": 1,
-          "minutes": 248
+          "launches": 2,
+          "minutes": 249
         },
         "Grand Theft Auto VI": {
           "launches": 4,
@@ -847,8 +847,8 @@
       "followers_end": null,
       "followers_start": 658,
       "hours": [120,93,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,120,76,175,176,149],
-      "launches": 6,
-      "minutes": 1087,
+      "launches": 7,
+      "minutes": 1088,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-26T19:19:15Z",
       "sessions": [
@@ -887,6 +887,12 @@
           "ended_at": "2026-12-18T19:09:27Z",
           "started_at": "2026-12-18T15:01:57Z",
           "viewer_minutes": 1959
+        },
+        {
+          "duration_min": 1,
+          "ended_at": "2026-12-21T17:04:10Z",
+          "started_at": "2026-12-21T17:03:50Z",
+          "viewer_minutes": 0
         }
       ],
       "viewer_minutes": 9219
@@ -2387,5 +2393,5 @@
       "viewer_minutes": 1278
     }
   },
-  "updated_at": "2026-12-21T13:20:06Z"
+  "updated_at": "2026-12-21T17:06:00Z"
 }
