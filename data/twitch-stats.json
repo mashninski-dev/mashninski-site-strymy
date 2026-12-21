@@ -4548,11 +4548,11 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 6086
+            "sec": 6644
           }
         ],
-        "hours_sec": [0,0,0,1842,3600,644,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-21T02:10:44Z",
+        "hours_sec": [0,0,0,1842,3600,1202,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-21T02:20:02Z",
         "started_at": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
         "viewer_sec": 0,
@@ -5284,24 +5284,7 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "ELDEN RING",
-            "sec": 8655
-          },
-          {
-            "game": "Path of Exile 2",
-            "sec": 18008
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,3600,644,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,819,3600,3600],
-        "last_seen_at": "2026-12-21T02:10:44Z",
-        "started_at": "2026-12-20T18:46:21Z",
-        "stream_id": "319695639143",
-        "viewer_sec": 299694,
-        "viewers": 13
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5385,6 +5368,10 @@
               "launches": 3,
               "minutes": 566
             },
+            "ELDEN RING": {
+              "launches": 1,
+              "minutes": 144
+            },
             "Legend of Grimrock": {
               "launches": 3,
               "minutes": 859
@@ -5394,8 +5381,8 @@
               "minutes": 511
             },
             "Path of Exile 2": {
-              "launches": 2,
-              "minutes": 322
+              "launches": 3,
+              "minutes": 629
             },
             "Red Dead Redemption II": {
               "launches": 2,
@@ -5422,13 +5409,30 @@
               "minutes": 502
             }
           },
-          "hours": [900,896,840,789,722,582,485,120,0,0,0,0,0,0,0,0,0,45,60,60,112,297,708,872],
-          "launches": 15,
-          "minutes": 7487,
-          "viewer_minutes": 97384
+          "hours": [960,956,900,849,782,600,485,120,0,0,0,0,0,0,0,0,0,45,60,60,112,311,768,932],
+          "launches": 16,
+          "minutes": 7939,
+          "viewer_minutes": 102478
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "ELDEN RING",
+              "minutes": 144
+            },
+            {
+              "game": "Path of Exile 2",
+              "minutes": 307
+            }
+          ],
+          "ended_at": "2026-12-21T02:18:21Z",
+          "hours": [60,60,60,60,60,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14,60,60],
+          "started_at": "2026-12-20T18:46:21Z",
+          "viewer_minutes": 5094,
+          "viewers_last": 13
+        },
         {
           "categories": [
             {
@@ -7837,6 +7841,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-21T02:10:44Z",
+  "updated_at": "2026-12-21T02:20:02Z",
   "viewers_since": "2026-11-02"
 }

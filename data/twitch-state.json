@@ -4414,6 +4414,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 452,
+          "ended_at": "2026-12-21T02:18:21Z",
+          "game": "Path of Exile 2",
+          "source": "vod",
+          "started_at": "2026-12-20T18:46:21Z",
+          "stream_id": "319695639143",
+          "title": "Не пакуты від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2964233683",
+            "seen_at": "2026-12-21T02:20:02Z",
+            "url": "https://www.twitch.tv/videos/2964233683"
+          }
+        },
+        {
           "duration_min": 502,
           "ended_at": "2026-12-19T03:41:52Z",
           "game": "Valheim",
@@ -4697,44 +4712,29 @@
             "seen_at": "2026-11-28T03:02:17Z",
             "url": "https://www.twitch.tv/videos/2942475274"
           }
-        },
-        {
-          "duration_min": 656,
-          "ended_at": "2026-11-27T03:53:01Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-11-26T16:57:01Z",
-          "stream_id": "317316982357",
-          "title": "Топ-катцент на Скеліге (бел. лакалізацыя) від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2941449351",
-            "seen_at": "2026-11-27T03:54:47Z",
-            "url": "https://www.twitch.tv/videos/2941449351"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 502,
-        "ended_at": "2026-12-19T03:41:52Z",
-        "game": "Valheim",
+        "duration_min": 452,
+        "ended_at": "2026-12-21T02:18:21Z",
+        "game": "Path of Exile 2",
         "source": "vod",
-        "started_at": "2026-12-18T19:19:42Z",
-        "stream_id": "319800856677",
-        "title": "Мажліва апошні вальхейм від Іринка подруга",
+        "started_at": "2026-12-20T18:46:21Z",
+        "stream_id": "319695639143",
+        "title": "Не пакуты від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2962342928",
-          "seen_at": "2026-12-19T03:43:28Z",
-          "url": "https://www.twitch.tv/videos/2962342928"
+          "id": "2964233683",
+          "seen_at": "2026-12-21T02:20:02Z",
+          "url": "https://www.twitch.tv/videos/2964233683"
         }
       },
       "live": {
-        "game": "Path of Exile 2",
-        "since": "2026-12-20T18:46:21Z",
-        "stream_id": "319695639143",
-        "title": "Не пакуты від Іринка подруга",
-        "viewers": 13
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-21T02:10:44Z"
+  "updated_at": "2026-12-21T02:20:02Z"
 }
