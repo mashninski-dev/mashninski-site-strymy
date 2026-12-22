@@ -2119,6 +2119,21 @@
       "display_name": "lepus81",
       "history": [
         {
+          "duration_min": 200,
+          "ended_at": "2026-12-22T22:08:56Z",
+          "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "source": "vod",
+          "started_at": "2026-12-22T18:48:26Z",
+          "stream_id": "317596584404",
+          "title": "А ну, чыкі-брыкі і ў дамкі! (с)",
+          "vod": {
+            "gone": false,
+            "id": "2966042420",
+            "seen_at": "2026-12-22T22:10:40Z",
+            "url": "https://www.twitch.tv/videos/2966042420"
+          }
+        },
+        {
           "duration_min": 271,
           "ended_at": "2026-12-21T21:36:05Z",
           "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
@@ -2402,44 +2417,29 @@
             "seen_at": "2026-10-28T18:18:45Z",
             "url": "https://www.twitch.tv/videos/2913097302"
           }
-        },
-        {
-          "duration_min": 222,
-          "ended_at": "2026-10-27T22:27:18Z",
-          "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-          "source": "vod",
-          "started_at": "2026-10-27T18:45:28Z",
-          "stream_id": "317145788758",
-          "title": "\"Мне здаецца, яна прапускае тых, у каго няма ніякай надзеі. Ня дрэнных, а няшчасных!\" (с)",
-          "vod": {
-            "gone": false,
-            "id": "2912371439",
-            "seen_at": "2026-10-27T22:28:56Z",
-            "url": "https://www.twitch.tv/videos/2912371439"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 271,
-        "ended_at": "2026-12-21T21:36:05Z",
+        "duration_min": 200,
+        "ended_at": "2026-12-22T22:08:56Z",
         "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
         "source": "vod",
-        "started_at": "2026-12-21T17:05:25Z",
-        "stream_id": "317532151766",
-        "title": "Ідзём сваім шляхам па-беларуску!",
+        "started_at": "2026-12-22T18:48:26Z",
+        "stream_id": "317596584404",
+        "title": "А ну, чыкі-брыкі і ў дамкі! (с)",
         "vod": {
           "gone": false,
-          "id": "2965042434",
-          "seen_at": "2026-12-21T21:37:54Z",
-          "url": "https://www.twitch.tv/videos/2965042434"
+          "id": "2966042420",
+          "seen_at": "2026-12-22T22:10:40Z",
+          "url": "https://www.twitch.tv/videos/2966042420"
         }
       },
       "live": {
-        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-        "since": "2026-12-22T18:48:26Z",
-        "stream_id": "317596584404",
-        "title": "А ну, чыкі-брыкі і ў дамкі! (с)",
-        "viewers": 10
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -4734,7 +4734,7 @@
         "since": "2026-12-22T18:48:10Z",
         "stream_id": "317504651989",
         "title": "Каўбоі на месцы? від Іринка подруга",
-        "viewers": 17
+        "viewers": 23
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-22T22:00:39Z"
+  "updated_at": "2026-12-22T22:10:39Z"
 }

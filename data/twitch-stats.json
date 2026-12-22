@@ -2518,20 +2518,7 @@
           "2026-12-01": 658
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "sec": 11533
-          }
-        ],
-        "hours_sec": [3600,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,694,3600,3600],
-        "last_seen_at": "2026-12-22T22:00:39Z",
-        "started_at": "2026-12-22T18:48:26Z",
-        "stream_id": "317596584404",
-        "viewer_sec": 118479,
-        "viewers": 10
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2576,17 +2563,30 @@
               "minutes": 534
             },
             "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
-              "launches": 2,
-              "minutes": 459
+              "launches": 3,
+              "minutes": 659
             }
           },
-          "hours": [156,93,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,120,131,235,236,209],
-          "launches": 8,
-          "minutes": 1359,
-          "viewer_minutes": 12025
+          "hours": [216,102,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,120,131,247,296,269],
+          "launches": 9,
+          "minutes": 1559,
+          "viewer_minutes": 14083
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+              "minutes": 200
+            }
+          ],
+          "ended_at": "2026-12-22T22:08:56Z",
+          "hours": [60,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,60,60],
+          "started_at": "2026-12-22T18:48:26Z",
+          "viewer_minutes": 2058,
+          "viewers_last": 10
+        },
         {
           "categories": [
             {
@@ -4006,14 +4006,14 @@
         "categories": [
           {
             "game": "Sun Haven",
-            "sec": 11216
+            "sec": 11816
           }
         ],
-        "hours_sec": [3600,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,377,3600,3600],
-        "last_seen_at": "2026-12-22T22:00:39Z",
+        "hours_sec": [3600,639,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,377,3600,3600],
+        "last_seen_at": "2026-12-22T22:10:39Z",
         "started_at": "2026-12-22T18:53:43Z",
         "stream_id": "316510495210",
-        "viewer_sec": 27656,
+        "viewer_sec": 29456,
         "viewers": 3
       },
       "monthly": {
@@ -4634,19 +4634,6 @@
           "started_at": "2026-11-22T18:40:09Z",
           "viewer_minutes": 1368,
           "viewers_last": 13
-        },
-        {
-          "categories": [
-            {
-              "game": "STAR WARS: Galactic Racer",
-              "minutes": 222
-            }
-          ],
-          "ended_at": "2026-11-21T22:07:55Z",
-          "hours": [60,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,60,60],
-          "started_at": "2026-11-21T18:25:43Z",
-          "viewer_minutes": 2756,
-          "viewers_last": 14
         }
       ]
     },
@@ -4697,14 +4684,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 163881
+            "sec": 164481
           }
         ],
-        "hours_sec": [7200,3639,3600,5442,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-22T22:00:39Z",
+        "hours_sec": [7200,4239,3600,5442,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-22T22:10:39Z",
         "started_at": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
-        "viewer_sec": 225467,
+        "viewer_sec": 226067,
         "viewers": 1
       },
       "monthly": {
@@ -5437,15 +5424,15 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 11549
+            "sec": 12149
           }
         ],
-        "hours_sec": [3600,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,710,3600,3600],
-        "last_seen_at": "2026-12-22T22:00:39Z",
+        "hours_sec": [3600,639,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,710,3600,3600],
+        "last_seen_at": "2026-12-22T22:10:39Z",
         "started_at": "2026-12-22T18:48:10Z",
         "stream_id": "317504651989",
-        "viewer_sec": 144320,
-        "viewers": 17
+        "viewer_sec": 156320,
+        "viewers": 23
       },
       "monthly": {
         "2026-11": {
@@ -7968,6 +7955,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T22:00:39Z",
+  "updated_at": "2026-12-22T22:10:39Z",
   "viewers_since": "2026-11-02"
 }
