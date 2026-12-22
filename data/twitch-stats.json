@@ -697,20 +697,7 @@
           "2026-12-01": 61
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Warhammer 40,000: Space Marine",
-            "sec": 8393
-          }
-        ],
-        "hours_sec": [37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1156,3600,3600],
-        "last_seen_at": "2026-12-22T21:00:37Z",
-        "started_at": "2026-12-22T18:40:44Z",
-        "stream_id": "319857088101",
-        "viewer_sec": 30797,
-        "viewers": 4
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -757,15 +744,32 @@
             "Tropico 6": {
               "launches": 1,
               "minutes": 184
+            },
+            "Warhammer 40,000: Space Marine": {
+              "launches": 1,
+              "minutes": 142
             }
           },
-          "hours": [244,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,135,224,344,388],
-          "launches": 8,
-          "minutes": 1576,
-          "viewer_minutes": 8458
+          "hours": [247,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,135,243,404,448],
+          "launches": 9,
+          "minutes": 1718,
+          "viewer_minutes": 8979
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Warhammer 40,000: Space Marine",
+              "minutes": 142
+            }
+          ],
+          "ended_at": "2026-12-22T21:02:42Z",
+          "hours": [3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,60,60],
+          "started_at": "2026-12-22T18:40:44Z",
+          "viewer_minutes": 521,
+          "viewers_last": 4
+        },
         {
           "categories": [
             {
@@ -2518,15 +2522,15 @@
         "categories": [
           {
             "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "sec": 7931
+            "sec": 8140
           }
         ],
-        "hours_sec": [37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,694,3600,3600],
-        "last_seen_at": "2026-12-22T21:00:37Z",
+        "hours_sec": [246,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,694,3600,3600],
+        "last_seen_at": "2026-12-22T21:04:06Z",
         "started_at": "2026-12-22T18:48:26Z",
         "stream_id": "317596584404",
-        "viewer_sec": 80243,
-        "viewers": 8
+        "viewer_sec": 81810,
+        "viewers": 7
       },
       "monthly": {
         "2026-11": {
@@ -3352,20 +3356,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Amnesia: The Bunker",
-            "sec": 10832
-          }
-        ],
-        "hours_sec": [37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3595,3600,3600],
-        "last_seen_at": "2026-12-22T21:00:37Z",
-        "started_at": "2026-12-22T18:00:05Z",
-        "stream_id": "317596185940",
-        "viewer_sec": 69907,
-        "viewers": 7
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3446,8 +3437,8 @@
         "2026-12": {
           "categories": {
             "Amnesia: The Bunker": {
-              "launches": 2,
-              "minutes": 330
+              "launches": 3,
+              "minutes": 512
             },
             "Cronos: The New Dawn": {
               "launches": 1,
@@ -3506,13 +3497,26 @@
               "minutes": 238
             }
           },
-          "hours": [262,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,26,740,948,747],
-          "launches": 17,
-          "minutes": 2996,
-          "viewer_minutes": 13216
+          "hours": [264,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,26,800,1008,807],
+          "launches": 18,
+          "minutes": 3178,
+          "viewer_minutes": 14389
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Amnesia: The Bunker",
+              "minutes": 182
+            }
+          ],
+          "ended_at": "2026-12-22T21:01:41Z",
+          "hours": [2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,60,60],
+          "started_at": "2026-12-22T18:00:05Z",
+          "viewer_minutes": 1173,
+          "viewers_last": 7
+        },
         {
           "categories": [
             {
@@ -4002,14 +4006,14 @@
         "categories": [
           {
             "game": "Sun Haven",
-            "sec": 7614
+            "sec": 7823
           }
         ],
-        "hours_sec": [37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,377,3600,3600],
-        "last_seen_at": "2026-12-22T21:00:37Z",
+        "hours_sec": [246,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,377,3600,3600],
+        "last_seen_at": "2026-12-22T21:04:06Z",
         "started_at": "2026-12-22T18:53:43Z",
         "stream_id": "316510495210",
-        "viewer_sec": 11518,
+        "viewer_sec": 12145,
         "viewers": 3
       },
       "monthly": {
@@ -4164,15 +4168,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 7187
+            "sec": 7396
           }
         ],
-        "hours_sec": [37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3550,3600],
-        "last_seen_at": "2026-12-22T21:00:37Z",
+        "hours_sec": [246,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3550,3600],
+        "last_seen_at": "2026-12-22T21:04:06Z",
         "started_at": "2026-12-22T19:00:50Z",
         "stream_id": "317504742997",
-        "viewer_sec": 70467,
-        "viewers": 13
+        "viewer_sec": 72870,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -4693,14 +4697,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 160279
+            "sec": 160488
           }
         ],
-        "hours_sec": [3637,3600,3600,5442,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-22T21:00:37Z",
+        "hours_sec": [3846,3600,3600,5442,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-22T21:04:06Z",
         "started_at": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
-        "viewer_sec": 221865,
+        "viewer_sec": 222074,
         "viewers": 1
       },
       "monthly": {
@@ -5433,15 +5437,15 @@
         "categories": [
           {
             "game": "Red Dead Redemption II",
-            "sec": 7947
+            "sec": 8156
           }
         ],
-        "hours_sec": [37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,710,3600,3600],
-        "last_seen_at": "2026-12-22T21:00:37Z",
+        "hours_sec": [246,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,710,3600,3600],
+        "last_seen_at": "2026-12-22T21:04:06Z",
         "started_at": "2026-12-22T18:48:10Z",
         "stream_id": "317504651989",
-        "viewer_sec": 79749,
-        "viewers": 13
+        "viewer_sec": 82779,
+        "viewers": 16
       },
       "monthly": {
         "2026-11": {
@@ -7964,6 +7968,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T21:00:37Z",
+  "updated_at": "2026-12-22T21:04:06Z",
   "viewers_since": "2026-11-02"
 }

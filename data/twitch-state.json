@@ -338,6 +338,21 @@
       "display_name": "annigilatormg42",
       "history": [
         {
+          "duration_min": 142,
+          "ended_at": "2026-12-22T21:02:42Z",
+          "game": "Warhammer 40,000: Space Marine",
+          "source": "vod",
+          "started_at": "2026-12-22T18:40:44Z",
+          "stream_id": "319857088101",
+          "title": "Ня ведаю што будзе, але спрабуем сабе ў ролі сапраўднага КосмаДэсантніка)",
+          "vod": {
+            "gone": false,
+            "id": "2966036140",
+            "seen_at": "2026-12-22T21:04:06Z",
+            "url": "https://www.twitch.tv/videos/2966036140"
+          }
+        },
+        {
           "duration_min": 251,
           "ended_at": "2026-12-20T21:10:15Z",
           "game": "Total War: WARHAMMER III",
@@ -621,44 +636,29 @@
             "seen_at": "2026-11-07T20:30:38Z",
             "url": "https://www.twitch.tv/videos/2922284984"
           }
-        },
-        {
-          "duration_min": 180,
-          "ended_at": "2026-11-04T22:00:24Z",
-          "game": "Tropico 6",
-          "source": "vod",
-          "started_at": "2026-11-04T19:00:42Z",
-          "stream_id": "319081627111",
-          "title": "Працягваем дапамагаць Эль Прэзідэнтэ будаваць выспу для жыцця)",
-          "vod": {
-            "gone": false,
-            "id": "2919530140",
-            "seen_at": "2026-11-04T22:00:44Z",
-            "url": "https://www.twitch.tv/videos/2919530140"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 251,
-        "ended_at": "2026-12-20T21:10:15Z",
-        "game": "Total War: WARHAMMER III",
+        "duration_min": 142,
+        "ended_at": "2026-12-22T21:02:42Z",
+        "game": "Warhammer 40,000: Space Marine",
         "source": "vod",
-        "started_at": "2026-12-20T16:59:35Z",
-        "stream_id": "319827442021",
-        "title": "Змагаемся за жыццёвую прастору для нашай Шыпячай Прыгажуні)",
+        "started_at": "2026-12-22T18:40:44Z",
+        "stream_id": "319857088101",
+        "title": "Ня ведаю што будзе, але спрабуем сабе ў ролі сапраўднага КосмаДэсантніка)",
         "vod": {
           "gone": false,
-          "id": "2964141439",
-          "seen_at": "2026-12-20T21:10:37Z",
-          "url": "https://www.twitch.tv/videos/2964141439"
+          "id": "2966036140",
+          "seen_at": "2026-12-22T21:04:06Z",
+          "url": "https://www.twitch.tv/videos/2966036140"
         }
       },
       "live": {
-        "game": "Warhammer 40,000: Space Marine",
-        "since": "2026-12-22T18:40:44Z",
-        "stream_id": "319857088101",
-        "title": "Ня ведаю што будзе, але спрабуем сабе ў ролі сапраўднага КосмаДэсантніка)",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -2439,7 +2439,7 @@
         "since": "2026-12-22T18:48:26Z",
         "stream_id": "317596584404",
         "title": "А ну, чыкі-брыкі і ў дамкі! (с)",
-        "viewers": 8
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -2927,6 +2927,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 182,
+          "ended_at": "2026-12-22T21:01:41Z",
+          "game": "Amnesia: The Bunker",
+          "source": "vod",
+          "started_at": "2026-12-22T18:00:05Z",
+          "stream_id": "317596185940",
+          "title": "[BLR] Індзі аўторак. Амніжа ðе банкер",
+          "vod": {
+            "gone": false,
+            "id": "2966001627",
+            "seen_at": "2026-12-22T21:04:07Z",
+            "url": "https://www.twitch.tv/videos/2966001627"
+          }
+        },
+        {
           "duration_min": 240,
           "ended_at": "2026-12-21T22:33:29Z",
           "game": "The Headliners",
@@ -3210,44 +3225,29 @@
             "seen_at": "2026-11-29T20:04:20Z",
             "url": "https://www.twitch.tv/videos/2944501022"
           }
-        },
-        {
-          "duration_min": 122,
-          "ended_at": "2026-11-27T19:54:30Z",
-          "game": "Grand Theft Auto: Vice City - The Definitive Edition",
-          "source": "vod",
-          "started_at": "2026-11-27T17:52:40Z",
-          "stream_id": "319581646310",
-          "title": "[BLR] Пятнічны стрым. Спідранім Вайс Сіці",
-          "vod": {
-            "gone": false,
-            "id": "2942407765",
-            "seen_at": "2026-11-27T19:56:09Z",
-            "url": "https://www.twitch.tv/videos/2942407765"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 240,
-        "ended_at": "2026-12-21T22:33:29Z",
-        "game": "The Headliners",
+        "duration_min": 182,
+        "ended_at": "2026-12-22T21:01:41Z",
+        "game": "Amnesia: The Bunker",
         "source": "vod",
-        "started_at": "2026-12-21T18:33:06Z",
-        "stream_id": "317532981078",
-        "title": "[BLR] Каапны панядзелак.",
+        "started_at": "2026-12-22T18:00:05Z",
+        "stream_id": "317596185940",
+        "title": "[BLR] Індзі аўторак. Амніжа ðе банкер",
         "vod": {
           "gone": false,
-          "id": "2965114352",
-          "seen_at": "2026-12-21T22:34:19Z",
-          "url": "https://www.twitch.tv/videos/2965114352"
+          "id": "2966001627",
+          "seen_at": "2026-12-22T21:04:07Z",
+          "url": "https://www.twitch.tv/videos/2966001627"
         }
       },
       "live": {
-        "game": "Amnesia: The Bunker",
-        "since": "2026-12-22T18:00:05Z",
-        "stream_id": "317596185940",
-        "title": "[BLR] Індзі аўторак. Амніжа ðе банкер",
-        "viewers": 7
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3843,7 +3843,7 @@
         "since": "2026-12-22T19:00:50Z",
         "stream_id": "317504742997",
         "title": "Купка мяска",
-        "viewers": 13
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4734,7 +4734,7 @@
         "since": "2026-12-22T18:48:10Z",
         "stream_id": "317504651989",
         "title": "Каўбоі на месцы? від Іринка подруга",
-        "viewers": 13
+        "viewers": 16
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-22T21:00:37Z"
+  "updated_at": "2026-12-22T21:04:06Z"
 }
