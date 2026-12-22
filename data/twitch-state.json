@@ -670,6 +670,21 @@
       "display_name": "Bel_Asch",
       "history": [
         {
+          "duration_min": 60,
+          "ended_at": "2026-12-22T18:39:02Z",
+          "game": "Hollow Knight: Silksong",
+          "source": "vod",
+          "started_at": "2026-12-22T17:38:48Z",
+          "stream_id": "319904128870",
+          "title": "Нават года не прайшло 🌊 | Hollow Knight: Silksong - Sea of Sorrow",
+          "vod": {
+            "gone": false,
+            "id": "2965984469",
+            "seen_at": "2026-12-22T18:40:33Z",
+            "url": "https://www.twitch.tv/videos/2965984469"
+          }
+        },
+        {
           "duration_min": 69,
           "ended_at": "2026-12-22T17:35:45Z",
           "game": "Hollow Knight: Silksong",
@@ -953,44 +968,29 @@
             "seen_at": "2026-11-25T20:37:40Z",
             "url": "https://www.twitch.tv/videos/2940534060"
           }
-        },
-        {
-          "duration_min": 211,
-          "ended_at": "2026-11-21T15:49:32Z",
-          "game": "Dragon Age: Inquisition",
-          "source": "vod",
-          "started_at": "2026-11-21T12:18:07Z",
-          "stream_id": "319307635175",
-          "title": "Усе яшчэ сайды ❕ | Dragon Age: Inquisition",
-          "vod": {
-            "gone": false,
-            "id": "2936052526",
-            "seen_at": "2026-11-21T15:50:58Z",
-            "url": "https://www.twitch.tv/videos/2936052526"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 69,
-        "ended_at": "2026-12-22T17:35:45Z",
+        "duration_min": 60,
+        "ended_at": "2026-12-22T18:39:02Z",
         "game": "Hollow Knight: Silksong",
         "source": "vod",
-        "started_at": "2026-12-22T16:27:13Z",
-        "stream_id": "319719005799",
+        "started_at": "2026-12-22T17:38:48Z",
+        "stream_id": "319904128870",
         "title": "Нават года не прайшло 🌊 | Hollow Knight: Silksong - Sea of Sorrow",
         "vod": {
           "gone": false,
-          "id": "2965927877",
-          "seen_at": "2026-12-22T17:37:48Z",
-          "url": "https://www.twitch.tv/videos/2965927877"
+          "id": "2965984469",
+          "seen_at": "2026-12-22T18:40:33Z",
+          "url": "https://www.twitch.tv/videos/2965984469"
         }
       },
       "live": {
-        "game": "Hollow Knight: Silksong",
-        "since": "2026-12-22T17:38:48Z",
-        "stream_id": "319904128870",
-        "title": "Нават года не прайшло 🌊 | Hollow Knight: Silksong - Sea of Sorrow",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -5942,7 +5942,7 @@
         "since": "2026-12-22T16:17:07Z",
         "stream_id": "317538638422",
         "title": "🔥ЗАБОЙЦА HELLDIVERS 2 - GANG of FROGS 🥰@watafakablr",
-        "viewers": 8
+        "viewers": 11
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-22T18:30:40Z"
+  "updated_at": "2026-12-22T18:40:32Z"
 }
