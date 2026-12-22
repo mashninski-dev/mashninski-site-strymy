@@ -4414,6 +4414,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 577,
+          "ended_at": "2026-12-22T04:00:27Z",
+          "game": "Path of Exile 2",
+          "source": "vod",
+          "started_at": "2026-12-21T18:23:47Z",
+          "stream_id": "319892378982",
+          "title": "З маланкай па жыццю від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2965106560",
+            "seen_at": "2026-12-22T04:02:01Z",
+            "url": "https://www.twitch.tv/videos/2965106560"
+          }
+        },
+        {
           "duration_min": 452,
           "ended_at": "2026-12-21T02:18:21Z",
           "game": "Path of Exile 2",
@@ -4697,44 +4712,29 @@
             "seen_at": "2026-11-29T03:29:24Z",
             "url": "https://www.twitch.tv/videos/2943557065"
           }
-        },
-        {
-          "duration_min": 478,
-          "ended_at": "2026-11-28T03:00:31Z",
-          "game": "Valheim",
-          "source": "vod",
-          "started_at": "2026-11-27T19:02:51Z",
-          "stream_id": "319582786022",
-          "title": "Ну штось там паробім від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2942475274",
-            "seen_at": "2026-11-28T03:02:17Z",
-            "url": "https://www.twitch.tv/videos/2942475274"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 452,
-        "ended_at": "2026-12-21T02:18:21Z",
+        "duration_min": 577,
+        "ended_at": "2026-12-22T04:00:27Z",
         "game": "Path of Exile 2",
         "source": "vod",
-        "started_at": "2026-12-20T18:46:21Z",
-        "stream_id": "319695639143",
-        "title": "Не пакуты від Іринка подруга",
+        "started_at": "2026-12-21T18:23:47Z",
+        "stream_id": "319892378982",
+        "title": "З маланкай па жыццю від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2964233683",
-          "seen_at": "2026-12-21T02:20:02Z",
-          "url": "https://www.twitch.tv/videos/2964233683"
+          "id": "2965106560",
+          "seen_at": "2026-12-22T04:02:01Z",
+          "url": "https://www.twitch.tv/videos/2965106560"
         }
       },
       "live": {
-        "game": "Path of Exile 2",
-        "since": "2026-12-21T18:23:47Z",
-        "stream_id": "319892378982",
-        "title": "З маланкай па жыццю від Іринка подруга",
-        "viewers": 36
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-22T03:50:43Z"
+  "updated_at": "2026-12-22T04:01:59Z"
 }
