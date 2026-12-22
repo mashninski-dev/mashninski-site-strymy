@@ -988,20 +988,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Hollow Knight: Silksong",
-            "sec": 3806
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1967,1839,0,0,0],
-        "last_seen_at": "2026-12-22T17:30:39Z",
-        "started_at": "2026-12-22T16:27:13Z",
-        "stream_id": "319719005799",
-        "viewer_sec": 9675,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1038,8 +1025,8 @@
               "minutes": 679
             },
             "Hollow Knight: Silksong": {
-              "launches": 1,
-              "minutes": 30
+              "launches": 2,
+              "minutes": 99
             },
             "Resident Evil Code: Veronica X HD": {
               "launches": 4,
@@ -1050,13 +1037,26 @@
               "minutes": 316
             }
           },
-          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,165,231,244,218,189,180],
-          "launches": 13,
-          "minutes": 1532,
-          "viewer_minutes": 7194
+          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,165,264,280,218,189,180],
+          "launches": 14,
+          "minutes": 1601,
+          "viewer_minutes": 7381
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Hollow Knight: Silksong",
+              "minutes": 69
+            }
+          ],
+          "ended_at": "2026-12-22T17:35:45Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,36,0,0,0],
+          "started_at": "2026-12-22T16:27:13Z",
+          "viewer_minutes": 187,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -4615,14 +4615,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 147681
+            "sec": 148109
           }
         ],
-        "hours_sec": [3600,3600,3600,5442,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,5439,3600,3600,3600],
-        "last_seen_at": "2026-12-22T17:30:39Z",
+        "hours_sec": [3600,3600,3600,5442,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,5867,3600,3600,3600],
+        "last_seen_at": "2026-12-22T17:37:47Z",
         "started_at": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
-        "viewer_sec": 209267,
+        "viewer_sec": 209695,
         "viewers": 1
       },
       "monthly": {
@@ -7096,15 +7096,15 @@
         "categories": [
           {
             "game": "Gang of Frogs",
-            "sec": 4412
+            "sec": 4840
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2573,1839,0,0,0],
-        "last_seen_at": "2026-12-22T17:30:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2573,2267,0,0,0],
+        "last_seen_at": "2026-12-22T17:37:47Z",
         "started_at": "2026-12-22T16:17:07Z",
         "stream_id": "317538638422",
-        "viewer_sec": 39846,
-        "viewers": 10
+        "viewer_sec": 43912,
+        "viewers": 9
       },
       "monthly": {
         "2026-11": {
@@ -7895,6 +7895,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T17:30:39Z",
+  "updated_at": "2026-12-22T17:37:47Z",
   "viewers_since": "2026-11-02"
 }
