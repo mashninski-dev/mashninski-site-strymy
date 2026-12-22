@@ -259,20 +259,7 @@
           "2026-12-01": 1312
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Regreening",
-            "sec": 12788
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2551,3600,3600,3037,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-22T12:50:37Z",
-        "started_at": "2026-12-22T09:17:29Z",
-        "stream_id": "317536040790",
-        "viewer_sec": 223247,
-        "viewers": 19
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -368,18 +355,35 @@
               "launches": 1,
               "minutes": 229
             },
+            "The Regreening": {
+              "launches": 1,
+              "minutes": 216
+            },
             "Yooka-Laylee and the Impossible Lair": {
               "launches": 1,
               "minutes": 208
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,551,830,780,640,32,0,0,0,0,0,0,0],
-          "launches": 14,
-          "minutes": 2835,
-          "viewer_minutes": 45611
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,594,890,840,694,32,0,0,0,0,0,0,0],
+          "launches": 15,
+          "minutes": 3051,
+          "viewer_minutes": 49394
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Regreening",
+              "minutes": 216
+            }
+          ],
+          "ended_at": "2026-12-22T12:53:55Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,43,60,60,54,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-22T09:17:29Z",
+          "viewer_minutes": 3783,
+          "viewers_last": 19
+        },
         {
           "categories": [
             {
@@ -4633,14 +4637,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 130879
+            "sec": 131178
           }
         ],
-        "hours_sec": [3600,3600,3600,5442,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6637,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-22T12:50:37Z",
+        "hours_sec": [3600,3600,3600,5442,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6936,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-22T12:55:36Z",
         "started_at": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
-        "viewer_sec": 151310,
+        "viewer_sec": 151609,
         "viewers": 1
       },
       "monthly": {
@@ -4940,15 +4944,15 @@
         "categories": [
           {
             "game": "Syberia: Remastered",
-            "sec": 6859
+            "sec": 7158
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,222,3600,3037,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-22T12:50:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,222,3600,3336,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-22T12:55:36Z",
         "started_at": "2026-12-22T10:56:18Z",
         "stream_id": "319899652070",
-        "viewer_sec": 156251,
-        "viewers": 27
+        "viewer_sec": 164922,
+        "viewers": 31
       },
       "monthly": {
         "2026-11": {
@@ -7896,6 +7900,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T12:50:37Z",
+  "updated_at": "2026-12-22T12:55:36Z",
   "viewers_since": "2026-11-02"
 }

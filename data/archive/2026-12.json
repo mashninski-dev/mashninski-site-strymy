@@ -167,6 +167,10 @@
           "launches": 1,
           "minutes": 229
         },
+        "The Regreening": {
+          "launches": 1,
+          "minutes": 216
+        },
         "Yooka-Laylee and the Impossible Lair": {
           "launches": 1,
           "minutes": 208
@@ -175,9 +179,9 @@
       "display_name": "AngryRalef",
       "followers_end": null,
       "followers_start": 1312,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,551,830,780,640,32,0,0,0,0,0,0,0],
-      "launches": 14,
-      "minutes": 2835,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,594,890,840,694,32,0,0,0,0,0,0,0],
+      "launches": 15,
+      "minutes": 3051,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T12:51:14Z",
       "sessions": [
@@ -264,9 +268,15 @@
           "ended_at": "2026-12-21T12:55:08Z",
           "started_at": "2026-12-21T09:14:30Z",
           "viewer_minutes": 3465
+        },
+        {
+          "duration_min": 216,
+          "ended_at": "2026-12-22T12:53:55Z",
+          "started_at": "2026-12-22T09:17:29Z",
+          "viewer_minutes": 3783
         }
       ],
-      "viewer_minutes": 45611
+      "viewer_minutes": 49394
     },
     "annigilatormg42": {
       "added_at": "2026-09-11",
@@ -2466,5 +2476,5 @@
       "viewer_minutes": 1278
     }
   },
-  "updated_at": "2026-12-22T11:59:00Z"
+  "updated_at": "2026-12-22T12:55:36Z"
 }
