@@ -654,11 +654,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Warhammer 40,000: Space Marine",
+        "since": "2026-12-22T18:40:44Z",
+        "stream_id": "319857088101",
+        "title": "Ня ведаю што будзе, але спрабуем сабе ў ролі сапраўднага КосмаДэсантніка)",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -3247,7 +3247,7 @@
         "since": "2026-12-22T18:00:05Z",
         "stream_id": "317596185940",
         "title": "[BLR] Індзі аўторак. Амніжа ðе банкер",
-        "viewers": 6
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -5942,7 +5942,7 @@
         "since": "2026-12-22T16:17:07Z",
         "stream_id": "317538638422",
         "title": "🔥ЗАБОЙЦА HELLDIVERS 2 - GANG of FROGS 🥰@watafakablr",
-        "viewers": 11
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-22T18:40:32Z"
+  "updated_at": "2026-12-22T18:41:16Z"
 }
