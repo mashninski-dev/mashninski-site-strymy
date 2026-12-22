@@ -670,6 +670,21 @@
       "display_name": "Bel_Asch",
       "history": [
         {
+          "duration_min": 30,
+          "ended_at": "2026-12-22T16:02:19Z",
+          "game": "Hollow Knight: Silksong",
+          "source": "vod",
+          "started_at": "2026-12-22T15:32:10Z",
+          "stream_id": "319853991781",
+          "title": "Нават года не прайшло 🌊 | Hollow Knight: Silksong - Sea of Sorrow",
+          "vod": {
+            "gone": false,
+            "id": "2965888001",
+            "seen_at": "2026-12-22T16:04:15Z",
+            "url": "https://www.twitch.tv/videos/2965888001"
+          }
+        },
+        {
           "duration_min": 183,
           "ended_at": "2026-12-18T18:23:18Z",
           "game": "Dragon Age: Inquisition",
@@ -953,44 +968,29 @@
             "seen_at": "2026-11-15T19:19:09Z",
             "url": "https://www.twitch.tv/videos/2929750627"
           }
-        },
-        {
-          "duration_min": 145,
-          "ended_at": "2026-11-12T20:45:09Z",
-          "game": "Dragon Age: Inquisition",
-          "source": "vod",
-          "started_at": "2026-11-12T18:20:36Z",
-          "stream_id": "319184824551",
-          "title": "Спачывай з мірам...  | Dragon Age: Inquisition",
-          "vod": {
-            "gone": false,
-            "id": "2926896678",
-            "seen_at": "2026-11-12T20:46:48Z",
-            "url": "https://www.twitch.tv/videos/2926896678"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 183,
-        "ended_at": "2026-12-18T18:23:18Z",
-        "game": "Dragon Age: Inquisition",
+        "duration_min": 30,
+        "ended_at": "2026-12-22T16:02:19Z",
+        "game": "Hollow Knight: Silksong",
         "source": "vod",
-        "started_at": "2026-12-18T15:19:56Z",
-        "stream_id": "319663946215",
-        "title": "Зіма прыйшла, сыходзім пад зямлю 🪨 | Dragon Age: Inquisition",
+        "started_at": "2026-12-22T15:32:10Z",
+        "stream_id": "319853991781",
+        "title": "Нават года не прайшло 🌊 | Hollow Knight: Silksong - Sea of Sorrow",
         "vod": {
           "gone": false,
-          "id": "2962155027",
-          "seen_at": "2026-12-18T18:24:51Z",
-          "url": "https://www.twitch.tv/videos/2962155027"
+          "id": "2965888001",
+          "seen_at": "2026-12-22T16:04:15Z",
+          "url": "https://www.twitch.tv/videos/2965888001"
         }
       },
       "live": {
-        "game": "Hollow Knight: Silksong",
-        "since": "2026-12-22T15:32:10Z",
-        "stream_id": "319853991781",
-        "title": "Нават года не прайшло 🌊 | Hollow Knight: Silksong - Sea of Sorrow",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -6177,5 +6177,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-22T16:00:51Z"
+  "updated_at": "2026-12-22T16:04:14Z"
 }

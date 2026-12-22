@@ -988,20 +988,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Hollow Knight: Silksong",
-            "sec": 1721
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1670,51,0,0,0,0],
-        "last_seen_at": "2026-12-22T16:00:51Z",
-        "started_at": "2026-12-22T15:32:10Z",
-        "stream_id": "319853991781",
-        "viewer_sec": 6936,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1037,6 +1024,10 @@
               "launches": 7,
               "minutes": 679
             },
+            "Hollow Knight: Silksong": {
+              "launches": 1,
+              "minutes": 30
+            },
             "Resident Evil Code: Veronica X HD": {
               "launches": 4,
               "minutes": 507
@@ -1046,13 +1037,26 @@
               "minutes": 316
             }
           },
-          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,137,229,244,218,189,180],
-          "launches": 12,
-          "minutes": 1502,
-          "viewer_minutes": 7066
+          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,165,231,244,218,189,180],
+          "launches": 13,
+          "minutes": 1532,
+          "viewer_minutes": 7194
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Hollow Knight: Silksong",
+              "minutes": 30
+            }
+          ],
+          "ended_at": "2026-12-22T16:02:19Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,2,0,0,0,0],
+          "started_at": "2026-12-22T15:32:10Z",
+          "viewer_minutes": 128,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -1430,19 +1434,6 @@
           "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,54,60,44,0,0,0,0,0,0,0,0],
           "started_at": "2026-11-28T10:05:31Z",
           "viewer_minutes": 649,
-          "viewers_last": 2
-        },
-        {
-          "categories": [
-            {
-              "game": "7 Days to Die",
-              "minutes": 110
-            }
-          ],
-          "ended_at": "2026-11-21T16:02:22Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,60,2,0,0,0,0],
-          "started_at": "2026-11-21T14:12:19Z",
-          "viewer_minutes": 251,
           "viewers_last": 2
         }
       ]
@@ -4624,14 +4615,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 142293
+            "sec": 142496
           }
         ],
-        "hours_sec": [3600,3600,3600,5442,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,3651,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-22T16:00:51Z",
+        "hours_sec": [3600,3600,3600,5442,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,3854,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-22T16:04:14Z",
         "started_at": "2026-12-21T00:29:18Z",
         "stream_id": "319699783655",
-        "viewer_sec": 197181,
+        "viewer_sec": 197587,
         "viewers": 2
       },
       "monthly": {
@@ -7891,6 +7882,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T16:00:51Z",
+  "updated_at": "2026-12-22T16:04:14Z",
   "viewers_since": "2026-11-02"
 }
