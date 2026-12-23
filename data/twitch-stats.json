@@ -263,15 +263,15 @@
         "categories": [
           {
             "game": "A Plague Tale: Innocence",
-            "sec": 6202
+            "sec": 6803
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2564,3600,38,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T11:00:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2564,3600,639,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-23T11:10:39Z",
         "started_at": "2026-12-23T09:17:16Z",
         "stream_id": "319728218983",
-        "viewer_sec": 76279,
-        "viewers": 26
+        "viewer_sec": 90102,
+        "viewers": 20
       },
       "monthly": {
         "2026-11": {
@@ -2456,8 +2456,8 @@
     },
     "kurisu_illusia": {
       "followers": {
-        "changed_at": "2026-12-23T10:50:45Z",
-        "count": 999,
+        "changed_at": "2026-12-23T11:10:39Z",
+        "count": 998,
         "daily": {
           "2026-11-23": 998,
           "2026-11-24": 998,
@@ -4714,14 +4714,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 37868
+            "sec": 38469
           }
         ],
-        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,38,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T11:00:38Z",
+        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,639,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-23T11:10:39Z",
         "started_at": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
-        "viewer_sec": 37486,
+        "viewer_sec": 38087,
         "viewers": 1
       },
       "monthly": {
@@ -5021,15 +5021,15 @@
         "categories": [
           {
             "game": "Batman: Arkham Asylum",
-            "sec": 210
+            "sec": 811
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,172,38,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T11:00:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,172,639,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-23T11:10:39Z",
         "started_at": "2026-12-23T10:57:08Z",
         "stream_id": "319728992743",
-        "viewer_sec": 490,
-        "viewers": 9
+        "viewer_sec": 10106,
+        "viewers": 23
       },
       "monthly": {
         "2026-11": {
@@ -7955,23 +7955,10 @@
           "started_at": "2026-11-22T11:45:03Z",
           "viewer_minutes": 38,
           "viewers_last": 1
-        },
-        {
-          "categories": [
-            {
-              "game": "Escape from Tarkov",
-              "minutes": 26
-            }
-          ],
-          "ended_at": "2026-11-22T11:00:49Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,25,1,0,0,0,0,0,0,0,0,0],
-          "started_at": "2026-11-22T10:35:12Z",
-          "viewer_minutes": 23,
-          "viewers_last": 1
         }
       ]
     }
   },
-  "updated_at": "2026-12-23T11:00:38Z",
+  "updated_at": "2026-12-23T11:10:39Z",
   "viewers_since": "2026-11-02"
 }
