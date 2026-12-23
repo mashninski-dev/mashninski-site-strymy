@@ -1397,9 +1397,17 @@
     "mx_oda": {
       "added_at": "2026-09-11",
       "categories": {
+        "Board Games": {
+          "launches": 1,
+          "minutes": 127
+        },
         "DragonSword: Awakening": {
           "launches": 1,
           "minutes": 170
+        },
+        "Monster Prom 2: Monster Camp": {
+          "launches": 1,
+          "minutes": 143
         },
         "Silver Palace": {
           "launches": 2,
@@ -1413,9 +1421,9 @@
       "display_name": "mx_oda",
       "followers_end": null,
       "followers_start": 165,
-      "hours": [240,167,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62,210,240],
-      "launches": 4,
-      "minutes": 973,
+      "hours": [240,167,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,60,60,122,227,240],
+      "launches": 5,
+      "minutes": 1243,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-25T18:39:09Z",
       "sessions": [
@@ -1442,9 +1450,15 @@
           "ended_at": "2026-12-22T23:15:31Z",
           "started_at": "2026-12-22T18:53:43Z",
           "viewer_minutes": 757
+        },
+        {
+          "duration_min": 270,
+          "ended_at": "2026-12-23T19:17:21Z",
+          "started_at": "2026-12-23T14:47:17Z",
+          "viewer_minutes": 1657
         }
       ],
-      "viewer_minutes": 3516
+      "viewer_minutes": 5173
     },
     "nine_ravens_cemetery": {
       "added_at": "2026-09-11",
@@ -2604,5 +2618,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-23T16:32:22Z"
+  "updated_at": "2026-12-23T19:17:21Z"
 }

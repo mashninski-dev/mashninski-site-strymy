@@ -3373,15 +3373,15 @@
         "categories": [
           {
             "game": "Hollow Knight: Silksong",
-            "sec": 3997
+            "sec": 4392
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3351,646,0],
-        "last_seen_at": "2026-12-23T19:10:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3351,1041,0],
+        "last_seen_at": "2026-12-23T19:17:21Z",
         "started_at": "2026-12-23T18:04:09Z",
         "stream_id": "319734133735",
-        "viewer_sec": 8181,
-        "viewers": 6
+        "viewer_sec": 10353,
+        "viewers": 5
       },
       "monthly": {
         "2026-11": {
@@ -4028,24 +4028,7 @@
           "2026-12-01": 165
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Monster Prom 2: Monster Camp",
-            "sec": 8600
-          },
-          {
-            "game": "Board Games",
-            "sec": 7209
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,763,3600,3600,3600,3600,646,0],
-        "last_seen_at": "2026-12-23T19:10:46Z",
-        "started_at": "2026-12-23T14:47:17Z",
-        "stream_id": "316514170218",
-        "viewer_sec": 97059,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4073,9 +4056,17 @@
         },
         "2026-12": {
           "categories": {
+            "Board Games": {
+              "launches": 1,
+              "minutes": 127
+            },
             "DragonSword: Awakening": {
               "launches": 1,
               "minutes": 170
+            },
+            "Monster Prom 2: Monster Camp": {
+              "launches": 1,
+              "minutes": 143
             },
             "Silver Palace": {
               "launches": 2,
@@ -4086,13 +4077,30 @@
               "minutes": 262
             }
           },
-          "hours": [240,167,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62,210,240],
-          "launches": 4,
-          "minutes": 973,
-          "viewer_minutes": 3516
+          "hours": [240,167,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,60,60,122,227,240],
+          "launches": 5,
+          "minutes": 1243,
+          "viewer_minutes": 5173
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Monster Prom 2: Monster Camp",
+              "minutes": 143
+            },
+            {
+              "game": "Board Games",
+              "minutes": 127
+            }
+          ],
+          "ended_at": "2026-12-23T19:17:21Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,60,60,60,17,0],
+          "started_at": "2026-12-23T14:47:17Z",
+          "viewer_minutes": 1657,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -4215,15 +4223,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 639
+            "sec": 1034
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,639,0],
-        "last_seen_at": "2026-12-23T19:10:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1034,0],
+        "last_seen_at": "2026-12-23T19:17:21Z",
         "started_at": "2026-12-23T19:00:07Z",
         "stream_id": "317511204437",
-        "viewer_sec": 2360,
-        "viewers": 8
+        "viewer_sec": 5915,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -4744,15 +4752,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 67276
+            "sec": 67671
           }
         ],
-        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,646,0],
-        "last_seen_at": "2026-12-23T19:10:46Z",
+        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1041,0],
+        "last_seen_at": "2026-12-23T19:17:21Z",
         "started_at": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
-        "viewer_sec": 105419,
-        "viewers": 2
+        "viewer_sec": 106011,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -5501,15 +5509,15 @@
         "categories": [
           {
             "game": "Counter-Strike",
-            "sec": 760
+            "sec": 1155
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,114,646,0],
-        "last_seen_at": "2026-12-23T19:10:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,114,1041,0],
+        "last_seen_at": "2026-12-23T19:17:21Z",
         "started_at": "2026-12-23T18:58:06Z",
         "stream_id": "319872277861",
-        "viewer_sec": 1337,
-        "viewers": 2
+        "viewer_sec": 2719,
+        "viewers": 5
       },
       "monthly": {
         "2026-11": {
@@ -7971,6 +7979,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-23T19:10:46Z",
+  "updated_at": "2026-12-23T19:17:21Z",
   "viewers_since": "2026-11-02"
 }

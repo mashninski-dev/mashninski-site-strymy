@@ -3247,7 +3247,7 @@
         "since": "2026-12-23T18:04:09Z",
         "stream_id": "319734133735",
         "title": "[BLR] Сілксонг. Мора Смутку. Паюем на рыбу.",
-        "viewers": 6
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3360,6 +3360,16 @@
       "description": "👋Вітаем, мае ўпірчыкі. Запрашаем да свайго небінарнага слёпа.",
       "display_name": "mx_oda",
       "history": [
+        {
+          "duration_min": 270,
+          "ended_at": "2026-12-23T19:17:21Z",
+          "game": "Board Games",
+          "source": "observed",
+          "started_at": "2026-12-23T14:47:17Z",
+          "stream_id": "316514170218",
+          "title": "Калядны марафон | Дзень 2",
+          "vod": null
+        },
         {
           "duration_min": 262,
           "ended_at": "2026-12-22T23:15:31Z",
@@ -3512,26 +3522,21 @@
         }
       ],
       "last_stream": {
-        "duration_min": 262,
-        "ended_at": "2026-12-22T23:15:31Z",
-        "game": "Sun Haven",
-        "source": "vod",
-        "started_at": "2026-12-22T18:53:43Z",
-        "stream_id": "316510495210",
-        "title": "Калядны марафон | Дзень 1",
-        "vod": {
-          "gone": false,
-          "id": "2966046987",
-          "seen_at": "2026-12-22T23:20:48Z",
-          "url": "https://www.twitch.tv/videos/2966046987"
-        }
-      },
-      "live": {
+        "duration_min": 270,
+        "ended_at": "2026-12-23T19:17:21Z",
         "game": "Board Games",
-        "since": "2026-12-23T14:47:17Z",
+        "source": "observed",
+        "started_at": "2026-12-23T14:47:17Z",
         "stream_id": "316514170218",
         "title": "Калядны марафон | Дзень 2",
-        "viewers": 6
+        "vod": null
+      },
+      "live": {
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/053d6304-575f-448b-96c8-eb55a9bfd99d-profile_image-300x300.png",
@@ -3863,7 +3868,7 @@
         "since": "2026-12-23T19:00:07Z",
         "stream_id": "317511204437",
         "title": "Галава-мыш",
-        "viewers": 8
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4090,7 +4095,7 @@
         "since": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 2
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -4754,7 +4759,7 @@
         "since": "2026-12-23T18:58:06Z",
         "stream_id": "319872277861",
         "title": "Лапкі на месцы від Іринка подруга",
-        "viewers": 2
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6197,5 +6202,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-23T19:10:46Z"
+  "updated_at": "2026-12-23T19:17:21Z"
 }
