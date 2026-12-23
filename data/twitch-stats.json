@@ -4688,14 +4688,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 24669
+            "sec": 25269
           }
         ],
-        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,1239,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T07:20:39Z",
+        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,1839,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-23T07:30:39Z",
         "started_at": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
-        "viewer_sec": 24287,
+        "viewer_sec": 24887,
         "viewers": 1
       },
       "monthly": {
@@ -7955,23 +7955,10 @@
           "started_at": "2026-11-22T07:29:25Z",
           "viewer_minutes": 145,
           "viewers_last": 1
-        },
-        {
-          "categories": [
-            {
-              "game": "Escape from Tarkov",
-              "minutes": 25
-            }
-          ],
-          "ended_at": "2026-11-22T07:29:25Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,25,0,0,0,0,0,0,0,0,0,0,0,0,0],
-          "started_at": "2026-11-22T07:04:45Z",
-          "viewer_minutes": 21,
-          "viewers_last": 1
         }
       ]
     }
   },
-  "updated_at": "2026-12-23T07:20:39Z",
+  "updated_at": "2026-12-23T07:30:39Z",
   "viewers_since": "2026-11-02"
 }
