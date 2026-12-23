@@ -263,15 +263,15 @@
         "categories": [
           {
             "game": "A Plague Tale: Innocence",
-            "sec": 802
+            "sec": 1401
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,802,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T09:30:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,1401,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-23T09:40:37Z",
         "started_at": "2026-12-23T09:17:16Z",
         "stream_id": "319728218983",
-        "viewer_sec": 3457,
-        "viewers": 9
+        "viewer_sec": 8249,
+        "viewers": 7
       },
       "monthly": {
         "2026-11": {
@@ -1541,14 +1541,14 @@
         "categories": [
           {
             "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "sec": 5494
+            "sec": 6093
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,56,3600,1838,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T09:30:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,56,3600,2437,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-23T09:40:37Z",
         "started_at": "2026-12-23T07:59:04Z",
         "stream_id": "319911287142",
-        "viewer_sec": 42874,
+        "viewer_sec": 48864,
         "viewers": 10
       },
       "monthly": {
@@ -4714,14 +4714,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 32468
+            "sec": 33067
           }
         ],
-        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,1838,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T09:30:38Z",
+        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,2437,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-23T09:40:37Z",
         "started_at": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
-        "viewer_sec": 32086,
+        "viewer_sec": 32685,
         "viewers": 1
       },
       "monthly": {
@@ -7955,23 +7955,10 @@
           "started_at": "2026-11-22T10:35:12Z",
           "viewer_minutes": 23,
           "viewers_last": 1
-        },
-        {
-          "categories": [
-            {
-              "game": "Escape from Tarkov",
-              "minutes": 125
-            }
-          ],
-          "ended_at": "2026-11-22T09:34:16Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,31,60,34,0,0,0,0,0,0,0,0,0,0,0],
-          "started_at": "2026-11-22T07:29:25Z",
-          "viewer_minutes": 145,
-          "viewers_last": 1
         }
       ]
     }
   },
-  "updated_at": "2026-12-23T09:30:38Z",
+  "updated_at": "2026-12-23T09:40:37Z",
   "viewers_since": "2026-11-02"
 }
