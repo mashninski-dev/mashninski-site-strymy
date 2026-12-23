@@ -1200,8 +1200,8 @@
           "minutes": 267
         },
         "Hollow Knight: Silksong": {
-          "launches": 3,
-          "minutes": 544
+          "launches": 4,
+          "minutes": 734
         },
         "Human: Fall Flat": {
           "launches": 1,
@@ -1251,9 +1251,9 @@
       "display_name": "Mihas_Gareza",
       "followers_end": null,
       "followers_start": 206,
-      "hours": [264,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,26,800,1008,807],
-      "launches": 18,
-      "minutes": 3178,
+      "hours": [278,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,26,856,1068,867],
+      "launches": 19,
+      "minutes": 3368,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:22:17Z",
       "sessions": [
@@ -1364,9 +1364,15 @@
           "ended_at": "2026-12-22T21:01:41Z",
           "started_at": "2026-12-22T18:00:05Z",
           "viewer_minutes": 1173
+        },
+        {
+          "duration_min": 190,
+          "ended_at": "2026-12-23T21:14:28Z",
+          "started_at": "2026-12-23T18:04:09Z",
+          "viewer_minutes": 784
         }
       ],
-      "viewer_minutes": 14389
+      "viewer_minutes": 15173
     },
     "ms_bahiema": {
       "added_at": "2026-09-11",
@@ -2618,5 +2624,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-23T19:17:21Z"
+  "updated_at": "2026-12-23T21:16:03Z"
 }

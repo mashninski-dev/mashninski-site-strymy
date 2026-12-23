@@ -2439,7 +2439,7 @@
         "since": "2026-12-23T20:53:45Z",
         "stream_id": "317511963605",
         "title": "Cёння чылім на BOTTLEpass у BOTTLEfield",
-        "viewers": 4
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -2927,6 +2927,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 190,
+          "ended_at": "2026-12-23T21:14:28Z",
+          "game": "Hollow Knight: Silksong",
+          "source": "vod",
+          "started_at": "2026-12-23T18:04:09Z",
+          "stream_id": "319734133735",
+          "title": "[BLR] Сілксонг. Мора Смутку. Паюем на рыбу.",
+          "vod": {
+            "gone": false,
+            "id": "2966930075",
+            "seen_at": "2026-12-23T21:16:04Z",
+            "url": "https://www.twitch.tv/videos/2966930075"
+          }
+        },
+        {
           "duration_min": 182,
           "ended_at": "2026-12-22T21:01:41Z",
           "game": "Amnesia: The Bunker",
@@ -3210,44 +3225,29 @@
             "seen_at": "2026-11-30T21:22:55Z",
             "url": "https://www.twitch.tv/videos/2945371869"
           }
-        },
-        {
-          "duration_min": 127,
-          "ended_at": "2026-11-29T20:02:31Z",
-          "game": "Clive Barker's Hellraiser: Revival",
-          "source": "vod",
-          "started_at": "2026-11-29T17:55:56Z",
-          "stream_id": "319545819109",
-          "title": "[BLR] Нядзельны трыял. Хэлрайзер. 2 гадзіны",
-          "vod": {
-            "gone": false,
-            "id": "2944501022",
-            "seen_at": "2026-11-29T20:04:20Z",
-            "url": "https://www.twitch.tv/videos/2944501022"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 182,
-        "ended_at": "2026-12-22T21:01:41Z",
-        "game": "Amnesia: The Bunker",
+        "duration_min": 190,
+        "ended_at": "2026-12-23T21:14:28Z",
+        "game": "Hollow Knight: Silksong",
         "source": "vod",
-        "started_at": "2026-12-22T18:00:05Z",
-        "stream_id": "317596185940",
-        "title": "[BLR] Індзі аўторак. Амніжа ðе банкер",
+        "started_at": "2026-12-23T18:04:09Z",
+        "stream_id": "319734133735",
+        "title": "[BLR] Сілксонг. Мора Смутку. Паюем на рыбу.",
         "vod": {
           "gone": false,
-          "id": "2966001627",
-          "seen_at": "2026-12-22T21:04:07Z",
-          "url": "https://www.twitch.tv/videos/2966001627"
+          "id": "2966930075",
+          "seen_at": "2026-12-23T21:16:04Z",
+          "url": "https://www.twitch.tv/videos/2966930075"
         }
       },
       "live": {
-        "game": "Hollow Knight: Silksong",
-        "since": "2026-12-23T18:04:09Z",
-        "stream_id": "319734133735",
-        "title": "[BLR] Сілксонг. Мора Смутку. Паюем на рыбу.",
-        "viewers": 6
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -5672,7 +5672,7 @@
         "since": "2026-12-23T19:34:24Z",
         "stream_id": "319735906663",
         "title": "Наступ ◉ Hollow Knight Silksong Sea of Sorrow",
-        "viewers": 2
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -6202,5 +6202,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-23T21:10:41Z"
+  "updated_at": "2026-12-23T21:16:03Z"
 }
