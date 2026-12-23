@@ -4019,14 +4019,14 @@
         "categories": [
           {
             "game": "Monster Prom 2: Monster Camp",
-            "sec": 6209
+            "sec": 6305
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,763,3600,1846,0,0,0,0],
-        "last_seen_at": "2026-12-23T16:30:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,763,3600,1942,0,0,0,0],
+        "last_seen_at": "2026-12-23T16:32:22Z",
         "started_at": "2026-12-23T14:47:17Z",
         "stream_id": "316514170218",
-        "viewer_sec": 21025,
+        "viewer_sec": 21409,
         "viewers": 4
       },
       "monthly": {
@@ -4714,14 +4714,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 57676
+            "sec": 57772
           }
         ],
-        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1846,0,0,0,0],
-        "last_seen_at": "2026-12-23T16:30:46Z",
+        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1942,0,0,0,0],
+        "last_seen_at": "2026-12-23T16:32:22Z",
         "started_at": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
-        "viewer_sec": 93869,
+        "viewer_sec": 94157,
         "viewers": 3
       },
       "monthly": {
@@ -7607,20 +7607,7 @@
           "2026-12-01": 14
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Forever Winter",
-            "sec": 3102
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1256,1846,0,0,0,0],
-        "last_seen_at": "2026-12-23T16:30:46Z",
-        "started_at": "2026-12-23T15:39:04Z",
-        "stream_id": "319868976485",
-        "viewer_sec": 2704,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7639,15 +7626,32 @@
             "Escape from Tarkov": {
               "launches": 14,
               "minutes": 1418
+            },
+            "The Forever Winter": {
+              "launches": 1,
+              "minutes": 53
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,117,442,603,258,0],
-          "launches": 14,
-          "minutes": 1418,
-          "viewer_minutes": 1278
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,149,442,603,258,0],
+          "launches": 15,
+          "minutes": 1471,
+          "viewer_minutes": 1325
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Forever Winter",
+              "minutes": 53
+            }
+          ],
+          "ended_at": "2026-12-23T16:32:22Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,32,0,0,0,0],
+          "started_at": "2026-12-23T15:39:04Z",
+          "viewer_minutes": 47,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -7950,6 +7954,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-23T16:30:46Z",
+  "updated_at": "2026-12-23T16:32:22Z",
   "viewers_since": "2026-11-02"
 }

@@ -2495,14 +2495,18 @@
         "Escape from Tarkov": {
           "launches": 14,
           "minutes": 1418
+        },
+        "The Forever Winter": {
+          "launches": 1,
+          "minutes": 53
         }
       },
       "display_name": "yozas_gubka",
       "followers_end": null,
       "followers_start": 14,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,117,442,603,258,0],
-      "launches": 14,
-      "minutes": 1418,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,149,442,603,258,0],
+      "launches": 15,
+      "minutes": 1471,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T18:50:57Z",
       "sessions": [
@@ -2589,10 +2593,16 @@
           "ended_at": "2026-12-17T19:05:55Z",
           "started_at": "2026-12-17T17:50:04Z",
           "viewer_minutes": 69
+        },
+        {
+          "duration_min": 53,
+          "ended_at": "2026-12-23T16:32:22Z",
+          "started_at": "2026-12-23T15:39:04Z",
+          "viewer_minutes": 47
         }
       ],
-      "viewer_minutes": 1278
+      "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-23T13:16:22Z"
+  "updated_at": "2026-12-23T16:32:22Z"
 }
