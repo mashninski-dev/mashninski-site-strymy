@@ -3876,6 +3876,16 @@
       "history": [
         {
           "duration_min": 2880,
+          "ended_at": "2026-12-23T00:29:30Z",
+          "game": "Just Chatting",
+          "source": "observed",
+          "started_at": "2026-12-21T00:29:18Z",
+          "stream_id": "319699783655",
+          "title": "Беларускі кантэнт — хутка навіны пра праэкт",
+          "vod": null
+        },
+        {
+          "duration_min": 2880,
           "ended_at": "2026-12-21T00:29:18Z",
           "game": "Just Chatting",
           "source": "observed",
@@ -4063,34 +4073,24 @@
           "stream_id": "319346415461",
           "title": "Беларускі кантэнт — хутка навіны пра праэкт",
           "vod": null
-        },
-        {
-          "duration_min": 2880,
-          "ended_at": "2026-11-16T08:19:39Z",
-          "game": "Just Chatting",
-          "source": "observed",
-          "started_at": "2026-11-14T08:19:26Z",
-          "stream_id": "319393375334",
-          "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-          "vod": null
         }
       ],
       "last_stream": {
         "duration_min": 2880,
-        "ended_at": "2026-12-21T00:29:18Z",
+        "ended_at": "2026-12-23T00:29:30Z",
         "game": "Just Chatting",
         "source": "observed",
-        "started_at": "2026-12-19T00:29:08Z",
-        "stream_id": "319671700967",
+        "started_at": "2026-12-21T00:29:18Z",
+        "stream_id": "319699783655",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
         "vod": null
       },
       "live": {
         "game": "Just Chatting",
-        "since": "2026-12-21T00:29:18Z",
-        "stream_id": "319699783655",
+        "since": "2026-12-23T00:29:30Z",
+        "stream_id": "319909188966",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -4754,7 +4754,7 @@
         "since": "2026-12-22T18:48:10Z",
         "stream_id": "317504651989",
         "title": "Каўбоі на месцы? від Іринка подруга",
-        "viewers": 22
+        "viewers": 19
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6197,5 +6197,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-23T00:20:53Z"
+  "updated_at": "2026-12-23T00:30:43Z"
 }
