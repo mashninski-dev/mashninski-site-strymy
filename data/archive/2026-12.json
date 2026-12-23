@@ -546,8 +546,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
-          "launches": 4,
-          "minutes": 743
+          "launches": 5,
+          "minutes": 921
         },
         "Species: Unknown": {
           "launches": 1,
@@ -565,9 +565,9 @@
       "display_name": "DzedMaksim",
       "followers_end": null,
       "followers_start": 257,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,328,616,660,557,23,0,0,0,0,8,60,60,6],
-      "launches": 12,
-      "minutes": 2317,
+      "hours": [0,0,0,0,0,0,0,0,0,0,1,388,676,717,557,23,0,0,0,0,8,60,60,6],
+      "launches": 13,
+      "minutes": 2495,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T12:02:34Z",
       "sessions": [
@@ -642,9 +642,15 @@
           "ended_at": "2026-12-22T11:57:30Z",
           "started_at": "2026-12-22T08:23:28Z",
           "viewer_minutes": 1493
+        },
+        {
+          "duration_min": 178,
+          "ended_at": "2026-12-23T10:56:55Z",
+          "started_at": "2026-12-23T07:59:04Z",
+          "viewer_minutes": 1516
         }
       ],
-      "viewer_minutes": 15455
+      "viewer_minutes": 16971
     },
     "evildive": {
       "added_at": "2026-09-11",
@@ -2568,5 +2574,5 @@
       "viewer_minutes": 1278
     }
   },
-  "updated_at": "2026-12-23T03:16:57Z"
+  "updated_at": "2026-12-23T10:58:26Z"
 }
