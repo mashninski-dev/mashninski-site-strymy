@@ -4434,6 +4434,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 507,
+          "ended_at": "2026-12-23T03:15:20Z",
+          "game": "Red Dead Redemption II",
+          "source": "vod",
+          "started_at": "2026-12-22T18:48:10Z",
+          "stream_id": "317504651989",
+          "title": "Каўбоі на месцы? від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2966042173",
+            "seen_at": "2026-12-23T03:16:58Z",
+            "url": "https://www.twitch.tv/videos/2966042173"
+          }
+        },
+        {
           "duration_min": 577,
           "ended_at": "2026-12-22T04:00:27Z",
           "game": "Path of Exile 2",
@@ -4717,44 +4732,29 @@
             "seen_at": "2026-11-30T04:35:35Z",
             "url": "https://www.twitch.tv/videos/2944604911"
           }
-        },
-        {
-          "duration_min": 472,
-          "ended_at": "2026-11-29T03:27:46Z",
-          "game": "Legend of Grimrock",
-          "source": "vod",
-          "started_at": "2026-11-28T19:35:26Z",
-          "stream_id": "319597800294",
-          "title": "Накіроўваемся ў сутарэнні від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2943557065",
-            "seen_at": "2026-11-29T03:29:24Z",
-            "url": "https://www.twitch.tv/videos/2943557065"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 577,
-        "ended_at": "2026-12-22T04:00:27Z",
-        "game": "Path of Exile 2",
+        "duration_min": 507,
+        "ended_at": "2026-12-23T03:15:20Z",
+        "game": "Red Dead Redemption II",
         "source": "vod",
-        "started_at": "2026-12-21T18:23:47Z",
-        "stream_id": "319892378982",
-        "title": "З маланкай па жыццю від Іринка подруга",
+        "started_at": "2026-12-22T18:48:10Z",
+        "stream_id": "317504651989",
+        "title": "Каўбоі на месцы? від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2965106560",
-          "seen_at": "2026-12-22T04:02:01Z",
-          "url": "https://www.twitch.tv/videos/2965106560"
+          "id": "2966042173",
+          "seen_at": "2026-12-23T03:16:58Z",
+          "url": "https://www.twitch.tv/videos/2966042173"
         }
       },
       "live": {
-        "game": "Red Dead Redemption II",
-        "since": "2026-12-22T18:48:10Z",
-        "stream_id": "317504651989",
-        "title": "Каўбоі на месцы? від Іринка подруга",
-        "viewers": 13
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6197,5 +6197,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-23T03:10:48Z"
+  "updated_at": "2026-12-23T03:16:57Z"
 }
