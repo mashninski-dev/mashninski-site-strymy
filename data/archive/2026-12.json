@@ -1699,6 +1699,10 @@
     "rudzi_belarus": {
       "added_at": "2026-09-11",
       "categories": {
+        "Batman: Arkham Asylum": {
+          "launches": 1,
+          "minutes": 127
+        },
         "Crisol: Theater of Idols": {
           "launches": 7,
           "minutes": 701
@@ -1731,9 +1735,9 @@
       "display_name": "Rudzi_Belarus",
       "followers_end": null,
       "followers_start": 955,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,146,702,643,140,0,0,0,0,0,0,0],
-      "launches": 20,
-      "minutes": 1656,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,149,762,703,144,0,0,0,0,0,0,0],
+      "launches": 21,
+      "minutes": 1783,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T13:10:53Z",
       "sessions": [
@@ -1856,9 +1860,15 @@
           "ended_at": "2026-12-22T13:06:49Z",
           "started_at": "2026-12-22T10:56:18Z",
           "viewer_minutes": 3192
+        },
+        {
+          "duration_min": 127,
+          "ended_at": "2026-12-23T13:04:12Z",
+          "started_at": "2026-12-23T10:57:08Z",
+          "viewer_minutes": 3728
         }
       ],
-      "viewer_minutes": 41294
+      "viewer_minutes": 45022
     },
     "shagrael_by": {
       "added_at": "2026-09-11",
@@ -2574,5 +2584,5 @@
       "viewer_minutes": 1278
     }
   },
-  "updated_at": "2026-12-23T10:58:26Z"
+  "updated_at": "2026-12-23T13:05:59Z"
 }

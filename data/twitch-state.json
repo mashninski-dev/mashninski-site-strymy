@@ -326,7 +326,7 @@
         "since": "2026-12-23T09:17:16Z",
         "stream_id": "319728218983",
         "title": "Першыя ўражанні ад A Plague Tale: Innocence",
-        "viewers": 18
+        "viewers": 43
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/db97a564-2201-4789-88e1-703907cdc51d-profile_image-300x300.png",
@@ -4102,6 +4102,21 @@
       "display_name": "Rudzi_Belarus",
       "history": [
         {
+          "duration_min": 127,
+          "ended_at": "2026-12-23T13:04:12Z",
+          "game": "Batman: Arkham Asylum",
+          "source": "vod",
+          "started_at": "2026-12-23T10:57:08Z",
+          "stream_id": "319728992743",
+          "title": "Чалавек-кажан у Навінках! Batman: Arkham Asylum",
+          "vod": {
+            "gone": false,
+            "id": "2966661212",
+            "seen_at": "2026-12-23T13:06:00Z",
+            "url": "https://www.twitch.tv/videos/2966661212"
+          }
+        },
+        {
           "duration_min": 131,
           "ended_at": "2026-12-22T13:06:49Z",
           "game": "Syberia: Remastered",
@@ -4385,44 +4400,29 @@
             "seen_at": "2026-12-02T13:14:49Z",
             "url": "https://www.twitch.tv/videos/2946991380"
           }
-        },
-        {
-          "duration_min": 120,
-          "ended_at": "2026-12-01T13:16:13Z",
-          "game": "GeoGuessr",
-          "source": "vod",
-          "started_at": "2026-12-01T11:16:27Z",
-          "stream_id": "319566288869",
-          "title": "Адгадвае месцы на планеце! GeoGuessr",
-          "vod": {
-            "gone": false,
-            "id": "2946073137",
-            "seen_at": "2026-12-01T13:18:59Z",
-            "url": "https://www.twitch.tv/videos/2946073137"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 131,
-        "ended_at": "2026-12-22T13:06:49Z",
-        "game": "Syberia: Remastered",
+        "duration_min": 127,
+        "ended_at": "2026-12-23T13:04:12Z",
+        "game": "Batman: Arkham Asylum",
         "source": "vod",
-        "started_at": "2026-12-22T10:56:18Z",
-        "stream_id": "319899652070",
-        "title": "Вяртанне легендарнага квэста - рэмайстар Syberia.",
+        "started_at": "2026-12-23T10:57:08Z",
+        "stream_id": "319728992743",
+        "title": "Чалавек-кажан у Навінках! Batman: Arkham Asylum",
         "vod": {
           "gone": false,
-          "id": "2965738082",
-          "seen_at": "2026-12-22T13:08:33Z",
-          "url": "https://www.twitch.tv/videos/2965738082"
+          "id": "2966661212",
+          "seen_at": "2026-12-23T13:06:00Z",
+          "url": "https://www.twitch.tv/videos/2966661212"
         }
       },
       "live": {
-        "game": "Batman: Arkham Asylum",
-        "since": "2026-12-23T10:57:08Z",
-        "stream_id": "319728992743",
-        "title": "Чалавек-кажан у Навінках! Batman: Arkham Asylum",
-        "viewers": 38
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6197,5 +6197,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-23T13:00:35Z"
+  "updated_at": "2026-12-23T13:05:59Z"
 }

@@ -263,15 +263,15 @@
         "categories": [
           {
             "game": "A Plague Tale: Innocence",
-            "sec": 13399
+            "sec": 13723
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2564,3600,3600,3600,35,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T13:00:35Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2564,3600,3600,3600,359,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-23T13:05:59Z",
         "started_at": "2026-12-23T09:17:16Z",
         "stream_id": "319728218983",
-        "viewer_sec": 213017,
-        "viewers": 18
+        "viewer_sec": 222899,
+        "viewers": 43
       },
       "monthly": {
         "2026-11": {
@@ -4714,14 +4714,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 45065
+            "sec": 45389
           }
         ],
-        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,35,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T13:00:35Z",
+        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,359,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-23T13:05:59Z",
         "started_at": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
-        "viewer_sec": 44683,
+        "viewer_sec": 45007,
         "viewers": 1
       },
       "monthly": {
@@ -5017,20 +5017,7 @@
           "2026-12-01": 955
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Batman: Arkham Asylum",
-            "sec": 7407
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,172,3600,3600,35,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T13:00:35Z",
-        "started_at": "2026-12-23T10:57:08Z",
-        "stream_id": "319728992743",
-        "viewer_sec": 215418,
-        "viewers": 38
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5062,6 +5049,10 @@
         },
         "2026-12": {
           "categories": {
+            "Batman: Arkham Asylum": {
+              "launches": 1,
+              "minutes": 127
+            },
             "Crisol: Theater of Idols": {
               "launches": 7,
               "minutes": 701
@@ -5091,13 +5082,26 @@
               "minutes": 131
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,146,702,643,140,0,0,0,0,0,0,0],
-          "launches": 20,
-          "minutes": 1656,
-          "viewer_minutes": 41294
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,149,762,703,144,0,0,0,0,0,0,0],
+          "launches": 21,
+          "minutes": 1783,
+          "viewer_minutes": 45022
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Batman: Arkham Asylum",
+              "minutes": 127
+            }
+          ],
+          "ended_at": "2026-12-23T13:04:12Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,3,60,60,4,0,0,0,0,0,0,0],
+          "started_at": "2026-12-23T10:57:08Z",
+          "viewer_minutes": 3728,
+          "viewers_last": 38
+        },
         {
           "categories": [
             {
@@ -7946,6 +7950,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-23T13:00:35Z",
+  "updated_at": "2026-12-23T13:05:59Z",
   "viewers_since": "2026-11-02"
 }
