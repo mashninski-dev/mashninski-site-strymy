@@ -2119,6 +2119,21 @@
       "display_name": "lepus81",
       "history": [
         {
+          "duration_min": 180,
+          "ended_at": "2026-12-23T23:53:25Z",
+          "game": "Games + Demos",
+          "source": "vod",
+          "started_at": "2026-12-23T20:53:45Z",
+          "stream_id": "317511963605",
+          "title": "ПІЛІПКА. Хто б гэта ня быў",
+          "vod": {
+            "gone": false,
+            "id": "2967075339",
+            "seen_at": "2026-12-23T23:55:11Z",
+            "url": "https://www.twitch.tv/videos/2967075339"
+          }
+        },
+        {
           "duration_min": 200,
           "ended_at": "2026-12-22T22:08:56Z",
           "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
@@ -2402,44 +2417,29 @@
             "seen_at": "2026-10-29T15:35:00Z",
             "url": "https://www.twitch.tv/videos/2913899584"
           }
-        },
-        {
-          "duration_min": 182,
-          "ended_at": "2026-10-28T18:17:05Z",
-          "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-          "source": "vod",
-          "started_at": "2026-10-28T15:15:05Z",
-          "stream_id": "317197581908",
-          "title": "\"У Зоне ўвогуле прамы шлях не самы… кароткі. Чым ён даўжэйшы — тым ён бяспечнейшы\" (с)",
-          "vod": {
-            "gone": false,
-            "id": "2913097302",
-            "seen_at": "2026-10-28T18:18:45Z",
-            "url": "https://www.twitch.tv/videos/2913097302"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 200,
-        "ended_at": "2026-12-22T22:08:56Z",
-        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+        "duration_min": 180,
+        "ended_at": "2026-12-23T23:53:25Z",
+        "game": "Games + Demos",
         "source": "vod",
-        "started_at": "2026-12-22T18:48:26Z",
-        "stream_id": "317596584404",
-        "title": "А ну, чыкі-брыкі і ў дамкі! (с)",
+        "started_at": "2026-12-23T20:53:45Z",
+        "stream_id": "317511963605",
+        "title": "ПІЛІПКА. Хто б гэта ня быў",
         "vod": {
           "gone": false,
-          "id": "2966042420",
-          "seen_at": "2026-12-22T22:10:40Z",
-          "url": "https://www.twitch.tv/videos/2966042420"
+          "id": "2967075339",
+          "seen_at": "2026-12-23T23:55:11Z",
+          "url": "https://www.twitch.tv/videos/2967075339"
         }
       },
       "live": {
-        "game": "Games + Demos",
-        "since": "2026-12-23T20:53:45Z",
-        "stream_id": "317511963605",
-        "title": "ПІЛІПКА. Хто б гэта ня быў",
-        "viewers": 5
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -4769,7 +4769,7 @@
         "since": "2026-12-23T18:58:06Z",
         "stream_id": "319872277861",
         "title": "Лапкі на месцы від Іринка подруга",
-        "viewers": 13
+        "viewers": 15
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6212,5 +6212,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-23T23:50:40Z"
+  "updated_at": "2026-12-23T23:55:11Z"
 }
