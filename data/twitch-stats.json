@@ -259,20 +259,7 @@
           "2026-12-01": 1312
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "A Plague Tale: Innocence",
-            "sec": 14007
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2564,3600,3600,3600,643,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T13:10:43Z",
-        "started_at": "2026-12-23T09:17:16Z",
-        "stream_id": "319728218983",
-        "viewer_sec": 233691,
-        "viewers": 33
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -344,6 +331,10 @@
         },
         "2026-12": {
           "categories": {
+            "A Plague Tale: Innocence": {
+              "launches": 1,
+              "minutes": 238
+            },
             "Beyond Good & Evil": {
               "launches": 1,
               "minutes": 204
@@ -377,13 +368,26 @@
               "minutes": 208
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,594,890,840,694,32,0,0,0,0,0,0,0],
-          "launches": 15,
-          "minutes": 3051,
-          "viewer_minutes": 49394
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,637,950,900,754,47,0,0,0,0,0,0,0],
+          "launches": 16,
+          "minutes": 3289,
+          "viewer_minutes": 53424
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "A Plague Tale: Innocence",
+              "minutes": 238
+            }
+          ],
+          "ended_at": "2026-12-23T13:14:50Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,43,60,60,60,15,0,0,0,0,0,0,0],
+          "started_at": "2026-12-23T09:17:16Z",
+          "viewer_minutes": 4030,
+          "viewers_last": 33
+        },
         {
           "categories": [
             {
@@ -4714,15 +4718,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 45673
+            "sec": 46012
           }
         ],
-        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,643,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-23T13:10:43Z",
+        "hours_sec": [0,0,0,1830,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,982,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-23T13:16:22Z",
         "started_at": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
-        "viewer_sec": 45291,
-        "viewers": 1
+        "viewer_sec": 45799,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -7950,6 +7954,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-23T13:10:43Z",
+  "updated_at": "2026-12-23T13:16:22Z",
   "viewers_since": "2026-11-02"
 }
