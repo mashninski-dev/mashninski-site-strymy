@@ -4449,6 +4449,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 721,
+          "ended_at": "2026-12-24T06:59:06Z",
+          "game": "Path of Exile 2",
+          "source": "vod",
+          "started_at": "2026-12-23T18:58:06Z",
+          "stream_id": "319872277861",
+          "title": "Лапкі на месцы від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2966974050",
+            "seen_at": "2026-12-24T07:00:49Z",
+            "url": "https://www.twitch.tv/videos/2966974050"
+          }
+        },
+        {
           "duration_min": 507,
           "ended_at": "2026-12-23T03:15:20Z",
           "game": "Red Dead Redemption II",
@@ -4732,44 +4747,29 @@
             "seen_at": "2026-12-01T02:52:43Z",
             "url": "https://www.twitch.tv/videos/2945359531"
           }
-        },
-        {
-          "duration_min": 532,
-          "ended_at": "2026-11-30T04:33:40Z",
-          "game": "Red Dead Redemption II",
-          "source": "vod",
-          "started_at": "2026-11-29T19:41:50Z",
-          "stream_id": "317340697045",
-          "title": "Гэтаму гораду патрэбны навы мур-мур! (першае праходжанне) від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2944604911",
-            "seen_at": "2026-11-30T04:35:35Z",
-            "url": "https://www.twitch.tv/videos/2944604911"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 507,
-        "ended_at": "2026-12-23T03:15:20Z",
-        "game": "Red Dead Redemption II",
+        "duration_min": 721,
+        "ended_at": "2026-12-24T06:59:06Z",
+        "game": "Path of Exile 2",
         "source": "vod",
-        "started_at": "2026-12-22T18:48:10Z",
-        "stream_id": "317504651989",
-        "title": "Каўбоі на месцы? від Іринка подруга",
+        "started_at": "2026-12-23T18:58:06Z",
+        "stream_id": "319872277861",
+        "title": "Лапкі на месцы від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2966042173",
-          "seen_at": "2026-12-23T03:16:58Z",
-          "url": "https://www.twitch.tv/videos/2966042173"
+          "id": "2966974050",
+          "seen_at": "2026-12-24T07:00:49Z",
+          "url": "https://www.twitch.tv/videos/2966974050"
         }
       },
       "live": {
-        "game": "Path of Exile 2",
-        "since": "2026-12-23T18:58:06Z",
-        "stream_id": "319872277861",
-        "title": "Лапкі на месцы від Іринка подруга",
-        "viewers": 9
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6212,5 +6212,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-24T06:50:39Z"
+  "updated_at": "2026-12-24T07:00:47Z"
 }
