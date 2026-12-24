@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   collect:
@@ -50,7 +50,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install requests
+      - run: pip install requests==2.34.2
 
       # После конца эфира Get Streams ещё какое-то время отдаёт канал живым:
       # без паузы прогон по stream.offline увидел бы эфир идущим.
