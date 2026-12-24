@@ -151,6 +151,10 @@
           "launches": 1,
           "minutes": 204
         },
+        "Cradle": {
+          "launches": 1,
+          "minutes": 216
+        },
         "MOUSE: P.I. For Hire": {
           "launches": 2,
           "minutes": 323
@@ -183,9 +187,9 @@
       "display_name": "AngryRalef",
       "followers_end": null,
       "followers_start": 1312,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,637,950,900,754,47,0,0,0,0,0,0,0],
-      "launches": 16,
-      "minutes": 3289,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,668,1010,960,814,52,0,0,0,0,0,0,0],
+      "launches": 17,
+      "minutes": 3505,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T12:51:14Z",
       "sessions": [
@@ -284,9 +288,15 @@
           "ended_at": "2026-12-23T13:14:50Z",
           "started_at": "2026-12-23T09:17:16Z",
           "viewer_minutes": 4030
+        },
+        {
+          "duration_min": 216,
+          "ended_at": "2026-12-24T13:05:24Z",
+          "started_at": "2026-12-24T09:29:04Z",
+          "viewer_minutes": 2891
         }
       ],
-      "viewer_minutes": 53424
+      "viewer_minutes": 56315
     },
     "annigilatormg42": {
       "added_at": "2026-09-11",
@@ -2652,5 +2662,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-24T07:00:47Z"
+  "updated_at": "2026-12-24T13:07:33Z"
 }
