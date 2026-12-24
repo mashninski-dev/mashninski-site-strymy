@@ -28,6 +28,7 @@ import os
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -43,12 +44,14 @@ HELIX = "https://api.twitch.tv/helix"
 TOKEN_URL = "https://id.twitch.tv/oauth2/token"
 
 # Внутренний GraphQL Twitch — им пользуется сама страница twitch.tv. Недокументированный,
-# формат может поменяться без предупреждения (риск принят, спека статистики §8).
+# формат может поменяться без предупреждения. С 25.12.2026 — только для того, чего нет
+# в официальном Helix: дата прошлого эфира у новичка без history, категории записи по
+# главам и запасной путь для числа подписчиков.
 # Client-Id — публичный идентификатор веб-клиента twitch.tv, виден в коде любой страницы
 # канала; это не наш секрет. Переменная окружения — на случай, если Twitch его сменит.
 GQL_URL = "https://gql.twitch.tv/gql"
 GQL_CLIENT_ID = os.environ.get("TWITCH_GQL_CLIENT_ID", "kimne78kx3ncx6brgo4mv6wki5h1ko")
-# Тем же запросом — начало последнего эфира (lastBroadcast) и идёт ли эфир сейчас (stream):
+# Число подписчиков (запасной путь) и тем же запросом — начало последнего эфира (lastBroadcast) и идёт ли эфир сейчас (stream):
 # дата прошлого эфира для «Вяртання» на сайте (спека статистики, §9, «Точное число»).
 FOLLOWERS_QUERY = ("query($logins:[String!]){users(logins:$logins)"
                    "{login followers{totalCount} lastBroadcast{startedAt} stream{id}}}")
@@ -70,6 +73,8 @@ VOD_CHECK_WINDOW_MIN = 10     # всем Get Videos — в первом прог
 # У кого есть сессия без записи, закончившаяся за столько дней, — Get Videos
 # на каждом прогоне: Actions пропускает часы, и окно minute < 10 может не наступить.
 VOD_PENDING_DAYS = 7
+VOD_SETTLE_MIN = 20           # запись, кончившаяся позже, ещё растёт: эфир идёт
+FOLLOWERS_THREADS = 5         # Helix отдаёт подписчиков по одному каналу за запрос
 VIDEOS_LIMIT = 20             # сколько записей брать: сессии ищутся по всей history
 VOD_LOOKBACK_DAYS = 65        # дольше максимального срока хранения VOD (60 дней)
 HISTORY_LIMIT = 20            # сколько сессий храним на стримера
@@ -167,7 +172,11 @@ class Twitch:
         return r.json()["access_token"]
 
     def get(self, path: str, params: dict) -> list:
-        """Один запрос к Helix с ретраями. Возвращает список из поля data."""
+        """Список из поля data ответа Helix."""
+        return self.get_json(path, params).get("data", [])
+
+    def get_json(self, path: str, params: dict) -> dict:
+        """Один запрос к Helix с ретраями. Возвращает ответ целиком."""
         headers = {"Client-Id": self.client_id, "Authorization": f"Bearer {self.token}"}
         for attempt in range(3):
             r = self.session.get(f"{HELIX}/{path}", params=params, headers=headers, timeout=TIMEOUT)
@@ -181,7 +190,7 @@ class Twitch:
                 time.sleep(2 * (attempt + 1))
                 continue
             r.raise_for_status()
-            return r.json().get("data", [])
+            return r.json()
         raise RuntimeError(f"Twitch не ответил на {path} после 3 попыток")
 
     def users(self, logins: list) -> dict:
@@ -210,6 +219,11 @@ class Twitch:
     def archives(self, user_id: str, limit: int = VIDEOS_LIMIT) -> list:
         # Get Videos принимает только один user_id за запрос — отсюда отдельный вызов на стримера.
         return self.get("videos", {"user_id": user_id, "type": "archive", "first": limit})
+
+    def followers(self, user_id: str) -> int:
+        """Число подписчиков канала. Список подписчиков Helix отдаёт только модератору,
+        а total — любому токену приложения."""
+        return self.get_json("channels/followers", {"broadcaster_id": user_id, "first": 1})["total"]
 
     def shared_chat(self, user_id: str):
         """Сессия общего чата канала или None. Токен приложения подходит (проверено 23.10.2026)."""
@@ -321,6 +335,12 @@ def progress_from_chapters(started: datetime, ended: datetime, chapters: list) -
     return prog
 
 
+def still_growing(v: dict, ts: datetime) -> bool:
+    """Запись кончается «только что» — эфир, скорее всего, ещё идёт."""
+    ended = parse_iso(v["created_at"]) + timedelta(seconds=parse_duration_sec(v.get("duration", "")))
+    return ended > ts - timedelta(minutes=VOD_SETTLE_MIN)
+
+
 def missed_sessions(login: str, st: dict, ss, videos: list, since, gql: requests.Session) -> None:
     """Эфиры, которых бот не видел вовсе: целиком попали в дыру между прогонами
     (03.10.2026 так пропали два). Запись есть — сессия добавляется по ней в history,
@@ -341,6 +361,12 @@ def missed_sessions(login: str, st: dict, ss, videos: list, since, gql: requests
         if not sid or sid in known or sid == st["live"].get("stream_id") or not sec or started <= oldest:
             continue
         ended = started + timedelta(seconds=sec)
+        # Запись появляется раньше, чем Get Streams начинает отдавать канал живым. Такая
+        # «короткая законченная» запись — только что начавшийся эфир: взяв её, бот считал
+        # его дважды (минутный запуск плюс настоящий). Настоящий короткий эфир не пропадёт —
+        # его возьмёт прогон после паузы.
+        if still_growing(v, ts):
+            continue
         spans = [(parse_iso(h["started_at"]), parse_iso(h["ended_at"])) for h in history]
         if st["live"].get("since"):
             spans.append((parse_iso(st["live"]["since"]), ts))
@@ -395,7 +421,8 @@ def update_vods(tw: Twitch, state: dict, stats: dict, logins: list) -> None:
             # Первое знакомство: берём историю из VOD, если она есть.
             # Но свежайшая запись может быть архивом стрима, который идёт прямо сейчас —
             # такой архив ещё растёт и прошлой сессией не является.
-            candidates = [v for v in videos if not live_sid or v.get("stream_id") != live_sid]
+            candidates = [v for v in videos if (not live_sid or v.get("stream_id") != live_sid)
+                          and not still_growing(v, now())]
             if candidates:
                 st["last_stream"] = session_from_video(candidates[0])
             continue
@@ -695,7 +722,23 @@ def prune_stats(ss: dict, ts: datetime) -> None:
     ss["recent_sessions"] = [s for s in ss["recent_sessions"] if parse_iso(s["ended_at"]) >= cutoff]
 
 
-def fetch_followers(session: requests.Session, logins: list) -> tuple:
+def fetch_followers(tw: Twitch, ids: dict) -> dict:
+    """Число подписчиков через официальный Helix: {логин: число}. ids — {логин: user_id}
+    только тех, кого Twitch в этом прогоне нашёл. Кого получить не вышло — того в ответе
+    нет, его спросит запасной путь (fetch_followers_gql)."""
+    def one(item):
+        login, uid = item
+        try:
+            return login, tw.followers(uid)
+        except Exception as e:
+            print(f"  {login}: подписчики через Helix не получены — {e}", file=sys.stderr)
+            return login, None
+
+    with ThreadPoolExecutor(FOLLOWERS_THREADS) as pool:
+        return {login: n for login, n in pool.map(one, ids.items()) if isinstance(n, int)}
+
+
+def fetch_followers_gql(session: requests.Session, logins: list) -> tuple:
     """Число подписчиков одним запросом на всех. Три попытки с паузой, как у Twitch.get().
     Возвращает (подписчики, эфиры): эфиры — начало последнего эфира у тех, кто сейчас
     не в эфире. Логина, которого Twitch не нашёл, в ответе нет. Все попытки провалились —
@@ -731,7 +774,7 @@ def fetch_followers(session: requests.Session, logins: list) -> tuple:
 
 
 def update_followers(stats: dict, logins: list, counts, ts: datetime) -> None:
-    """counts — ответ fetch_followers или None, если все попытки провалились.
+    """counts — {логин: число}; кого в нём нет, у того оба пути не сработали.
     При сбое старое число не трогаем: ни нуля, ни пропуска."""
     month_key = ts.astimezone(MINSK).strftime("%Y-%m-01")
     day_key = ts.astimezone(MINSK).strftime("%Y-%m-%d")
@@ -766,7 +809,7 @@ def update_followers(stats: dict, logins: list, counts, ts: datetime) -> None:
 def update_prev_broadcast(state: dict, logins: list, broadcasts) -> None:
     """prev_broadcast_at — начало последнего эфира до первой сессии в history: по нему
     сайт считает перерыв перед первой сессией точно, а не «больш за» от added_at
-    (спека статистики, §9, «Точное число»). broadcasts — из fetch_followers или None.
+    (спека статистики, §9, «Точное число»). broadcasts — из fetch_followers_gql или None.
 
     Не «последний эфир вообще»: после эфира-возвращения Twitch отдаёт уже его, и прошлая
     дата затёрлась бы. Поэтому берётся только эфир раньше первой сессии history — пока
@@ -1181,10 +1224,21 @@ def run() -> int:
 
     # --- подписчики ---
     try:
-        counts, broadcasts = fetch_followers(requests.Session(), logins)
+        counts = fetch_followers(tw, {l: users[l]["id"] for l in logins if l in users})
     except Exception as e:
-        print(f"  {e}", file=sys.stderr)
-        counts, broadcasts = None, None
+        print(f"  подписчики через Helix не получены — {e}", file=sys.stderr)
+        counts = {}
+    # Дата прошлого эфира нужна только каналу с пустой history (update_prev_broadcast):
+    # как только в history есть сессия, поле больше не меняется.
+    broadcasts = None
+    ask = [l for l in logins if l in users
+           and (l not in counts or not state["streamers"][l].get("history"))]
+    if ask:
+        try:
+            spare, broadcasts = fetch_followers_gql(requests.Session(), ask)
+            counts = {**spare, **counts}
+        except Exception as e:
+            print(f"  {e}", file=sys.stderr)
     update_followers(stats, logins, counts, ts)
     update_prev_broadcast(state, logins, broadcasts)
 

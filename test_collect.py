@@ -367,6 +367,8 @@ class ViewersTest(unittest.TestCase):
 class FakeHelix:
     """Twitch для полного прогона run(): один канал «a» (user_id 1)."""
     live = {}
+    videos = []
+    followers_down = False
 
     def __init__(self, *_):
         pass
@@ -382,7 +384,12 @@ class FakeHelix:
         return dict(FakeHelix.live)
 
     def archives(self, user_id, limit=20):
-        return []
+        return list(FakeHelix.videos)
+
+    def followers(self, user_id):
+        if FakeHelix.followers_down:
+            raise RuntimeError("Helix не ответил")
+        return 100
 
     def shared_chat(self, uid):
         return None
@@ -402,7 +409,7 @@ class RunTest(unittest.TestCase):
             mock.patch.object(collect, "STATS_PATH", d / "data" / "twitch-stats.json"),
             mock.patch.object(collect, "ARCHIVE_DIR", d / "data" / "archive"),
             mock.patch.object(collect, "Twitch", FakeHelix),
-            mock.patch.object(collect, "fetch_followers", return_value=({"a": 100}, {})),
+            mock.patch.object(collect, "fetch_followers_gql", return_value=({"a": 77}, {})),
             mock.patch.dict(os.environ, {"TWITCH_CLIENT_ID": "x", "TWITCH_CLIENT_SECRET": "y"}),
         ]
         for p in patches:
@@ -422,6 +429,54 @@ class RunTest(unittest.TestCase):
 
     def stats(self):
         return collect.load_json(self.data / "twitch-stats.json", {})
+
+    def tearDown(self):
+        FakeHelix.videos = []
+        FakeHelix.followers_down = False
+
+    def test_just_started_stream_is_counted_once(self):
+        # Запись уже есть, а Get Streams канал живым ещё не отдаёт: раньше бот брал её
+        # как законченный эфир в одну минуту и потом считал тот же эфир второй раз.
+        old = {"id": "v0", "url": "u", "stream_id": "OLD", "created_at": "2026-11-01T10:00:00Z",
+               "duration": "1h0m0s", "title": "t"}
+        new = {"id": "v1", "url": "u", "stream_id": "NEW", "created_at": "2026-11-02T10:00:06Z",
+               "duration": "9s", "title": "t"}
+        FakeHelix.videos = [old]
+        s = stream("OLD", "2026-11-01T10:00:00Z", 5)
+        self.run_at("2026-11-01T10:10:00", {"1": s})
+        self.run_at("2026-11-01T11:00:00")
+        FakeHelix.videos = [new, old]
+        with mock.patch.object(collect, "fetch_chapters", return_value=[("Dota 2", 9)]):
+            self.run_at("2026-11-02T10:01:00")
+        s = stream("NEW", "2026-11-02T10:00:00Z", 5)
+        self.run_at("2026-11-02T10:10:00", {"1": s})
+        FakeHelix.videos = [dict(new, duration="2h0m0s"), old]
+        self.run_at("2026-11-02T12:01:00")
+        ss = self.stats()["streamers"]["a"]
+        self.assertEqual(ss["monthly"]["2026-11"]["launches"], 2)
+        self.assertEqual(len(ss["recent_sessions"]), 2)
+
+    def test_missed_short_stream_is_taken_after_a_pause(self):
+        old = {"id": "v0", "url": "u", "stream_id": "OLD", "created_at": "2026-11-01T10:00:00Z",
+               "duration": "1h0m0s", "title": "t"}
+        short = {"id": "v1", "url": "u", "stream_id": "SHORT", "created_at": "2026-11-02T10:01:00Z",
+                 "duration": "3m0s", "title": "t"}
+        FakeHelix.videos = [old]
+        self.run_at("2026-11-01T10:10:00", {"1": stream("OLD", "2026-11-01T10:00:00Z", 5)})
+        self.run_at("2026-11-01T11:00:00")
+        FakeHelix.videos = [short, old]
+        with mock.patch.object(collect, "fetch_chapters", return_value=[("Dota 2", 180)]):
+            self.run_at("2026-11-02T10:05:00")
+            self.assertEqual(self.stats()["streamers"]["a"]["monthly"]["2026-11"]["launches"], 1)
+            self.run_at("2026-11-02T11:00:00")
+        self.assertEqual(self.stats()["streamers"]["a"]["monthly"]["2026-11"]["launches"], 2)
+
+    def test_followers_from_helix_then_spare_path(self):
+        self.run_at("2026-11-02T10:00:00")
+        self.assertEqual(self.stats()["streamers"]["a"]["followers"]["count"], 100)
+        FakeHelix.followers_down = True
+        self.run_at("2026-11-02T10:10:00")
+        self.assertEqual(self.stats()["streamers"]["a"]["followers"]["count"], 77)
 
     def test_viewers_since_written_once(self):
         self.run_at("2026-11-02T10:05:00")
