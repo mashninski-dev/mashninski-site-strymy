@@ -1784,16 +1784,16 @@
           "minutes": 360
         },
         "Syberia: Remastered": {
-          "launches": 1,
-          "minutes": 131
+          "launches": 2,
+          "minutes": 261
         }
       },
       "display_name": "Rudzi_Belarus",
       "followers_end": null,
       "followers_start": 955,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,149,762,703,144,0,0,0,0,0,0,0],
-      "launches": 21,
-      "minutes": 1783,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,149,820,763,156,0,0,0,0,0,0,0],
+      "launches": 22,
+      "minutes": 1913,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T13:10:53Z",
       "sessions": [
@@ -1922,9 +1922,15 @@
           "ended_at": "2026-12-23T13:04:12Z",
           "started_at": "2026-12-23T10:57:08Z",
           "viewer_minutes": 3728
+        },
+        {
+          "duration_min": 130,
+          "ended_at": "2026-12-24T13:11:47Z",
+          "started_at": "2026-12-24T11:01:35Z",
+          "viewer_minutes": 2936
         }
       ],
-      "viewer_minutes": 45022
+      "viewer_minutes": 47958
     },
     "shagrael_by": {
       "added_at": "2026-09-11",
@@ -2662,5 +2668,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-24T13:07:33Z"
+  "updated_at": "2026-12-24T13:13:30Z"
 }

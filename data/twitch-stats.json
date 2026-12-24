@@ -4738,15 +4738,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 132067
+            "sec": 132240
           }
         ],
-        "hours_sec": [3600,3600,3600,5430,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4237,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-24T13:10:37Z",
+        "hours_sec": [3600,3600,3600,5430,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4410,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-24T13:13:30Z",
         "started_at": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
-        "viewer_sec": 170407,
-        "viewers": 1
+        "viewer_sec": 170666,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -5041,20 +5041,7 @@
           "2026-12-01": 955
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Syberia: Remastered",
-            "sec": 7742
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,3505,3600,637,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-24T13:10:37Z",
-        "started_at": "2026-12-24T11:01:35Z",
-        "stream_id": "319879439717",
-        "viewer_sec": 173745,
-        "viewers": 34
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5115,17 +5102,30 @@
               "minutes": 360
             },
             "Syberia: Remastered": {
-              "launches": 1,
-              "minutes": 131
+              "launches": 2,
+              "minutes": 261
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,149,762,703,144,0,0,0,0,0,0,0],
-          "launches": 21,
-          "minutes": 1783,
-          "viewer_minutes": 45022
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,149,820,763,156,0,0,0,0,0,0,0],
+          "launches": 22,
+          "minutes": 1913,
+          "viewer_minutes": 47958
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Syberia: Remastered",
+              "minutes": 130
+            }
+          ],
+          "ended_at": "2026-12-24T13:11:47Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,60,12,0,0,0,0,0,0,0],
+          "started_at": "2026-12-24T11:01:35Z",
+          "viewer_minutes": 2936,
+          "viewers_last": 34
+        },
         {
           "categories": [
             {
@@ -7961,6 +7961,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-24T13:10:37Z",
+  "updated_at": "2026-12-24T13:13:30Z",
   "viewers_since": "2026-11-02"
 }

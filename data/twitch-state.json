@@ -4105,7 +4105,7 @@
         "since": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -4116,6 +4116,21 @@
       "description": "Беларускі стрымер, аглядальнік на YouTube",
       "display_name": "Rudzi_Belarus",
       "history": [
+        {
+          "duration_min": 130,
+          "ended_at": "2026-12-24T13:11:47Z",
+          "game": "Syberia: Remastered",
+          "source": "vod",
+          "started_at": "2026-12-24T11:01:35Z",
+          "stream_id": "319879439717",
+          "title": "Швейцарскія прыгоды юрысткі - Syberia Remastered",
+          "vod": {
+            "gone": false,
+            "id": "2967586518",
+            "seen_at": "2026-12-24T13:13:30Z",
+            "url": "https://www.twitch.tv/videos/2967586518"
+          }
+        },
         {
           "duration_min": 127,
           "ended_at": "2026-12-23T13:04:12Z",
@@ -4400,44 +4415,29 @@
             "seen_at": "2026-12-03T12:08:17Z",
             "url": "https://www.twitch.tv/videos/2947882673"
           }
-        },
-        {
-          "duration_min": 129,
-          "ended_at": "2026-12-02T13:11:29Z",
-          "game": "Silver Pines",
-          "source": "vod",
-          "started_at": "2026-12-02T11:02:11Z",
-          "stream_id": "319578182373",
-          "title": "І зноў Срэбранасасноўск! Магчыма блізка фінал? Silver Pines (бел. пераклад)",
-          "vod": {
-            "gone": false,
-            "id": "2946991380",
-            "seen_at": "2026-12-02T13:14:49Z",
-            "url": "https://www.twitch.tv/videos/2946991380"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 127,
-        "ended_at": "2026-12-23T13:04:12Z",
-        "game": "Batman: Arkham Asylum",
+        "duration_min": 130,
+        "ended_at": "2026-12-24T13:11:47Z",
+        "game": "Syberia: Remastered",
         "source": "vod",
-        "started_at": "2026-12-23T10:57:08Z",
-        "stream_id": "319728992743",
-        "title": "Чалавек-кажан у Навінках! Batman: Arkham Asylum",
+        "started_at": "2026-12-24T11:01:35Z",
+        "stream_id": "319879439717",
+        "title": "Швейцарскія прыгоды юрысткі - Syberia Remastered",
         "vod": {
           "gone": false,
-          "id": "2966661212",
-          "seen_at": "2026-12-23T13:06:00Z",
-          "url": "https://www.twitch.tv/videos/2966661212"
+          "id": "2967586518",
+          "seen_at": "2026-12-24T13:13:30Z",
+          "url": "https://www.twitch.tv/videos/2967586518"
         }
       },
       "live": {
-        "game": "Syberia: Remastered",
-        "since": "2026-12-24T11:01:35Z",
-        "stream_id": "319879439717",
-        "title": "Швейцарскія прыгоды юрысткі - Syberia Remastered",
-        "viewers": 34
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6212,5 +6212,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-24T13:10:37Z"
+  "updated_at": "2026-12-24T13:13:30Z"
 }
