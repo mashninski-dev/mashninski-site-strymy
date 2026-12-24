@@ -670,6 +670,21 @@
       "display_name": "Bel_Asch",
       "history": [
         {
+          "duration_min": 181,
+          "ended_at": "2026-12-24T18:49:11Z",
+          "game": "Dragon Age: Inquisition",
+          "source": "vod",
+          "started_at": "2026-12-24T15:48:13Z",
+          "stream_id": "319929181670",
+          "title": "Зелянь слепіць 🌳 | Dragon Age: Inquisition",
+          "vod": {
+            "gone": false,
+            "id": "2967743964",
+            "seen_at": "2026-12-24T18:50:48Z",
+            "url": "https://www.twitch.tv/videos/2967743964"
+          }
+        },
+        {
           "duration_min": 60,
           "ended_at": "2026-12-22T18:39:02Z",
           "game": "Hollow Knight: Silksong",
@@ -953,44 +968,29 @@
             "seen_at": "2026-11-26T16:41:37Z",
             "url": "https://www.twitch.tv/videos/2941199674"
           }
-        },
-        {
-          "duration_min": 142,
-          "ended_at": "2026-11-25T20:35:56Z",
-          "game": "Resident Evil Code: Veronica X HD",
-          "source": "vod",
-          "started_at": "2026-11-25T18:13:52Z",
-          "stream_id": "319556911206",
-          "title": "Хто такая Вероніка?! ⛱️ | Resident Evil Code: Veronica X",
-          "vod": {
-            "gone": false,
-            "id": "2940534060",
-            "seen_at": "2026-11-25T20:37:40Z",
-            "url": "https://www.twitch.tv/videos/2940534060"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 60,
-        "ended_at": "2026-12-22T18:39:02Z",
-        "game": "Hollow Knight: Silksong",
+        "duration_min": 181,
+        "ended_at": "2026-12-24T18:49:11Z",
+        "game": "Dragon Age: Inquisition",
         "source": "vod",
-        "started_at": "2026-12-22T17:38:48Z",
-        "stream_id": "319904128870",
-        "title": "Нават года не прайшло 🌊 | Hollow Knight: Silksong - Sea of Sorrow",
+        "started_at": "2026-12-24T15:48:13Z",
+        "stream_id": "319929181670",
+        "title": "Зелянь слепіць 🌳 | Dragon Age: Inquisition",
         "vod": {
           "gone": false,
-          "id": "2965984469",
-          "seen_at": "2026-12-22T18:40:33Z",
-          "url": "https://www.twitch.tv/videos/2965984469"
+          "id": "2967743964",
+          "seen_at": "2026-12-24T18:50:48Z",
+          "url": "https://www.twitch.tv/videos/2967743964"
         }
       },
       "live": {
-        "game": "Dragon Age: Inquisition",
-        "since": "2026-12-24T15:48:13Z",
-        "stream_id": "319929181670",
-        "title": "Зелянь слепіць 🌳 | Dragon Age: Inquisition",
-        "viewers": 11
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -3247,7 +3247,7 @@
         "since": "2026-12-24T17:54:55Z",
         "stream_id": "319883938021",
         "title": "[BLR] Калядны Майлз. Чалавек навук",
-        "viewers": 8
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -6212,5 +6212,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-24T18:40:37Z"
+  "updated_at": "2026-12-24T18:50:47Z"
 }

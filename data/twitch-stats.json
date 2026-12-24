@@ -1022,20 +1022,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Dragon Age: Inquisition",
-            "sec": 10344
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,707,3600,3600,2437,0,0],
-        "last_seen_at": "2026-12-24T18:40:37Z",
-        "started_at": "2026-12-24T15:48:13Z",
-        "stream_id": "319929181670",
-        "viewer_sec": 77200,
-        "viewers": 11
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1068,8 +1055,8 @@
         "2026-12": {
           "categories": {
             "Dragon Age: Inquisition": {
-              "launches": 7,
-              "minutes": 679
+              "launches": 8,
+              "minutes": 860
             },
             "Hollow Knight: Silksong": {
               "launches": 3,
@@ -1084,13 +1071,26 @@
               "minutes": 316
             }
           },
-          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,165,264,301,257,189,180],
-          "launches": 15,
-          "minutes": 1661,
-          "viewer_minutes": 7725
+          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,177,324,361,306,189,180],
+          "launches": 16,
+          "minutes": 1842,
+          "viewer_minutes": 9105
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Dragon Age: Inquisition",
+              "minutes": 181
+            }
+          ],
+          "ended_at": "2026-12-24T18:49:11Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,60,60,49,0,0],
+          "started_at": "2026-12-24T15:48:13Z",
+          "viewer_minutes": 1380,
+          "viewers_last": 11
+        },
         {
           "categories": [
             {
@@ -3398,15 +3398,15 @@
         "categories": [
           {
             "game": "Marvel's Spider-Man: Miles Morales",
-            "sec": 2742
+            "sec": 3352
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,305,2437,0,0],
-        "last_seen_at": "2026-12-24T18:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,305,3047,0,0],
+        "last_seen_at": "2026-12-24T18:50:47Z",
         "started_at": "2026-12-24T17:54:55Z",
         "stream_id": "319883938021",
-        "viewer_sec": 13345,
-        "viewers": 8
+        "viewer_sec": 17615,
+        "viewers": 6
       },
       "monthly": {
         "2026-11": {
@@ -4764,14 +4764,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 151867
+            "sec": 152477
           }
         ],
-        "hours_sec": [3600,3600,3600,5430,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6037,3600,3600],
-        "last_seen_at": "2026-12-24T18:40:37Z",
+        "hours_sec": [3600,3600,3600,5430,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,6647,3600,3600],
+        "last_seen_at": "2026-12-24T18:50:47Z",
         "started_at": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
-        "viewer_sec": 218385,
+        "viewer_sec": 218995,
         "viewers": 1
       },
       "monthly": {
@@ -7987,6 +7987,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-24T18:40:37Z",
+  "updated_at": "2026-12-24T18:50:47Z",
   "viewers_since": "2026-11-02"
 }

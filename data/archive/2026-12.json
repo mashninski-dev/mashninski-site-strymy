@@ -392,8 +392,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Dragon Age: Inquisition": {
-          "launches": 7,
-          "minutes": 679
+          "launches": 8,
+          "minutes": 860
         },
         "Hollow Knight: Silksong": {
           "launches": 3,
@@ -411,9 +411,9 @@
       "display_name": "Bel_Asch",
       "followers_end": null,
       "followers_start": 218,
-      "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,165,264,301,257,189,180],
-      "launches": 15,
-      "minutes": 1661,
+      "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,177,324,361,306,189,180],
+      "launches": 16,
+      "minutes": 1842,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-29T14:16:17Z",
       "sessions": [
@@ -506,9 +506,15 @@
           "ended_at": "2026-12-22T18:39:02Z",
           "started_at": "2026-12-22T17:38:48Z",
           "viewer_minutes": 344
+        },
+        {
+          "duration_min": 181,
+          "ended_at": "2026-12-24T18:49:11Z",
+          "started_at": "2026-12-24T15:48:13Z",
+          "viewer_minutes": 1380
         }
       ],
-      "viewer_minutes": 7725
+      "viewer_minutes": 9105
     },
     "dzed_ahey": {
       "added_at": "2026-09-11",
@@ -2668,5 +2674,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-24T13:13:30Z"
+  "updated_at": "2026-12-24T18:50:47Z"
 }
