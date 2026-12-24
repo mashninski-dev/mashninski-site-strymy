@@ -4276,7 +4276,7 @@
         "2026-12": {
           "categories": {
             "Art": {
-              "launches": 17,
+              "launches": 16,
               "minutes": 2115
             },
             "Darkness Under My Bed": {
@@ -4297,25 +4297,12 @@
             }
           },
           "hours": [378,63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,66,1374,1380],
-          "launches": 25,
-          "minutes": 3402,
+          "launches": 24,
+          "minutes": 3401,
           "viewer_minutes": 32050
         }
       },
       "recent_sessions": [
-        {
-          "categories": [
-            {
-              "game": "Art",
-              "minutes": 0
-            }
-          ],
-          "ended_at": "2026-12-24T19:00:43Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-          "started_at": "2026-12-24T19:00:37Z",
-          "viewer_minutes": 0,
-          "viewers_last": 0
-        },
         {
           "categories": [
             {
@@ -5604,7 +5591,7 @@
               "minutes": 532
             },
             "Species: Unknown": {
-              "launches": 5,
+              "launches": 4,
               "minutes": 615
             },
             "The Witcher 3: Wild Hunt Remastered": {
@@ -5617,8 +5604,8 @@
             }
           },
           "hours": [1620,1620,1620,1620,1453,1082,517,116,0,0,0,0,0,0,0,0,17,60,96,158,552,1154,1540,1620],
-          "launches": 28,
-          "minutes": 14844,
+          "launches": 27,
+          "minutes": 14843,
           "viewer_minutes": 169207
         },
         "2026-12": {
@@ -6778,7 +6765,7 @@
               "minutes": 194
             },
             "How to Fish": {
-              "launches": 3,
+              "launches": 2,
               "minutes": 581
             },
             "Just Chatting": {
@@ -6803,14 +6790,14 @@
             }
           },
           "hours": [583,380,54,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,172,489,774,771],
-          "launches": 21,
-          "minutes": 3248,
+          "launches": 20,
+          "minutes": 3247,
           "viewer_minutes": 23119
         },
         "2026-12": {
           "categories": {
             "Counter-Strike": {
-              "launches": 5,
+              "launches": 4,
               "minutes": 430
             },
             "Hollow Knight: Silksong": {
@@ -6835,8 +6822,8 @@
             }
           },
           "hours": [391,383,152,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,94,234,331,307],
-          "launches": 13,
-          "minutes": 1939,
+          "launches": 12,
+          "minutes": 1938,
           "viewer_minutes": 14583
         }
       },
@@ -6944,19 +6931,6 @@
           "started_at": "2026-12-10T17:47:09Z",
           "viewer_minutes": 541,
           "viewers_last": 5
-        },
-        {
-          "categories": [
-            {
-              "game": "Counter-Strike",
-              "minutes": 0
-            }
-          ],
-          "ended_at": "2026-12-09T21:08:44Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-          "started_at": "2026-12-09T21:08:40Z",
-          "viewer_minutes": 0,
-          "viewers_last": 0
         },
         {
           "categories": [

@@ -373,7 +373,7 @@
           "minutes": 413
         },
         "The Order: 1886": {
-          "launches": 5,
+          "launches": 4,
           "minutes": 594
         }
       },
@@ -381,8 +381,8 @@
       "followers_end": 216,
       "followers_start": 207,
       "hours": [19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,27,118,240,256,291,314,286,210],
-      "launches": 13,
-      "minutes": 1762,
+      "launches": 12,
+      "minutes": 1761,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-09-28T19:35:58Z",
       "sessions": [
@@ -422,11 +422,6 @@
           "started_at": "2026-10-17T17:00:41Z"
         },
         {
-          "duration_min": 1,
-          "ended_at": "2026-10-17T17:00:55Z",
-          "started_at": "2026-10-17T17:00:46Z"
-        },
-        {
           "duration_min": 129,
           "ended_at": "2026-10-20T21:19:04Z",
           "started_at": "2026-10-20T19:10:27Z"
@@ -461,7 +456,7 @@
           "minutes": 118
         },
         "Control": {
-          "launches": 2,
+          "launches": 1,
           "minutes": 132
         },
         "Penguin Colony": {
@@ -473,8 +468,8 @@
       "followers_end": 48,
       "followers_start": 41,
       "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,60,13,97,120,38],
-      "launches": 5,
-      "minutes": 374,
+      "launches": 4,
+      "minutes": 373,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-09-24T23:42:33Z",
       "sessions": [
@@ -497,11 +492,6 @@
           "duration_min": 132,
           "ended_at": "2026-10-20T20:13:04Z",
           "started_at": "2026-10-20T18:00:49Z"
-        },
-        {
-          "duration_min": 1,
-          "ended_at": "2026-10-20T18:00:55Z",
-          "started_at": "2026-10-20T18:00:54Z"
         }
       ]
     },
@@ -1558,11 +1548,11 @@
       "added_at": "2026-09-11",
       "categories": {
         "Art": {
-          "launches": 19,
+          "launches": 18,
           "minutes": 2491
         },
         "Just Chatting": {
-          "launches": 7,
+          "launches": 6,
           "minutes": 849
         },
         "Leaf it Alone": {
@@ -1578,8 +1568,8 @@
       "followers_end": 304,
       "followers_start": 298,
       "hours": [116,33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,1561,1860,768],
-      "launches": 33,
-      "minutes": 4376,
+      "launches": 31,
+      "minutes": 4374,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-09-30T20:20:53Z",
       "sessions": [
@@ -1629,11 +1619,6 @@
           "started_at": "2026-10-09T18:00:07Z"
         },
         {
-          "duration_min": 1,
-          "ended_at": "2026-10-09T18:00:24Z",
-          "started_at": "2026-10-09T18:00:17Z"
-        },
-        {
           "duration_min": 165,
           "ended_at": "2026-10-10T20:46:28Z",
           "started_at": "2026-10-10T18:01:52Z"
@@ -1652,11 +1637,6 @@
           "duration_min": 130,
           "ended_at": "2026-10-13T20:10:06Z",
           "started_at": "2026-10-13T18:00:08Z"
-        },
-        {
-          "duration_min": 1,
-          "ended_at": "2026-10-13T18:00:22Z",
-          "started_at": "2026-10-13T18:00:17Z"
         },
         {
           "duration_min": 128,
@@ -1858,7 +1838,7 @@
       "added_at": "2026-09-11",
       "categories": {
         "Chants of Sennaar": {
-          "launches": 3,
+          "launches": 2,
           "minutes": 263
         },
         "Dead Space 2": {
@@ -1870,7 +1850,7 @@
           "minutes": 125
         },
         "SILENT HILL: townfall": {
-          "launches": 16,
+          "launches": 15,
           "minutes": 1315
         },
         "The Witcher 3: Wild Hunt Remastered": {
@@ -1886,8 +1866,8 @@
       "followers_end": 944,
       "followers_start": 926,
       "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,13,843,861,260,39,0,0,0,0,0,0],
-      "launches": 26,
-      "minutes": 2023,
+      "launches": 24,
+      "minutes": 2021,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-09-30T13:00:27Z",
       "sessions": [
@@ -1957,11 +1937,6 @@
           "started_at": "2026-10-19T11:00:35Z"
         },
         {
-          "duration_min": 1,
-          "ended_at": "2026-10-19T11:00:53Z",
-          "started_at": "2026-10-19T11:00:40Z"
-        },
-        {
           "duration_min": 115,
           "ended_at": "2026-10-20T12:53:10Z",
           "started_at": "2026-10-20T10:58:24Z"
@@ -1985,11 +1960,6 @@
           "duration_min": 133,
           "ended_at": "2026-10-23T13:13:05Z",
           "started_at": "2026-10-23T11:00:33Z"
-        },
-        {
-          "duration_min": 1,
-          "ended_at": "2026-10-23T11:00:42Z",
-          "started_at": "2026-10-23T11:00:39Z"
         },
         {
           "duration_min": 135,

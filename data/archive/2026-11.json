@@ -2097,7 +2097,7 @@
           "minutes": 532
         },
         "Species: Unknown": {
-          "launches": 5,
+          "launches": 4,
           "minutes": 615
         },
         "The Witcher 3: Wild Hunt Remastered": {
@@ -2113,8 +2113,8 @@
       "followers_end": 1048,
       "followers_start": 1019,
       "hours": [1620,1620,1620,1620,1453,1082,517,116,0,0,0,0,0,0,0,0,17,60,96,158,552,1154,1540,1620],
-      "launches": 28,
-      "minutes": 14844,
+      "launches": 27,
+      "minutes": 14843,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-01T02:02:08Z",
       "sessions": [
@@ -2182,12 +2182,6 @@
           "ended_at": "2026-11-13T03:23:49Z",
           "started_at": "2026-11-12T18:03:29Z",
           "viewer_minutes": 6375
-        },
-        {
-          "duration_min": 1,
-          "ended_at": "2026-11-12T18:03:36Z",
-          "started_at": "2026-11-12T18:03:34Z",
-          "viewer_minutes": 0
         },
         {
           "duration_min": 552,
@@ -2568,7 +2562,7 @@
           "minutes": 194
         },
         "How to Fish": {
-          "launches": 3,
+          "launches": 2,
           "minutes": 581
         },
         "Just Chatting": {
@@ -2596,8 +2590,8 @@
       "followers_end": 162,
       "followers_start": 150,
       "hours": [583,380,54,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,172,489,774,771],
-      "launches": 21,
-      "minutes": 3248,
+      "launches": 20,
+      "minutes": 3247,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-10-30T20:29:57Z",
       "sessions": [
@@ -2653,12 +2647,6 @@
           "ended_at": "2026-11-16T22:21:58Z",
           "started_at": "2026-11-16T18:03:38Z",
           "viewer_minutes": 1269
-        },
-        {
-          "duration_min": 1,
-          "ended_at": "2026-11-16T18:03:50Z",
-          "started_at": "2026-11-16T18:03:47Z",
-          "viewer_minutes": 0
         },
         {
           "duration_min": 168,

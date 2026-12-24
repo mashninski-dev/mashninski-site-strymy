@@ -1122,21 +1122,6 @@
           }
         },
         {
-          "duration_min": 1,
-          "ended_at": "2026-10-20T18:00:55Z",
-          "game": "Control",
-          "source": "vod",
-          "started_at": "2026-10-20T18:00:54Z",
-          "stream_id": "319022389221",
-          "title": "Гуляем у Control па-беларуску",
-          "vod": {
-            "gone": false,
-            "id": "2906082267",
-            "seen_at": "2026-10-20T18:00:55Z",
-            "url": "https://www.twitch.tv/videos/2906082267"
-          }
-        },
-        {
           "duration_min": 113,
           "ended_at": "2026-10-16T20:25:05Z",
           "game": "Penguin Colony",
@@ -3573,21 +3558,6 @@
           }
         },
         {
-          "duration_min": 1,
-          "ended_at": "2026-12-24T19:00:43Z",
-          "game": "Art",
-          "source": "vod",
-          "started_at": "2026-12-24T19:00:37Z",
-          "stream_id": "319748266855",
-          "title": "Мяска варушыцца",
-          "vod": {
-            "gone": false,
-            "id": "2967873846",
-            "seen_at": "2026-12-24T19:00:43Z",
-            "url": "https://www.twitch.tv/videos/2967873846"
-          }
-        },
-        {
           "duration_min": 138,
           "ended_at": "2026-12-23T21:17:49Z",
           "game": "Art",
@@ -5493,21 +5463,6 @@
             "gone": false,
             "id": "2954124254",
             "seen_at": "2026-12-10T00:46:32Z",
-            "url": "https://www.twitch.tv/videos/2954124254"
-          }
-        },
-        {
-          "duration_min": 1,
-          "ended_at": "2026-12-09T21:08:44Z",
-          "game": "Counter-Strike",
-          "source": "vod",
-          "started_at": "2026-12-09T21:08:40Z",
-          "stream_id": "319552276839",
-          "title": "Кыс-Кыс ◉ CS",
-          "vod": {
-            "gone": false,
-            "id": "2954124254",
-            "seen_at": "2026-12-09T21:08:44Z",
             "url": "https://www.twitch.tv/videos/2954124254"
           }
         },
