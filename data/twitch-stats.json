@@ -3394,20 +3394,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Marvel's Spider-Man: Miles Morales",
-            "sec": 11142
-          }
-        ],
-        "hours_sec": [37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,305,3600,3600,3600],
-        "last_seen_at": "2026-12-24T21:00:37Z",
-        "started_at": "2026-12-24T17:54:55Z",
-        "stream_id": "319883938021",
-        "viewer_sec": 71070,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3507,6 +3494,10 @@
               "launches": 1,
               "minutes": 36
             },
+            "Marvel's Spider-Man: Miles Morales": {
+              "launches": 1,
+              "minutes": 186
+            },
             "Phantom Blade Zero": {
               "launches": 1,
               "minutes": 191
@@ -3548,13 +3539,26 @@
               "minutes": 238
             }
           },
-          "hours": [278,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,26,856,1068,867],
-          "launches": 19,
-          "minutes": 3368,
-          "viewer_minutes": 15173
+          "hours": [278,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,31,916,1128,927],
+          "launches": 20,
+          "minutes": 3554,
+          "viewer_minutes": 16356
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Marvel's Spider-Man: Miles Morales",
+              "minutes": 186
+            }
+          ],
+          "ended_at": "2026-12-24T21:00:28Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,60,60,60],
+          "started_at": "2026-12-24T17:54:55Z",
+          "viewer_minutes": 1183,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -4235,14 +4239,14 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 7209
+            "sec": 7297
           }
         ],
-        "hours_sec": [37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3572,3600],
-        "last_seen_at": "2026-12-24T21:00:37Z",
+        "hours_sec": [125,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3572,3600],
+        "last_seen_at": "2026-12-24T21:02:05Z",
         "started_at": "2026-12-24T19:00:28Z",
         "stream_id": "319748266855",
-        "viewer_sec": 69612,
+        "viewer_sec": 70668,
         "viewers": 12
       },
       "monthly": {
@@ -4777,14 +4781,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 160267
+            "sec": 160355
           }
         ],
-        "hours_sec": [3637,3600,3600,5430,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-24T21:00:37Z",
+        "hours_sec": [3725,3600,3600,5430,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-24T21:02:05Z",
         "started_at": "2026-12-23T00:29:30Z",
         "stream_id": "319909188966",
-        "viewer_sec": 226785,
+        "viewer_sec": 226873,
         "viewers": 1
       },
       "monthly": {
@@ -5547,14 +5551,14 @@
         "categories": [
           {
             "game": "Legend of Grimrock",
-            "sec": 5593
+            "sec": 5681
           }
         ],
-        "hours_sec": [37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1956,3600],
-        "last_seen_at": "2026-12-24T21:00:37Z",
+        "hours_sec": [125,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1956,3600],
+        "last_seen_at": "2026-12-24T21:02:05Z",
         "started_at": "2026-12-24T19:27:24Z",
         "stream_id": "319748593639",
-        "viewer_sec": 59784,
+        "viewer_sec": 61016,
         "viewers": 14
       },
       "monthly": {
@@ -8000,6 +8004,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-24T21:00:37Z",
+  "updated_at": "2026-12-24T21:02:05Z",
   "viewers_since": "2026-11-02"
 }

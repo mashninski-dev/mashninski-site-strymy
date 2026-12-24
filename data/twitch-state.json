@@ -2927,6 +2927,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 186,
+          "ended_at": "2026-12-24T21:00:28Z",
+          "game": "Marvel's Spider-Man: Miles Morales",
+          "source": "vod",
+          "started_at": "2026-12-24T17:54:55Z",
+          "stream_id": "319883938021",
+          "title": "[BLR] Калядны Майлз. Чалавек навук",
+          "vod": {
+            "gone": false,
+            "id": "2967827910",
+            "seen_at": "2026-12-24T21:02:06Z",
+            "url": "https://www.twitch.tv/videos/2967827910"
+          }
+        },
+        {
           "duration_min": 190,
           "ended_at": "2026-12-23T21:14:28Z",
           "game": "Hollow Knight: Silksong",
@@ -3210,44 +3225,29 @@
             "seen_at": "2026-12-01T21:57:45Z",
             "url": "https://www.twitch.tv/videos/2946320836"
           }
-        },
-        {
-          "duration_min": 255,
-          "ended_at": "2026-11-30T21:22:17Z",
-          "game": "RV There Yet?",
-          "source": "vod",
-          "started_at": "2026-11-30T17:07:26Z",
-          "stream_id": "319557638757",
-          "title": "[BLR] Каапны панядзелак.  Мы ўжо на месцы? Апошні дзень спатыфаю",
-          "vod": {
-            "gone": false,
-            "id": "2945371869",
-            "seen_at": "2026-11-30T21:22:55Z",
-            "url": "https://www.twitch.tv/videos/2945371869"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 190,
-        "ended_at": "2026-12-23T21:14:28Z",
-        "game": "Hollow Knight: Silksong",
+        "duration_min": 186,
+        "ended_at": "2026-12-24T21:00:28Z",
+        "game": "Marvel's Spider-Man: Miles Morales",
         "source": "vod",
-        "started_at": "2026-12-23T18:04:09Z",
-        "stream_id": "319734133735",
-        "title": "[BLR] Сілксонг. Мора Смутку. Паюем на рыбу.",
+        "started_at": "2026-12-24T17:54:55Z",
+        "stream_id": "319883938021",
+        "title": "[BLR] Калядны Майлз. Чалавек навук",
         "vod": {
           "gone": false,
-          "id": "2966930075",
-          "seen_at": "2026-12-23T21:16:04Z",
-          "url": "https://www.twitch.tv/videos/2966930075"
+          "id": "2967827910",
+          "seen_at": "2026-12-24T21:02:06Z",
+          "url": "https://www.twitch.tv/videos/2967827910"
         }
       },
       "live": {
-        "game": "Marvel's Spider-Man: Miles Morales",
-        "since": "2026-12-24T17:54:55Z",
-        "stream_id": "319883938021",
-        "title": "[BLR] Калядны Майлз. Чалавек навук",
-        "viewers": 6
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -6212,5 +6212,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-24T20:50:39Z"
+  "updated_at": "2026-12-24T21:02:05Z"
 }

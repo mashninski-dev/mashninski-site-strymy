@@ -1233,6 +1233,10 @@
           "launches": 1,
           "minutes": 36
         },
+        "Marvel's Spider-Man: Miles Morales": {
+          "launches": 1,
+          "minutes": 186
+        },
         "Phantom Blade Zero": {
           "launches": 1,
           "minutes": 191
@@ -1277,9 +1281,9 @@
       "display_name": "Mihas_Gareza",
       "followers_end": null,
       "followers_start": 206,
-      "hours": [278,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,26,856,1068,867],
-      "launches": 19,
-      "minutes": 3368,
+      "hours": [278,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,31,916,1128,927],
+      "launches": 20,
+      "minutes": 3554,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:22:17Z",
       "sessions": [
@@ -1396,9 +1400,15 @@
           "ended_at": "2026-12-23T21:14:28Z",
           "started_at": "2026-12-23T18:04:09Z",
           "viewer_minutes": 784
+        },
+        {
+          "duration_min": 186,
+          "ended_at": "2026-12-24T21:00:28Z",
+          "started_at": "2026-12-24T17:54:55Z",
+          "viewer_minutes": 1183
         }
       ],
-      "viewer_minutes": 15173
+      "viewer_minutes": 16356
     },
     "ms_bahiema": {
       "added_at": "2026-09-11",
@@ -2680,5 +2690,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-24T19:00:40Z"
+  "updated_at": "2026-12-24T21:02:05Z"
 }
