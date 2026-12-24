@@ -1496,7 +1496,7 @@
       "added_at": "2026-09-11",
       "categories": {
         "Art": {
-          "launches": 15,
+          "launches": 16,
           "minutes": 1973
         },
         "Darkness Under My Bed": {
@@ -1520,8 +1520,8 @@
       "followers_end": null,
       "followers_start": 313,
       "hours": [356,63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,66,1314,1320],
-      "launches": 23,
-      "minutes": 3259,
+      "launches": 24,
+      "minutes": 3260,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:06:12Z",
       "sessions": [
@@ -1662,6 +1662,12 @@
           "ended_at": "2026-12-23T21:17:49Z",
           "started_at": "2026-12-23T19:00:07Z",
           "viewer_minutes": 1332
+        },
+        {
+          "duration_min": 1,
+          "ended_at": "2026-12-24T19:00:43Z",
+          "started_at": "2026-12-24T19:00:37Z",
+          "viewer_minutes": 0
         }
       ],
       "viewer_minutes": 30605
@@ -2674,5 +2680,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-24T18:50:47Z"
+  "updated_at": "2026-12-24T19:00:40Z"
 }
