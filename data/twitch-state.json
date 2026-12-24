@@ -3874,11 +3874,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Art",
+        "since": "2026-12-24T19:00:28Z",
+        "stream_id": "319748266855",
+        "title": "Мяска варушыцца",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -6212,5 +6212,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-24T19:00:40Z"
+  "updated_at": "2026-12-24T19:00:57Z"
 }
