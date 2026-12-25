@@ -658,7 +658,7 @@
         "since": "2026-12-25T16:04:15Z",
         "stream_id": "319941401830",
         "title": "Працягваем спаву сапраўднага КосмаМарпеха)",
-        "viewers": 6
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -2424,7 +2424,7 @@
         "since": "2026-12-25T16:01:00Z",
         "stream_id": "317524141525",
         "title": "З Раством і Калядамі! Стрым без гвалту! Ашалець! Гуляем у Forza Horizon 4 на 20 гадовым дэвайсе",
-        "viewers": 11
+        "viewers": 10
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -2435,6 +2435,21 @@
       "description": "пакінь надзею кожны, хто сюды ўваходзіць",
       "display_name": "lilzorka_",
       "history": [
+        {
+          "duration_min": 96,
+          "ended_at": "2026-12-25T17:33:16Z",
+          "game": "Overwatch",
+          "source": "vod",
+          "started_at": "2026-12-25T15:56:57Z",
+          "stream_id": "319895368293",
+          "title": "BEL яно жывое",
+          "vod": {
+            "gone": false,
+            "id": "2968518741",
+            "seen_at": "2026-12-25T17:34:54Z",
+            "url": "https://www.twitch.tv/videos/2968518741"
+          }
+        },
         {
           "duration_min": 172,
           "ended_at": "2026-12-05T19:51:47Z",
@@ -2512,26 +2527,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 172,
-        "ended_at": "2026-12-05T19:51:47Z",
-        "game": "ROBLOX",
+        "duration_min": 96,
+        "ended_at": "2026-12-25T17:33:16Z",
+        "game": "Overwatch",
         "source": "vod",
-        "started_at": "2026-12-05T16:59:20Z",
-        "stream_id": "319497032423",
-        "title": "BEL будую старую кватэру мы дрэнна жылі і вы таксама будзеце",
+        "started_at": "2026-12-25T15:56:57Z",
+        "stream_id": "319895368293",
+        "title": "BEL яно жывое",
         "vod": {
-          "gone": true,
-          "id": "2950084877",
-          "seen_at": "2026-12-05T19:53:24Z",
-          "url": "https://www.twitch.tv/videos/2950084877"
+          "gone": false,
+          "id": "2968518741",
+          "seen_at": "2026-12-25T17:34:54Z",
+          "url": "https://www.twitch.tv/videos/2968518741"
         }
       },
       "live": {
-        "game": "Overwatch",
-        "since": "2026-12-25T15:56:57Z",
-        "stream_id": "319895368293",
-        "title": "BEL яно жывое",
-        "viewers": 6
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-09-03T10:48:48Z",
@@ -5932,7 +5947,7 @@
         "since": "2026-12-25T17:24:04Z",
         "stream_id": "317615873620",
         "title": "🔥Віньшую ўсіх са Святам Раства - запрашаю ўсіх у СКАЙРЫМ 🥰@watafakablr",
-        "viewers": 6
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6167,5 +6182,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-25T17:30:42Z"
+  "updated_at": "2026-12-25T17:34:52Z"
 }
