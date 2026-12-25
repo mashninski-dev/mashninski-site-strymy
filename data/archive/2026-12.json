@@ -318,16 +318,16 @@
           "minutes": 184
         },
         "Warhammer 40,000: Space Marine": {
-          "launches": 1,
-          "minutes": 142
+          "launches": 2,
+          "minutes": 279
         }
       },
       "display_name": "annigilatormg42",
       "followers_end": null,
       "followers_start": 61,
-      "hours": [247,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,135,243,404,448],
-      "launches": 9,
-      "minutes": 1718,
+      "hours": [247,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,116,195,265,404,448],
+      "launches": 10,
+      "minutes": 1855,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T22:51:53Z",
       "sessions": [
@@ -384,9 +384,15 @@
           "ended_at": "2026-12-22T21:02:42Z",
           "started_at": "2026-12-22T18:40:44Z",
           "viewer_minutes": 521
+        },
+        {
+          "duration_min": 137,
+          "ended_at": "2026-12-25T18:21:34Z",
+          "started_at": "2026-12-25T16:04:15Z",
+          "viewer_minutes": 588
         }
       ],
-      "viewer_minutes": 8979
+      "viewer_minutes": 9567
     },
     "bel_asch": {
       "added_at": "2026-09-11",
@@ -2712,5 +2718,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-25T17:34:52Z"
+  "updated_at": "2026-12-25T18:23:08Z"
 }

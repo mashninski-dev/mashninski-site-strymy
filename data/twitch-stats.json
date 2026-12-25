@@ -718,20 +718,7 @@
           "2026-12-01": 61
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Warhammer 40,000: Space Marine",
-            "sec": 8182
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3345,3600,1237,0,0],
-        "last_seen_at": "2026-12-25T18:20:37Z",
-        "started_at": "2026-12-25T16:04:15Z",
-        "stream_id": "319941401830",
-        "viewer_sec": 35034,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -780,17 +767,30 @@
               "minutes": 184
             },
             "Warhammer 40,000: Space Marine": {
-              "launches": 1,
-              "minutes": 142
+              "launches": 2,
+              "minutes": 279
             }
           },
-          "hours": [247,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,60,135,243,404,448],
-          "launches": 9,
-          "minutes": 1718,
-          "viewer_minutes": 8979
+          "hours": [247,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,116,195,265,404,448],
+          "launches": 10,
+          "minutes": 1855,
+          "viewer_minutes": 9567
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Warhammer 40,000: Space Marine",
+              "minutes": 137
+            }
+          ],
+          "ended_at": "2026-12-25T18:21:34Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56,60,22,0,0],
+          "started_at": "2026-12-25T16:04:15Z",
+          "viewer_minutes": 588,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -2552,15 +2552,15 @@
         "categories": [
           {
             "game": "Forza Horizon 4",
-            "sec": 8377
+            "sec": 8528
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3540,3600,1237,0,0],
-        "last_seen_at": "2026-12-25T18:20:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3540,3600,1388,0,0],
+        "last_seen_at": "2026-12-25T18:23:08Z",
         "started_at": "2026-12-25T16:01:00Z",
         "stream_id": "317524141525",
-        "viewer_sec": 84444,
-        "viewers": 9
+        "viewer_sec": 85878,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -4755,14 +4755,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 64255
+            "sec": 64406
           }
         ],
-        "hours_sec": [0,0,0,1818,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1237,0,0],
-        "last_seen_at": "2026-12-25T18:20:37Z",
+        "hours_sec": [0,0,0,1818,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1388,0,0],
+        "last_seen_at": "2026-12-25T18:23:08Z",
         "started_at": "2026-12-25T00:29:42Z",
         "stream_id": "319934879334",
-        "viewer_sec": 65088,
+        "viewer_sec": 65239,
         "viewers": 1
       },
       "monthly": {
@@ -7176,14 +7176,14 @@
         "categories": [
           {
             "game": "The Elder Scrolls V: Skyrim - Special Edition",
-            "sec": 3393
+            "sec": 3544
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2156,1237,0,0],
-        "last_seen_at": "2026-12-25T18:20:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2156,1388,0,0],
+        "last_seen_at": "2026-12-25T18:23:08Z",
         "started_at": "2026-12-25T17:24:04Z",
         "stream_id": "317615873620",
-        "viewer_sec": 16324,
+        "viewer_sec": 17683,
         "viewers": 9
       },
       "monthly": {
@@ -7918,6 +7918,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-25T18:20:37Z",
+  "updated_at": "2026-12-25T18:23:08Z",
   "viewers_since": "2026-11-02"
 }
