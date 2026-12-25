@@ -4755,14 +4755,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 14463
+            "sec": 14561
           }
         ],
-        "hours_sec": [0,0,0,1818,3600,3600,3600,1845,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-25T04:30:45Z",
+        "hours_sec": [0,0,0,1818,3600,3600,3600,1943,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-25T04:32:23Z",
         "started_at": "2026-12-25T00:29:42Z",
         "stream_id": "319934879334",
-        "viewer_sec": 14095,
+        "viewer_sec": 14193,
         "viewers": 1
       },
       "monthly": {
@@ -5534,20 +5534,7 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Legend of Grimrock",
-            "sec": 32601
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,1845,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1956,3600],
-        "last_seen_at": "2026-12-25T04:30:45Z",
-        "started_at": "2026-12-24T19:27:24Z",
-        "stream_id": "319748593639",
-        "viewer_sec": 502986,
-        "viewers": 10
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5636,8 +5623,8 @@
               "minutes": 144
             },
             "Legend of Grimrock": {
-              "launches": 3,
-              "minutes": 859
+              "launches": 4,
+              "minutes": 1402
             },
             "PRAGMATA": {
               "launches": 1,
@@ -5676,13 +5663,26 @@
               "minutes": 502
             }
           },
-          "hours": [1140,1136,1080,1029,962,780,620,180,60,59,0,0,0,0,0,0,0,45,60,60,112,361,948,1112],
-          "launches": 19,
-          "minutes": 9744,
-          "viewer_minutes": 127655
+          "hours": [1200,1196,1140,1089,1022,840,680,210,60,59,0,0,0,0,0,0,0,45,60,60,112,361,981,1172],
+          "launches": 20,
+          "minutes": 10287,
+          "viewer_minutes": 136031
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Legend of Grimrock",
+              "minutes": 543
+            }
+          ],
+          "ended_at": "2026-12-25T04:30:07Z",
+          "hours": [60,60,60,60,60,60,60,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,33,60],
+          "started_at": "2026-12-24T19:27:24Z",
+          "viewer_minutes": 8376,
+          "viewers_last": 10
+        },
         {
           "categories": [
             {
@@ -7935,6 +7935,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-25T04:30:45Z",
+  "updated_at": "2026-12-25T04:32:23Z",
   "viewers_since": "2026-11-02"
 }

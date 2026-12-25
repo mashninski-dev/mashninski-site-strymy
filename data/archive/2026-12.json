@@ -1976,8 +1976,8 @@
           "minutes": 144
         },
         "Legend of Grimrock": {
-          "launches": 3,
-          "minutes": 859
+          "launches": 4,
+          "minutes": 1402
         },
         "PRAGMATA": {
           "launches": 1,
@@ -2019,9 +2019,9 @@
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1048,
-      "hours": [1140,1136,1080,1029,962,780,620,180,60,59,0,0,0,0,0,0,0,45,60,60,112,361,948,1112],
-      "launches": 19,
-      "minutes": 9744,
+      "hours": [1200,1196,1140,1089,1022,840,680,210,60,59,0,0,0,0,0,0,0,45,60,60,112,361,981,1172],
+      "launches": 20,
+      "minutes": 10287,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -2138,9 +2138,15 @@
           "ended_at": "2026-12-24T06:59:06Z",
           "started_at": "2026-12-23T18:58:06Z",
           "viewer_minutes": 9858
+        },
+        {
+          "duration_min": 543,
+          "ended_at": "2026-12-25T04:30:07Z",
+          "started_at": "2026-12-24T19:27:24Z",
+          "viewer_minutes": 8376
         }
       ],
-      "viewer_minutes": 127655
+      "viewer_minutes": 136031
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -2690,5 +2696,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-25T00:30:53Z"
+  "updated_at": "2026-12-25T04:32:23Z"
 }
