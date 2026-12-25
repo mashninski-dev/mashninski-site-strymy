@@ -4733,14 +4733,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 77457
+            "sec": 78055
           }
         ],
-        "hours_sec": [3600,39,0,1818,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-25T22:00:39Z",
+        "hours_sec": [3600,637,0,1818,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-25T22:10:37Z",
         "started_at": "2026-12-25T00:29:42Z",
         "stream_id": "319934879334",
-        "viewer_sec": 78898,
+        "viewer_sec": 79496,
         "viewers": 1
       },
       "monthly": {
@@ -5490,15 +5490,15 @@
           },
           {
             "game": "Escape the Backrooms",
-            "sec": 8398
+            "sec": 8996
           }
         ],
-        "hours_sec": [3600,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2298,3600],
-        "last_seen_at": "2026-12-25T22:00:39Z",
+        "hours_sec": [3600,637,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2298,3600],
+        "last_seen_at": "2026-12-25T22:10:37Z",
         "started_at": "2026-12-25T19:21:42Z",
         "stream_id": "319761812199",
-        "viewer_sec": 100975,
-        "viewers": 8
+        "viewer_sec": 110244,
+        "viewers": 23
       },
       "monthly": {
         "2026-11": {
@@ -7167,20 +7167,7 @@
           "2026-12-01": 482
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Elder Scrolls V: Skyrim - Special Edition",
-            "sec": 16595
-          }
-        ],
-        "hours_sec": [3600,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2156,3600,3600,3600],
-        "last_seen_at": "2026-12-25T22:00:39Z",
-        "started_at": "2026-12-25T17:24:04Z",
-        "stream_id": "317615873620",
-        "viewer_sec": 186837,
-        "viewers": 18
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7229,21 +7216,34 @@
               "minutes": 1334
             },
             "The Elder Scrolls V: Skyrim - Special Edition": {
-              "launches": 5,
-              "minutes": 1260
+              "launches": 6,
+              "minutes": 1547
             },
             "WARDOGS": {
               "launches": 1,
               "minutes": 196
             }
           },
-          "hours": [80,0,0,0,0,0,0,0,0,0,0,3,60,98,120,103,74,77,265,609,829,739,581,276],
-          "launches": 18,
-          "minutes": 3912,
-          "viewer_minutes": 37278
+          "hours": [140,11,0,0,0,0,0,0,0,0,0,3,60,98,120,103,74,77,265,609,865,799,641,336],
+          "launches": 19,
+          "minutes": 4199,
+          "viewer_minutes": 40571
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Elder Scrolls V: Skyrim - Special Edition",
+              "minutes": 287
+            }
+          ],
+          "ended_at": "2026-12-25T22:10:37Z",
+          "hours": [60,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,36,60,60,60],
+          "started_at": "2026-12-25T17:24:04Z",
+          "viewer_minutes": 3293,
+          "viewers_last": 18
+        },
         {
           "categories": [
             {
@@ -7900,6 +7900,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-25T22:00:39Z",
+  "updated_at": "2026-12-25T22:10:37Z",
   "viewers_since": "2026-11-02"
 }

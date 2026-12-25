@@ -4769,7 +4769,7 @@
         "since": "2026-12-25T19:21:42Z",
         "stream_id": "319761812199",
         "title": "Каапныя блуканні від Іринка подруга",
-        "viewers": 8
+        "viewers": 23
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5742,6 +5742,16 @@
       "display_name": "watafakablr",
       "history": [
         {
+          "duration_min": 287,
+          "ended_at": "2026-12-25T22:10:37Z",
+          "game": "The Elder Scrolls V: Skyrim - Special Edition",
+          "source": "observed",
+          "started_at": "2026-12-25T17:24:04Z",
+          "stream_id": "317615873620",
+          "title": "🔥Віньшую ўсіх са Святам Раства - запрашаю ўсіх у СКАЙРЫМ 🥰@watafakablr",
+          "vod": null
+        },
+        {
           "duration_min": 212,
           "ended_at": "2026-12-22T19:49:09Z",
           "game": "Gang of Frogs",
@@ -5935,34 +5945,24 @@
           "stream_id": "317383259350",
           "title": "🔥#2 SKYRIM  праходжанне якое я запамятаў 🥰@watafakablr",
           "vod": null
-        },
-        {
-          "duration_min": 173,
-          "ended_at": "2026-11-29T19:48:07Z",
-          "game": "WARDOGS",
-          "source": "observed",
-          "started_at": "2026-11-29T16:55:10Z",
-          "stream_id": "317433741140",
-          "title": "🔥ВЫГУЛЬВАЕМ САБАК ВЕЧАРАМ У НЯДЗЕЛЮ+СЛУХАЕМ МУЗЫКУ 🥰@watafakablr",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 212,
-        "ended_at": "2026-12-22T19:49:09Z",
-        "game": "Gang of Frogs",
+        "duration_min": 287,
+        "ended_at": "2026-12-25T22:10:37Z",
+        "game": "The Elder Scrolls V: Skyrim - Special Edition",
         "source": "observed",
-        "started_at": "2026-12-22T16:17:07Z",
-        "stream_id": "317538638422",
-        "title": "🔥ЗАБОЙЦА HELLDIVERS 2 - GANG of FROGS 🥰@watafakablr",
+        "started_at": "2026-12-25T17:24:04Z",
+        "stream_id": "317615873620",
+        "title": "🔥Віньшую ўсіх са Святам Раства - запрашаю ўсіх у СКАЙРЫМ 🥰@watafakablr",
         "vod": null
       },
       "live": {
-        "game": "The Elder Scrolls V: Skyrim - Special Edition",
-        "since": "2026-12-25T17:24:04Z",
-        "stream_id": "317615873620",
-        "title": "🔥Віньшую ўсіх са Святам Раства - запрашаю ўсіх у СКАЙРЫМ 🥰@watafakablr",
-        "viewers": 18
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6197,5 +6197,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-25T22:00:39Z"
+  "updated_at": "2026-12-25T22:10:37Z"
 }
