@@ -1686,16 +1686,16 @@
       "added_at": "2026-09-11",
       "categories": {
         "Just Chatting": {
-          "launches": 12,
-          "minutes": 29765
+          "launches": 13,
+          "minutes": 32645
         }
       },
       "display_name": "radyjo_holas",
       "followers_end": null,
       "followers_start": 79,
-      "hours": [1260,1260,1260,1228,1199,1200,1200,1200,1200,1200,1200,1238,1260,1260,1260,1260,1260,1260,1260,1260,1260,1260,1260,1260],
-      "launches": 12,
-      "minutes": 29765,
+      "hours": [1380,1380,1380,1348,1319,1320,1320,1320,1320,1320,1320,1358,1380,1380,1380,1380,1380,1380,1380,1380,1380,1380,1380,1380],
+      "launches": 13,
+      "minutes": 32645,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-02T08:21:19Z",
       "sessions": [
@@ -1770,9 +1770,15 @@
           "ended_at": "2026-12-23T00:29:30Z",
           "started_at": "2026-12-21T00:29:18Z",
           "viewer_minutes": 3907
+        },
+        {
+          "duration_min": 2880,
+          "ended_at": "2026-12-25T00:29:42Z",
+          "started_at": "2026-12-23T00:29:30Z",
+          "viewer_minutes": 3989
         }
       ],
-      "viewer_minutes": 35493
+      "viewer_minutes": 39482
     },
     "rudzi_belarus": {
       "added_at": "2026-09-11",
@@ -2684,5 +2690,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-24T21:23:58Z"
+  "updated_at": "2026-12-25T00:30:53Z"
 }
