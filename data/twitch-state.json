@@ -3558,6 +3558,21 @@
       "display_name": "Nine_Ravens_Cemetery",
       "history": [
         {
+          "duration_min": 147,
+          "ended_at": "2026-12-25T21:27:08Z",
+          "game": "Just Chatting",
+          "source": "vod",
+          "started_at": "2026-12-25T19:00:25Z",
+          "stream_id": "317525554261",
+          "title": "Чытанне \"1813\"",
+          "vod": {
+            "gone": false,
+            "id": "2968650810",
+            "seen_at": "2026-12-25T21:28:54Z",
+            "url": "https://www.twitch.tv/videos/2968650810"
+          }
+        },
+        {
           "duration_min": 142,
           "ended_at": "2026-12-24T21:22:18Z",
           "game": "Art",
@@ -3844,26 +3859,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 142,
-        "ended_at": "2026-12-24T21:22:18Z",
-        "game": "Art",
+        "duration_min": 147,
+        "ended_at": "2026-12-25T21:27:08Z",
+        "game": "Just Chatting",
         "source": "vod",
-        "started_at": "2026-12-24T19:00:28Z",
-        "stream_id": "319748266855",
-        "title": "Мяска варушыцца",
+        "started_at": "2026-12-25T19:00:25Z",
+        "stream_id": "317525554261",
+        "title": "Чытанне \"1813\"",
         "vod": {
           "gone": false,
-          "id": "2967873846",
-          "seen_at": "2026-12-24T21:23:59Z",
-          "url": "https://www.twitch.tv/videos/2967873846"
+          "id": "2968650810",
+          "seen_at": "2026-12-25T21:28:54Z",
+          "url": "https://www.twitch.tv/videos/2968650810"
         }
       },
       "live": {
-        "game": "Just Chatting",
-        "since": "2026-12-25T19:00:25Z",
-        "stream_id": "317525554261",
-        "title": "Чытанне \"1813\"",
-        "viewers": 10
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4754,7 +4769,7 @@
         "since": "2026-12-25T19:21:42Z",
         "stream_id": "319761812199",
         "title": "Каапныя блуканні від Іринка подруга",
-        "viewers": 14
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5947,7 +5962,7 @@
         "since": "2026-12-25T17:24:04Z",
         "stream_id": "317615873620",
         "title": "🔥Віньшую ўсіх са Святам Раства - запрашаю ўсіх у СКАЙРЫМ 🥰@watafakablr",
-        "viewers": 14
+        "viewers": 19
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6182,5 +6197,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-25T21:10:38Z"
+  "updated_at": "2026-12-25T21:28:52Z"
 }
