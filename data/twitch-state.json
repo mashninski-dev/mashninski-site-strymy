@@ -654,11 +654,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Warhammer 40,000: Space Marine",
+        "since": "2026-12-25T16:04:15Z",
+        "stream_id": "319941401830",
+        "title": "Працягваем спаву сапраўднага КосмаМарпеха)",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -2531,7 +2531,7 @@
         "since": "2026-12-25T15:56:57Z",
         "stream_id": "319895368293",
         "title": "BEL яно жывое",
-        "viewers": 1
+        "viewers": 2
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-09-03T10:48:48Z",
@@ -6167,5 +6167,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-25T16:01:26Z"
+  "updated_at": "2026-12-25T16:04:50Z"
 }
