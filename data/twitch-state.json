@@ -2104,6 +2104,21 @@
       "display_name": "lepus81",
       "history": [
         {
+          "duration_min": 160,
+          "ended_at": "2026-12-25T18:40:50Z",
+          "game": "Forza Horizon 4",
+          "source": "vod",
+          "started_at": "2026-12-25T16:01:00Z",
+          "stream_id": "317524141525",
+          "title": "З Раством і Калядамі! Стрым без гвалту! Ашалець! Гуляем у Forza Horizon 4 на 20 гадовым дэвайсе",
+          "vod": {
+            "gone": false,
+            "id": "2968521861",
+            "seen_at": "2026-12-25T18:42:26Z",
+            "url": "https://www.twitch.tv/videos/2968521861"
+          }
+        },
+        {
           "duration_min": 180,
           "ended_at": "2026-12-23T23:53:25Z",
           "game": "Games + Demos",
@@ -2387,44 +2402,29 @@
             "seen_at": "2026-10-29T20:08:04Z",
             "url": "https://www.twitch.tv/videos/2914047375"
           }
-        },
-        {
-          "duration_min": 152,
-          "ended_at": "2026-10-29T15:33:30Z",
-          "game": "Ghost of Yōtei",
-          "source": "vod",
-          "started_at": "2026-10-29T13:01:32Z",
-          "stream_id": "317156207958",
-          "title": "Ghost of Yotei. Part 16",
-          "vod": {
-            "gone": false,
-            "id": "2913899584",
-            "seen_at": "2026-10-29T15:35:00Z",
-            "url": "https://www.twitch.tv/videos/2913899584"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 180,
-        "ended_at": "2026-12-23T23:53:25Z",
-        "game": "Games + Demos",
+        "duration_min": 160,
+        "ended_at": "2026-12-25T18:40:50Z",
+        "game": "Forza Horizon 4",
         "source": "vod",
-        "started_at": "2026-12-23T20:53:45Z",
-        "stream_id": "317511963605",
-        "title": "ПІЛІПКА. Хто б гэта ня быў",
+        "started_at": "2026-12-25T16:01:00Z",
+        "stream_id": "317524141525",
+        "title": "З Раством і Калядамі! Стрым без гвалту! Ашалець! Гуляем у Forza Horizon 4 на 20 гадовым дэвайсе",
         "vod": {
           "gone": false,
-          "id": "2967075339",
-          "seen_at": "2026-12-23T23:55:11Z",
-          "url": "https://www.twitch.tv/videos/2967075339"
+          "id": "2968521861",
+          "seen_at": "2026-12-25T18:42:26Z",
+          "url": "https://www.twitch.tv/videos/2968521861"
         }
       },
       "live": {
-        "game": "Forza Horizon 4",
-        "since": "2026-12-25T16:01:00Z",
-        "stream_id": "317524141525",
-        "title": "З Раством і Калядамі! Стрым без гвалту! Ашалець! Гуляем у Forza Horizon 4 на 20 гадовым дэвайсе",
-        "viewers": 9
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -6182,5 +6182,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-25T18:40:36Z"
+  "updated_at": "2026-12-25T18:42:26Z"
 }

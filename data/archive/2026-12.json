@@ -951,6 +951,10 @@
           "launches": 2,
           "minutes": 249
         },
+        "Forza Horizon 4": {
+          "launches": 1,
+          "minutes": 160
+        },
         "Games + Demos": {
           "launches": 1,
           "minutes": 34
@@ -967,9 +971,9 @@
       "display_name": "lepus81",
       "followers_end": null,
       "followers_start": 658,
-      "hours": [276,162,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,120,131,247,296,275],
-      "launches": 10,
-      "minutes": 1739,
+      "hours": [276,162,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,296,275],
+      "launches": 11,
+      "minutes": 1899,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-26T19:19:15Z",
       "sessions": [
@@ -1032,9 +1036,15 @@
           "ended_at": "2026-12-23T23:53:25Z",
           "started_at": "2026-12-23T20:53:45Z",
           "viewer_minutes": 1224
+        },
+        {
+          "duration_min": 160,
+          "ended_at": "2026-12-25T18:40:50Z",
+          "started_at": "2026-12-25T16:01:00Z",
+          "viewer_minutes": 1638
         }
       ],
-      "viewer_minutes": 15307
+      "viewer_minutes": 16945
     },
     "lilzorka_": {
       "added_at": "2026-09-11",
@@ -2718,5 +2728,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-25T18:23:08Z"
+  "updated_at": "2026-12-25T18:42:26Z"
 }
