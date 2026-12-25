@@ -1554,20 +1554,7 @@
           "2026-12-01": 257
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 10845
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1206,3600,3600,2439,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-25T11:40:39Z",
-        "started_at": "2026-12-25T08:39:54Z",
-        "stream_id": "319890941925",
-        "viewer_sec": 59718,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1620,17 +1607,30 @@
               "minutes": 856
             },
             "The Witcher 3: Wild Hunt Remastered": {
-              "launches": 3,
-              "minutes": 583
+              "launches": 4,
+              "minutes": 767
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,1,388,676,717,557,23,0,0,0,0,8,60,60,6],
-          "launches": 13,
-          "minutes": 2495,
-          "viewer_minutes": 16971
+          "hours": [0,0,0,0,0,0,0,0,0,0,1,408,736,777,601,23,0,0,0,0,8,60,60,6],
+          "launches": 14,
+          "minutes": 2679,
+          "viewer_minutes": 17984
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Witcher 3: Wild Hunt Remastered",
+              "minutes": 184
+            }
+          ],
+          "ended_at": "2026-12-25T11:44:19Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,20,60,60,44,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-25T08:39:54Z",
+          "viewer_minutes": 1013,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -4768,14 +4768,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 40257
+            "sec": 40569
           }
         ],
-        "hours_sec": [0,0,0,1818,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2439,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-25T11:40:39Z",
+        "hours_sec": [0,0,0,1818,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2751,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-25T11:45:51Z",
         "started_at": "2026-12-25T00:29:42Z",
         "stream_id": "319934879334",
-        "viewer_sec": 39889,
+        "viewer_sec": 40201,
         "viewers": 1
       },
       "monthly": {
@@ -7935,6 +7935,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-25T11:40:39Z",
+  "updated_at": "2026-12-25T11:45:51Z",
   "viewers_since": "2026-11-02"
 }
