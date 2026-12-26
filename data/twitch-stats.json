@@ -1862,23 +1862,14 @@
           "2026-12-01": 78
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Kingdom Come: Deliverance II",
-            "sec": 8996
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1159,3600,3600,637,0,0],
-        "last_seen_at": "2026-12-26T18:10:37Z",
-        "started_at": "2026-12-26T15:40:41Z",
-        "stream_id": "319953458022",
-        "viewer_sec": 16824,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
+            "Kingdom Come: Deliverance II": {
+              "launches": 1,
+              "minutes": 156
+            },
             "System Shock 2: 25th Anniversary Remaster": {
               "launches": 1,
               "minutes": 98
@@ -1888,13 +1879,26 @@
               "minutes": 1256
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,23,81,185,346,221,154,120,85,44,60,37,0,0,0,0],
-          "launches": 9,
-          "minutes": 1354,
-          "viewer_minutes": 2218
+          "hours": [0,0,0,0,0,0,0,0,0,23,81,185,346,221,154,120,85,44,79,97,60,16,0,0],
+          "launches": 10,
+          "minutes": 1510,
+          "viewer_minutes": 2504
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Kingdom Come: Deliverance II",
+              "minutes": 156
+            }
+          ],
+          "ended_at": "2026-12-26T18:16:17Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,60,60,16,0,0],
+          "started_at": "2026-12-26T15:40:41Z",
+          "viewer_minutes": 286,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -4737,14 +4741,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 150055
+            "sec": 150490
           }
         ],
-        "hours_sec": [3600,3600,3600,5418,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4237,3600,3600],
-        "last_seen_at": "2026-12-26T18:10:37Z",
+        "hours_sec": [3600,3600,3600,5418,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4672,3600,3600],
+        "last_seen_at": "2026-12-26T18:17:52Z",
         "started_at": "2026-12-25T00:29:42Z",
         "stream_id": "319934879334",
-        "viewer_sec": 156293,
+        "viewer_sec": 156728,
         "viewers": 1
       },
       "monthly": {
@@ -7124,15 +7128,15 @@
         "categories": [
           {
             "game": "WARDOGS",
-            "sec": 11638
+            "sec": 12073
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,201,3600,3600,3600,637,0,0],
-        "last_seen_at": "2026-12-26T18:10:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,201,3600,3600,3600,1072,0,0],
+        "last_seen_at": "2026-12-26T18:17:52Z",
         "started_at": "2026-12-26T14:56:39Z",
         "stream_id": "317531119957",
-        "viewer_sec": 105697,
-        "viewers": 14
+        "viewer_sec": 111569,
+        "viewers": 13
       },
       "monthly": {
         "2026-11": {
@@ -7562,15 +7566,15 @@
         "categories": [
           {
             "game": "Escape from Tarkov",
-            "sec": 8466
+            "sec": 8901
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,629,3600,3600,637,0,0],
-        "last_seen_at": "2026-12-26T18:10:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,629,3600,3600,1072,0,0],
+        "last_seen_at": "2026-12-26T18:17:52Z",
         "started_at": "2026-12-26T15:49:31Z",
         "stream_id": "319953577830",
-        "viewer_sec": 2697,
-        "viewers": 1
+        "viewer_sec": 3349,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -7866,6 +7870,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-26T18:10:37Z",
+  "updated_at": "2026-12-26T18:17:52Z",
   "viewers_since": "2026-11-02"
 }
