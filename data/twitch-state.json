@@ -4799,7 +4799,7 @@
         "since": "2026-12-26T19:17:00Z",
         "stream_id": "317533271765",
         "title": "Хто хоча трошкі дэмакратыі?? від Іринка подруга",
-        "viewers": 1
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5992,7 +5992,7 @@
         "since": "2026-12-26T14:56:39Z",
         "stream_id": "317531119957",
         "title": "🔥Тут пажыдыя сабакі бавяць час 🥰@watafakablr",
-        "viewers": 11
+        "viewers": 9
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6003,6 +6003,16 @@
       "description": "Збягаю з Таркава. Спрабую стрыміць Escape from Tarkov па-беларуску (іншыя гульні магчымыя, але мяне пакуль торкае толькі Таркаў).",
       "display_name": "yozas_gubka",
       "history": [
+        {
+          "duration_min": 220,
+          "ended_at": "2026-12-26T19:29:27Z",
+          "game": "Escape from Tarkov",
+          "source": "observed",
+          "started_at": "2026-12-26T15:49:31Z",
+          "stream_id": "319953577830",
+          "title": "Мацаем новы сезон у Таркаве.",
+          "vod": null
+        },
         {
           "duration_min": 53,
           "ended_at": "2026-12-23T16:32:22Z",
@@ -6192,34 +6202,24 @@
           "stream_id": "319596830694",
           "title": "Збягаю з Таркава з мальцамі (фідзім на Рэзэрве)",
           "vod": null
-        },
-        {
-          "duration_min": 165,
-          "ended_at": "2026-11-26T19:31:09Z",
-          "game": "Escape from Tarkov",
-          "source": "observed",
-          "started_at": "2026-11-26T16:46:35Z",
-          "stream_id": "319379665511",
-          "title": "Збягаю з Таркава з мальцамі (фідзім на ледаколе)",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 53,
-        "ended_at": "2026-12-23T16:32:22Z",
-        "game": "The Forever Winter",
+        "duration_min": 220,
+        "ended_at": "2026-12-26T19:29:27Z",
+        "game": "Escape from Tarkov",
         "source": "observed",
-        "started_at": "2026-12-23T15:39:04Z",
-        "stream_id": "319868976485",
-        "title": "Адпачынак ад Таркава ў сусвеце Вечнай Зімы.",
+        "started_at": "2026-12-26T15:49:31Z",
+        "stream_id": "319953577830",
+        "title": "Мацаем новы сезон у Таркаве.",
         "vod": null
       },
       "live": {
-        "game": "Escape from Tarkov",
-        "since": "2026-12-26T15:49:31Z",
-        "stream_id": "319953577830",
-        "title": "Мацаем новы сезон у Таркаве.",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-11-15T17:39:15Z",
@@ -6227,5 +6227,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-26T19:20:35Z"
+  "updated_at": "2026-12-26T19:29:27Z"
 }
