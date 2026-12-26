@@ -302,8 +302,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Empire: Total War": {
-          "launches": 2,
-          "minutes": 408
+          "launches": 3,
+          "minutes": 614
         },
         "Red Dead Redemption II": {
           "launches": 2,
@@ -325,9 +325,9 @@
       "display_name": "annigilatormg42",
       "followers_end": null,
       "followers_start": 61,
-      "hours": [247,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,116,195,265,404,448],
-      "launches": 10,
-      "minutes": 1855,
+      "hours": [307,103,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,116,195,267,464,508],
+      "launches": 11,
+      "minutes": 2061,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T22:51:53Z",
       "sessions": [
@@ -390,9 +390,15 @@
           "ended_at": "2026-12-25T18:21:34Z",
           "started_at": "2026-12-25T16:04:15Z",
           "viewer_minutes": 588
+        },
+        {
+          "duration_min": 206,
+          "ended_at": "2026-12-26T22:24:23Z",
+          "started_at": "2026-12-26T18:58:27Z",
+          "viewer_minutes": 1063
         }
       ],
-      "viewer_minutes": 9567
+      "viewer_minutes": 10630
     },
     "bel_asch": {
       "added_at": "2026-09-11",
@@ -2788,5 +2794,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-26T21:51:00Z"
+  "updated_at": "2026-12-26T22:25:58Z"
 }
