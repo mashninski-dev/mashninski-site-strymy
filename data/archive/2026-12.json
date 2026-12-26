@@ -533,6 +533,10 @@
           "launches": 2,
           "minutes": 66
         },
+        "Death Howl": {
+          "launches": 1,
+          "minutes": 112
+        },
         "FTL: Faster Than Light": {
           "launches": 1,
           "minutes": 23
@@ -541,9 +545,9 @@
       "display_name": "Dzed_Ahey",
       "followers_end": null,
       "followers_start": 55,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46,38,14,60,54,0,35,54],
-      "launches": 4,
-      "minutes": 301,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,106,65,14,60,54,0,35,54],
+      "launches": 5,
+      "minutes": 413,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-28T12:44:10Z",
       "sessions": [
@@ -570,9 +574,15 @@
           "ended_at": "2026-12-13T14:38:11Z",
           "started_at": "2026-12-13T13:13:44Z",
           "viewer_minutes": 376
+        },
+        {
+          "duration_min": 112,
+          "ended_at": "2026-12-26T14:27:15Z",
+          "started_at": "2026-12-26T12:35:02Z",
+          "viewer_minutes": 822
         }
       ],
-      "viewer_minutes": 1374
+      "viewer_minutes": 2196
     },
     "dzedmaksim": {
       "added_at": "2026-09-11",
@@ -2750,5 +2760,5 @@
       "viewer_minutes": 1325
     }
   },
-  "updated_at": "2026-12-26T05:26:11Z"
+  "updated_at": "2026-12-26T14:28:50Z"
 }

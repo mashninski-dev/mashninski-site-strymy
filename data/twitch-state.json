@@ -1002,6 +1002,21 @@
       "display_name": "Dzed_Ahey",
       "history": [
         {
+          "duration_min": 112,
+          "ended_at": "2026-12-26T14:27:15Z",
+          "game": "Death Howl",
+          "source": "vod",
+          "started_at": "2026-12-26T12:35:02Z",
+          "stream_id": "317529976789",
+          "title": "Дзе вые смерць. Гуляем у Death Howl па-беларуску.",
+          "vod": {
+            "gone": false,
+            "id": "2969251544",
+            "seen_at": "2026-12-26T14:28:51Z",
+            "url": "https://www.twitch.tv/videos/2969251544"
+          }
+        },
+        {
           "duration_min": 84,
           "ended_at": "2026-12-13T14:38:11Z",
           "game": "7 Days to Die",
@@ -1193,26 +1208,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 84,
-        "ended_at": "2026-12-13T14:38:11Z",
-        "game": "7 Days to Die",
+        "duration_min": 112,
+        "ended_at": "2026-12-26T14:27:15Z",
+        "game": "Death Howl",
         "source": "vod",
-        "started_at": "2026-12-13T13:13:44Z",
-        "stream_id": "317472877142",
-        "title": "Крывавы месяц у 7 Days to Die!",
+        "started_at": "2026-12-26T12:35:02Z",
+        "stream_id": "317529976789",
+        "title": "Дзе вые смерць. Гуляем у Death Howl па-беларуску.",
         "vod": {
-          "gone": true,
-          "id": "2957602405",
-          "seen_at": "2026-12-13T14:39:44Z",
-          "url": "https://www.twitch.tv/videos/2957602405"
+          "gone": false,
+          "id": "2969251544",
+          "seen_at": "2026-12-26T14:28:51Z",
+          "url": "https://www.twitch.tv/videos/2969251544"
         }
       },
       "live": {
-        "game": "Death Howl",
-        "since": "2026-12-26T12:35:02Z",
-        "stream_id": "317529976789",
-        "title": "Дзе вые смерць. Гуляем у Death Howl па-беларуску.",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51d80f68-95df-4b32-9904-9f91dd3bd80d-profile_image-300x300.jpeg",
@@ -6197,5 +6212,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-26T14:20:39Z"
+  "updated_at": "2026-12-26T14:28:50Z"
 }
