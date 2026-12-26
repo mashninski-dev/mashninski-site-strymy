@@ -4449,6 +4449,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 603,
+          "ended_at": "2026-12-26T05:24:32Z",
+          "game": "Path of Exile 2",
+          "source": "vod",
+          "started_at": "2026-12-25T19:21:42Z",
+          "stream_id": "319761812199",
+          "title": "Трошкі грынду від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2968667630",
+            "seen_at": "2026-12-26T05:26:12Z",
+            "url": "https://www.twitch.tv/videos/2968667630"
+          }
+        },
+        {
           "duration_min": 543,
           "ended_at": "2026-12-25T04:30:07Z",
           "game": "Legend of Grimrock",
@@ -4732,44 +4747,29 @@
             "seen_at": "2026-12-03T04:06:19Z",
             "url": "https://www.twitch.tv/videos/2947275145"
           }
-        },
-        {
-          "duration_min": 563,
-          "ended_at": "2026-12-02T04:30:01Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-12-01T19:07:21Z",
-          "stream_id": "319572011877",
-          "title": "Топ-канцент на Скеліге від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2946381583",
-            "seen_at": "2026-12-02T04:30:50Z",
-            "url": "https://www.twitch.tv/videos/2946381583"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 543,
-        "ended_at": "2026-12-25T04:30:07Z",
-        "game": "Legend of Grimrock",
+        "duration_min": 603,
+        "ended_at": "2026-12-26T05:24:32Z",
+        "game": "Path of Exile 2",
         "source": "vod",
-        "started_at": "2026-12-24T19:27:24Z",
-        "stream_id": "319748593639",
-        "title": "Калядуем у лябірынтах з чатам від Іринка подруга",
+        "started_at": "2026-12-25T19:21:42Z",
+        "stream_id": "319761812199",
+        "title": "Трошкі грынду від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2967892450",
-          "seen_at": "2026-12-25T04:32:25Z",
-          "url": "https://www.twitch.tv/videos/2967892450"
+          "id": "2968667630",
+          "seen_at": "2026-12-26T05:26:12Z",
+          "url": "https://www.twitch.tv/videos/2968667630"
         }
       },
       "live": {
-        "game": "Path of Exile 2",
-        "since": "2026-12-25T19:21:42Z",
-        "stream_id": "319761812199",
-        "title": "Трошкі грынду від Іринка подруга",
-        "viewers": 15
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6197,5 +6197,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-26T05:20:38Z"
+  "updated_at": "2026-12-26T05:26:11Z"
 }

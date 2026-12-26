@@ -4733,14 +4733,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 103856
+            "sec": 104189
           }
         ],
-        "hours_sec": [3600,3600,3600,5418,7200,7200,7200,7200,4838,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-26T05:20:38Z",
+        "hours_sec": [3600,3600,3600,5418,7200,7200,7200,7200,5171,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-26T05:26:11Z",
         "started_at": "2026-12-25T00:29:42Z",
         "stream_id": "319934879334",
-        "viewer_sec": 105297,
+        "viewer_sec": 105630,
         "viewers": 1
       },
       "monthly": {
@@ -5482,28 +5482,7 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Legend of Grimrock",
-            "sec": 1139
-          },
-          {
-            "game": "Escape the Backrooms",
-            "sec": 18001
-          },
-          {
-            "game": "Path of Exile 2",
-            "sec": 16796
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,1238,0,0,0,0,0,0,0,0,0,0,0,0,0,2298,3600],
-        "last_seen_at": "2026-12-26T05:20:38Z",
-        "started_at": "2026-12-25T19:21:42Z",
-        "stream_id": "319761812199",
-        "viewer_sec": 472766,
-        "viewers": 15
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5591,17 +5570,21 @@
               "launches": 1,
               "minutes": 144
             },
+            "Escape the Backrooms": {
+              "launches": 1,
+              "minutes": 300
+            },
             "Legend of Grimrock": {
-              "launches": 4,
-              "minutes": 1402
+              "launches": 5,
+              "minutes": 1421
             },
             "PRAGMATA": {
               "launches": 1,
               "minutes": 511
             },
             "Path of Exile 2": {
-              "launches": 5,
-              "minutes": 1372
+              "launches": 6,
+              "minutes": 1656
             },
             "Red Dead Redemption II": {
               "launches": 3,
@@ -5632,13 +5615,34 @@
               "minutes": 502
             }
           },
-          "hours": [1200,1196,1140,1089,1022,840,680,210,60,59,0,0,0,0,0,0,0,45,60,60,112,361,981,1172],
-          "launches": 20,
-          "minutes": 10287,
-          "viewer_minutes": 136031
+          "hours": [1260,1256,1200,1149,1082,900,740,270,85,59,0,0,0,0,0,0,0,45,60,60,112,361,1019,1232],
+          "launches": 21,
+          "minutes": 10890,
+          "viewer_minutes": 143969
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Legend of Grimrock",
+              "minutes": 19
+            },
+            {
+              "game": "Escape the Backrooms",
+              "minutes": 300
+            },
+            {
+              "game": "Path of Exile 2",
+              "minutes": 284
+            }
+          ],
+          "ended_at": "2026-12-26T05:24:32Z",
+          "hours": [60,60,60,60,60,60,60,60,25,0,0,0,0,0,0,0,0,0,0,0,0,0,38,60],
+          "started_at": "2026-12-25T19:21:42Z",
+          "viewer_minutes": 7938,
+          "viewers_last": 15
+        },
         {
           "categories": [
             {
@@ -7887,6 +7891,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-26T05:20:38Z",
+  "updated_at": "2026-12-26T05:26:11Z",
   "viewers_since": "2026-11-02"
 }
