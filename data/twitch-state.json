@@ -2469,7 +2469,7 @@
         "since": "2026-12-27T19:34:49Z",
         "stream_id": "317574276438",
         "title": "Гвінт па-беларуску па замове гледача! Музыку можна замаўляць за балы канала! 1 трэк - 500 чагось!",
-        "viewers": 4
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec37aa15-e58d-4484-b38a-8b07f7841f61-profile_image-300x300.png",
@@ -3292,7 +3292,7 @@
         "since": "2026-12-27T16:22:47Z",
         "stream_id": "317539288917",
         "title": "[BLR] Нядзельны трыял. У мяча няма мэты. Толькі шлях. Анімуша. 5 гадзін",
-        "viewers": 4
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3923,7 +3923,7 @@
         "since": "2026-12-27T19:01:01Z",
         "stream_id": "317631163860",
         "title": "\"Вартавыя лягендаў\" (2012)",
-        "viewers": 14
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4814,7 +4814,7 @@
         "since": "2026-12-27T19:10:22Z",
         "stream_id": "317574094678",
         "title": "Дабіваем асноўны сюжэт від Іринка подруга",
-        "viewers": 14
+        "viewers": 15
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5787,6 +5787,16 @@
       "display_name": "watafakablr",
       "history": [
         {
+          "duration_min": 295,
+          "ended_at": "2026-12-27T19:55:25Z",
+          "game": "WARDOGS",
+          "source": "observed",
+          "started_at": "2026-12-27T15:00:03Z",
+          "stream_id": "317538640853",
+          "title": "🔥Запрашаю ўсіх сабакенаў паці 🥰@watafakablr",
+          "vod": null
+        },
+        {
           "duration_min": 414,
           "ended_at": "2026-12-26T21:51:00Z",
           "game": "WARDOGS",
@@ -5980,34 +5990,24 @@
           "stream_id": "317359152597",
           "title": "🔥#3 SKYRIM - працягваем вандраваць разам з Вамі 🥰@watafakablr",
           "vod": null
-        },
-        {
-          "duration_min": 196,
-          "ended_at": "2026-12-01T19:48:31Z",
-          "game": "WARDOGS",
-          "source": "observed",
-          "started_at": "2026-12-01T16:32:52Z",
-          "stream_id": "317390600406",
-          "title": "🔥Як і абяцаў ! сабачачая вечарына - а мы ўжо тут 🥰@watafakablr",
-          "vod": null
         }
       ],
       "last_stream": {
-        "duration_min": 414,
-        "ended_at": "2026-12-26T21:51:00Z",
+        "duration_min": 295,
+        "ended_at": "2026-12-27T19:55:25Z",
         "game": "WARDOGS",
         "source": "observed",
-        "started_at": "2026-12-26T14:56:39Z",
-        "stream_id": "317531119957",
-        "title": "🔥Тут пажыдыя сабакі бавяць час 🥰@watafakablr",
+        "started_at": "2026-12-27T15:00:03Z",
+        "stream_id": "317538640853",
+        "title": "🔥Запрашаю ўсіх сабакенаў паці 🥰@watafakablr",
         "vod": null
       },
       "live": {
-        "game": "WARDOGS",
-        "since": "2026-12-27T15:00:03Z",
-        "stream_id": "317538640853",
-        "title": "🔥Запрашаю ўсіх сабакенаў паці 🥰@watafakablr",
-        "viewers": 10
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6242,5 +6242,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-27T19:50:43Z"
+  "updated_at": "2026-12-27T19:55:25Z"
 }
