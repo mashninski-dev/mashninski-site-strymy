@@ -2461,15 +2461,15 @@
         "categories": [
           {
             "game": "Gwent: The Witcher Card Game",
-            "sec": 4549
+            "sec": 4965
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1511,3038],
-        "last_seen_at": "2026-12-27T20:50:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1511,3454],
+        "last_seen_at": "2026-12-27T20:57:34Z",
         "started_at": "2026-12-27T19:34:49Z",
         "stream_id": "317574276438",
-        "viewer_sec": 24756,
-        "viewers": 10
+        "viewer_sec": 28292,
+        "viewers": 7
       },
       "monthly": {
         "2026-11": {
@@ -3324,15 +3324,15 @@
         "categories": [
           {
             "game": "Onimusha: Way of the Sword",
-            "sec": 16071
+            "sec": 16487
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2233,3600,3600,3600,3038],
-        "last_seen_at": "2026-12-27T20:50:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2233,3600,3600,3600,3454],
+        "last_seen_at": "2026-12-27T20:57:34Z",
         "started_at": "2026-12-27T16:22:47Z",
         "stream_id": "317539288917",
-        "viewer_sec": 90101,
-        "viewers": 5
+        "viewer_sec": 92389,
+        "viewers": 6
       },
       "monthly": {
         "2026-11": {
@@ -4114,20 +4114,7 @@
           "2026-12-01": 313
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Just Chatting",
-            "sec": 6577
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3539,3038],
-        "last_seen_at": "2026-12-27T20:50:38Z",
-        "started_at": "2026-12-27T19:01:01Z",
-        "stream_id": "317631163860",
-        "viewer_sec": 87051,
-        "viewers": 13
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4180,21 +4167,34 @@
               "minutes": 477
             },
             "Just Chatting": {
-              "launches": 4,
-              "minutes": 635
+              "launches": 5,
+              "minutes": 750
             },
             "Rusty Lake Hotel": {
               "launches": 1,
               "minutes": 147
             }
           },
-          "hours": [405,63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,66,1491,1493],
-          "launches": 26,
-          "minutes": 3658,
-          "viewer_minutes": 34751
+          "hours": [405,63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,66,1550,1549],
+          "launches": 27,
+          "minutes": 3773,
+          "viewer_minutes": 36272
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 115
+            }
+          ],
+          "ended_at": "2026-12-27T20:56:00Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,56],
+          "started_at": "2026-12-27T19:01:01Z",
+          "viewer_minutes": 1521,
+          "viewers_last": 13
+        },
         {
           "categories": [
             {
@@ -4647,14 +4647,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 73243
+            "sec": 73659
           }
         ],
-        "hours_sec": [0,0,0,1805,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3038],
-        "last_seen_at": "2026-12-27T20:50:38Z",
+        "hours_sec": [0,0,0,1805,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3454],
+        "last_seen_at": "2026-12-27T20:57:34Z",
         "started_at": "2026-12-27T00:29:55Z",
         "stream_id": "319915908837",
-        "viewer_sec": 56699,
+        "viewer_sec": 57115,
         "viewers": 1
       },
       "monthly": {
@@ -5374,15 +5374,15 @@
         "categories": [
           {
             "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 6016
+            "sec": 6432
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2978,3038],
-        "last_seen_at": "2026-12-27T20:50:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2978,3454],
+        "last_seen_at": "2026-12-27T20:57:34Z",
         "started_at": "2026-12-27T19:10:22Z",
         "stream_id": "317574094678",
-        "viewer_sec": 62049,
-        "viewers": 12
+        "viewer_sec": 67457,
+        "viewers": 14
       },
       "monthly": {
         "2026-11": {
@@ -7737,6 +7737,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T20:50:38Z",
+  "updated_at": "2026-12-27T20:57:34Z",
   "viewers_since": "2026-11-02"
 }
