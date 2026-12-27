@@ -2457,20 +2457,7 @@
           "2026-12-01": 658
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Gwent: The Witcher Card Game",
-            "sec": 9951
-          }
-        ],
-        "hours_sec": [3600,1240,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1511,3600],
-        "last_seen_at": "2026-12-27T22:20:40Z",
-        "started_at": "2026-12-27T19:34:49Z",
-        "stream_id": "317574276438",
-        "viewer_sec": 67861,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2522,18 +2509,35 @@
               "launches": 4,
               "minutes": 534
             },
+            "Gwent: The Witcher Card Game": {
+              "launches": 1,
+              "minutes": 167
+            },
             "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
               "launches": 3,
               "minutes": 659
             }
           },
-          "hours": [276,162,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,296,275],
-          "launches": 11,
-          "minutes": 1899,
-          "viewer_minutes": 16945
+          "hours": [336,184,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,321,335],
+          "launches": 12,
+          "minutes": 2066,
+          "viewer_minutes": 18084
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Gwent: The Witcher Card Game",
+              "minutes": 167
+            }
+          ],
+          "ended_at": "2026-12-27T22:21:59Z",
+          "hours": [60,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,60],
+          "started_at": "2026-12-27T19:34:49Z",
+          "viewer_minutes": 1139,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -4634,14 +4638,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 78645
+            "sec": 78823
           }
         ],
-        "hours_sec": [3600,1240,0,1805,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-27T22:20:40Z",
+        "hours_sec": [3600,1418,0,1805,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-27T22:23:38Z",
         "started_at": "2026-12-27T00:29:55Z",
         "stream_id": "319915908837",
-        "viewer_sec": 62101,
+        "viewer_sec": 62279,
         "viewers": 1
       },
       "monthly": {
@@ -5361,15 +5365,15 @@
         "categories": [
           {
             "game": "The Witcher 3: Wild Hunt Remastered",
-            "sec": 11418
+            "sec": 11596
           }
         ],
-        "hours_sec": [3600,1240,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2978,3600],
-        "last_seen_at": "2026-12-27T22:20:40Z",
+        "hours_sec": [3600,1418,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2978,3600],
+        "last_seen_at": "2026-12-27T22:23:38Z",
         "started_at": "2026-12-27T19:10:22Z",
         "stream_id": "317574094678",
-        "viewer_sec": 143792,
-        "viewers": 14
+        "viewer_sec": 146195,
+        "viewers": 13
       },
       "monthly": {
         "2026-11": {
@@ -7724,6 +7728,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T22:20:40Z",
+  "updated_at": "2026-12-27T22:23:38Z",
   "viewers_since": "2026-11-02"
 }
