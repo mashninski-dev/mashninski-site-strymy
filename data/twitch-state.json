@@ -3919,11 +3919,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Just Chatting",
+        "since": "2026-12-27T19:01:01Z",
+        "stream_id": "317631163860",
+        "title": "\"Вартавыя лягендаў\" (2012)",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -6242,5 +6242,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-27T19:00:38Z"
+  "updated_at": "2026-12-27T19:01:33Z"
 }
