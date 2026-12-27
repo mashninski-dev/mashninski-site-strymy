@@ -3376,15 +3376,15 @@
         "categories": [
           {
             "game": "Onimusha: Way of the Sword",
-            "sec": 220
+            "sec": 74
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,220,0,0,0,0],
-        "last_seen_at": "2026-12-27T16:20:40Z",
-        "started_at": "2026-12-27T16:17:00Z",
-        "stream_id": "317539245525",
-        "viewer_sec": 95,
-        "viewers": 1
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,74,0,0,0,0],
+        "last_seen_at": "2026-12-27T16:24:01Z",
+        "started_at": "2026-12-27T16:22:47Z",
+        "stream_id": "317539288917",
+        "viewer_sec": 0,
+        "viewers": 0
       },
       "monthly": {
         "2026-11": {
@@ -3489,6 +3489,10 @@
               "launches": 1,
               "minutes": 186
             },
+            "Onimusha: Way of the Sword": {
+              "launches": 1,
+              "minutes": 5
+            },
             "Phantom Blade Zero": {
               "launches": 1,
               "minutes": 191
@@ -3530,13 +3534,26 @@
               "minutes": 238
             }
           },
-          "hours": [278,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,0,31,916,1128,927],
-          "launches": 20,
-          "minutes": 3554,
-          "viewer_minutes": 16356
+          "hours": [278,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,5,31,916,1128,927],
+          "launches": 21,
+          "minutes": 3559,
+          "viewer_minutes": 16360
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Onimusha: Way of the Sword",
+              "minutes": 5
+            }
+          ],
+          "ended_at": "2026-12-27T16:22:20Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0],
+          "started_at": "2026-12-27T16:17:00Z",
+          "viewer_minutes": 4,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -4682,14 +4699,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 57045
+            "sec": 57246
           }
         ],
-        "hours_sec": [0,0,0,1805,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1240,0,0,0,0],
-        "last_seen_at": "2026-12-27T16:20:40Z",
+        "hours_sec": [0,0,0,1805,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,1441,0,0,0,0],
+        "last_seen_at": "2026-12-27T16:24:01Z",
         "started_at": "2026-12-27T00:29:55Z",
         "stream_id": "319915908837",
-        "viewer_sec": 40501,
+        "viewer_sec": 40702,
         "viewers": 1
       },
       "monthly": {
@@ -7034,15 +7051,15 @@
         "categories": [
           {
             "game": "WARDOGS",
-            "sec": 4837
+            "sec": 5038
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3597,1240,0,0,0,0],
-        "last_seen_at": "2026-12-27T16:20:40Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3597,1441,0,0,0,0],
+        "last_seen_at": "2026-12-27T16:24:01Z",
         "started_at": "2026-12-27T15:00:03Z",
         "stream_id": "317538640853",
-        "viewer_sec": 53733,
-        "viewers": 19
+        "viewer_sec": 57250,
+        "viewers": 16
       },
       "monthly": {
         "2026-11": {
@@ -7789,6 +7806,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T16:20:40Z",
+  "updated_at": "2026-12-27T16:24:01Z",
   "viewers_since": "2026-11-02"
 }
