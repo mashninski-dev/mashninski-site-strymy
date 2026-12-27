@@ -3288,11 +3288,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Onimusha: Way of the Sword",
+        "since": "2026-12-27T16:17:00Z",
+        "stream_id": "317539245525",
+        "title": "[BLR] Нядзельны трыял. У мяча няма мэты. Толькі шлях. Анімуша. 5 гадзін",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -6007,7 +6007,7 @@
         "since": "2026-12-27T15:00:03Z",
         "stream_id": "317538640853",
         "title": "🔥Запрашаю ўсіх сабакенаў паці 🥰@watafakablr",
-        "viewers": 17
+        "viewers": 18
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/148684d2-beeb-465d-b98b-71a7e0b31a9e-profile_image-300x300.png",
@@ -6242,5 +6242,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-27T16:00:36Z"
+  "updated_at": "2026-12-27T16:17:30Z"
 }
