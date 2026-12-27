@@ -4479,6 +4479,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 591,
+          "ended_at": "2026-12-27T05:08:00Z",
+          "game": "Path of Exile 2",
+          "source": "vod",
+          "started_at": "2026-12-26T19:17:00Z",
+          "stream_id": "317533271765",
+          "title": "Ну і яшчэ ПоЕ від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2969539429",
+            "seen_at": "2026-12-27T05:09:41Z",
+            "url": "https://www.twitch.tv/videos/2969539429"
+          }
+        },
+        {
           "duration_min": 603,
           "ended_at": "2026-12-26T05:24:32Z",
           "game": "Path of Exile 2",
@@ -4762,44 +4777,29 @@
             "seen_at": "2026-12-05T01:04:32Z",
             "url": "https://www.twitch.tv/videos/2948907231"
           }
-        },
-        {
-          "duration_min": 576,
-          "ended_at": "2026-12-03T04:04:40Z",
-          "game": "Counter-Strike",
-          "source": "vod",
-          "started_at": "2026-12-02T18:28:20Z",
-          "stream_id": "319460468199",
-          "title": "3 грыўні ад Габена від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2947275145",
-            "seen_at": "2026-12-03T04:06:19Z",
-            "url": "https://www.twitch.tv/videos/2947275145"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 603,
-        "ended_at": "2026-12-26T05:24:32Z",
+        "duration_min": 591,
+        "ended_at": "2026-12-27T05:08:00Z",
         "game": "Path of Exile 2",
         "source": "vod",
-        "started_at": "2026-12-25T19:21:42Z",
-        "stream_id": "319761812199",
-        "title": "Трошкі грынду від Іринка подруга",
+        "started_at": "2026-12-26T19:17:00Z",
+        "stream_id": "317533271765",
+        "title": "Ну і яшчэ ПоЕ від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2968667630",
-          "seen_at": "2026-12-26T05:26:12Z",
-          "url": "https://www.twitch.tv/videos/2968667630"
+          "id": "2969539429",
+          "seen_at": "2026-12-27T05:09:41Z",
+          "url": "https://www.twitch.tv/videos/2969539429"
         }
       },
       "live": {
-        "game": "Path of Exile 2",
-        "since": "2026-12-26T19:17:00Z",
-        "stream_id": "317533271765",
-        "title": "Ну і яшчэ ПоЕ від Іринка подруга",
-        "viewers": 11
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6227,5 +6227,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-27T05:00:42Z"
+  "updated_at": "2026-12-27T05:09:39Z"
 }

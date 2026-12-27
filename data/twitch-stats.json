@@ -4682,11 +4682,11 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 16247
+            "sec": 16784
           }
         ],
-        "hours_sec": [0,0,0,1805,3600,3600,3600,3600,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-27T05:00:42Z",
+        "hours_sec": [0,0,0,1805,3600,3600,3600,3600,579,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-27T05:09:39Z",
         "started_at": "2026-12-27T00:29:55Z",
         "stream_id": "319915908837",
         "viewer_sec": 0,
@@ -5390,8 +5390,8 @@
     },
     "shagrael_by": {
       "followers": {
-        "changed_at": "2026-12-25T22:40:40Z",
-        "count": 1058,
+        "changed_at": "2026-12-27T05:09:39Z",
+        "count": 1059,
         "daily": {
           "2026-11-27": 1049,
           "2026-11-28": 1047,
@@ -5431,24 +5431,7 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "HELLDIVERS 2",
-            "sec": 23016
-          },
-          {
-            "game": "Path of Exile 2",
-            "sec": 12006
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,42,0,0,0,0,0,0,0,0,0,0,0,0,0,2580,3600],
-        "last_seen_at": "2026-12-27T05:00:42Z",
-        "started_at": "2026-12-26T19:17:00Z",
-        "stream_id": "317533271765",
-        "viewer_sec": 461082,
-        "viewers": 11
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5540,6 +5523,10 @@
               "launches": 1,
               "minutes": 300
             },
+            "HELLDIVERS 2": {
+              "launches": 1,
+              "minutes": 384
+            },
             "Legend of Grimrock": {
               "launches": 5,
               "minutes": 1421
@@ -5549,8 +5536,8 @@
               "minutes": 511
             },
             "Path of Exile 2": {
-              "launches": 6,
-              "minutes": 1656
+              "launches": 7,
+              "minutes": 1863
             },
             "Red Dead Redemption II": {
               "launches": 3,
@@ -5581,13 +5568,30 @@
               "minutes": 502
             }
           },
-          "hours": [1260,1256,1200,1149,1082,900,740,270,85,59,0,0,0,0,0,0,0,45,60,60,112,361,1019,1232],
-          "launches": 21,
-          "minutes": 10890,
-          "viewer_minutes": 143969
+          "hours": [1320,1316,1260,1209,1142,960,800,330,93,59,0,0,0,0,0,0,0,45,60,60,112,361,1062,1292],
+          "launches": 22,
+          "minutes": 11481,
+          "viewer_minutes": 151734
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "HELLDIVERS 2",
+              "minutes": 384
+            },
+            {
+              "game": "Path of Exile 2",
+              "minutes": 207
+            }
+          ],
+          "ended_at": "2026-12-27T05:08:00Z",
+          "hours": [60,60,60,60,60,60,60,60,8,0,0,0,0,0,0,0,0,0,0,0,0,0,43,60],
+          "started_at": "2026-12-26T19:17:00Z",
+          "viewer_minutes": 7765,
+          "viewers_last": 11
+        },
         {
           "categories": [
             {
@@ -7798,6 +7802,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T05:00:42Z",
+  "updated_at": "2026-12-27T05:09:39Z",
   "viewers_since": "2026-11-02"
 }
