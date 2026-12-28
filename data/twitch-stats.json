@@ -5436,15 +5436,15 @@
           },
           {
             "game": "Path of Exile 2",
-            "sec": 7211
+            "sec": 7371
           }
         ],
-        "hours_sec": [3600,3600,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,3600,3600],
-        "last_seen_at": "2026-12-28T23:00:44Z",
+        "hours_sec": [3600,3600,204,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,3600,3600],
+        "last_seen_at": "2026-12-28T23:03:24Z",
         "started_at": "2026-12-28T17:54:40Z",
         "stream_id": "319982130918",
-        "viewer_sec": 136163,
-        "viewers": 8
+        "viewer_sec": 137523,
+        "viewers": 9
       },
       "monthly": {
         "2026-11": {
@@ -6305,20 +6305,16 @@
       "in_progress": {
         "categories": [
           {
-            "game": "Just Chatting",
-            "sec": 3756
-          },
-          {
             "game": "League of Legends",
-            "sec": 8407
+            "sec": 49
           }
         ],
-        "hours_sec": [3600,3600,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1319,3600],
-        "last_seen_at": "2026-12-28T23:00:44Z",
-        "started_at": "2026-12-28T19:38:01Z",
-        "stream_id": "319803044967",
-        "viewer_sec": 67701,
-        "viewers": 4
+        "hours_sec": [0,0,49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-28T23:03:24Z",
+        "started_at": "2026-12-28T23:02:35Z",
+        "stream_id": "319805940711",
+        "viewer_sec": 98,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -6360,25 +6356,42 @@
         "2026-12": {
           "categories": {
             "Just Chatting": {
-              "launches": 5,
-              "minutes": 312
+              "launches": 6,
+              "minutes": 375
             },
             "League of Legends": {
-              "launches": 4,
-              "minutes": 362
+              "launches": 5,
+              "minutes": 504
             },
             "Minecraft": {
               "launches": 2,
               "minutes": 607
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,25,174,221,231,154,104,60,66,114,60,60,12,0],
-          "launches": 5,
-          "minutes": 1282,
-          "viewer_minutes": 6712
+          "hours": [60,60,3,0,0,0,0,0,0,0,0,25,174,221,231,154,104,60,66,114,60,60,34,60],
+          "launches": 6,
+          "minutes": 1487,
+          "viewer_minutes": 7848
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 63
+            },
+            {
+              "game": "League of Legends",
+              "minutes": 142
+            }
+          ],
+          "ended_at": "2026-12-28T23:02:35Z",
+          "hours": [60,60,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,60],
+          "started_at": "2026-12-28T19:38:01Z",
+          "viewer_minutes": 1136,
+          "viewers_last": 4
+        },
         {
           "categories": [
             {
@@ -7759,6 +7772,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T23:00:44Z",
+  "updated_at": "2026-12-28T23:03:24Z",
   "viewers_since": "2026-11-02"
 }
