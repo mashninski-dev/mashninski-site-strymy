@@ -92,6 +92,26 @@
       ],
       "started_at": "2026-12-10T18:02:27Z"
     },
+    "87dddba6-5a33-48f4-9dc6-e223bf89fa0d": {
+      "ended_at": null,
+      "games": [
+        "The Headliners"
+      ],
+      "host_id": "694310267",
+      "participants": [
+        {
+          "id": "694310267",
+          "login": "shagrael_by",
+          "name": "ShagraeL_BY"
+        },
+        {
+          "id": "890636706",
+          "login": "mihas_gareza",
+          "name": "Mihas_Gareza"
+        }
+      ],
+      "started_at": "2026-12-28T18:15:34Z"
+    },
     "f0d695c0-2b85-4f2d-869f-8b17b9ef67dc": {
       "ended_at": "2026-12-10T00:46:31Z",
       "games": [
@@ -2896,5 +2916,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-28T15:17:25Z"
+  "updated_at": "2026-12-28T18:20:39Z"
 }
