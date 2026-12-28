@@ -335,8 +335,8 @@
           "minutes": 334
         },
         "Total War: WARHAMMER III": {
-          "launches": 4,
-          "minutes": 650
+          "launches": 5,
+          "minutes": 845
         },
         "Tropico 6": {
           "launches": 1,
@@ -350,9 +350,9 @@
       "display_name": "annigilatormg42",
       "followers_end": null,
       "followers_start": 61,
-      "hours": [307,103,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,116,195,267,464,508],
-      "launches": 11,
-      "minutes": 2061,
+      "hours": [324,103,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,60,116,195,325,524,568],
+      "launches": 12,
+      "minutes": 2256,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T22:51:53Z",
       "sessions": [
@@ -421,9 +421,15 @@
           "ended_at": "2026-12-26T22:24:23Z",
           "started_at": "2026-12-26T18:58:27Z",
           "viewer_minutes": 1063
+        },
+        {
+          "duration_min": 195,
+          "ended_at": "2026-12-28T21:17:05Z",
+          "started_at": "2026-12-28T18:01:36Z",
+          "viewer_minutes": 1031
         }
       ],
-      "viewer_minutes": 10630
+      "viewer_minutes": 11661
     },
     "bel_asch": {
       "added_at": "2026-09-11",
@@ -1863,16 +1869,16 @@
       "added_at": "2026-09-11",
       "categories": {
         "Just Chatting": {
-          "launches": 14,
-          "minutes": 35525
+          "launches": 15,
+          "minutes": 38214
         }
       },
       "display_name": "radyjo_holas",
       "followers_end": null,
       "followers_start": 79,
-      "hours": [1500,1500,1500,1468,1439,1440,1440,1440,1440,1440,1440,1478,1500,1500,1500,1500,1500,1500,1500,1500,1500,1500,1500,1500],
-      "launches": 14,
-      "minutes": 35525,
+      "hours": [1579,1560,1560,1558,1559,1560,1560,1560,1560,1560,1560,1598,1620,1620,1620,1620,1620,1620,1620,1620,1620,1620,1620,1620],
+      "launches": 15,
+      "minutes": 38214,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-02T08:21:19Z",
       "sessions": [
@@ -1959,9 +1965,15 @@
           "ended_at": "2026-12-27T00:29:55Z",
           "started_at": "2026-12-25T00:29:42Z",
           "viewer_minutes": 2984
+        },
+        {
+          "duration_min": 2689,
+          "ended_at": "2026-12-28T21:18:31Z",
+          "started_at": "2026-12-27T00:29:55Z",
+          "viewer_minutes": 2486
         }
       ],
-      "viewer_minutes": 42466
+      "viewer_minutes": 44952
     },
     "rudzi_belarus": {
       "added_at": "2026-09-11",
@@ -2945,5 +2957,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-28T21:01:57Z"
+  "updated_at": "2026-12-28T21:18:31Z"
 }
