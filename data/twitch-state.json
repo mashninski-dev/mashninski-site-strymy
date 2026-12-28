@@ -658,7 +658,7 @@
         "since": "2026-12-28T18:01:36Z",
         "stream_id": "319938211045",
         "title": "Змагаемся за жыццёвы прастор для нашай Шыпячай Прыгажуні)",
-        "viewers": 6
+        "viewers": 5
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e6f85ccf-8f12-43f4-90e3-1e1cf95ab956-profile_image-300x300.jpeg",
@@ -3002,6 +3002,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 167,
+          "ended_at": "2026-12-28T20:58:57Z",
+          "game": "The Headliners",
+          "source": "vod",
+          "started_at": "2026-12-28T18:11:47Z",
+          "stream_id": "319938389733",
+          "title": "[BLR] Каапны панядзелак. Жывы эфір з Кубы",
+          "vod": {
+            "gone": false,
+            "id": "2971369531",
+            "seen_at": "2026-12-28T21:00:36Z",
+            "url": "https://www.twitch.tv/videos/2971369531"
+          }
+        },
+        {
           "duration_min": 306,
           "ended_at": "2026-12-27T21:28:17Z",
           "game": "Onimusha: Way of the Sword",
@@ -3285,44 +3300,29 @@
             "seen_at": "2026-12-06T20:34:32Z",
             "url": "https://www.twitch.tv/videos/2951256197"
           }
-        },
-        {
-          "duration_min": 131,
-          "ended_at": "2026-12-03T20:30:58Z",
-          "game": "Twisted Metal 2",
-          "source": "vod",
-          "started_at": "2026-12-03T18:19:48Z",
-          "stream_id": "319596321765",
-          "title": "[BLR] Рэтра чацвер. Гнуты метал. Светавы тур",
-          "vod": {
-            "gone": false,
-            "id": "2948170011",
-            "seen_at": "2026-12-03T20:32:43Z",
-            "url": "https://www.twitch.tv/videos/2948170011"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 306,
-        "ended_at": "2026-12-27T21:28:17Z",
-        "game": "Onimusha: Way of the Sword",
+        "duration_min": 167,
+        "ended_at": "2026-12-28T20:58:57Z",
+        "game": "The Headliners",
         "source": "vod",
-        "started_at": "2026-12-27T16:22:47Z",
-        "stream_id": "317539288917",
-        "title": "[BLR] Нядзельны трыял. У мяча няма мэты. Толькі шлях. Анімуша. 5 гадзін",
+        "started_at": "2026-12-28T18:11:47Z",
+        "stream_id": "319938389733",
+        "title": "[BLR] Каапны панядзелак. Жывы эфір з Кубы",
         "vod": {
           "gone": false,
-          "id": "2970341968",
-          "seen_at": "2026-12-27T21:30:02Z",
-          "url": "https://www.twitch.tv/videos/2970341968"
+          "id": "2971369531",
+          "seen_at": "2026-12-28T21:00:36Z",
+          "url": "https://www.twitch.tv/videos/2971369531"
         }
       },
       "live": {
-        "game": "The Headliners",
-        "since": "2026-12-28T18:11:47Z",
-        "stream_id": "319938389733",
-        "title": "[BLR] Каапны панядзелак. Жывы эфір з Кубы",
-        "viewers": 1
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3953,7 +3953,7 @@
         "since": "2026-12-28T18:58:26Z",
         "stream_id": "319939186149",
         "title": "\"Адзін дома\" (1990)",
-        "viewers": 12
+        "viewers": 11
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4840,11 +4840,11 @@
         }
       },
       "live": {
-        "game": "The Headliners",
+        "game": "Path of Exile 2",
         "since": "2026-12-28T17:54:40Z",
         "stream_id": "319982130918",
-        "title": "З лапкамі з месца падзей 2 від Іринка подруга",
-        "viewers": 4
+        "title": "Мультыстыхійны вжух від Іринка подруга",
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5437,6 +5437,21 @@
       "display_name": "Ucenamescy",
       "history": [
         {
+          "duration_min": 172,
+          "ended_at": "2026-12-28T21:00:03Z",
+          "game": "The Headliners",
+          "source": "vod",
+          "started_at": "2026-12-28T18:08:33Z",
+          "stream_id": "319938334693",
+          "title": "Жураўлі ◉ The Headliners",
+          "vod": {
+            "gone": false,
+            "id": "2971366748",
+            "seen_at": "2026-12-28T21:00:36Z",
+            "url": "https://www.twitch.tv/videos/2971366748"
+          }
+        },
+        {
           "duration_min": 237,
           "ended_at": "2026-12-23T23:31:44Z",
           "game": "Hollow Knight: Silksong",
@@ -5723,26 +5738,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 237,
-        "ended_at": "2026-12-23T23:31:44Z",
-        "game": "Hollow Knight: Silksong",
+        "duration_min": 172,
+        "ended_at": "2026-12-28T21:00:03Z",
+        "game": "The Headliners",
         "source": "vod",
-        "started_at": "2026-12-23T19:34:24Z",
-        "stream_id": "319735906663",
-        "title": "Наступ ◉ Hollow Knight Silksong Sea of Sorrow",
+        "started_at": "2026-12-28T18:08:33Z",
+        "stream_id": "319938334693",
+        "title": "Жураўлі ◉ The Headliners",
         "vod": {
           "gone": false,
-          "id": "2967007033",
-          "seen_at": "2026-12-23T23:33:33Z",
-          "url": "https://www.twitch.tv/videos/2967007033"
+          "id": "2971366748",
+          "seen_at": "2026-12-28T21:00:36Z",
+          "url": "https://www.twitch.tv/videos/2971366748"
         }
       },
       "live": {
-        "game": "The Headliners",
-        "since": "2026-12-28T18:08:33Z",
-        "stream_id": "319938334693",
-        "title": "Жураўлі ◉ The Headliners",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7aa6f532-eb9f-4adc-9346-bb316c473023-profile_image-300x300.png",
@@ -6272,5 +6287,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-28T20:50:41Z"
+  "updated_at": "2026-12-28T21:00:33Z"
 }

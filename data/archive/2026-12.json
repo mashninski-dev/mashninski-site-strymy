@@ -93,7 +93,7 @@
       "started_at": "2026-12-10T18:02:27Z"
     },
     "87dddba6-5a33-48f4-9dc6-e223bf89fa0d": {
-      "ended_at": null,
+      "ended_at": "2026-12-28T21:00:33Z",
       "games": [
         "The Headliners"
       ],
@@ -1389,8 +1389,8 @@
           "minutes": 234
         },
         "The Headliners": {
-          "launches": 1,
-          "minutes": 240
+          "launches": 2,
+          "minutes": 407
         },
         "Tony Hawk's Pro Skater 3+4": {
           "launches": 1,
@@ -1416,9 +1416,9 @@
       "display_name": "Mihas_Gareza",
       "followers_end": null,
       "followers_start": 206,
-      "hours": [306,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,42,91,976,1188,987],
-      "launches": 22,
-      "minutes": 3865,
+      "hours": [306,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,42,91,1024,1248,1046],
+      "launches": 23,
+      "minutes": 4032,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:22:17Z",
       "sessions": [
@@ -1553,9 +1553,15 @@
           "ended_at": "2026-12-27T21:28:17Z",
           "started_at": "2026-12-27T16:22:47Z",
           "viewer_minutes": 1753
+        },
+        {
+          "duration_min": 167,
+          "ended_at": "2026-12-28T20:58:57Z",
+          "started_at": "2026-12-28T18:11:47Z",
+          "viewer_minutes": 331
         }
       ],
-      "viewer_minutes": 18113
+      "viewer_minutes": 18444
     },
     "ms_bahiema": {
       "added_at": "2026-09-11",
@@ -2539,8 +2545,8 @@
           "minutes": 140
         },
         "The Headliners": {
-          "launches": 1,
-          "minutes": 234
+          "launches": 2,
+          "minutes": 406
         },
         "The Painscreek Killings": {
           "launches": 1,
@@ -2550,9 +2556,9 @@
       "display_name": "Ucenamescy",
       "followers_end": null,
       "followers_start": 162,
-      "hours": [391,383,152,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,94,234,331,307],
-      "launches": 12,
-      "minutes": 1938,
+      "hours": [391,383,152,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,94,285,391,367],
+      "launches": 13,
+      "minutes": 2110,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T22:02:04Z",
       "sessions": [
@@ -2627,9 +2633,15 @@
           "ended_at": "2026-12-23T23:31:44Z",
           "started_at": "2026-12-23T19:34:24Z",
           "viewer_minutes": 1708
+        },
+        {
+          "duration_min": 172,
+          "ended_at": "2026-12-28T21:00:03Z",
+          "started_at": "2026-12-28T18:08:33Z",
+          "viewer_minutes": 922
         }
       ],
-      "viewer_minutes": 14583
+      "viewer_minutes": 15505
     },
     "ulaadzik": {
       "added_at": "2026-09-11",
@@ -2927,5 +2939,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-28T19:15:46Z"
+  "updated_at": "2026-12-28T21:00:33Z"
 }
