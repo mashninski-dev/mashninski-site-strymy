@@ -990,7 +990,7 @@
         "since": "2026-12-28T15:07:11Z",
         "stream_id": "319935683557",
         "title": "Шаўкавістыя хвалі 🧵 | Hollow Knight: Silksong - Sea of Sorrow",
-        "viewers": 9
+        "viewers": 11
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -4840,11 +4840,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "The Headliners",
+        "since": "2026-12-28T17:54:40Z",
+        "stream_id": "319982130918",
+        "title": "З лапкамі з месца падзей 2 від Іринка подруга",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6272,5 +6272,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-28T17:50:39Z"
+  "updated_at": "2026-12-28T17:55:09Z"
 }
