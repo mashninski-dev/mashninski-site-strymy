@@ -2130,8 +2130,8 @@
           "minutes": 252
         },
         "The Witcher 3: Wild Hunt Remastered": {
-          "launches": 3,
-          "minutes": 1494
+          "launches": 4,
+          "minutes": 1937
         },
         "Valheim": {
           "launches": 1,
@@ -2141,9 +2141,9 @@
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1048,
-      "hours": [1320,1316,1260,1209,1142,960,800,330,93,59,0,0,0,0,0,0,0,45,60,60,112,361,1062,1292],
-      "launches": 22,
-      "minutes": 11481,
+      "hours": [1380,1376,1320,1269,1202,993,800,330,93,59,0,0,0,0,0,0,0,45,60,60,112,361,1112,1352],
+      "launches": 23,
+      "minutes": 11924,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -2278,9 +2278,15 @@
           "ended_at": "2026-12-27T05:08:00Z",
           "started_at": "2026-12-26T19:17:00Z",
           "viewer_minutes": 7765
+        },
+        {
+          "duration_min": 443,
+          "ended_at": "2026-12-28T02:33:12Z",
+          "started_at": "2026-12-27T19:10:22Z",
+          "viewer_minutes": 5902
         }
       ],
-      "viewer_minutes": 151734
+      "viewer_minutes": 157636
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -2854,5 +2860,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-27T22:23:38Z"
+  "updated_at": "2026-12-28T02:34:56Z"
 }
