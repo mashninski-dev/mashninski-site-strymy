@@ -2503,15 +2503,15 @@
         "categories": [
           {
             "game": "Kingdom Come: Deliverance II",
-            "sec": 7153
+            "sec": 7205
           }
         ],
-        "hours_sec": [1185,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2368,3600],
-        "last_seen_at": "2026-12-28T21:19:45Z",
+        "hours_sec": [1237,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2368,3600],
+        "last_seen_at": "2026-12-28T21:20:37Z",
         "started_at": "2026-12-28T19:20:32Z",
         "stream_id": "317580812374",
-        "viewer_sec": 25402,
-        "viewers": 3
+        "viewer_sec": 25688,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -5445,14 +5445,14 @@
           },
           {
             "game": "Path of Exile 2",
-            "sec": 1152
+            "sec": 1204
           }
         ],
-        "hours_sec": [1185,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,3600,3600],
-        "last_seen_at": "2026-12-28T21:19:45Z",
+        "hours_sec": [1237,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,3600,3600],
+        "last_seen_at": "2026-12-28T21:20:37Z",
         "started_at": "2026-12-28T17:54:40Z",
         "stream_id": "319982130918",
-        "viewer_sec": 71760,
+        "viewer_sec": 72488,
         "viewers": 14
       },
       "monthly": {
@@ -6319,14 +6319,14 @@
           },
           {
             "game": "League of Legends",
-            "sec": 2348
+            "sec": 2400
           }
         ],
-        "hours_sec": [1185,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1319,3600],
-        "last_seen_at": "2026-12-28T21:19:45Z",
+        "hours_sec": [1237,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1319,3600],
+        "last_seen_at": "2026-12-28T21:20:37Z",
         "started_at": "2026-12-28T19:38:01Z",
         "stream_id": "319803044967",
-        "viewer_sec": 31966,
+        "viewer_sec": 32278,
         "viewers": 6
       },
       "monthly": {
@@ -6990,21 +6990,7 @@
           "viewer_minutes": 2033
         }
       },
-      "recent_sessions": [
-        {
-          "categories": [
-            {
-              "game": "Just Chatting",
-              "minutes": 138
-            }
-          ],
-          "ended_at": "2026-11-27T21:20:20Z",
-          "hours": [20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,60],
-          "started_at": "2026-11-27T19:02:24Z",
-          "viewer_minutes": 1004,
-          "viewers_last": 13
-        }
-      ]
+      "recent_sessions": []
     },
     "watafakablr": {
       "followers": {
@@ -7795,6 +7781,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T21:19:45Z",
+  "updated_at": "2026-12-28T21:20:37Z",
   "viewers_since": "2026-11-02"
 }
