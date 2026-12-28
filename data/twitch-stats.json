@@ -1704,19 +1704,6 @@
           "started_at": "2026-12-02T08:25:06Z",
           "viewer_minutes": 1601,
           "viewers_last": 8
-        },
-        {
-          "categories": [
-            {
-              "game": "The Witcher 3: Wild Hunt Remastered",
-              "minutes": 213
-            }
-          ],
-          "ended_at": "2026-11-27T12:02:34Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,30,60,60,60,3,0,0,0,0,0,0,0,0],
-          "started_at": "2026-11-27T08:29:38Z",
-          "viewer_minutes": 1332,
-          "viewers_last": 8
         }
       ]
     },
@@ -1763,20 +1750,7 @@
           "2026-12-01": 78
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Outlast Trials",
-            "sec": 8088
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,849,3600,3600,39,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-28T12:00:39Z",
-        "started_at": "2026-12-28T09:45:51Z",
-        "stream_id": "319795663207",
-        "viewer_sec": 25699,
-        "viewers": 4
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
@@ -1793,17 +1767,30 @@
               "minutes": 98
             },
             "The Outlast Trials": {
-              "launches": 8,
-              "minutes": 1256
+              "launches": 9,
+              "minutes": 1399
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,23,81,216,392,221,154,150,145,104,123,97,60,16,0,0],
-          "launches": 12,
-          "minutes": 1781,
-          "viewer_minutes": 2990
+          "hours": [0,0,0,0,0,0,0,0,0,23,81,216,406,281,214,159,145,104,123,97,60,16,0,0],
+          "launches": 13,
+          "minutes": 1924,
+          "viewer_minutes": 3451
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Outlast Trials",
+              "minutes": 143
+            }
+          ],
+          "ended_at": "2026-12-28T12:08:52Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,14,60,60,9,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-28T09:45:51Z",
+          "viewer_minutes": 461,
+          "viewers_last": 4
+        },
         {
           "categories": [
             {
@@ -4668,14 +4655,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 127844
+            "sec": 128440
           }
         ],
-        "hours_sec": [3600,3600,3600,5405,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,3639,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-28T12:00:39Z",
+        "hours_sec": [3600,3600,3600,5405,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4235,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-28T12:10:35Z",
         "started_at": "2026-12-27T00:29:55Z",
         "stream_id": "319915908837",
-        "viewer_sec": 111896,
+        "viewer_sec": 112492,
         "viewers": 1
       },
       "monthly": {
@@ -4975,15 +4962,15 @@
         "categories": [
           {
             "game": "Blasphemous II",
-            "sec": 2396
+            "sec": 2992
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2357,39,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-28T12:00:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2357,635,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-28T12:10:35Z",
         "started_at": "2026-12-28T11:20:43Z",
         "stream_id": "319933238245",
-        "viewer_sec": 48887,
-        "viewers": 32
+        "viewer_sec": 67363,
+        "viewers": 30
       },
       "monthly": {
         "2026-11": {
@@ -7741,6 +7728,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T12:00:39Z",
+  "updated_at": "2026-12-28T12:10:35Z",
   "viewers_since": "2026-11-02"
 }
