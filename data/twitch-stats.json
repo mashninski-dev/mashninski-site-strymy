@@ -1766,20 +1766,24 @@
       "in_progress": {
         "categories": [
           {
-            "game": "Battlefield 6",
-            "sec": 4319
+            "game": "The Outlast Trials",
+            "sec": 89
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1878,2441,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-28T09:40:41Z",
-        "started_at": "2026-12-28T08:28:42Z",
-        "stream_id": "319795184999",
-        "viewer_sec": 3900,
-        "viewers": 1
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,89,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-28T09:47:20Z",
+        "started_at": "2026-12-28T09:45:51Z",
+        "stream_id": "319795663207",
+        "viewer_sec": 267,
+        "viewers": 3
       },
       "monthly": {
         "2026-12": {
           "categories": {
+            "Battlefield 6": {
+              "launches": 1,
+              "minutes": 77
+            },
             "Kingdom Come: Deliverance II": {
               "launches": 2,
               "minutes": 350
@@ -1793,13 +1797,26 @@
               "minutes": 1256
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,23,81,185,346,221,154,150,145,104,123,97,60,16,0,0],
-          "launches": 11,
-          "minutes": 1704,
-          "viewer_minutes": 2920
+          "hours": [0,0,0,0,0,0,0,0,0,23,81,216,392,221,154,150,145,104,123,97,60,16,0,0],
+          "launches": 12,
+          "minutes": 1781,
+          "viewer_minutes": 2990
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Battlefield 6",
+              "minutes": 77
+            }
+          ],
+          "ended_at": "2026-12-28T09:45:38Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,31,46,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-28T08:28:42Z",
+          "viewer_minutes": 70,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -4651,14 +4668,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 119446
+            "sec": 119845
           }
         ],
-        "hours_sec": [3600,3600,3600,5405,7200,7200,7200,7200,7200,7200,7200,7200,6041,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-28T09:40:41Z",
+        "hours_sec": [3600,3600,3600,5405,7200,7200,7200,7200,7200,7200,7200,7200,6440,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-28T09:47:20Z",
         "started_at": "2026-12-27T00:29:55Z",
         "stream_id": "319915908837",
-        "viewer_sec": 102902,
+        "viewer_sec": 103301,
         "viewers": 1
       },
       "monthly": {
@@ -7711,6 +7728,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T09:40:41Z",
+  "updated_at": "2026-12-28T09:47:20Z",
   "viewers_since": "2026-11-02"
 }
