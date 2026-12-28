@@ -2499,20 +2499,7 @@
           "2026-12-01": 658
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Kingdom Come: Deliverance II",
-            "sec": 8406
-          }
-        ],
-        "hours_sec": [2438,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2368,3600],
-        "last_seen_at": "2026-12-28T21:40:38Z",
-        "started_at": "2026-12-28T19:20:32Z",
-        "stream_id": "317580812374",
-        "viewer_sec": 34102,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2568,18 +2555,35 @@
               "launches": 1,
               "minutes": 167
             },
+            "Kingdom Come: Deliverance II": {
+              "launches": 1,
+              "minutes": 145
+            },
             "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
               "launches": 3,
               "minutes": 659
             }
           },
-          "hours": [336,184,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,321,335],
-          "launches": 12,
-          "minutes": 2066,
-          "viewer_minutes": 18084
+          "hours": [382,184,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,360,395],
+          "launches": 13,
+          "minutes": 2211,
+          "viewer_minutes": 18684
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Kingdom Come: Deliverance II",
+              "minutes": 145
+            }
+          ],
+          "ended_at": "2026-12-28T21:45:52Z",
+          "hours": [46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,60],
+          "started_at": "2026-12-28T19:20:32Z",
+          "viewer_minutes": 600,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -5432,14 +5436,14 @@
           },
           {
             "game": "Path of Exile 2",
-            "sec": 2405
+            "sec": 2818
           }
         ],
-        "hours_sec": [2438,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,3600,3600],
-        "last_seen_at": "2026-12-28T21:40:38Z",
+        "hours_sec": [2851,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,3600,3600],
+        "last_seen_at": "2026-12-28T21:47:31Z",
         "started_at": "2026-12-28T17:54:40Z",
         "stream_id": "319982130918",
-        "viewer_sec": 86018,
+        "viewer_sec": 89735,
         "viewers": 9
       },
       "monthly": {
@@ -6306,15 +6310,15 @@
           },
           {
             "game": "League of Legends",
-            "sec": 3601
+            "sec": 4014
           }
         ],
-        "hours_sec": [2438,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1319,3600],
-        "last_seen_at": "2026-12-28T21:40:38Z",
+        "hours_sec": [2851,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1319,3600],
+        "last_seen_at": "2026-12-28T21:47:31Z",
         "started_at": "2026-12-28T19:38:01Z",
         "stream_id": "319803044967",
-        "viewer_sec": 39788,
-        "viewers": 5
+        "viewer_sec": 42266,
+        "viewers": 7
       },
       "monthly": {
         "2026-11": {
@@ -7768,6 +7772,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T21:40:38Z",
+  "updated_at": "2026-12-28T21:47:31Z",
   "viewers_since": "2026-11-02"
 }
