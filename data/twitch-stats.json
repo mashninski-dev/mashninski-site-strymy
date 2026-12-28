@@ -927,15 +927,15 @@
         "categories": [
           {
             "game": "Hollow Knight: Silksong",
-            "sec": 218
+            "sec": 614
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,218,0,0,0,0,0],
-        "last_seen_at": "2026-12-28T15:10:49Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,614,0,0,0,0,0],
+        "last_seen_at": "2026-12-28T15:17:25Z",
         "started_at": "2026-12-28T15:07:11Z",
         "stream_id": "319935683557",
-        "viewer_sec": 181,
-        "viewers": 2
+        "viewer_sec": 775,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -2952,20 +2952,7 @@
           "2026-12-01": 192
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Mortal Shell II",
-            "sec": 7956
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,107,3600,3600,649,0,0,0,0,0],
-        "last_seen_at": "2026-12-28T15:10:49Z",
-        "started_at": "2026-12-28T12:58:13Z",
-        "stream_id": "319797278567",
-        "viewer_sec": 103033,
-        "viewers": 15
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3025,18 +3012,35 @@
               "launches": 2,
               "minutes": 222
             },
+            "Mortal Shell II": {
+              "launches": 1,
+              "minutes": 138
+            },
             "The Witcher 3: Wild Hunt Remastered": {
               "launches": 3,
               "minutes": 182
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,104,221,289,236,281,258,63,56],
-          "launches": 15,
-          "minutes": 1527,
-          "viewer_minutes": 11496
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,164,281,305,236,281,258,63,56],
+          "launches": 16,
+          "minutes": 1665,
+          "viewer_minutes": 13289
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Mortal Shell II",
+              "minutes": 138
+            }
+          ],
+          "ended_at": "2026-12-28T15:15:53Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,60,60,16,0,0,0,0,0],
+          "started_at": "2026-12-28T12:58:13Z",
+          "viewer_minutes": 1793,
+          "viewers_last": 15
+        },
         {
           "categories": [
             {
@@ -4668,14 +4672,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 139254
+            "sec": 139650
           }
         ],
-        "hours_sec": [3600,3600,3600,5405,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4249,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-28T15:10:49Z",
+        "hours_sec": [3600,3600,3600,5405,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4645,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-28T15:17:25Z",
         "started_at": "2026-12-27T00:29:55Z",
         "stream_id": "319915908837",
-        "viewer_sec": 123306,
+        "viewer_sec": 123702,
         "viewers": 1
       },
       "monthly": {
@@ -7732,6 +7736,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T15:10:49Z",
+  "updated_at": "2026-12-28T15:17:25Z",
   "viewers_since": "2026-11-02"
 }
