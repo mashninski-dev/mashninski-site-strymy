@@ -3633,6 +3633,21 @@
       "display_name": "Nine_Ravens_Cemetery",
       "history": [
         {
+          "duration_min": 123,
+          "ended_at": "2026-12-28T21:01:30Z",
+          "game": "Just Chatting",
+          "source": "vod",
+          "started_at": "2026-12-28T18:58:26Z",
+          "stream_id": "319939186149",
+          "title": "\"Адзін дома\" (1990)",
+          "vod": {
+            "gone": false,
+            "id": "2971410168",
+            "seen_at": "2026-12-28T21:01:58Z",
+            "url": "https://www.twitch.tv/videos/2971410168"
+          }
+        },
+        {
           "duration_min": 115,
           "ended_at": "2026-12-27T20:56:00Z",
           "game": "Just Chatting",
@@ -3916,44 +3931,29 @@
             "seen_at": "2026-12-09T21:18:47Z",
             "url": "https://www.twitch.tv/videos/2954016166"
           }
-        },
-        {
-          "duration_min": 136,
-          "ended_at": "2026-12-08T21:15:16Z",
-          "game": "Art",
-          "source": "vod",
-          "started_at": "2026-12-08T18:59:28Z",
-          "stream_id": "317497272020",
-          "title": "Вочы лётаюць у цемры",
-          "vod": {
-            "gone": false,
-            "id": "2953099708",
-            "seen_at": "2026-12-08T21:17:10Z",
-            "url": "https://www.twitch.tv/videos/2953099708"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 115,
-        "ended_at": "2026-12-27T20:56:00Z",
+        "duration_min": 123,
+        "ended_at": "2026-12-28T21:01:30Z",
         "game": "Just Chatting",
         "source": "vod",
-        "started_at": "2026-12-27T19:01:01Z",
-        "stream_id": "317631163860",
-        "title": "\"Вартавыя лягендаў\" (2012)",
+        "started_at": "2026-12-28T18:58:26Z",
+        "stream_id": "319939186149",
+        "title": "\"Адзін дома\" (1990)",
         "vod": {
           "gone": false,
-          "id": "2970475285",
-          "seen_at": "2026-12-27T20:57:38Z",
-          "url": "https://www.twitch.tv/videos/2970475285"
+          "id": "2971410168",
+          "seen_at": "2026-12-28T21:01:58Z",
+          "url": "https://www.twitch.tv/videos/2971410168"
         }
       },
       "live": {
-        "game": "Just Chatting",
-        "since": "2026-12-28T18:58:26Z",
-        "stream_id": "319939186149",
-        "title": "\"Адзін дома\" (1990)",
-        "viewers": 11
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4844,7 +4844,7 @@
         "since": "2026-12-28T17:54:40Z",
         "stream_id": "319982130918",
         "title": "Мультыстыхійны вжух від Іринка подруга",
-        "viewers": 6
+        "viewers": 7
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5346,7 +5346,7 @@
         "since": "2026-12-28T19:38:01Z",
         "stream_id": "319803044967",
         "title": "[BEL/ENG] INSANE CLIMB FROM BERARUSIAN BASEMENT.",
-        "viewers": 5
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -6287,5 +6287,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-28T21:00:33Z"
+  "updated_at": "2026-12-28T21:01:57Z"
 }
