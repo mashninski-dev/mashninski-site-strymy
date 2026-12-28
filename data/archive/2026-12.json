@@ -1917,6 +1917,10 @@
           "launches": 1,
           "minutes": 127
         },
+        "Blasphemous II": {
+          "launches": 1,
+          "minutes": 124
+        },
         "Crisol: Theater of Idols": {
           "launches": 7,
           "minutes": 701
@@ -1949,9 +1953,9 @@
       "display_name": "Rudzi_Belarus",
       "followers_end": null,
       "followers_start": 955,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,149,820,763,156,0,0,0,0,0,0,0],
-      "launches": 22,
-      "minutes": 1913,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,149,859,823,180,0,0,0,0,0,0,0],
+      "launches": 23,
+      "minutes": 2037,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T13:10:53Z",
       "sessions": [
@@ -2086,9 +2090,15 @@
           "ended_at": "2026-12-24T13:11:47Z",
           "started_at": "2026-12-24T11:01:35Z",
           "viewer_minutes": 2936
+        },
+        {
+          "duration_min": 124,
+          "ended_at": "2026-12-28T13:24:28Z",
+          "started_at": "2026-12-28T11:20:43Z",
+          "viewer_minutes": 3010
         }
       ],
-      "viewer_minutes": 47958
+      "viewer_minutes": 50968
     },
     "shagrael_by": {
       "added_at": "2026-09-11",
@@ -2876,5 +2886,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-28T12:10:35Z"
+  "updated_at": "2026-12-28T13:26:07Z"
 }

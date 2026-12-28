@@ -2373,8 +2373,8 @@
     },
     "kurisu_illusia": {
       "followers": {
-        "changed_at": "2026-12-28T12:00:39Z",
-        "count": 998,
+        "changed_at": "2026-12-28T13:26:07Z",
+        "count": 999,
         "daily": {
           "2026-11-28": 1000,
           "2026-11-29": 1000,
@@ -2898,8 +2898,8 @@
     },
     "mashninski": {
       "followers": {
-        "changed_at": "2026-12-24T19:00:57Z",
-        "count": 197,
+        "changed_at": "2026-12-28T13:26:07Z",
+        "count": 199,
         "daily": {
           "2026-11-28": 191,
           "2026-11-29": 192,
@@ -2943,15 +2943,15 @@
         "categories": [
           {
             "game": "Mortal Shell II",
-            "sec": 1348
+            "sec": 1674
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,107,1241,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-28T13:20:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,107,1567,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-28T13:26:07Z",
         "started_at": "2026-12-28T12:58:13Z",
         "stream_id": "319797278567",
-        "viewer_sec": 1499,
-        "viewers": 3
+        "viewer_sec": 2151,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -4655,14 +4655,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 132646
+            "sec": 132972
           }
         ],
-        "hours_sec": [3600,3600,3600,5405,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4841,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-28T13:20:41Z",
+        "hours_sec": [3600,3600,3600,5405,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,5167,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-28T13:26:07Z",
         "started_at": "2026-12-27T00:29:55Z",
         "stream_id": "319915908837",
-        "viewer_sec": 116698,
+        "viewer_sec": 117024,
         "viewers": 1
       },
       "monthly": {
@@ -4958,20 +4958,7 @@
           "2026-12-01": 955
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Blasphemous II",
-            "sec": 7198
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2357,3600,1241,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-28T13:20:41Z",
-        "started_at": "2026-12-28T11:20:43Z",
-        "stream_id": "319933238245",
-        "viewer_sec": 174902,
-        "viewers": 25
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5007,6 +4994,10 @@
               "launches": 1,
               "minutes": 127
             },
+            "Blasphemous II": {
+              "launches": 1,
+              "minutes": 124
+            },
             "Crisol: Theater of Idols": {
               "launches": 7,
               "minutes": 701
@@ -5036,13 +5027,26 @@
               "minutes": 261
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,149,820,763,156,0,0,0,0,0,0,0],
-          "launches": 22,
-          "minutes": 1913,
-          "viewer_minutes": 47958
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,24,149,859,823,180,0,0,0,0,0,0,0],
+          "launches": 23,
+          "minutes": 2037,
+          "viewer_minutes": 50968
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Blasphemous II",
+              "minutes": 124
+            }
+          ],
+          "ended_at": "2026-12-28T13:24:28Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,60,24,0,0,0,0,0,0,0],
+          "started_at": "2026-12-28T11:20:43Z",
+          "viewer_minutes": 3010,
+          "viewers_last": 25
+        },
         {
           "categories": [
             {
@@ -7715,6 +7719,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T13:20:41Z",
+  "updated_at": "2026-12-28T13:26:07Z",
   "viewers_since": "2026-11-02"
 }
