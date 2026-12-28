@@ -433,8 +433,8 @@
           "minutes": 860
         },
         "Hollow Knight: Silksong": {
-          "launches": 3,
-          "minutes": 159
+          "launches": 4,
+          "minutes": 406
         },
         "Resident Evil Code: Veronica X HD": {
           "launches": 4,
@@ -448,9 +448,9 @@
       "display_name": "Bel_Asch",
       "followers_end": null,
       "followers_start": 218,
-      "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,177,324,361,306,189,180],
-      "launches": 16,
-      "minutes": 1842,
+      "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,230,384,421,366,203,180],
+      "launches": 17,
+      "minutes": 2089,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-29T14:16:17Z",
       "sessions": [
@@ -549,9 +549,15 @@
           "ended_at": "2026-12-24T18:49:11Z",
           "started_at": "2026-12-24T15:48:13Z",
           "viewer_minutes": 1380
+        },
+        {
+          "duration_min": 247,
+          "ended_at": "2026-12-28T19:14:09Z",
+          "started_at": "2026-12-28T15:07:11Z",
+          "viewer_minutes": 1955
         }
       ],
-      "viewer_minutes": 9105
+      "viewer_minutes": 11060
     },
     "dzed_ahey": {
       "added_at": "2026-09-11",
@@ -2921,5 +2927,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-28T18:50:38Z"
+  "updated_at": "2026-12-28T19:15:46Z"
 }

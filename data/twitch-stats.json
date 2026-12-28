@@ -648,15 +648,15 @@
         "categories": [
           {
             "game": "Total War: WARHAMMER III",
-            "sec": 4151
+            "sec": 4450
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3504,647,0],
-        "last_seen_at": "2026-12-28T19:10:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3504,946,0],
+        "last_seen_at": "2026-12-28T19:15:46Z",
         "started_at": "2026-12-28T18:01:36Z",
         "stream_id": "319938211045",
-        "viewer_sec": 21931,
-        "viewers": 6
+        "viewer_sec": 24024,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -961,20 +961,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Hollow Knight: Silksong",
-            "sec": 14616
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3169,3600,3600,3600,647,0],
-        "last_seen_at": "2026-12-28T19:10:47Z",
-        "started_at": "2026-12-28T15:07:11Z",
-        "stream_id": "319935683557",
-        "viewer_sec": 116132,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1011,8 +998,8 @@
               "minutes": 860
             },
             "Hollow Knight: Silksong": {
-              "launches": 3,
-              "minutes": 159
+              "launches": 4,
+              "minutes": 406
             },
             "Resident Evil Code: Veronica X HD": {
               "launches": 4,
@@ -1023,13 +1010,26 @@
               "minutes": 316
             }
           },
-          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,177,324,361,306,189,180],
-          "launches": 16,
-          "minutes": 1842,
-          "viewer_minutes": 9105
+          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,230,384,421,366,203,180],
+          "launches": 17,
+          "minutes": 2089,
+          "viewer_minutes": 11060
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Hollow Knight: Silksong",
+              "minutes": 247
+            }
+          ],
+          "ended_at": "2026-12-28T19:14:09Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,60,60,60,14,0],
+          "started_at": "2026-12-28T15:07:11Z",
+          "viewer_minutes": 1955,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -3387,15 +3387,15 @@
         "categories": [
           {
             "game": "The Headliners",
-            "sec": 3540
+            "sec": 3839
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2893,647,0],
-        "last_seen_at": "2026-12-28T19:10:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2893,946,0],
+        "last_seen_at": "2026-12-28T19:15:46Z",
         "started_at": "2026-12-28T18:11:47Z",
         "stream_id": "319938389733",
-        "viewer_sec": 7365,
-        "viewers": 3
+        "viewer_sec": 7963,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -4194,15 +4194,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 741
+            "sec": 1040
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,94,647,0],
-        "last_seen_at": "2026-12-28T19:10:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,94,946,0],
+        "last_seen_at": "2026-12-28T19:15:46Z",
         "started_at": "2026-12-28T18:58:26Z",
         "stream_id": "319939186149",
-        "viewer_sec": 2765,
-        "viewers": 8
+        "viewer_sec": 5456,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -4723,14 +4723,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 153652
+            "sec": 153951
           }
         ],
-        "hours_sec": [3600,3600,3600,5405,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4247,3600],
-        "last_seen_at": "2026-12-28T19:10:47Z",
+        "hours_sec": [3600,3600,3600,5405,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4546,3600],
+        "last_seen_at": "2026-12-28T19:15:46Z",
         "started_at": "2026-12-27T00:29:55Z",
         "stream_id": "319915908837",
-        "viewer_sec": 141498,
+        "viewer_sec": 141797,
         "viewers": 1
       },
       "monthly": {
@@ -5454,15 +5454,15 @@
         "categories": [
           {
             "game": "The Headliners",
-            "sec": 4567
+            "sec": 4866
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,647,0],
-        "last_seen_at": "2026-12-28T19:10:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,946,0],
+        "last_seen_at": "2026-12-28T19:15:46Z",
         "started_at": "2026-12-28T17:54:40Z",
         "stream_id": "319982130918",
-        "viewer_sec": 25352,
-        "viewers": 3
+        "viewer_sec": 26398,
+        "viewers": 4
       },
       "monthly": {
         "2026-11": {
@@ -6629,14 +6629,14 @@
         "categories": [
           {
             "game": "The Headliners",
-            "sec": 3734
+            "sec": 4033
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3087,647,0],
-        "last_seen_at": "2026-12-28T19:10:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3087,946,0],
+        "last_seen_at": "2026-12-28T19:15:46Z",
         "started_at": "2026-12-28T18:08:33Z",
         "stream_id": "319938334693",
-        "viewer_sec": 21044,
+        "viewer_sec": 22838,
         "viewers": 6
       },
       "monthly": {
@@ -7813,6 +7813,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T19:10:47Z",
+  "updated_at": "2026-12-28T19:15:46Z",
   "viewers_since": "2026-11-02"
 }
