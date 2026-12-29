@@ -1471,20 +1471,7 @@
           "2026-12-01": 257
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Long Dark",
-            "sec": 10367
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,729,3600,3600,2438,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-29T11:40:38Z",
-        "started_at": "2026-12-29T08:47:51Z",
-        "stream_id": "319945842789",
-        "viewer_sec": 99015,
-        "viewers": 12
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1533,21 +1520,34 @@
               "minutes": 135
             },
             "The Long Dark": {
-              "launches": 4,
-              "minutes": 856
+              "launches": 5,
+              "minutes": 1033
             },
             "The Witcher 3: Wild Hunt Remastered": {
               "launches": 4,
               "minutes": 767
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,1,408,736,777,601,23,0,0,0,0,8,60,60,6],
-          "launches": 14,
-          "minutes": 2679,
-          "viewer_minutes": 17984
+          "hours": [0,0,0,0,0,0,0,0,0,0,1,420,796,837,646,23,0,0,0,0,8,60,60,6],
+          "launches": 15,
+          "minutes": 2856,
+          "viewer_minutes": 19685
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Long Dark",
+              "minutes": 177
+            }
+          ],
+          "ended_at": "2026-12-29T11:44:52Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,12,60,60,45,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-29T08:47:51Z",
+          "viewer_minutes": 1701,
+          "viewers_last": 12
+        },
         {
           "categories": [
             {
@@ -4701,14 +4701,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 11284
+            "sec": 11634
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,2438,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-29T11:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,2788,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-29T11:46:28Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 10273,
+        "viewer_sec": 10623,
         "viewers": 1
       },
       "monthly": {
@@ -5008,15 +5008,15 @@
         "categories": [
           {
             "game": "Syberia: Remastered",
-            "sec": 2336
+            "sec": 2686
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2336,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-29T11:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2686,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-29T11:46:28Z",
         "started_at": "2026-12-29T11:01:42Z",
         "stream_id": "319809573095",
-        "viewer_sec": 36954,
-        "viewers": 24
+        "viewer_sec": 46054,
+        "viewers": 28
       },
       "monthly": {
         "2026-11": {
@@ -7755,6 +7755,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T11:40:38Z",
+  "updated_at": "2026-12-29T11:46:28Z",
   "viewers_since": "2026-11-02"
 }

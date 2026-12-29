@@ -639,8 +639,8 @@
           "minutes": 135
         },
         "The Long Dark": {
-          "launches": 4,
-          "minutes": 856
+          "launches": 5,
+          "minutes": 1033
         },
         "The Witcher 3: Wild Hunt Remastered": {
           "launches": 4,
@@ -650,9 +650,9 @@
       "display_name": "DzedMaksim",
       "followers_end": null,
       "followers_start": 257,
-      "hours": [0,0,0,0,0,0,0,0,0,0,1,408,736,777,601,23,0,0,0,0,8,60,60,6],
-      "launches": 14,
-      "minutes": 2679,
+      "hours": [0,0,0,0,0,0,0,0,0,0,1,420,796,837,646,23,0,0,0,0,8,60,60,6],
+      "launches": 15,
+      "minutes": 2856,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-27T12:02:34Z",
       "sessions": [
@@ -739,9 +739,15 @@
           "ended_at": "2026-12-25T11:44:19Z",
           "started_at": "2026-12-25T08:39:54Z",
           "viewer_minutes": 1013
+        },
+        {
+          "duration_min": 177,
+          "ended_at": "2026-12-29T11:44:52Z",
+          "started_at": "2026-12-29T08:47:51Z",
+          "viewer_minutes": 1701
         }
       ],
-      "viewer_minutes": 17984
+      "viewer_minutes": 19685
     },
     "evildive": {
       "added_at": "2026-09-11",
@@ -2985,5 +2991,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-29T03:33:55Z"
+  "updated_at": "2026-12-29T11:46:28Z"
 }
