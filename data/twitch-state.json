@@ -990,7 +990,7 @@
         "since": "2026-12-29T16:14:46Z",
         "stream_id": "319812843751",
         "title": "Пачынаю ўсляпую 🙈 | Grand Theft Auto VI",
-        "viewers": 3
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -2670,6 +2670,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 218,
+          "ended_at": "2026-12-29T16:26:03Z",
+          "game": "Sunless Sea",
+          "source": "vod",
+          "started_at": "2026-12-29T12:48:33Z",
+          "stream_id": "319947800421",
+          "title": "стрым-аўдыёкніга",
+          "vod": {
+            "gone": false,
+            "id": "2972105189",
+            "seen_at": "2026-12-29T16:27:46Z",
+            "url": "https://www.twitch.tv/videos/2972105189"
+          }
+        },
+        {
           "duration_min": 138,
           "ended_at": "2026-12-28T15:15:53Z",
           "game": "Mortal Shell II",
@@ -2953,44 +2968,29 @@
             "seen_at": "2026-11-29T17:26:07Z",
             "url": "https://www.twitch.tv/videos/2944345955"
           }
-        },
-        {
-          "duration_min": 202,
-          "ended_at": "2026-11-28T14:32:56Z",
-          "game": "ELDEN RING",
-          "source": "vod",
-          "started_at": "2026-11-28T11:10:46Z",
-          "stream_id": "319590851686",
-          "title": "Грузінскі кароткі метр + Elden Ring",
-          "vod": {
-            "gone": false,
-            "id": "2943158937",
-            "seen_at": "2026-11-28T14:34:41Z",
-            "url": "https://www.twitch.tv/videos/2943158937"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 138,
-        "ended_at": "2026-12-28T15:15:53Z",
-        "game": "Mortal Shell II",
+        "duration_min": 218,
+        "ended_at": "2026-12-29T16:26:03Z",
+        "game": "Sunless Sea",
         "source": "vod",
-        "started_at": "2026-12-28T12:58:13Z",
-        "stream_id": "319797278567",
-        "title": "тэст беларускага перакладу",
+        "started_at": "2026-12-29T12:48:33Z",
+        "stream_id": "319947800421",
+        "title": "стрым-аўдыёкніга",
         "vod": {
           "gone": false,
-          "id": "2971147114",
-          "seen_at": "2026-12-28T15:17:26Z",
-          "url": "https://www.twitch.tv/videos/2971147114"
+          "id": "2972105189",
+          "seen_at": "2026-12-29T16:27:46Z",
+          "url": "https://www.twitch.tv/videos/2972105189"
         }
       },
       "live": {
-        "game": "Sunless Sea",
-        "since": "2026-12-29T12:48:33Z",
-        "stream_id": "319947800421",
-        "title": "стрым-аўдыёкніга",
-        "viewers": 9
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -6307,5 +6307,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-29T16:20:36Z"
+  "updated_at": "2026-12-29T16:27:45Z"
 }

@@ -952,15 +952,15 @@
         "categories": [
           {
             "game": "Grand Theft Auto VI",
-            "sec": 350
+            "sec": 779
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,350,0,0,0,0],
-        "last_seen_at": "2026-12-29T16:20:36Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,779,0,0,0,0],
+        "last_seen_at": "2026-12-29T16:27:45Z",
         "started_at": "2026-12-29T16:14:46Z",
         "stream_id": "319812843751",
-        "viewer_sec": 474,
-        "viewers": 3
+        "viewer_sec": 1546,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -2981,20 +2981,7 @@
           "2026-12-01": 192
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Sunless Sea",
-            "sec": 12723
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,687,3600,3600,3600,1236,0,0,0,0],
-        "last_seen_at": "2026-12-29T16:20:36Z",
-        "started_at": "2026-12-29T12:48:33Z",
-        "stream_id": "319947800421",
-        "viewer_sec": 143567,
-        "viewers": 9
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3058,18 +3045,35 @@
               "launches": 1,
               "minutes": 138
             },
+            "Sunless Sea": {
+              "launches": 1,
+              "minutes": 218
+            },
             "The Witcher 3: Wild Hunt Remastered": {
               "launches": 3,
               "minutes": 182
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,164,281,305,236,281,258,63,56],
-          "launches": 16,
-          "minutes": 1665,
-          "viewer_minutes": 13289
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,224,341,365,262,281,258,63,56],
+          "launches": 17,
+          "minutes": 1883,
+          "viewer_minutes": 15731
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Sunless Sea",
+              "minutes": 218
+            }
+          ],
+          "ended_at": "2026-12-29T16:26:03Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,60,60,60,26,0,0,0,0],
+          "started_at": "2026-12-29T12:48:33Z",
+          "viewer_minutes": 2442,
+          "viewers_last": 9
+        },
         {
           "categories": [
             {
@@ -4684,14 +4688,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 28082
+            "sec": 28511
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,1236,0,0,0,0],
-        "last_seen_at": "2026-12-29T16:20:36Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,1665,0,0,0,0],
+        "last_seen_at": "2026-12-29T16:27:45Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 27071,
+        "viewer_sec": 27500,
         "viewers": 1
       },
       "monthly": {
@@ -7738,6 +7742,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T16:20:36Z",
+  "updated_at": "2026-12-29T16:27:45Z",
   "viewers_since": "2026-11-02"
 }

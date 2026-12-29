@@ -1250,6 +1250,10 @@
           "launches": 1,
           "minutes": 138
         },
+        "Sunless Sea": {
+          "launches": 1,
+          "minutes": 218
+        },
         "The Witcher 3: Wild Hunt Remastered": {
           "launches": 3,
           "minutes": 182
@@ -1258,9 +1262,9 @@
       "display_name": "mashninski",
       "followers_end": null,
       "followers_start": 192,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,164,281,305,236,281,258,63,56],
-      "launches": 16,
-      "minutes": 1665,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,224,341,365,262,281,258,63,56],
+      "launches": 17,
+      "minutes": 1883,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:21:21Z",
       "sessions": [
@@ -1359,9 +1363,15 @@
           "ended_at": "2026-12-28T15:15:53Z",
           "started_at": "2026-12-28T12:58:13Z",
           "viewer_minutes": 1793
+        },
+        {
+          "duration_min": 218,
+          "ended_at": "2026-12-29T16:26:03Z",
+          "started_at": "2026-12-29T12:48:33Z",
+          "viewer_minutes": 2442
         }
       ],
-      "viewer_minutes": 13289
+      "viewer_minutes": 15731
     },
     "mihas_gareza": {
       "added_at": "2026-09-11",
@@ -2997,5 +3007,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-29T13:08:37Z"
+  "updated_at": "2026-12-29T16:27:45Z"
 }
