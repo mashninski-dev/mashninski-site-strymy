@@ -952,14 +952,14 @@
         "categories": [
           {
             "game": "Grand Theft Auto VI",
-            "sec": 2153
+            "sec": 2192
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2153,0,0,0,0],
-        "last_seen_at": "2026-12-29T16:50:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2192,0,0,0,0],
+        "last_seen_at": "2026-12-29T16:51:18Z",
         "started_at": "2026-12-29T16:14:46Z",
         "stream_id": "319812843751",
-        "viewer_sec": 15568,
+        "viewer_sec": 15880,
         "viewers": 8
       },
       "monthly": {
@@ -3998,7 +3998,20 @@
           "2026-12-01": 165
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "One Piece: Pirate Warriors 3",
+            "sec": 53
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,0,0,0,0],
+        "last_seen_at": "2026-12-29T16:51:18Z",
+        "started_at": "2026-12-29T16:50:25Z",
+        "stream_id": "316541352810",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4688,14 +4701,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 29885
+            "sec": 29924
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,3039,0,0,0,0],
-        "last_seen_at": "2026-12-29T16:50:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,3078,0,0,0,0],
+        "last_seen_at": "2026-12-29T16:51:18Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 28874,
+        "viewer_sec": 28913,
         "viewers": 1
       },
       "monthly": {
@@ -7742,6 +7755,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T16:50:39Z",
+  "updated_at": "2026-12-29T16:51:18Z",
   "viewers_since": "2026-11-02"
 }
