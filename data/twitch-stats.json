@@ -5415,24 +5415,7 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Headliners",
-            "sec": 11153
-          },
-          {
-            "game": "Path of Exile 2",
-            "sec": 23415
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,1848,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,3600,3600],
-        "last_seen_at": "2026-12-29T03:30:48Z",
-        "started_at": "2026-12-28T17:54:40Z",
-        "stream_id": "319982130918",
-        "viewer_sec": 308976,
-        "viewers": 9
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5537,8 +5520,8 @@
               "minutes": 511
             },
             "Path of Exile 2": {
-              "launches": 7,
-              "minutes": 1863
+              "launches": 8,
+              "minutes": 2255
             },
             "Red Dead Redemption II": {
               "launches": 3,
@@ -5557,8 +5540,8 @@
               "minutes": 201
             },
             "The Headliners": {
-              "launches": 1,
-              "minutes": 252
+              "launches": 2,
+              "minutes": 438
             },
             "The Witcher 3: Wild Hunt Remastered": {
               "launches": 4,
@@ -5569,13 +5552,30 @@
               "minutes": 502
             }
           },
-          "hours": [1380,1376,1320,1269,1202,993,800,330,93,59,0,0,0,0,0,0,0,45,60,60,112,361,1112,1352],
-          "launches": 23,
-          "minutes": 11924,
-          "viewer_minutes": 157636
+          "hours": [1440,1436,1380,1329,1262,1053,832,330,93,59,0,0,0,0,0,0,0,45,60,60,117,421,1172,1412],
+          "launches": 24,
+          "minutes": 12502,
+          "viewer_minutes": 162800
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Headliners",
+              "minutes": 186
+            },
+            {
+              "game": "Path of Exile 2",
+              "minutes": 392
+            }
+          ],
+          "ended_at": "2026-12-29T03:32:20Z",
+          "hours": [60,60,60,60,60,60,32,0,0,0,0,0,0,0,0,0,0,0,0,0,5,60,60,60],
+          "started_at": "2026-12-28T17:54:40Z",
+          "viewer_minutes": 5164,
+          "viewers_last": 9
+        },
         {
           "categories": [
             {
@@ -7729,6 +7729,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T03:30:48Z",
+  "updated_at": "2026-12-29T03:33:55Z",
   "viewers_since": "2026-11-02"
 }

@@ -4524,6 +4524,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 578,
+          "ended_at": "2026-12-29T03:32:20Z",
+          "game": "Path of Exile 2",
+          "source": "vod",
+          "started_at": "2026-12-28T17:54:40Z",
+          "stream_id": "319982130918",
+          "title": "Мультыстыхійны вжух від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2971353257",
+            "seen_at": "2026-12-29T03:33:56Z",
+            "url": "https://www.twitch.tv/videos/2971353257"
+          }
+        },
+        {
           "duration_min": 443,
           "ended_at": "2026-12-28T02:33:12Z",
           "game": "The Witcher 3: Wild Hunt Remastered",
@@ -4807,44 +4822,29 @@
             "seen_at": "2026-12-08T00:10:14Z",
             "url": "https://www.twitch.tv/videos/2952110865"
           }
-        },
-        {
-          "duration_min": 591,
-          "ended_at": "2026-12-06T04:32:07Z",
-          "game": "Legend of Grimrock",
-          "source": "vod",
-          "started_at": "2026-12-05T18:41:27Z",
-          "stream_id": "317383276117",
-          "title": "Стрым блуканняў від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2950200080",
-            "seen_at": "2026-12-06T04:33:44Z",
-            "url": "https://www.twitch.tv/videos/2950200080"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 443,
-        "ended_at": "2026-12-28T02:33:12Z",
-        "game": "The Witcher 3: Wild Hunt Remastered",
+        "duration_min": 578,
+        "ended_at": "2026-12-29T03:32:20Z",
+        "game": "Path of Exile 2",
         "source": "vod",
-        "started_at": "2026-12-27T19:10:22Z",
-        "stream_id": "317574094678",
-        "title": "Дабіваем асноўны сюжэт від Іринка подруга",
+        "started_at": "2026-12-28T17:54:40Z",
+        "stream_id": "319982130918",
+        "title": "Мультыстыхійны вжух від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2970484342",
-          "seen_at": "2026-12-28T02:34:57Z",
-          "url": "https://www.twitch.tv/videos/2970484342"
+          "id": "2971353257",
+          "seen_at": "2026-12-29T03:33:56Z",
+          "url": "https://www.twitch.tv/videos/2971353257"
         }
       },
       "live": {
-        "game": "Path of Exile 2",
-        "since": "2026-12-28T17:54:40Z",
-        "stream_id": "319982130918",
-        "title": "Мультыстыхійны вжух від Іринка подруга",
-        "viewers": 9
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6307,5 +6307,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-29T03:10:46Z"
+  "updated_at": "2026-12-29T03:33:55Z"
 }

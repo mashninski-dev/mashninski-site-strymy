@@ -2207,8 +2207,8 @@
           "minutes": 511
         },
         "Path of Exile 2": {
-          "launches": 7,
-          "minutes": 1863
+          "launches": 8,
+          "minutes": 2255
         },
         "Red Dead Redemption II": {
           "launches": 3,
@@ -2227,8 +2227,8 @@
           "minutes": 201
         },
         "The Headliners": {
-          "launches": 1,
-          "minutes": 252
+          "launches": 2,
+          "minutes": 438
         },
         "The Witcher 3: Wild Hunt Remastered": {
           "launches": 4,
@@ -2242,9 +2242,9 @@
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1048,
-      "hours": [1380,1376,1320,1269,1202,993,800,330,93,59,0,0,0,0,0,0,0,45,60,60,112,361,1112,1352],
-      "launches": 23,
-      "minutes": 11924,
+      "hours": [1440,1436,1380,1329,1262,1053,832,330,93,59,0,0,0,0,0,0,0,45,60,60,117,421,1172,1412],
+      "launches": 24,
+      "minutes": 12502,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -2385,9 +2385,15 @@
           "ended_at": "2026-12-28T02:33:12Z",
           "started_at": "2026-12-27T19:10:22Z",
           "viewer_minutes": 5902
+        },
+        {
+          "duration_min": 578,
+          "ended_at": "2026-12-29T03:32:20Z",
+          "started_at": "2026-12-28T17:54:40Z",
+          "viewer_minutes": 5164
         }
       ],
-      "viewer_minutes": 157636
+      "viewer_minutes": 162800
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -2979,5 +2985,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-29T02:36:29Z"
+  "updated_at": "2026-12-29T03:33:55Z"
 }
