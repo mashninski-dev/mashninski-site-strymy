@@ -2990,7 +2990,7 @@
         "since": "2026-12-29T12:48:33Z",
         "stream_id": "319947800421",
         "title": "стрым-аўдыёкніга",
-        "viewers": 3
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -4192,6 +4192,21 @@
       "display_name": "Rudzi_Belarus",
       "history": [
         {
+          "duration_min": 125,
+          "ended_at": "2026-12-29T13:06:19Z",
+          "game": "Syberia: Remastered",
+          "source": "vod",
+          "started_at": "2026-12-29T11:01:42Z",
+          "stream_id": "319809573095",
+          "title": "Стрым сну  пад чытанне нататак! Syberia Remastered",
+          "vod": {
+            "gone": false,
+            "id": "2972053921",
+            "seen_at": "2026-12-29T13:08:39Z",
+            "url": "https://www.twitch.tv/videos/2972053921"
+          }
+        },
+        {
           "duration_min": 124,
           "ended_at": "2026-12-28T13:24:28Z",
           "game": "Blasphemous II",
@@ -4475,44 +4490,29 @@
             "seen_at": "2026-12-08T11:28:20Z",
             "url": "https://www.twitch.tv/videos/2952794830"
           }
-        },
-        {
-          "duration_min": 116,
-          "ended_at": "2026-12-04T12:51:20Z",
-          "game": "Silver Pines",
-          "source": "vod",
-          "started_at": "2026-12-04T10:55:42Z",
-          "stream_id": "319604294245",
-          "title": "100% фінал Silver Pines. (бел. пераклад). Твінпіксаўшчына.",
-          "vod": {
-            "gone": false,
-            "id": "2948804002",
-            "seen_at": "2026-12-04T12:53:52Z",
-            "url": "https://www.twitch.tv/videos/2948804002"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 124,
-        "ended_at": "2026-12-28T13:24:28Z",
-        "game": "Blasphemous II",
+        "duration_min": 125,
+        "ended_at": "2026-12-29T13:06:19Z",
+        "game": "Syberia: Remastered",
         "source": "vod",
-        "started_at": "2026-12-28T11:20:43Z",
-        "stream_id": "319933238245",
-        "title": "Самы рэлігійны 2Д-экшан. Blasphemous 2",
+        "started_at": "2026-12-29T11:01:42Z",
+        "stream_id": "319809573095",
+        "title": "Стрым сну  пад чытанне нататак! Syberia Remastered",
         "vod": {
           "gone": false,
-          "id": "2971098554",
-          "seen_at": "2026-12-28T13:26:09Z",
-          "url": "https://www.twitch.tv/videos/2971098554"
+          "id": "2972053921",
+          "seen_at": "2026-12-29T13:08:39Z",
+          "url": "https://www.twitch.tv/videos/2972053921"
         }
       },
       "live": {
-        "game": "Syberia: Remastered",
-        "since": "2026-12-29T11:01:42Z",
-        "stream_id": "319809573095",
-        "title": "Стрым сну  пад чытанне нататак! Syberia Remastered",
-        "viewers": 31
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6307,5 +6307,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-29T13:00:49Z"
+  "updated_at": "2026-12-29T13:08:37Z"
 }
