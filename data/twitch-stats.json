@@ -5423,15 +5423,15 @@
           },
           {
             "game": "Path of Exile 2",
-            "sec": 19808
+            "sec": 20156
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,1841,0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,3600,3600],
-        "last_seen_at": "2026-12-29T02:30:41Z",
+        "hours_sec": [3600,3600,3600,3600,3600,2189,0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,3600,3600,3600],
+        "last_seen_at": "2026-12-29T02:36:29Z",
         "started_at": "2026-12-28T17:54:40Z",
         "stream_id": "319982130918",
-        "viewer_sec": 279727,
-        "viewers": 12
+        "viewer_sec": 283207,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -6289,20 +6289,7 @@
           "2026-12-01": 125
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "League of Legends",
-            "sec": 12486
-          }
-        ],
-        "hours_sec": [0,0,3445,3600,3600,1841,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-29T02:30:41Z",
-        "started_at": "2026-12-28T23:02:35Z",
-        "stream_id": "319805940711",
-        "viewer_sec": 26879,
-        "viewers": 3
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6347,21 +6334,34 @@
               "minutes": 375
             },
             "League of Legends": {
-              "launches": 5,
-              "minutes": 504
+              "launches": 6,
+              "minutes": 718
             },
             "Minecraft": {
               "launches": 2,
               "minutes": 607
             }
           },
-          "hours": [60,60,3,0,0,0,0,0,0,0,0,25,174,221,231,154,104,60,66,114,60,60,34,60],
-          "launches": 6,
-          "minutes": 1487,
-          "viewer_minutes": 7848
+          "hours": [60,60,60,60,60,36,0,0,0,0,0,25,174,221,231,154,104,60,66,114,60,60,34,60],
+          "launches": 7,
+          "minutes": 1701,
+          "viewer_minutes": 8313
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "League of Legends",
+              "minutes": 214
+            }
+          ],
+          "ended_at": "2026-12-29T02:36:29Z",
+          "hours": [0,0,57,60,60,36,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-28T23:02:35Z",
+          "viewer_minutes": 465,
+          "viewers_last": 3
+        },
         {
           "categories": [
             {
@@ -7746,6 +7746,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T02:30:41Z",
+  "updated_at": "2026-12-29T02:36:29Z",
   "viewers_since": "2026-11-02"
 }
