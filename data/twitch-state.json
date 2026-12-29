@@ -986,11 +986,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Grand Theft Auto VI",
+        "since": "2026-12-29T16:14:46Z",
+        "stream_id": "319812843751",
+        "title": "Пачынаю ўсляпую 🙈 | Grand Theft Auto VI",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -2990,7 +2990,7 @@
         "since": "2026-12-29T12:48:33Z",
         "stream_id": "319947800421",
         "title": "стрым-аўдыёкніга",
-        "viewers": 10
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -6307,5 +6307,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-29T16:00:41Z"
+  "updated_at": "2026-12-29T16:15:20Z"
 }
