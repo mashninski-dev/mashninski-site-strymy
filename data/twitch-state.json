@@ -3002,6 +3002,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 189,
+          "ended_at": "2026-12-29T21:08:18Z",
+          "game": "Amnesia: The Bunker",
+          "source": "vod",
+          "started_at": "2026-12-29T17:59:38Z",
+          "stream_id": "317587384150",
+          "title": "[BLR] Індзі аўторак. Пераднавагодні хорар стрым",
+          "vod": {
+            "gone": false,
+            "id": "2972319809",
+            "seen_at": "2026-12-29T21:10:04Z",
+            "url": "https://www.twitch.tv/videos/2972319809"
+          }
+        },
+        {
           "duration_min": 167,
           "ended_at": "2026-12-28T20:58:57Z",
           "game": "The Headliners",
@@ -3285,44 +3300,29 @@
             "seen_at": "2026-12-07T19:49:42Z",
             "url": "https://www.twitch.tv/videos/2952134454"
           }
-        },
-        {
-          "duration_min": 128,
-          "ended_at": "2026-12-06T20:32:58Z",
-          "game": "STAR WARS: Galactic Racer",
-          "source": "vod",
-          "started_at": "2026-12-06T18:25:06Z",
-          "stream_id": "319513252199",
-          "title": "[BLR] Нядзельны трыял. Глядзім намінанта ТГА",
-          "vod": {
-            "gone": false,
-            "id": "2951256197",
-            "seen_at": "2026-12-06T20:34:32Z",
-            "url": "https://www.twitch.tv/videos/2951256197"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 167,
-        "ended_at": "2026-12-28T20:58:57Z",
-        "game": "The Headliners",
+        "duration_min": 189,
+        "ended_at": "2026-12-29T21:08:18Z",
+        "game": "Amnesia: The Bunker",
         "source": "vod",
-        "started_at": "2026-12-28T18:11:47Z",
-        "stream_id": "319938389733",
-        "title": "[BLR] Каапны панядзелак. Жывы эфір з Кубы",
+        "started_at": "2026-12-29T17:59:38Z",
+        "stream_id": "317587384150",
+        "title": "[BLR] Індзі аўторак. Пераднавагодні хорар стрым",
         "vod": {
           "gone": false,
-          "id": "2971369531",
-          "seen_at": "2026-12-28T21:00:36Z",
-          "url": "https://www.twitch.tv/videos/2971369531"
+          "id": "2972319809",
+          "seen_at": "2026-12-29T21:10:04Z",
+          "url": "https://www.twitch.tv/videos/2972319809"
         }
       },
       "live": {
-        "game": "Amnesia: The Bunker",
-        "since": "2026-12-29T17:59:38Z",
-        "stream_id": "317587384150",
-        "title": "[BLR] Індзі аўторак. Пераднавагодні хорар стрым",
-        "viewers": 9
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4859,7 +4859,7 @@
         "since": "2026-12-29T19:16:40Z",
         "stream_id": "319953213541",
         "title": "ШІ здаровага чалавека від Іринка подруга",
-        "viewers": 10
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5381,7 +5381,7 @@
         "since": "2026-12-29T18:51:54Z",
         "stream_id": "319996200678",
         "title": "[BEL/ENG] ГІСТОРЫЯ УНІІ З ЕЙНЫМІ АЎТАРАМІ.",
-        "viewers": 15
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -6322,5 +6322,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-29T21:06:34Z"
+  "updated_at": "2026-12-29T21:10:03Z"
 }

@@ -1387,8 +1387,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Amnesia: The Bunker": {
-          "launches": 3,
-          "minutes": 512
+          "launches": 4,
+          "minutes": 701
         },
         "Cronos: The New Dawn": {
           "launches": 1,
@@ -1458,9 +1458,9 @@
       "display_name": "Mihas_Gareza",
       "followers_end": null,
       "followers_start": 206,
-      "hours": [306,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,42,91,1024,1248,1046],
-      "launches": 23,
-      "minutes": 4032,
+      "hours": [314,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,42,91,1084,1308,1106],
+      "launches": 24,
+      "minutes": 4221,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:22:17Z",
       "sessions": [
@@ -1601,9 +1601,15 @@
           "ended_at": "2026-12-28T20:58:57Z",
           "started_at": "2026-12-28T18:11:47Z",
           "viewer_minutes": 331
+        },
+        {
+          "duration_min": 189,
+          "ended_at": "2026-12-29T21:08:18Z",
+          "started_at": "2026-12-29T17:59:38Z",
+          "viewer_minutes": 732
         }
       ],
-      "viewer_minutes": 18444
+      "viewer_minutes": 19176
     },
     "ms_bahiema": {
       "added_at": "2026-09-11",
@@ -3033,5 +3039,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-29T21:06:34Z"
+  "updated_at": "2026-12-29T21:10:03Z"
 }
