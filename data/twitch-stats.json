@@ -952,15 +952,15 @@
         "categories": [
           {
             "game": "Grand Theft Auto VI",
-            "sec": 5153
+            "sec": 5759
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2714,2439,0,0,0],
-        "last_seen_at": "2026-12-29T17:40:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2714,3045,0,0,0],
+        "last_seen_at": "2026-12-29T17:50:45Z",
         "started_at": "2026-12-29T16:14:46Z",
         "stream_id": "319812843751",
-        "viewer_sec": 41950,
-        "viewers": 10
+        "viewer_sec": 47404,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -1254,19 +1254,6 @@
           "started_at": "2026-11-29T10:55:33Z",
           "viewer_minutes": 469,
           "viewers_last": 4
-        },
-        {
-          "categories": [
-            {
-              "game": "Resident Evil Code: Veronica X HD",
-              "minutes": 301
-            }
-          ],
-          "ended_at": "2026-11-28T17:47:17Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14,60,60,60,60,47,0,0,0],
-          "started_at": "2026-11-28T12:46:29Z",
-          "viewer_minutes": 1327,
-          "viewers_last": 8
         }
       ]
     },
@@ -4002,14 +3989,14 @@
         "categories": [
           {
             "game": "One Piece: Pirate Warriors 3",
-            "sec": 3014
+            "sec": 3620
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,575,2439,0,0,0],
-        "last_seen_at": "2026-12-29T17:40:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,575,3045,0,0,0],
+        "last_seen_at": "2026-12-29T17:50:45Z",
         "started_at": "2026-12-29T16:50:25Z",
         "stream_id": "316541352810",
-        "viewer_sec": 8947,
+        "viewer_sec": 10159,
         "viewers": 2
       },
       "monthly": {
@@ -4701,14 +4688,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 32885
+            "sec": 33491
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,3600,2439,0,0,0],
-        "last_seen_at": "2026-12-29T17:40:39Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,3600,3045,0,0,0],
+        "last_seen_at": "2026-12-29T17:50:45Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 31874,
+        "viewer_sec": 32480,
         "viewers": 1
       },
       "monthly": {
@@ -7755,6 +7742,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T17:40:39Z",
+  "updated_at": "2026-12-29T17:50:45Z",
   "viewers_since": "2026-11-02"
 }
