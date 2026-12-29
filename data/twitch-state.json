@@ -2986,11 +2986,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Sunless Sea",
+        "since": "2026-12-29T12:48:33Z",
+        "stream_id": "319947800421",
+        "title": "стрым-аўдыёкніга",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -4512,7 +4512,7 @@
         "since": "2026-12-29T11:01:42Z",
         "stream_id": "319809573095",
         "title": "Стрым сну  пад чытанне нататак! Syberia Remastered",
-        "viewers": 31
+        "viewers": 34
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9bbb1f26-17e3-4ad3-9fff-89a235965bd4-profile_image-300x300.png",
@@ -6307,5 +6307,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-29T12:40:38Z"
+  "updated_at": "2026-12-29T12:49:00Z"
 }

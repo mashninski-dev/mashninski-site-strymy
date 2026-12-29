@@ -1412,19 +1412,6 @@
           "started_at": "2026-12-07T19:24:44Z",
           "viewer_minutes": 20,
           "viewers_last": 2
-        },
-        {
-          "categories": [
-            {
-              "game": "7 Days to Die",
-              "minutes": 159
-            }
-          ],
-          "ended_at": "2026-11-28T12:44:10Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,54,60,44,0,0,0,0,0,0,0,0],
-          "started_at": "2026-11-28T10:05:31Z",
-          "viewer_minutes": 649,
-          "viewers_last": 2
         }
       ]
     },
@@ -2994,7 +2981,20 @@
           "2026-12-01": 192
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Sunless Sea",
+            "sec": 27
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,27,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-29T12:49:00Z",
+        "started_at": "2026-12-29T12:48:33Z",
+        "stream_id": "319947800421",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4701,14 +4701,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 14884
+            "sec": 15386
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,3600,2438,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-29T12:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,3600,2940,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-29T12:49:00Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 13873,
+        "viewer_sec": 14375,
         "viewers": 1
       },
       "monthly": {
@@ -5008,15 +5008,15 @@
         "categories": [
           {
             "game": "Syberia: Remastered",
-            "sec": 5936
+            "sec": 6438
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,3498,2438,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-29T12:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,3498,2940,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-29T12:49:00Z",
         "started_at": "2026-12-29T11:01:42Z",
         "stream_id": "319809573095",
-        "viewer_sec": 150364,
-        "viewers": 31
+        "viewer_sec": 166679,
+        "viewers": 34
       },
       "monthly": {
         "2026-11": {
@@ -7755,6 +7755,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T12:40:38Z",
+  "updated_at": "2026-12-29T12:49:00Z",
   "viewers_since": "2026-11-02"
 }
