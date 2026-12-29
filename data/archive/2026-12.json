@@ -1646,6 +1646,10 @@
           "launches": 1,
           "minutes": 143
         },
+        "One Piece: Pirate Warriors 3": {
+          "launches": 1,
+          "minutes": 236
+        },
         "Silver Palace": {
           "launches": 2,
           "minutes": 541
@@ -1658,9 +1662,9 @@
       "display_name": "mx_oda",
       "followers_end": null,
       "followers_start": 165,
-      "hours": [240,167,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,60,60,122,225,240],
-      "launches": 5,
-      "minutes": 1241,
+      "hours": [240,167,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,70,120,182,285,286],
+      "launches": 6,
+      "minutes": 1477,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-25T18:39:09Z",
       "sessions": [
@@ -1693,9 +1697,15 @@
           "ended_at": "2026-12-23T19:15:18Z",
           "started_at": "2026-12-23T14:47:17Z",
           "viewer_minutes": 1645
+        },
+        {
+          "duration_min": 236,
+          "ended_at": "2026-12-29T20:46:06Z",
+          "started_at": "2026-12-29T16:50:25Z",
+          "viewer_minutes": 630
         }
       ],
-      "viewer_minutes": 5161
+      "viewer_minutes": 5791
     },
     "nine_ravens_cemetery": {
       "added_at": "2026-09-11",
@@ -3017,5 +3027,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-29T19:30:40Z"
+  "updated_at": "2026-12-29T20:48:02Z"
 }

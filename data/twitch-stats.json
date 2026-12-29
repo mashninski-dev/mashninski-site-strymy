@@ -3356,15 +3356,15 @@
         "categories": [
           {
             "game": "Amnesia: The Bunker",
-            "sec": 9665
+            "sec": 10104
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,3600,3600,2443],
-        "last_seen_at": "2026-12-29T20:40:43Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,3600,3600,2882],
+        "last_seen_at": "2026-12-29T20:48:02Z",
         "started_at": "2026-12-29T17:59:38Z",
         "stream_id": "317587384150",
-        "viewer_sec": 36745,
-        "viewers": 3
+        "viewer_sec": 37842,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -3989,20 +3989,7 @@
           "2026-12-01": 165
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "One Piece: Pirate Warriors 3",
-            "sec": 13818
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,575,3600,3600,3600,2443],
-        "last_seen_at": "2026-12-29T20:40:43Z",
-        "started_at": "2026-12-29T16:50:25Z",
-        "stream_id": "316541352810",
-        "viewer_sec": 36863,
-        "viewers": 3
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4042,6 +4029,10 @@
               "launches": 1,
               "minutes": 143
             },
+            "One Piece: Pirate Warriors 3": {
+              "launches": 1,
+              "minutes": 236
+            },
             "Silver Palace": {
               "launches": 2,
               "minutes": 541
@@ -4051,13 +4042,26 @@
               "minutes": 262
             }
           },
-          "hours": [240,167,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,60,60,122,225,240],
-          "launches": 5,
-          "minutes": 1241,
-          "viewer_minutes": 5161
+          "hours": [240,167,54,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,60,70,120,182,285,286],
+          "launches": 6,
+          "minutes": 1477,
+          "viewer_minutes": 5791
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "One Piece: Pirate Warriors 3",
+              "minutes": 236
+            }
+          ],
+          "ended_at": "2026-12-29T20:46:06Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,60,60,60,46],
+          "started_at": "2026-12-29T16:50:25Z",
+          "viewer_minutes": 630,
+          "viewers_last": 3
+        },
         {
           "categories": [
             {
@@ -4176,15 +4180,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 6049
+            "sec": 6488
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,3600,2443],
-        "last_seen_at": "2026-12-29T20:40:43Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,3600,2882],
+        "last_seen_at": "2026-12-29T20:48:02Z",
         "started_at": "2026-12-29T18:59:54Z",
         "stream_id": "317645059156",
-        "viewer_sec": 55007,
-        "viewers": 12
+        "viewer_sec": 60714,
+        "viewers": 14
       },
       "monthly": {
         "2026-11": {
@@ -4705,14 +4709,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 43689
+            "sec": 44128
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2443],
-        "last_seen_at": "2026-12-29T20:40:43Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2882],
+        "last_seen_at": "2026-12-29T20:48:02Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 42678,
+        "viewer_sec": 43117,
         "viewers": 1
       },
       "monthly": {
@@ -5449,14 +5453,14 @@
         "categories": [
           {
             "game": "PRAGMATA",
-            "sec": 5043
+            "sec": 5482
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2600,2443],
-        "last_seen_at": "2026-12-29T20:40:43Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2600,2882],
+        "last_seen_at": "2026-12-29T20:48:02Z",
         "started_at": "2026-12-29T19:16:40Z",
         "stream_id": "319953213541",
-        "viewer_sec": 34878,
+        "viewer_sec": 37512,
         "viewers": 6
       },
       "monthly": {
@@ -6261,8 +6265,8 @@
     },
     "thelelyskek": {
       "followers": {
-        "changed_at": "2026-12-29T01:20:39Z",
-        "count": 132,
+        "changed_at": "2026-12-29T20:48:02Z",
+        "count": 133,
         "daily": {
           "2026-11-29": 124,
           "2026-11-30": 124,
@@ -6310,15 +6314,15 @@
           },
           {
             "game": "Minecraft",
-            "sec": 5403
+            "sec": 5842
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,486,3600,2443],
-        "last_seen_at": "2026-12-29T20:40:43Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,486,3600,2882],
+        "last_seen_at": "2026-12-29T20:48:02Z",
         "started_at": "2026-12-29T18:51:54Z",
         "stream_id": "319996200678",
-        "viewer_sec": 44788,
-        "viewers": 9
+        "viewer_sec": 49397,
+        "viewers": 12
       },
       "monthly": {
         "2026-11": {
@@ -7763,6 +7767,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T20:40:43Z",
+  "updated_at": "2026-12-29T20:48:02Z",
   "viewers_since": "2026-11-02"
 }

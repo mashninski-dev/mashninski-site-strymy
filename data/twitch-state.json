@@ -3322,7 +3322,7 @@
         "since": "2026-12-29T17:59:38Z",
         "stream_id": "317587384150",
         "title": "[BLR] Індзі аўторак. Пераднавагодні хорар стрым",
-        "viewers": 3
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -3435,6 +3435,21 @@
       "description": "👋Вітаем, мае ўпірчыкі. Запрашаем да свайго небінарнага слёпа.",
       "display_name": "mx_oda",
       "history": [
+        {
+          "duration_min": 236,
+          "ended_at": "2026-12-29T20:46:06Z",
+          "game": "One Piece: Pirate Warriors 3",
+          "source": "vod",
+          "started_at": "2026-12-29T16:50:25Z",
+          "stream_id": "316541352810",
+          "title": "Калядны марафон | Дзень 3",
+          "vod": {
+            "gone": false,
+            "id": "2972263600",
+            "seen_at": "2026-12-29T20:48:04Z",
+            "url": "https://www.twitch.tv/videos/2972263600"
+          }
+        },
         {
           "duration_min": 268,
           "ended_at": "2026-12-23T19:15:18Z",
@@ -3602,26 +3617,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 268,
-        "ended_at": "2026-12-23T19:15:18Z",
-        "game": "Board Games",
+        "duration_min": 236,
+        "ended_at": "2026-12-29T20:46:06Z",
+        "game": "One Piece: Pirate Warriors 3",
         "source": "vod",
-        "started_at": "2026-12-23T14:47:17Z",
-        "stream_id": "316514170218",
-        "title": "Калядны марафон | Дзень 2",
+        "started_at": "2026-12-29T16:50:25Z",
+        "stream_id": "316541352810",
+        "title": "Калядны марафон | Дзень 3",
         "vod": {
           "gone": false,
-          "id": "2966786195",
-          "seen_at": "2026-12-23T21:19:31Z",
-          "url": "https://www.twitch.tv/videos/2966786195"
+          "id": "2972263600",
+          "seen_at": "2026-12-29T20:48:04Z",
+          "url": "https://www.twitch.tv/videos/2972263600"
         }
       },
       "live": {
-        "game": "One Piece: Pirate Warriors 3",
-        "since": "2026-12-29T16:50:25Z",
-        "stream_id": "316541352810",
-        "title": "Калядны марафон | Дзень 3",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/053d6304-575f-448b-96c8-eb55a9bfd99d-profile_image-300x300.png",
@@ -3953,7 +3968,7 @@
         "since": "2026-12-29T18:59:54Z",
         "stream_id": "317645059156",
         "title": "\"Адзін дома 2\" (1992)",
-        "viewers": 12
+        "viewers": 14
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -5366,7 +5381,7 @@
         "since": "2026-12-29T18:51:54Z",
         "stream_id": "319996200678",
         "title": "[BEL/ENG] ГІСТОРЫЯ УНІІ З ЕЙНЫМІ АЎТАРАМІ.",
-        "viewers": 9
+        "viewers": 12
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -6307,5 +6322,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-29T20:40:43Z"
+  "updated_at": "2026-12-29T20:48:02Z"
 }
