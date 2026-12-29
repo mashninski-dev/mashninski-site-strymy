@@ -2468,15 +2468,15 @@
         "categories": [
           {
             "game": "Battlefield 6",
-            "sec": 5974
+            "sec": 6370
           }
         ],
-        "hours_sec": [2338,3600,36,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-29T23:00:36Z",
+        "hours_sec": [2338,3600,432,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-29T23:07:12Z",
         "started_at": "2026-12-29T21:21:02Z",
         "stream_id": "317555610197",
-        "viewer_sec": 45369,
-        "viewers": 12
+        "viewer_sec": 49725,
+        "viewers": 10
       },
       "monthly": {
         "2026-11": {
@@ -4709,14 +4709,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 52082
+            "sec": 52478
           }
         ],
-        "hours_sec": [3600,3600,36,0,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-29T23:00:36Z",
+        "hours_sec": [3600,3600,432,0,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-29T23:07:12Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 51071,
+        "viewer_sec": 51467,
         "viewers": 1
       },
       "monthly": {
@@ -5453,15 +5453,15 @@
         "categories": [
           {
             "game": "PRAGMATA",
-            "sec": 13436
+            "sec": 13832
           }
         ],
-        "hours_sec": [3600,3600,36,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2600,3600],
-        "last_seen_at": "2026-12-29T23:00:36Z",
+        "hours_sec": [3600,3600,432,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2600,3600],
+        "last_seen_at": "2026-12-29T23:07:12Z",
         "started_at": "2026-12-29T19:16:40Z",
         "stream_id": "319953213541",
-        "viewer_sec": 122005,
-        "viewers": 10
+        "viewer_sec": 127351,
+        "viewers": 17
       },
       "monthly": {
         "2026-11": {
@@ -6306,24 +6306,7 @@
           "2026-12-01": 125
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Just Chatting",
-            "sec": 1126
-          },
-          {
-            "game": "Minecraft",
-            "sec": 13796
-          }
-        ],
-        "hours_sec": [3600,3600,36,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,486,3600,3600],
-        "last_seen_at": "2026-12-29T23:00:36Z",
-        "started_at": "2026-12-29T18:51:54Z",
-        "stream_id": "319996200678",
-        "viewer_sec": 168502,
-        "viewers": 9
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -6364,25 +6347,42 @@
         "2026-12": {
           "categories": {
             "Just Chatting": {
-              "launches": 6,
-              "minutes": 375
+              "launches": 7,
+              "minutes": 394
             },
             "League of Legends": {
               "launches": 6,
               "minutes": 718
             },
             "Minecraft": {
-              "launches": 2,
-              "minutes": 607
+              "launches": 3,
+              "minutes": 844
             }
           },
-          "hours": [60,60,60,60,60,36,0,0,0,0,0,25,174,221,231,154,104,60,66,114,60,60,34,60],
-          "launches": 7,
-          "minutes": 1701,
-          "viewer_minutes": 8313
+          "hours": [120,120,67,60,60,36,0,0,0,0,0,25,174,221,231,154,104,60,66,114,60,68,94,120],
+          "launches": 8,
+          "minutes": 1956,
+          "viewer_minutes": 11181
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 19
+            },
+            {
+              "game": "Minecraft",
+              "minutes": 237
+            }
+          ],
+          "ended_at": "2026-12-29T23:07:12Z",
+          "hours": [60,60,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,60,60],
+          "started_at": "2026-12-29T18:51:54Z",
+          "viewer_minutes": 2868,
+          "viewers_last": 9
+        },
         {
           "categories": [
             {
@@ -7767,6 +7767,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T23:00:36Z",
+  "updated_at": "2026-12-29T23:07:12Z",
   "viewers_since": "2026-11-02"
 }

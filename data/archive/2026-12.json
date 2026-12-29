@@ -2533,24 +2533,24 @@
       "added_at": "2026-11-05",
       "categories": {
         "Just Chatting": {
-          "launches": 6,
-          "minutes": 375
+          "launches": 7,
+          "minutes": 394
         },
         "League of Legends": {
           "launches": 6,
           "minutes": 718
         },
         "Minecraft": {
-          "launches": 2,
-          "minutes": 607
+          "launches": 3,
+          "minutes": 844
         }
       },
       "display_name": "thelelyskek",
       "followers_end": null,
       "followers_start": 125,
-      "hours": [60,60,60,60,60,36,0,0,0,0,0,25,174,221,231,154,104,60,66,114,60,60,34,60],
-      "launches": 7,
-      "minutes": 1701,
+      "hours": [120,120,67,60,60,36,0,0,0,0,0,25,174,221,231,154,104,60,66,114,60,68,94,120],
+      "launches": 8,
+      "minutes": 1956,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T14:17:54Z",
       "sessions": [
@@ -2595,9 +2595,15 @@
           "ended_at": "2026-12-29T02:36:29Z",
           "started_at": "2026-12-28T23:02:35Z",
           "viewer_minutes": 465
+        },
+        {
+          "duration_min": 255,
+          "ended_at": "2026-12-29T23:07:12Z",
+          "started_at": "2026-12-29T18:51:54Z",
+          "viewer_minutes": 2868
         }
       ],
-      "viewer_minutes": 8313
+      "viewer_minutes": 11181
     },
     "toddzie": {
       "added_at": "2026-09-11",
@@ -3039,5 +3045,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-29T21:10:03Z"
+  "updated_at": "2026-12-29T23:07:12Z"
 }
