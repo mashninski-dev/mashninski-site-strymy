@@ -4684,7 +4684,20 @@
           "2026-12-01": 79
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Just Chatting",
+            "sec": 24
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-29T08:32:58Z",
+        "started_at": "2026-12-29T08:32:34Z",
+        "stream_id": "319945745381",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-11": {
           "categories": {
@@ -7716,6 +7729,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T08:30:42Z",
+  "updated_at": "2026-12-29T08:32:58Z",
   "viewers_since": "2026-11-02"
 }
