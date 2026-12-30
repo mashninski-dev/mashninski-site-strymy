@@ -1239,6 +1239,21 @@
       "display_name": "DzedMaksim",
       "history": [
         {
+          "duration_min": 199,
+          "ended_at": "2026-12-30T12:04:07Z",
+          "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "source": "vod",
+          "started_at": "2026-12-30T08:44:42Z",
+          "stream_id": "319821556967",
+          "title": "9# Чакаем Новы Год у Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
+          "vod": {
+            "gone": false,
+            "id": "2972962361",
+            "seen_at": "2026-12-30T12:05:46Z",
+            "url": "https://www.twitch.tv/videos/2972962361"
+          }
+        },
+        {
           "duration_min": 177,
           "ended_at": "2026-12-29T11:44:52Z",
           "game": "The Long Dark",
@@ -1522,44 +1537,29 @@
             "seen_at": "2026-11-24T11:59:32Z",
             "url": "https://www.twitch.tv/videos/2939194325"
           }
-        },
-        {
-          "duration_min": 221,
-          "ended_at": "2026-11-23T12:34:52Z",
-          "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-          "source": "vod",
-          "started_at": "2026-11-23T08:54:06Z",
-          "stream_id": "319525611238",
-          "title": "2# Нагнем гэтую Зону! | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
-          "vod": {
-            "gone": false,
-            "id": "2938214668",
-            "seen_at": "2026-11-23T12:36:40Z",
-            "url": "https://www.twitch.tv/videos/2938214668"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 177,
-        "ended_at": "2026-12-29T11:44:52Z",
-        "game": "The Long Dark",
+        "duration_min": 199,
+        "ended_at": "2026-12-30T12:04:07Z",
+        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
         "source": "vod",
-        "started_at": "2026-12-29T08:47:51Z",
-        "stream_id": "319945842789",
-        "title": "94# Руплівы картограф. Дзень 540+💀Няпрошаны госьць💀|🪓 The Long Dark беларуская мова",
+        "started_at": "2026-12-30T08:44:42Z",
+        "stream_id": "319821556967",
+        "title": "9# Чакаем Новы Год у Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
         "vod": {
           "gone": false,
-          "id": "2972001443",
-          "seen_at": "2026-12-29T11:46:29Z",
-          "url": "https://www.twitch.tv/videos/2972001443"
+          "id": "2972962361",
+          "seen_at": "2026-12-30T12:05:46Z",
+          "url": "https://www.twitch.tv/videos/2972962361"
         }
       },
       "live": {
-        "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-        "since": "2026-12-30T08:44:42Z",
-        "stream_id": "319821556967",
-        "title": "9# Чакаем Новы Год у Зоне. | S.T.A.L.K.E.R. 2: Heart of Chornobyl беларускаю",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/34a46502-eb2d-49fd-b83f-ac087ff7ba9e-profile_image-300x300.png",
@@ -6342,5 +6342,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-30T12:00:39Z"
+  "updated_at": "2026-12-30T12:05:43Z"
 }

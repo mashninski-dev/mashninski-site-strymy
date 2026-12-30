@@ -1449,20 +1449,7 @@
           "2026-12-01": 257
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-            "sec": 11757
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,918,3600,3600,3600,39,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-30T12:00:39Z",
-        "started_at": "2026-12-30T08:44:42Z",
-        "stream_id": "319821556967",
-        "viewer_sec": 104102,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1503,8 +1490,8 @@
         "2026-12": {
           "categories": {
             "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
-              "launches": 5,
-              "minutes": 921
+              "launches": 6,
+              "minutes": 1120
             },
             "Species: Unknown": {
               "launches": 1,
@@ -1519,13 +1506,26 @@
               "minutes": 767
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,1,420,796,837,646,23,0,0,0,0,8,60,60,6],
-          "launches": 15,
-          "minutes": 2856,
-          "viewer_minutes": 19685
+          "hours": [0,0,0,0,0,0,0,0,0,0,1,435,856,897,706,27,0,0,0,0,8,60,60,6],
+          "launches": 16,
+          "minutes": 3055,
+          "viewer_minutes": 21448
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+              "minutes": 199
+            }
+          ],
+          "ended_at": "2026-12-30T12:04:07Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,15,60,60,60,4,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-30T08:44:42Z",
+          "viewer_minutes": 1763,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -4726,14 +4726,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 98885
+            "sec": 99189
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5246,7200,7200,7200,3639,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-30T12:00:39Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5246,7200,7200,7200,3943,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-30T12:05:43Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 103274,
+        "viewer_sec": 103578,
         "viewers": 1
       },
       "monthly": {
@@ -7767,6 +7767,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T12:00:39Z",
+  "updated_at": "2026-12-30T12:05:43Z",
   "viewers_since": "2026-11-02"
 }
