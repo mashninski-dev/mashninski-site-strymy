@@ -3017,6 +3017,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 200,
+          "ended_at": "2026-12-30T21:20:09Z",
+          "game": "Hollow Knight: Silksong",
+          "source": "vod",
+          "started_at": "2026-12-30T18:00:20Z",
+          "stream_id": "320008023270",
+          "title": "[BLR] Сілксонг. Мора смутку. 107%. Дачышчаем спіс",
+          "vod": {
+            "gone": false,
+            "id": "2973281559",
+            "seen_at": "2026-12-30T21:20:43Z",
+            "url": "https://www.twitch.tv/videos/2973281559"
+          }
+        },
+        {
           "duration_min": 189,
           "ended_at": "2026-12-29T21:08:18Z",
           "game": "Amnesia: The Bunker",
@@ -3300,44 +3315,29 @@
             "seen_at": "2026-12-08T20:53:10Z",
             "url": "https://www.twitch.tv/videos/2953071261"
           }
-        },
-        {
-          "duration_min": 113,
-          "ended_at": "2026-12-07T19:48:01Z",
-          "game": "Grand Theft Auto: Vice City - The Definitive Edition",
-          "source": "vod",
-          "started_at": "2026-12-07T17:55:10Z",
-          "stream_id": "319524544487",
-          "title": "[BLR] Спідранім Вайс Сіці",
-          "vod": {
-            "gone": false,
-            "id": "2952134454",
-            "seen_at": "2026-12-07T19:49:42Z",
-            "url": "https://www.twitch.tv/videos/2952134454"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 189,
-        "ended_at": "2026-12-29T21:08:18Z",
-        "game": "Amnesia: The Bunker",
+        "duration_min": 200,
+        "ended_at": "2026-12-30T21:20:09Z",
+        "game": "Hollow Knight: Silksong",
         "source": "vod",
-        "started_at": "2026-12-29T17:59:38Z",
-        "stream_id": "317587384150",
-        "title": "[BLR] Індзі аўторак. Пераднавагодні хорар стрым",
+        "started_at": "2026-12-30T18:00:20Z",
+        "stream_id": "320008023270",
+        "title": "[BLR] Сілксонг. Мора смутку. 107%. Дачышчаем спіс",
         "vod": {
           "gone": false,
-          "id": "2972319809",
-          "seen_at": "2026-12-29T21:10:04Z",
-          "url": "https://www.twitch.tv/videos/2972319809"
+          "id": "2973281559",
+          "seen_at": "2026-12-30T21:20:43Z",
+          "url": "https://www.twitch.tv/videos/2973281559"
         }
       },
       "live": {
-        "game": "Hollow Knight: Silksong",
-        "since": "2026-12-30T18:00:20Z",
-        "stream_id": "320008023270",
-        "title": "[BLR] Сілксонг. Мора смутку. 107%. Дачышчаем спіс",
-        "viewers": 13
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4874,7 +4874,7 @@
         "since": "2026-12-30T18:47:52Z",
         "stream_id": "319828134759",
         "title": "Апошняя КС у гэтым годзе від Іринка подруга",
-        "viewers": 13
+        "viewers": 14
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6362,5 +6362,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-30T21:14:59Z"
+  "updated_at": "2026-12-30T21:20:43Z"
 }
