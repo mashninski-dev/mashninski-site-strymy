@@ -1045,8 +1045,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Battlefield 6": {
-          "launches": 2,
-          "minutes": 264
+          "launches": 3,
+          "minutes": 384
         },
         "Dishonored": {
           "launches": 2,
@@ -1065,8 +1065,8 @@
           "minutes": 534
         },
         "Gwent: The Witcher Card Game": {
-          "launches": 1,
-          "minutes": 167
+          "launches": 2,
+          "minutes": 264
         },
         "Kingdom Come: Deliverance II": {
           "launches": 1,
@@ -1080,9 +1080,9 @@
       "display_name": "lepus81",
       "followers_end": null,
       "followers_start": 658,
-      "hours": [382,184,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,360,395],
-      "launches": 13,
-      "minutes": 2211,
+      "hours": [421,244,115,58,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,360,395],
+      "launches": 14,
+      "minutes": 2428,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-26T19:19:15Z",
       "sessions": [
@@ -1163,9 +1163,15 @@
           "ended_at": "2026-12-28T21:45:52Z",
           "started_at": "2026-12-28T19:20:32Z",
           "viewer_minutes": 600
+        },
+        {
+          "duration_min": 217,
+          "ended_at": "2026-12-30T00:58:12Z",
+          "started_at": "2026-12-29T21:21:02Z",
+          "viewer_minutes": 1778
         }
       ],
-      "viewer_minutes": 18684
+      "viewer_minutes": 20462
     },
     "lilzorka_": {
       "added_at": "2026-09-11",
@@ -3045,5 +3051,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-29T23:20:38Z"
+  "updated_at": "2026-12-30T00:59:58Z"
 }

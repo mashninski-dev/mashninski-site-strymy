@@ -2464,24 +2464,7 @@
           "2026-12-01": 658
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Battlefield 6",
-            "sec": 7176
-          },
-          {
-            "game": "Gwent: The Witcher Card Game",
-            "sec": 5409
-          }
-        ],
-        "hours_sec": [2338,3600,3600,3047,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-30T00:50:47Z",
-        "started_at": "2026-12-29T21:21:02Z",
-        "stream_id": "317555610197",
-        "viewer_sec": 104007,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2514,8 +2497,8 @@
         "2026-12": {
           "categories": {
             "Battlefield 6": {
-              "launches": 2,
-              "minutes": 264
+              "launches": 3,
+              "minutes": 384
             },
             "Dishonored": {
               "launches": 2,
@@ -2534,8 +2517,8 @@
               "minutes": 534
             },
             "Gwent: The Witcher Card Game": {
-              "launches": 1,
-              "minutes": 167
+              "launches": 2,
+              "minutes": 264
             },
             "Kingdom Come: Deliverance II": {
               "launches": 1,
@@ -2546,13 +2529,30 @@
               "minutes": 659
             }
           },
-          "hours": [382,184,55,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,360,395],
-          "launches": 13,
-          "minutes": 2211,
-          "viewer_minutes": 18684
+          "hours": [421,244,115,58,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,360,395],
+          "launches": 14,
+          "minutes": 2428,
+          "viewer_minutes": 20462
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Battlefield 6",
+              "minutes": 120
+            },
+            {
+              "game": "Gwent: The Witcher Card Game",
+              "minutes": 97
+            }
+          ],
+          "ended_at": "2026-12-30T00:58:12Z",
+          "hours": [39,60,60,58,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-29T21:21:02Z",
+          "viewer_minutes": 1778,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -4713,14 +4713,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 58693
+            "sec": 59244
           }
         ],
-        "hours_sec": [3600,3600,3600,3047,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-30T00:50:47Z",
+        "hours_sec": [3600,3600,3600,3598,0,0,0,0,0,0,0,1646,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-30T00:59:58Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 57682,
+        "viewer_sec": 58233,
         "viewers": 1
       },
       "monthly": {
@@ -5457,15 +5457,15 @@
         "categories": [
           {
             "game": "PRAGMATA",
-            "sec": 20047
+            "sec": 20598
           }
         ],
-        "hours_sec": [3600,3600,3600,3047,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2600,3600],
-        "last_seen_at": "2026-12-30T00:50:47Z",
+        "hours_sec": [3600,3600,3600,3598,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2600,3600],
+        "last_seen_at": "2026-12-30T00:59:58Z",
         "started_at": "2026-12-29T19:16:40Z",
         "stream_id": "319953213541",
-        "viewer_sec": 195216,
-        "viewers": 6
+        "viewer_sec": 197971,
+        "viewers": 4
       },
       "monthly": {
         "2026-11": {
@@ -7771,6 +7771,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T00:50:47Z",
+  "updated_at": "2026-12-30T00:59:58Z",
   "viewers_since": "2026-11-02"
 }
