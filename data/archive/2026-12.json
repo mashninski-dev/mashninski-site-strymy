@@ -467,8 +467,8 @@
           "minutes": 406
         },
         "Just Chatting": {
-          "launches": 1,
-          "minutes": 7
+          "launches": 2,
+          "minutes": 106
         },
         "Resident Evil Code: Veronica X HD": {
           "launches": 4,
@@ -482,9 +482,9 @@
       "display_name": "Bel_Asch",
       "followers_end": null,
       "followers_start": 218,
-      "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,53,60,29,230,436,481,426,232,180],
-      "launches": 20,
-      "minutes": 2428,
+      "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,53,60,29,230,478,538,426,232,180],
+      "launches": 21,
+      "minutes": 2527,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-29T14:16:17Z",
       "sessions": [
@@ -607,9 +607,15 @@
           "ended_at": "2026-12-30T16:17:02Z",
           "started_at": "2026-12-30T16:10:15Z",
           "viewer_minutes": 0
+        },
+        {
+          "duration_min": 99,
+          "ended_at": "2026-12-30T17:57:25Z",
+          "started_at": "2026-12-30T16:18:15Z",
+          "viewer_minutes": 657
         }
       ],
-      "viewer_minutes": 13159
+      "viewer_minutes": 13816
     },
     "dzed_ahey": {
       "added_at": "2026-09-11",
@@ -3119,5 +3125,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-30T17:57:25Z"
+  "updated_at": "2026-12-30T17:59:13Z"
 }

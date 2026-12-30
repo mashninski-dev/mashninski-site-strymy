@@ -955,20 +955,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Just Chatting",
-            "sec": 5950
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2505,3445,0,0,0],
-        "last_seen_at": "2026-12-30T17:57:25Z",
-        "started_at": "2026-12-30T16:18:15Z",
-        "stream_id": "319963720037",
-        "viewer_sec": 39450,
-        "viewers": 11
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -1013,8 +1000,8 @@
               "minutes": 406
             },
             "Just Chatting": {
-              "launches": 1,
-              "minutes": 7
+              "launches": 2,
+              "minutes": 106
             },
             "Resident Evil Code: Veronica X HD": {
               "launches": 4,
@@ -1025,13 +1012,26 @@
               "minutes": 316
             }
           },
-          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,53,60,29,230,436,481,426,232,180],
-          "launches": 20,
-          "minutes": 2428,
-          "viewer_minutes": 13159
+          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,53,60,29,230,478,538,426,232,180],
+          "launches": 21,
+          "minutes": 2527,
+          "viewer_minutes": 13816
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 99
+            }
+          ],
+          "ended_at": "2026-12-30T17:57:25Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,57,0,0,0],
+          "started_at": "2026-12-30T16:18:15Z",
+          "viewer_minutes": 657,
+          "viewers_last": 11
+        },
         {
           "categories": [
             {
@@ -4797,14 +4797,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 120291
+            "sec": 120399
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5246,7200,7200,7200,7200,7200,7200,7200,7200,7045,3600,3600,3600],
-        "last_seen_at": "2026-12-30T17:57:25Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5246,7200,7200,7200,7200,7200,7200,7200,7200,7153,3600,3600,3600],
+        "last_seen_at": "2026-12-30T17:59:13Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 132880,
+        "viewer_sec": 133204,
         "viewers": 3
       },
       "monthly": {
@@ -6385,14 +6385,14 @@
           },
           {
             "game": "League of Legends",
-            "sec": 2207
+            "sec": 2315
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3257,0,0,0],
-        "last_seen_at": "2026-12-30T17:57:25Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3365,0,0,0],
+        "last_seen_at": "2026-12-30T17:59:13Z",
         "started_at": "2026-12-30T17:03:08Z",
         "stream_id": "320007200742",
-        "viewer_sec": 10153,
+        "viewer_sec": 10585,
         "viewers": 4
       },
       "monthly": {
@@ -7816,6 +7816,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T17:57:25Z",
+  "updated_at": "2026-12-30T17:59:13Z",
   "viewers_since": "2026-11-02"
 }
