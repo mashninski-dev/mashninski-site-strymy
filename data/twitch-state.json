@@ -4874,7 +4874,7 @@
         "since": "2026-12-30T18:47:52Z",
         "stream_id": "319828134759",
         "title": "Апошняя КС у гэтым годзе від Іринка подруга",
-        "viewers": 12
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5186,6 +5186,16 @@
       "display_name": "thelelyskek",
       "history": [
         {
+          "duration_min": 252,
+          "ended_at": "2026-12-30T21:14:59Z",
+          "game": "League of Legends",
+          "source": "observed",
+          "started_at": "2026-12-30T17:03:08Z",
+          "stream_id": "320007200742",
+          "title": "[BEL/ENG] INSANE CLIMB FROM BELARUSIAN BASEMENT.",
+          "vod": null
+        },
+        {
           "duration_min": 254,
           "ended_at": "2026-12-29T23:05:26Z",
           "game": "Minecraft",
@@ -5397,26 +5407,21 @@
         }
       ],
       "last_stream": {
-        "duration_min": 254,
-        "ended_at": "2026-12-29T23:05:26Z",
-        "game": "Minecraft",
-        "source": "vod",
-        "started_at": "2026-12-29T18:51:54Z",
-        "stream_id": "319996200678",
-        "title": "[BEL/ENG] ГІСТОРЫЯ УНІІ З ЕЙНЫМІ АЎТАРАМІ.",
-        "vod": {
-          "gone": false,
-          "id": "2972364433",
-          "seen_at": "2026-12-29T23:20:39Z",
-          "url": "https://www.twitch.tv/videos/2972364433"
-        }
-      },
-      "live": {
+        "duration_min": 252,
+        "ended_at": "2026-12-30T21:14:59Z",
         "game": "League of Legends",
-        "since": "2026-12-30T17:03:08Z",
+        "source": "observed",
+        "started_at": "2026-12-30T17:03:08Z",
         "stream_id": "320007200742",
         "title": "[BEL/ENG] INSANE CLIMB FROM BELARUSIAN BASEMENT.",
-        "viewers": 8
+        "vod": null
+      },
+      "live": {
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -6357,5 +6362,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-30T21:10:37Z"
+  "updated_at": "2026-12-30T21:14:59Z"
 }
