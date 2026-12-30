@@ -2,7 +2,7 @@
   "collecting_since": "2026-09-23",
   "coops": {
     "3bc22b82-c108-40f7-a233-e554e4d87edd": {
-      "ended_at": null,
+      "ended_at": "2026-12-30T17:57:25Z",
       "games": [
         "Just Chatting"
       ],
@@ -1218,6 +1218,10 @@
     "lilzorka_": {
       "added_at": "2026-09-11",
       "categories": {
+        "Just Chatting": {
+          "launches": 1,
+          "minutes": 105
+        },
         "Overwatch": {
           "launches": 1,
           "minutes": 96
@@ -1230,9 +1234,9 @@
       "display_name": "lilzorka_",
       "followers_end": null,
       "followers_start": 135,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,61,93,60,52,0],
-      "launches": 2,
-      "minutes": 268,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,110,149,60,52,0],
+      "launches": 3,
+      "minutes": 373,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-12T12:01:00Z",
       "sessions": [
@@ -1247,9 +1251,15 @@
           "ended_at": "2026-12-25T17:33:16Z",
           "started_at": "2026-12-25T15:56:57Z",
           "viewer_minutes": 345
+        },
+        {
+          "duration_min": 105,
+          "ended_at": "2026-12-30T17:55:52Z",
+          "started_at": "2026-12-30T16:11:21Z",
+          "viewer_minutes": 203
         }
       ],
-      "viewer_minutes": 1198
+      "viewer_minutes": 1401
     },
     "lucii7vel": {
       "added_at": "2026-09-11",
@@ -3109,5 +3119,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-30T16:18:56Z"
+  "updated_at": "2026-12-30T17:57:25Z"
 }

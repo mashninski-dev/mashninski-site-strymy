@@ -990,7 +990,7 @@
         "since": "2026-12-30T16:18:15Z",
         "stream_id": "319963720037",
         "title": "Каллаба году (каляднае выданне) ✨ | Барбі і чары Пегаса",
-        "viewers": 10
+        "viewers": 11
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -2511,6 +2511,21 @@
       "display_name": "lilzorka_",
       "history": [
         {
+          "duration_min": 105,
+          "ended_at": "2026-12-30T17:55:52Z",
+          "game": "Just Chatting",
+          "source": "vod",
+          "started_at": "2026-12-30T16:11:21Z",
+          "stream_id": "319825671655",
+          "title": "BEL апошні стрым у 2026!!!",
+          "vod": {
+            "gone": false,
+            "id": "2973196209",
+            "seen_at": "2026-12-30T17:57:26Z",
+            "url": "https://www.twitch.tv/videos/2973196209"
+          }
+        },
+        {
           "duration_min": 96,
           "ended_at": "2026-12-25T17:33:16Z",
           "game": "Overwatch",
@@ -2602,26 +2617,26 @@
         }
       ],
       "last_stream": {
-        "duration_min": 96,
-        "ended_at": "2026-12-25T17:33:16Z",
-        "game": "Overwatch",
+        "duration_min": 105,
+        "ended_at": "2026-12-30T17:55:52Z",
+        "game": "Just Chatting",
         "source": "vod",
-        "started_at": "2026-12-25T15:56:57Z",
-        "stream_id": "319895368293",
-        "title": "BEL яно жывое",
+        "started_at": "2026-12-30T16:11:21Z",
+        "stream_id": "319825671655",
+        "title": "BEL апошні стрым у 2026!!!",
         "vod": {
           "gone": false,
-          "id": "2968518741",
-          "seen_at": "2026-12-25T17:34:54Z",
-          "url": "https://www.twitch.tv/videos/2968518741"
+          "id": "2973196209",
+          "seen_at": "2026-12-30T17:57:26Z",
+          "url": "https://www.twitch.tv/videos/2973196209"
         }
       },
       "live": {
-        "game": "Just Chatting",
-        "since": "2026-12-30T16:11:21Z",
-        "stream_id": "319825671655",
-        "title": "BEL апошні стрым у 2026!!!",
-        "viewers": 3
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "prev_broadcast_at": "2026-09-03T10:48:48Z",
@@ -4195,7 +4210,7 @@
         "since": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 3
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -5401,7 +5416,7 @@
         "since": "2026-12-30T17:03:08Z",
         "stream_id": "320007200742",
         "title": "[BEL/ENG] INSANE CLIMB FROM BELARUSIAN BASEMENT.",
-        "viewers": 7
+        "viewers": 4
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d0699f21-5b35-4296-944a-f795f4e5170d-profile_image-300x300.png",
@@ -6342,5 +6357,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-30T17:50:46Z"
+  "updated_at": "2026-12-30T17:57:25Z"
 }

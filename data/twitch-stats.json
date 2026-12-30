@@ -2,7 +2,7 @@
   "collecting_since": "2026-09-23",
   "coops": {
     "3bc22b82-c108-40f7-a233-e554e4d87edd": {
-      "ended_at": null,
+      "ended_at": "2026-12-30T17:57:25Z",
       "games": [
         "Just Chatting"
       ],
@@ -959,15 +959,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 5551
+            "sec": 5950
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2505,3046,0,0,0],
-        "last_seen_at": "2026-12-30T17:50:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2505,3445,0,0,0],
+        "last_seen_at": "2026-12-30T17:57:25Z",
         "started_at": "2026-12-30T16:18:15Z",
         "stream_id": "319963720037",
-        "viewer_sec": 35261,
-        "viewers": 10
+        "viewer_sec": 39450,
+        "viewers": 11
       },
       "monthly": {
         "2026-11": {
@@ -2838,20 +2838,7 @@
           "2026-12-01": 135
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Just Chatting",
-            "sec": 5965
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2919,3046,0,0,0],
-        "last_seen_at": "2026-12-30T17:50:46Z",
-        "started_at": "2026-12-30T16:11:21Z",
-        "stream_id": "319825671655",
-        "viewer_sec": 11278,
-        "viewers": 3
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -2871,6 +2858,10 @@
         },
         "2026-12": {
           "categories": {
+            "Just Chatting": {
+              "launches": 1,
+              "minutes": 105
+            },
             "Overwatch": {
               "launches": 1,
               "minutes": 96
@@ -2880,13 +2871,26 @@
               "minutes": 172
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,61,93,60,52,0],
-          "launches": 2,
-          "minutes": 268,
-          "viewer_minutes": 1198
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,110,149,60,52,0],
+          "launches": 3,
+          "minutes": 373,
+          "viewer_minutes": 1401
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 105
+            }
+          ],
+          "ended_at": "2026-12-30T17:55:52Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,56,0,0,0],
+          "started_at": "2026-12-30T16:11:21Z",
+          "viewer_minutes": 203,
+          "viewers_last": 3
+        },
         {
           "categories": [
             {
@@ -4793,15 +4797,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 119892
+            "sec": 120291
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5246,7200,7200,7200,7200,7200,7200,7200,7200,6646,3600,3600,3600],
-        "last_seen_at": "2026-12-30T17:50:46Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5246,7200,7200,7200,7200,7200,7200,7200,7200,7045,3600,3600,3600],
+        "last_seen_at": "2026-12-30T17:57:25Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 132082,
-        "viewers": 1
+        "viewer_sec": 132880,
+        "viewers": 3
       },
       "monthly": {
         "2026-11": {
@@ -6332,8 +6336,8 @@
     },
     "thelelyskek": {
       "followers": {
-        "changed_at": "2026-12-29T21:20:37Z",
-        "count": 135,
+        "changed_at": "2026-12-30T17:57:25Z",
+        "count": 134,
         "daily": {
           "2026-11-30": 124,
           "2026-12-01": 125,
@@ -6381,15 +6385,15 @@
           },
           {
             "game": "League of Legends",
-            "sec": 1808
+            "sec": 2207
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2858,0,0,0],
-        "last_seen_at": "2026-12-30T17:50:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3257,0,0,0],
+        "last_seen_at": "2026-12-30T17:57:25Z",
         "started_at": "2026-12-30T17:03:08Z",
         "stream_id": "320007200742",
-        "viewer_sec": 7959,
-        "viewers": 7
+        "viewer_sec": 10153,
+        "viewers": 4
       },
       "monthly": {
         "2026-11": {
@@ -7812,6 +7816,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T17:50:46Z",
+  "updated_at": "2026-12-30T17:57:25Z",
   "viewers_since": "2026-11-02"
 }
