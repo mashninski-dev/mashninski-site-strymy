@@ -2670,6 +2670,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 132,
+          "ended_at": "2026-12-30T14:31:53Z",
+          "game": "Patapon",
+          "source": "vod",
+          "started_at": "2026-12-30T12:20:03Z",
+          "stream_id": "320003921382",
+          "title": "пон пон пата пон",
+          "vod": {
+            "gone": false,
+            "id": "2973052424",
+            "seen_at": "2026-12-30T14:33:37Z",
+            "url": "https://www.twitch.tv/videos/2973052424"
+          }
+        },
+        {
           "duration_min": 218,
           "ended_at": "2026-12-29T16:26:03Z",
           "game": "Sunless Sea",
@@ -2953,44 +2968,29 @@
             "seen_at": "2026-11-30T17:15:55Z",
             "url": "https://www.twitch.tv/videos/2945363909"
           }
-        },
-        {
-          "duration_min": 154,
-          "ended_at": "2026-11-29T17:24:35Z",
-          "game": "Just Chatting",
-          "source": "vod",
-          "started_at": "2026-11-29T14:50:45Z",
-          "stream_id": "319420645863",
-          "title": "Cyberpunk: Edgerunners 2 з беларускімі сабамі · серыі 1 – 5",
-          "vod": {
-            "gone": false,
-            "id": "2944345955",
-            "seen_at": "2026-11-29T17:26:07Z",
-            "url": "https://www.twitch.tv/videos/2944345955"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 218,
-        "ended_at": "2026-12-29T16:26:03Z",
-        "game": "Sunless Sea",
+        "duration_min": 132,
+        "ended_at": "2026-12-30T14:31:53Z",
+        "game": "Patapon",
         "source": "vod",
-        "started_at": "2026-12-29T12:48:33Z",
-        "stream_id": "319947800421",
-        "title": "стрым-аўдыёкніга",
+        "started_at": "2026-12-30T12:20:03Z",
+        "stream_id": "320003921382",
+        "title": "пон пон пата пон",
         "vod": {
           "gone": false,
-          "id": "2972105189",
-          "seen_at": "2026-12-29T16:27:46Z",
-          "url": "https://www.twitch.tv/videos/2972105189"
+          "id": "2973052424",
+          "seen_at": "2026-12-30T14:33:37Z",
+          "url": "https://www.twitch.tv/videos/2973052424"
         }
       },
       "live": {
-        "game": "Patapon",
-        "since": "2026-12-30T12:20:03Z",
-        "stream_id": "320003921382",
-        "title": "пон пон пата пон",
-        "viewers": 11
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -6342,5 +6342,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-30T14:30:44Z"
+  "updated_at": "2026-12-30T14:33:36Z"
 }

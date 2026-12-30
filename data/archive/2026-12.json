@@ -1278,6 +1278,10 @@
           "launches": 1,
           "minutes": 138
         },
+        "Patapon": {
+          "launches": 1,
+          "minutes": 132
+        },
         "Sunless Sea": {
           "launches": 1,
           "minutes": 218
@@ -1290,9 +1294,9 @@
       "display_name": "mashninski",
       "followers_end": null,
       "followers_start": 192,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,224,341,365,262,281,258,63,56],
-      "launches": 17,
-      "minutes": 1883,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,284,373,365,262,281,258,63,56],
+      "launches": 18,
+      "minutes": 2015,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:21:21Z",
       "sessions": [
@@ -1397,9 +1401,15 @@
           "ended_at": "2026-12-29T16:26:03Z",
           "started_at": "2026-12-29T12:48:33Z",
           "viewer_minutes": 2442
+        },
+        {
+          "duration_min": 132,
+          "ended_at": "2026-12-30T14:31:53Z",
+          "started_at": "2026-12-30T12:20:03Z",
+          "viewer_minutes": 630
         }
       ],
-      "viewer_minutes": 15731
+      "viewer_minutes": 16361
     },
     "mihas_gareza": {
       "added_at": "2026-09-11",
@@ -3069,5 +3079,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-30T14:27:47Z"
+  "updated_at": "2026-12-30T14:33:36Z"
 }
