@@ -986,11 +986,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Just Chatting",
+        "since": "2026-12-30T16:10:15Z",
+        "stream_id": "319963615589",
+        "title": "Каллаба году (каляднае выданне) ✨ | Барбі і чары Пегаса",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -6342,5 +6342,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-30T15:10:37Z"
+  "updated_at": "2026-12-30T16:10:37Z"
 }
