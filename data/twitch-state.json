@@ -670,6 +670,21 @@
       "display_name": "Bel_Asch",
       "history": [
         {
+          "duration_min": 138,
+          "ended_at": "2026-12-30T14:25:43Z",
+          "game": "Dragon Age: Inquisition",
+          "source": "vod",
+          "started_at": "2026-12-30T12:07:17Z",
+          "stream_id": "319960803685",
+          "title": "Апошні шпацыр у гэтым годзе 🦌 | Dragon Age: Inquisition",
+          "vod": {
+            "gone": false,
+            "id": "2973046178",
+            "seen_at": "2026-12-30T14:27:47Z",
+            "url": "https://www.twitch.tv/videos/2973046178"
+          }
+        },
+        {
           "duration_min": 194,
           "ended_at": "2026-12-29T19:28:55Z",
           "game": "Grand Theft Auto VI",
@@ -953,44 +968,29 @@
             "seen_at": "2026-11-29T14:18:06Z",
             "url": "https://www.twitch.tv/videos/2944197760"
           }
-        },
-        {
-          "duration_min": 301,
-          "ended_at": "2026-11-28T17:47:17Z",
-          "game": "Resident Evil Code: Veronica X HD",
-          "source": "vod",
-          "started_at": "2026-11-28T12:46:29Z",
-          "stream_id": "319404481767",
-          "title": "Час пакут 🥲 | Resident Evil Code: Veronica X",
-          "vod": {
-            "gone": false,
-            "id": "2943212090",
-            "seen_at": "2026-11-28T17:48:51Z",
-            "url": "https://www.twitch.tv/videos/2943212090"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 194,
-        "ended_at": "2026-12-29T19:28:55Z",
-        "game": "Grand Theft Auto VI",
+        "duration_min": 138,
+        "ended_at": "2026-12-30T14:25:43Z",
+        "game": "Dragon Age: Inquisition",
         "source": "vod",
-        "started_at": "2026-12-29T16:14:46Z",
-        "stream_id": "319812843751",
-        "title": "Пачынаю ўсляпую 🙈 | Grand Theft Auto VI",
+        "started_at": "2026-12-30T12:07:17Z",
+        "stream_id": "319960803685",
+        "title": "Апошні шпацыр у гэтым годзе 🦌 | Dragon Age: Inquisition",
         "vod": {
           "gone": false,
-          "id": "2972237470",
-          "seen_at": "2026-12-29T19:30:42Z",
-          "url": "https://www.twitch.tv/videos/2972237470"
+          "id": "2973046178",
+          "seen_at": "2026-12-30T14:27:47Z",
+          "url": "https://www.twitch.tv/videos/2973046178"
         }
       },
       "live": {
-        "game": "Dragon Age: Inquisition",
-        "since": "2026-12-30T12:07:17Z",
-        "stream_id": "319960803685",
-        "title": "Апошні шпацыр у гэтым годзе 🦌 | Dragon Age: Inquisition",
-        "viewers": 4
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -2990,7 +2990,7 @@
         "since": "2026-12-30T12:20:03Z",
         "stream_id": "320003921382",
         "title": "пон пон пата пон",
-        "viewers": 6
+        "viewers": 8
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -6342,5 +6342,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-30T14:20:40Z"
+  "updated_at": "2026-12-30T14:27:47Z"
 }

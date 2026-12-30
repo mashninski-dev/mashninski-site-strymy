@@ -935,20 +935,7 @@
           "2026-12-01": 218
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Dragon Age: Inquisition",
-            "sec": 8003
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3163,3600,1240,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-30T14:20:40Z",
-        "started_at": "2026-12-30T12:07:17Z",
-        "stream_id": "319960803685",
-        "viewer_sec": 26187,
-        "viewers": 4
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -981,8 +968,8 @@
         "2026-12": {
           "categories": {
             "Dragon Age: Inquisition": {
-              "launches": 8,
-              "minutes": 860
+              "launches": 9,
+              "minutes": 998
             },
             "Grand Theft Auto VI": {
               "launches": 1,
@@ -1001,13 +988,26 @@
               "minutes": 316
             }
           },
-          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,0,0,3,230,429,481,426,232,180],
-          "launches": 18,
-          "minutes": 2283,
-          "viewer_minutes": 12702
+          "hours": [64,0,0,33,60,60,60,23,0,0,0,0,0,0,0,53,60,29,230,429,481,426,232,180],
+          "launches": 19,
+          "minutes": 2421,
+          "viewer_minutes": 13159
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Dragon Age: Inquisition",
+              "minutes": 138
+            }
+          ],
+          "ended_at": "2026-12-30T14:25:43Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,60,26,0,0,0,0,0,0],
+          "started_at": "2026-12-30T12:07:17Z",
+          "viewer_minutes": 457,
+          "viewers_last": 4
+        },
         {
           "categories": [
             {
@@ -2993,15 +2993,15 @@
         "categories": [
           {
             "game": "Patapon",
-            "sec": 7237
+            "sec": 7664
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2397,3600,1240,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-30T14:20:40Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2397,3600,1667,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-30T14:27:47Z",
         "started_at": "2026-12-30T12:20:03Z",
         "stream_id": "320003921382",
-        "viewer_sec": 32399,
-        "viewers": 6
+        "viewer_sec": 35388,
+        "viewers": 8
       },
       "monthly": {
         "2026-11": {
@@ -4739,14 +4739,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 107286
+            "sec": 107713
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5246,7200,7200,7200,7200,7200,4840,3600,3600,3600,3600,3600,3600],
-        "last_seen_at": "2026-12-30T14:20:40Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5246,7200,7200,7200,7200,7200,5267,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-30T14:27:47Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 111675,
+        "viewer_sec": 112102,
         "viewers": 1
       },
       "monthly": {
@@ -7754,6 +7754,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-30T14:20:40Z",
+  "updated_at": "2026-12-30T14:27:47Z",
   "viewers_since": "2026-11-02"
 }
