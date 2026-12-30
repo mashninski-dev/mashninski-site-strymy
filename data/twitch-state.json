@@ -4539,6 +4539,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 451,
+          "ended_at": "2026-12-30T02:47:51Z",
+          "game": "PRAGMATA",
+          "source": "vod",
+          "started_at": "2026-12-29T19:16:40Z",
+          "stream_id": "319953213541",
+          "title": "ШІ здаровага чалавека від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2972388105",
+            "seen_at": "2026-12-30T02:50:03Z",
+            "url": "https://www.twitch.tv/videos/2972388105"
+          }
+        },
+        {
           "duration_min": 578,
           "ended_at": "2026-12-29T03:32:20Z",
           "game": "Path of Exile 2",
@@ -4822,44 +4837,29 @@
             "seen_at": "2026-12-09T02:37:46Z",
             "url": "https://www.twitch.tv/videos/2953073387"
           }
-        },
-        {
-          "duration_min": 403,
-          "ended_at": "2026-12-08T00:08:32Z",
-          "game": "The Witcher 3: Wild Hunt Remastered",
-          "source": "vod",
-          "started_at": "2026-12-07T17:25:32Z",
-          "stream_id": "319524085991",
-          "title": "Дабіць Скеліге.. Цалкам! від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2952110865",
-            "seen_at": "2026-12-08T00:10:14Z",
-            "url": "https://www.twitch.tv/videos/2952110865"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 578,
-        "ended_at": "2026-12-29T03:32:20Z",
-        "game": "Path of Exile 2",
+        "duration_min": 451,
+        "ended_at": "2026-12-30T02:47:51Z",
+        "game": "PRAGMATA",
         "source": "vod",
-        "started_at": "2026-12-28T17:54:40Z",
-        "stream_id": "319982130918",
-        "title": "Мультыстыхійны вжух від Іринка подруга",
+        "started_at": "2026-12-29T19:16:40Z",
+        "stream_id": "319953213541",
+        "title": "ШІ здаровага чалавека від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2971353257",
-          "seen_at": "2026-12-29T03:33:56Z",
-          "url": "https://www.twitch.tv/videos/2971353257"
+          "id": "2972388105",
+          "seen_at": "2026-12-30T02:50:03Z",
+          "url": "https://www.twitch.tv/videos/2972388105"
         }
       },
       "live": {
-        "game": "PRAGMATA",
-        "since": "2026-12-29T19:16:40Z",
-        "stream_id": "319953213541",
-        "title": "ШІ здаровага чалавека від Іринка подруга",
-        "viewers": 6
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6342,5 +6342,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-30T02:40:38Z"
+  "updated_at": "2026-12-30T02:50:02Z"
 }

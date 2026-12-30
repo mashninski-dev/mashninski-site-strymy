@@ -2263,8 +2263,8 @@
           "minutes": 1421
         },
         "PRAGMATA": {
-          "launches": 1,
-          "minutes": 511
+          "launches": 2,
+          "minutes": 962
         },
         "Path of Exile 2": {
           "launches": 8,
@@ -2302,9 +2302,9 @@
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1048,
-      "hours": [1440,1436,1380,1329,1262,1053,832,330,93,59,0,0,0,0,0,0,0,45,60,60,117,421,1172,1412],
-      "launches": 24,
-      "minutes": 12502,
+      "hours": [1500,1496,1440,1389,1322,1101,832,330,93,59,0,0,0,0,0,0,0,45,60,60,117,421,1215,1472],
+      "launches": 25,
+      "minutes": 12953,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -2451,9 +2451,15 @@
           "ended_at": "2026-12-29T03:32:20Z",
           "started_at": "2026-12-28T17:54:40Z",
           "viewer_minutes": 5164
+        },
+        {
+          "duration_min": 451,
+          "ended_at": "2026-12-30T02:47:51Z",
+          "started_at": "2026-12-29T19:16:40Z",
+          "viewer_minutes": 3945
         }
       ],
-      "viewer_minutes": 162800
+      "viewer_minutes": 166745
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -3051,5 +3057,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-30T00:59:58Z"
+  "updated_at": "2026-12-30T02:50:02Z"
 }
