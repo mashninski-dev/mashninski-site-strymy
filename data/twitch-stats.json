@@ -4303,20 +4303,7 @@
           "2026-12-01": 313
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Just Chatting",
-            "sec": 8257
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2219,3600,2438],
-        "last_seen_at": "2026-12-31T20:40:38Z",
-        "started_at": "2026-12-31T18:23:01Z",
-        "stream_id": "319978365157",
-        "viewer_sec": 77246,
-        "viewers": 12
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -4369,21 +4356,34 @@
               "minutes": 477
             },
             "Just Chatting": {
-              "launches": 8,
-              "minutes": 1125
+              "launches": 9,
+              "minutes": 1269
             },
             "Rusty Lake Hotel": {
               "launches": 1,
               "minutes": 147
             }
           },
-          "hours": [416,63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,71,1730,1729],
-          "launches": 30,
-          "minutes": 4148,
-          "viewer_minutes": 40130
+          "hours": [416,63,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52,60,25,108,1790,1776],
+          "launches": 31,
+          "minutes": 4292,
+          "viewer_minutes": 41493
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 144
+            }
+          ],
+          "ended_at": "2026-12-31T20:46:57Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,60,47],
+          "started_at": "2026-12-31T18:23:01Z",
+          "viewer_minutes": 1363,
+          "viewers_last": 12
+        },
         {
           "categories": [
             {
@@ -4836,14 +4836,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 43673
+            "sec": 44143
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2438],
-        "last_seen_at": "2026-12-31T20:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,2908],
+        "last_seen_at": "2026-12-31T20:48:28Z",
         "started_at": "2026-12-31T08:32:45Z",
         "stream_id": "319972511973",
-        "viewer_sec": 72988,
+        "viewer_sec": 73458,
         "viewers": 1
       },
       "monthly": {
@@ -5588,15 +5588,15 @@
           },
           {
             "game": "Scawy Game",
-            "sec": 3600
+            "sec": 4070
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3229,2438],
-        "last_seen_at": "2026-12-31T20:40:38Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3229,2908],
+        "last_seen_at": "2026-12-31T20:48:28Z",
         "started_at": "2026-12-31T19:06:11Z",
         "stream_id": "317600646102",
-        "viewer_sec": 70877,
-        "viewers": 18
+        "viewer_sec": 78162,
+        "viewers": 13
       },
       "monthly": {
         "2026-11": {
@@ -7798,6 +7798,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T20:40:38Z",
+  "updated_at": "2026-12-31T20:48:28Z",
   "viewers_since": "2026-11-02"
 }

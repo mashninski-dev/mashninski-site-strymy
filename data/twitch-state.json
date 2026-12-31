@@ -3678,6 +3678,21 @@
       "display_name": "Nine_Ravens_Cemetery",
       "history": [
         {
+          "duration_min": 144,
+          "ended_at": "2026-12-31T20:46:57Z",
+          "game": "Just Chatting",
+          "source": "vod",
+          "started_at": "2026-12-31T18:23:01Z",
+          "stream_id": "319978365157",
+          "title": "\"Ззянне\" (1980)",
+          "vod": {
+            "gone": false,
+            "id": "2974238735",
+            "seen_at": "2026-12-31T20:48:29Z",
+            "url": "https://www.twitch.tv/videos/2974238735"
+          }
+        },
+        {
           "duration_min": 127,
           "ended_at": "2026-12-30T21:03:40Z",
           "game": "Just Chatting",
@@ -3961,44 +3976,29 @@
             "seen_at": "2026-12-12T21:25:09Z",
             "url": "https://www.twitch.tv/videos/2956866616"
           }
-        },
-        {
-          "duration_min": 125,
-          "ended_at": "2026-12-11T21:04:23Z",
-          "game": "Art",
-          "source": "vod",
-          "started_at": "2026-12-11T18:59:49Z",
-          "stream_id": "319705086053",
-          "title": "Пятнішка",
-          "vod": {
-            "gone": false,
-            "id": "2955848438",
-            "seen_at": "2026-12-11T21:05:10Z",
-            "url": "https://www.twitch.tv/videos/2955848438"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 127,
-        "ended_at": "2026-12-30T21:03:40Z",
+        "duration_min": 144,
+        "ended_at": "2026-12-31T20:46:57Z",
         "game": "Just Chatting",
         "source": "vod",
-        "started_at": "2026-12-30T18:57:01Z",
-        "stream_id": "317594245718",
-        "title": "\"Гатэль Гранд Будапешт\" (2014)",
+        "started_at": "2026-12-31T18:23:01Z",
+        "stream_id": "319978365157",
+        "title": "\"Ззянне\" (1980)",
         "vod": {
           "gone": false,
-          "id": "2973330457",
-          "seen_at": "2026-12-30T21:05:23Z",
-          "url": "https://www.twitch.tv/videos/2973330457"
+          "id": "2974238735",
+          "seen_at": "2026-12-31T20:48:29Z",
+          "url": "https://www.twitch.tv/videos/2974238735"
         }
       },
       "live": {
-        "game": "Just Chatting",
-        "since": "2026-12-31T18:23:01Z",
-        "stream_id": "319978365157",
-        "title": "\"Ззянне\" (1980)",
-        "viewers": 12
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/242ee6ba-23dc-4c4a-9b98-f5c45293cb5e-profile_image-300x300.png",
@@ -4889,7 +4889,7 @@
         "since": "2026-12-31T19:06:11Z",
         "stream_id": "317600646102",
         "title": "2027 крадзецца від Іринка подруга",
-        "viewers": 18
+        "viewers": 13
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6397,5 +6397,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-31T20:40:38Z"
+  "updated_at": "2026-12-31T20:48:28Z"
 }
