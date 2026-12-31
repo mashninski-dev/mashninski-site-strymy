@@ -3032,6 +3032,21 @@
       "display_name": "Mihas_Gareza",
       "history": [
         {
+          "duration_min": 63,
+          "ended_at": "2026-12-31T10:36:39Z",
+          "game": "Just Chatting",
+          "source": "vod",
+          "started_at": "2026-12-31T09:33:29Z",
+          "stream_id": "317564078677",
+          "title": "[BLR] Вынікі 2026",
+          "vod": {
+            "gone": false,
+            "id": "2973942137",
+            "seen_at": "2026-12-31T10:38:18Z",
+            "url": "https://www.twitch.tv/videos/2973942137"
+          }
+        },
+        {
           "duration_min": 200,
           "ended_at": "2026-12-30T21:20:09Z",
           "game": "Hollow Knight: Silksong",
@@ -3315,44 +3330,29 @@
             "seen_at": "2026-12-09T21:08:45Z",
             "url": "https://www.twitch.tv/videos/2953952459"
           }
-        },
-        {
-          "duration_min": 147,
-          "ended_at": "2026-12-08T20:51:38Z",
-          "game": "Amnesia: The Bunker",
-          "source": "vod",
-          "started_at": "2026-12-08T18:24:25Z",
-          "stream_id": "317497012308",
-          "title": "[BLR] Індзі Аўторак. Амнэзія. Бункер",
-          "vod": {
-            "gone": false,
-            "id": "2953071261",
-            "seen_at": "2026-12-08T20:53:10Z",
-            "url": "https://www.twitch.tv/videos/2953071261"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 200,
-        "ended_at": "2026-12-30T21:20:09Z",
-        "game": "Hollow Knight: Silksong",
+        "duration_min": 63,
+        "ended_at": "2026-12-31T10:36:39Z",
+        "game": "Just Chatting",
         "source": "vod",
-        "started_at": "2026-12-30T18:00:20Z",
-        "stream_id": "320008023270",
-        "title": "[BLR] Сілксонг. Мора смутку. 107%. Дачышчаем спіс",
+        "started_at": "2026-12-31T09:33:29Z",
+        "stream_id": "317564078677",
+        "title": "[BLR] Вынікі 2026",
         "vod": {
           "gone": false,
-          "id": "2973281559",
-          "seen_at": "2026-12-30T21:20:43Z",
-          "url": "https://www.twitch.tv/videos/2973281559"
+          "id": "2973942137",
+          "seen_at": "2026-12-31T10:38:18Z",
+          "url": "https://www.twitch.tv/videos/2973942137"
         }
       },
       "live": {
-        "game": "Just Chatting",
-        "since": "2026-12-31T09:33:29Z",
-        "stream_id": "317564078677",
-        "title": "[BLR] Вынікі 2026",
-        "viewers": 8
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -4225,7 +4225,7 @@
         "since": "2026-12-31T08:32:45Z",
         "stream_id": "319972511973",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 2
+        "viewers": 1
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -6387,5 +6387,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-31T10:20:39Z"
+  "updated_at": "2026-12-31T10:38:17Z"
 }

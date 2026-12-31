@@ -1492,6 +1492,10 @@
           "launches": 1,
           "minutes": 36
         },
+        "Just Chatting": {
+          "launches": 1,
+          "minutes": 63
+        },
         "Marvel's Spider-Man: Miles Morales": {
           "launches": 1,
           "minutes": 186
@@ -1544,9 +1548,9 @@
       "display_name": "Mihas_Gareza",
       "followers_end": null,
       "followers_start": 206,
-      "hours": [334,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,42,91,1144,1368,1166],
-      "launches": 25,
-      "minutes": 4421,
+      "hours": [334,40,0,33,60,60,60,20,0,0,0,0,27,37,0,0,0,0,0,42,91,1144,1368,1166],
+      "launches": 26,
+      "minutes": 4484,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:22:17Z",
       "sessions": [
@@ -1699,9 +1703,15 @@
           "ended_at": "2026-12-30T21:20:09Z",
           "started_at": "2026-12-30T18:00:20Z",
           "viewer_minutes": 1342
+        },
+        {
+          "duration_min": 63,
+          "ended_at": "2026-12-31T10:36:39Z",
+          "started_at": "2026-12-31T09:33:29Z",
+          "viewer_minutes": 339
         }
       ],
-      "viewer_minutes": 20518
+      "viewer_minutes": 20857
     },
     "ms_bahiema": {
       "added_at": "2026-09-11",
@@ -3167,5 +3177,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-31T10:13:32Z"
+  "updated_at": "2026-12-31T10:38:17Z"
 }

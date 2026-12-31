@@ -3466,20 +3466,7 @@
           "2026-12-01": 206
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Just Chatting",
-            "sec": 3437
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,1591,1846,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-31T10:30:46Z",
-        "started_at": "2026-12-31T09:33:29Z",
-        "stream_id": "317564078677",
-        "viewer_sec": 17491,
-        "viewers": 8
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3579,6 +3566,10 @@
               "launches": 1,
               "minutes": 36
             },
+            "Just Chatting": {
+              "launches": 1,
+              "minutes": 63
+            },
             "Marvel's Spider-Man: Miles Morales": {
               "launches": 1,
               "minutes": 186
@@ -3628,13 +3619,26 @@
               "minutes": 238
             }
           },
-          "hours": [334,40,0,33,60,60,60,20,0,0,0,0,0,0,0,0,0,0,0,42,91,1144,1368,1166],
-          "launches": 25,
-          "minutes": 4421,
-          "viewer_minutes": 20518
+          "hours": [334,40,0,33,60,60,60,20,0,0,0,0,27,37,0,0,0,0,0,42,91,1144,1368,1166],
+          "launches": 26,
+          "minutes": 4484,
+          "viewer_minutes": 20857
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 63
+            }
+          ],
+          "ended_at": "2026-12-31T10:36:39Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,27,37,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-31T09:33:29Z",
+          "viewer_minutes": 339,
+          "viewers_last": 8
+        },
         {
           "categories": [
             {
@@ -4823,15 +4827,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 7081
+            "sec": 7532
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,1846,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-31T10:30:46Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,2297,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-31T10:38:17Z",
         "started_at": "2026-12-31T08:32:45Z",
         "stream_id": "319972511973",
-        "viewer_sec": 8409,
-        "viewers": 2
+        "viewer_sec": 9085,
+        "viewers": 1
       },
       "monthly": {
         "2026-11": {
@@ -7820,6 +7824,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T10:30:46Z",
+  "updated_at": "2026-12-31T10:38:17Z",
   "viewers_since": "2026-11-02"
 }
