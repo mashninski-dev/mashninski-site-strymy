@@ -1121,16 +1121,16 @@
           "minutes": 145
         },
         "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
-          "launches": 3,
-          "minutes": 659
+          "launches": 4,
+          "minutes": 853
         }
       },
       "display_name": "lepus81",
       "followers_end": null,
       "followers_start": 658,
-      "hours": [421,244,115,58,0,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,360,395],
-      "launches": 14,
-      "minutes": 2428,
+      "hours": [433,304,175,118,2,0,0,0,0,0,0,0,0,0,0,0,0,60,118,179,191,288,360,395],
+      "launches": 15,
+      "minutes": 2622,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-26T19:19:15Z",
       "sessions": [
@@ -1217,9 +1217,15 @@
           "ended_at": "2026-12-30T00:58:12Z",
           "started_at": "2026-12-29T21:21:02Z",
           "viewer_minutes": 1778
+        },
+        {
+          "duration_min": 194,
+          "ended_at": "2026-12-31T01:01:44Z",
+          "started_at": "2026-12-30T21:47:54Z",
+          "viewer_minutes": 1200
         }
       ],
-      "viewer_minutes": 20462
+      "viewer_minutes": 21662
     },
     "lilzorka_": {
       "added_at": "2026-09-11",
@@ -3143,5 +3149,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-31T00:00:36Z"
+  "updated_at": "2026-12-31T01:03:23Z"
 }
