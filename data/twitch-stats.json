@@ -3052,20 +3052,7 @@
           "2026-12-01": 192
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Mortal Shell II",
-            "sec": 8187
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,946,3600,3600,41,0,0,0,0],
-        "last_seen_at": "2026-12-31T16:00:41Z",
-        "started_at": "2026-12-31T13:44:14Z",
-        "stream_id": "319837373287",
-        "viewer_sec": 72884,
-        "viewers": 14
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -3126,8 +3113,8 @@
               "minutes": 222
             },
             "Mortal Shell II": {
-              "launches": 2,
-              "minutes": 144
+              "launches": 3,
+              "minutes": 280
             },
             "Patapon": {
               "launches": 1,
@@ -3142,13 +3129,26 @@
               "minutes": 182
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,290,373,365,262,281,258,63,56],
-          "launches": 19,
-          "minutes": 2021,
-          "viewer_minutes": 16374
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,306,433,425,263,281,258,63,56],
+          "launches": 20,
+          "minutes": 2157,
+          "viewer_minutes": 17590
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Mortal Shell II",
+              "minutes": 136
+            }
+          ],
+          "ended_at": "2026-12-31T16:00:44Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,60,60,1,0,0,0,0],
+          "started_at": "2026-12-31T13:44:14Z",
+          "viewer_minutes": 1216,
+          "viewers_last": 14
+        },
         {
           "categories": [
             {
@@ -4836,15 +4836,15 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 26876
+            "sec": 26979
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,3600,3600,3600,3600,3600,3600,41,0,0,0,0],
-        "last_seen_at": "2026-12-31T16:00:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,3600,3600,3600,3600,3600,3600,144,0,0,0,0],
+        "last_seen_at": "2026-12-31T16:02:24Z",
         "started_at": "2026-12-31T08:32:45Z",
         "stream_id": "319972511973",
-        "viewer_sec": 41151,
-        "viewers": 1
+        "viewer_sec": 41305,
+        "viewers": 2
       },
       "monthly": {
         "2026-11": {
@@ -7829,6 +7829,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T16:00:41Z",
+  "updated_at": "2026-12-31T16:02:24Z",
   "viewers_since": "2026-11-02"
 }

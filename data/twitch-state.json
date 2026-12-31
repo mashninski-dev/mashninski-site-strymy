@@ -2700,6 +2700,21 @@
       "display_name": "mashninski",
       "history": [
         {
+          "duration_min": 136,
+          "ended_at": "2026-12-31T16:00:44Z",
+          "game": "Mortal Shell II",
+          "source": "vod",
+          "started_at": "2026-12-31T13:44:14Z",
+          "stream_id": "319837373287",
+          "title": "жалезная дупа як сымбаль надыходзячага году",
+          "vod": {
+            "gone": false,
+            "id": "2974058200",
+            "seen_at": "2026-12-31T16:02:24Z",
+            "url": "https://www.twitch.tv/videos/2974058200"
+          }
+        },
+        {
           "duration_min": 6,
           "ended_at": "2026-12-31T13:21:29Z",
           "game": "Mortal Shell II",
@@ -2983,44 +2998,29 @@
             "seen_at": "2026-12-01T17:33:58Z",
             "url": "https://www.twitch.tv/videos/2946181248"
           }
-        },
-        {
-          "duration_min": 246,
-          "ended_at": "2026-11-30T21:21:21Z",
-          "game": "RV There Yet?",
-          "source": "vod",
-          "started_at": "2026-11-30T17:15:51Z",
-          "stream_id": "319621086950",
-          "title": "Каапны панядзелак",
-          "vod": {
-            "gone": false,
-            "id": "2945378221",
-            "seen_at": "2026-11-30T21:22:55Z",
-            "url": "https://www.twitch.tv/videos/2945378221"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 6,
-        "ended_at": "2026-12-31T13:21:29Z",
+        "duration_min": 136,
+        "ended_at": "2026-12-31T16:00:44Z",
         "game": "Mortal Shell II",
         "source": "vod",
-        "started_at": "2026-12-31T13:15:09Z",
-        "stream_id": "319837080039",
+        "started_at": "2026-12-31T13:44:14Z",
+        "stream_id": "319837373287",
         "title": "жалезная дупа як сымбаль надыходзячага году",
         "vod": {
           "gone": false,
-          "id": "2974042092",
-          "seen_at": "2026-12-31T13:23:03Z",
-          "url": "https://www.twitch.tv/videos/2974042092"
+          "id": "2974058200",
+          "seen_at": "2026-12-31T16:02:24Z",
+          "url": "https://www.twitch.tv/videos/2974058200"
         }
       },
       "live": {
-        "game": "Mortal Shell II",
-        "since": "2026-12-31T13:44:14Z",
-        "stream_id": "319837373287",
-        "title": "жалезная дупа як сымбаль надыходзячага году",
-        "viewers": 14
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c313407c-474f-482c-b17c-3dbc517d4f19-profile_image-300x300.png",
@@ -4225,7 +4225,7 @@
         "since": "2026-12-31T08:32:45Z",
         "stream_id": "319972511973",
         "title": "Беларускі кантэнт — хутка навіны пра праэкт",
-        "viewers": 1
+        "viewers": 2
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd5dab3c-d21b-4377-a487-717db91f8844-profile_image-300x300.png",
@@ -6397,5 +6397,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-31T15:50:38Z"
+  "updated_at": "2026-12-31T16:02:24Z"
 }
