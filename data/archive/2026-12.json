@@ -1333,8 +1333,8 @@
           "minutes": 222
         },
         "Mortal Shell II": {
-          "launches": 1,
-          "minutes": 138
+          "launches": 2,
+          "minutes": 144
         },
         "Patapon": {
           "launches": 1,
@@ -1352,9 +1352,9 @@
       "display_name": "mashninski",
       "followers_end": null,
       "followers_start": 192,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,284,373,365,262,281,258,63,56],
-      "launches": 18,
-      "minutes": 2015,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,68,290,373,365,262,281,258,63,56],
+      "launches": 19,
+      "minutes": 2021,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T21:21:21Z",
       "sessions": [
@@ -1465,9 +1465,15 @@
           "ended_at": "2026-12-30T14:31:53Z",
           "started_at": "2026-12-30T12:20:03Z",
           "viewer_minutes": 630
+        },
+        {
+          "duration_min": 6,
+          "ended_at": "2026-12-31T13:21:29Z",
+          "started_at": "2026-12-31T13:15:09Z",
+          "viewer_minutes": 13
         }
       ],
-      "viewer_minutes": 16361
+      "viewer_minutes": 16374
     },
     "mihas_gareza": {
       "added_at": "2026-09-11",
@@ -3177,5 +3183,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-31T10:38:17Z"
+  "updated_at": "2026-12-31T13:23:02Z"
 }
