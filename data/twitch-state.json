@@ -4874,7 +4874,7 @@
         "since": "2026-12-30T18:47:52Z",
         "stream_id": "319828134759",
         "title": "Апошняя КС у гэтым годзе від Іринка подруга",
-        "viewers": 9
+        "viewers": 6
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -5186,14 +5186,19 @@
       "display_name": "thelelyskek",
       "history": [
         {
-          "duration_min": 252,
-          "ended_at": "2026-12-30T21:14:59Z",
+          "duration_min": 250,
+          "ended_at": "2026-12-30T21:13:18Z",
           "game": "League of Legends",
-          "source": "observed",
+          "source": "vod",
           "started_at": "2026-12-30T17:03:08Z",
           "stream_id": "320007200742",
           "title": "[BEL/ENG] INSANE CLIMB FROM BELARUSIAN BASEMENT.",
-          "vod": null
+          "vod": {
+            "gone": false,
+            "id": "2973235378",
+            "seen_at": "2026-12-31T00:00:40Z",
+            "url": "https://www.twitch.tv/videos/2973235378"
+          }
         },
         {
           "duration_min": 254,
@@ -5407,14 +5412,19 @@
         }
       ],
       "last_stream": {
-        "duration_min": 252,
-        "ended_at": "2026-12-30T21:14:59Z",
+        "duration_min": 250,
+        "ended_at": "2026-12-30T21:13:18Z",
         "game": "League of Legends",
-        "source": "observed",
+        "source": "vod",
         "started_at": "2026-12-30T17:03:08Z",
         "stream_id": "320007200742",
         "title": "[BEL/ENG] INSANE CLIMB FROM BELARUSIAN BASEMENT.",
-        "vod": null
+        "vod": {
+          "gone": false,
+          "id": "2973235378",
+          "seen_at": "2026-12-31T00:00:40Z",
+          "url": "https://www.twitch.tv/videos/2973235378"
+        }
       },
       "live": {
         "game": null,
@@ -6362,5 +6372,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-30T23:40:37Z"
+  "updated_at": "2026-12-31T00:00:36Z"
 }

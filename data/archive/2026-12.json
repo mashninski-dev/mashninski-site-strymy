@@ -2630,7 +2630,7 @@
         },
         "League of Legends": {
           "launches": 7,
-          "minutes": 952
+          "minutes": 950
         },
         "Minecraft": {
           "launches": 3,
@@ -2640,9 +2640,9 @@
       "display_name": "thelelyskek",
       "followers_end": null,
       "followers_start": 125,
-      "hours": [135,120,65,60,60,36,0,0,0,0,0,25,174,221,231,154,104,60,66,114,117,128,154,180],
+      "hours": [133,120,65,60,60,36,0,0,0,0,0,25,174,221,231,154,104,60,66,114,117,128,154,180],
       "launches": 9,
-      "minutes": 2207,
+      "minutes": 2205,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-11-30T14:17:54Z",
       "sessions": [
@@ -2695,13 +2695,13 @@
           "viewer_minutes": 2852
         },
         {
-          "duration_min": 252,
-          "ended_at": "2026-12-30T21:14:59Z",
+          "duration_min": 250,
+          "ended_at": "2026-12-30T21:13:18Z",
           "started_at": "2026-12-30T17:03:08Z",
-          "viewer_minutes": 2037
+          "viewer_minutes": 2024
         }
       ],
-      "viewer_minutes": 13202
+      "viewer_minutes": 13189
     },
     "toddzie": {
       "added_at": "2026-09-11",
@@ -3143,5 +3143,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-30T21:20:43Z"
+  "updated_at": "2026-12-31T00:00:36Z"
 }
