@@ -219,7 +219,6 @@
         "changed_at": "2026-12-30T02:20:37Z",
         "count": 1317,
         "daily": {
-          "2026-12-01": 1312,
           "2026-12-02": 1312,
           "2026-12-03": 1311,
           "2026-12-04": 1311,
@@ -249,84 +248,17 @@
           "2026-12-28": 1315,
           "2026-12-29": 1316,
           "2026-12-30": 1316,
-          "2026-12-31": 1317
+          "2026-12-31": 1317,
+          "2027-01-01": 1317
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 1302,
-          "2026-12-01": 1312
+          "2026-12-01": 1312,
+          "2027-01-01": 1317
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Airfix: Dogfighter": {
-              "launches": 1,
-              "minutes": 221
-            },
-            "CONTROL Resonant": {
-              "launches": 5,
-              "minutes": 984
-            },
-            "Empire: Total War": {
-              "launches": 3,
-              "minutes": 426
-            },
-            "From Dust": {
-              "launches": 1,
-              "minutes": 232
-            },
-            "Games + Demos": {
-              "launches": 1,
-              "minutes": 137
-            },
-            "HλLF-LIFE": {
-              "launches": 1,
-              "minutes": 173
-            },
-            "I Have No Mouth, and I Must Scream": {
-              "launches": 1,
-              "minutes": 212
-            },
-            "Metroid": {
-              "launches": 1,
-              "minutes": 223
-            },
-            "Might and Magic IX": {
-              "launches": 1,
-              "minutes": 225
-            },
-            "Nancy Drew: Shadow at the Water's Edge": {
-              "launches": 1,
-              "minutes": 226
-            },
-            "Nancy Drew: The Secret of Shadow Ranch": {
-              "launches": 1,
-              "minutes": 204
-            },
-            "Noita": {
-              "launches": 1,
-              "minutes": 214
-            },
-            "Scarlet Deer Inn": {
-              "launches": 2,
-              "minutes": 337
-            },
-            "Silver Pines": {
-              "launches": 1,
-              "minutes": 101
-            },
-            "The Blood of Dawnwalker": {
-              "launches": 1,
-              "minutes": 235
-            }
-          },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,907,1140,1140,952,8,0,0,0,0,0,0,0],
-          "launches": 20,
-          "minutes": 4149,
-          "viewer_minutes": 64432
-        },
         "2026-12": {
           "categories": {
             "A Plague Tale: Innocence": {
@@ -609,7 +541,6 @@
         "changed_at": "2026-12-28T21:10:41Z",
         "count": 68,
         "daily": {
-          "2026-12-01": 61,
           "2026-12-02": 61,
           "2026-12-03": 61,
           "2026-12-04": 61,
@@ -639,44 +570,17 @@
           "2026-12-28": 67,
           "2026-12-29": 67,
           "2026-12-30": 68,
-          "2026-12-31": 68
+          "2026-12-31": 68,
+          "2027-01-01": 68
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 57,
-          "2026-12-01": 61
+          "2026-12-01": 61,
+          "2027-01-01": 68
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Empire: Total War": {
-              "launches": 4,
-              "minutes": 816
-            },
-            "Gallipoli": {
-              "launches": 1,
-              "minutes": 134
-            },
-            "Painkiller": {
-              "launches": 1,
-              "minutes": 70
-            },
-            "Total War: WARHAMMER III": {
-              "launches": 6,
-              "minutes": 1212
-            },
-            "Tropico 6": {
-              "launches": 2,
-              "minutes": 364
-            }
-          },
-          "hours": [185,112,48,0,0,0,0,0,0,0,0,0,0,0,42,120,217,271,231,97,256,309,393,314],
-          "launches": 13,
-          "minutes": 2597,
-          "viewer_minutes": 11983
-        },
         "2026-12": {
           "categories": {
             "Empire: Total War": {
@@ -887,7 +791,6 @@
         "changed_at": "2026-12-30T16:30:47Z",
         "count": 228,
         "daily": {
-          "2026-12-01": 218,
           "2026-12-02": 218,
           "2026-12-03": 218,
           "2026-12-04": 219,
@@ -917,44 +820,17 @@
           "2026-12-28": 224,
           "2026-12-29": 227,
           "2026-12-30": 227,
-          "2026-12-31": 228
+          "2026-12-31": 228,
+          "2027-01-01": 228
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 216,
-          "2026-12-01": 218
+          "2026-12-01": 218,
+          "2027-01-01": 228
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Dragon Age: Inquisition": {
-              "launches": 3,
-              "minutes": 771
-            },
-            "Grand Theft Auto: Vice City": {
-              "launches": 1,
-              "minutes": 132
-            },
-            "Looking Up I See Only a Ceiling": {
-              "launches": 1,
-              "minutes": 67
-            },
-            "Resident Evil Code: Veronica X HD": {
-              "launches": 3,
-              "minutes": 644
-            },
-            "Special Events": {
-              "launches": 1,
-              "minutes": 86
-            }
-          },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,15,64,120,176,240,206,230,116,101,193,157,81],
-          "launches": 9,
-          "minutes": 1700,
-          "viewer_minutes": 7640
-        },
         "2026-12": {
           "categories": {
             "Dragon Age: Inquisition": {
@@ -1273,7 +1149,6 @@
         "changed_at": "2026-12-29T00:16:45Z",
         "count": 58,
         "daily": {
-          "2026-12-01": 55,
           "2026-12-02": 55,
           "2026-12-03": 55,
           "2026-12-04": 55,
@@ -1303,32 +1178,17 @@
           "2026-12-28": 59,
           "2026-12-29": 59,
           "2026-12-30": 58,
-          "2026-12-31": 58
+          "2026-12-31": 58,
+          "2027-01-01": 58
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 48,
-          "2026-12-01": 55
+          "2026-12-01": 55,
+          "2027-01-01": 58
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "7 Days to Die": {
-              "launches": 2,
-              "minutes": 269
-            },
-            "FBC: Firebreak": {
-              "launches": 1,
-              "minutes": 115
-            }
-          },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,54,60,44,0,52,120,53,0,0,0,0],
-          "launches": 3,
-          "minutes": 384,
-          "viewer_minutes": 1527
-        },
         "2026-12": {
           "categories": {
             "7 Days to Die": {
@@ -1431,7 +1291,6 @@
         "changed_at": "2026-12-30T08:50:41Z",
         "count": 265,
         "daily": {
-          "2026-12-01": 257,
           "2026-12-02": 257,
           "2026-12-03": 257,
           "2026-12-04": 258,
@@ -1461,52 +1320,17 @@
           "2026-12-28": 264,
           "2026-12-29": 264,
           "2026-12-30": 264,
-          "2026-12-31": 265
+          "2026-12-31": 265,
+          "2027-01-01": 265
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 248,
-          "2026-12-01": 257
+          "2026-12-01": 257,
+          "2027-01-01": 265
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Crysis 3": {
-              "launches": 1,
-              "minutes": 198
-            },
-            "Crysis 3 Remastered": {
-              "launches": 1,
-              "minutes": 96
-            },
-            "Farming Simulator 25": {
-              "launches": 1,
-              "minutes": 161
-            },
-            "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
-              "launches": 3,
-              "minutes": 671
-            },
-            "Species: Unknown": {
-              "launches": 2,
-              "minutes": 258
-            },
-            "The Long Dark": {
-              "launches": 8,
-              "minutes": 1429
-            },
-            "The Witcher 3: Wild Hunt Remastered": {
-              "launches": 3,
-              "minutes": 675
-            }
-          },
-          "hours": [0,0,0,0,0,0,0,0,0,0,8,541,881,900,846,55,0,0,0,0,59,117,70,12],
-          "launches": 18,
-          "minutes": 3488,
-          "viewer_minutes": 24331
-        },
         "2026-12": {
           "categories": {
             "S.T.A.L.K.E.R. 2: Heart of Chornobyl": {
@@ -1748,7 +1572,6 @@
         "changed_at": "2026-12-24T19:10:39Z",
         "count": 81,
         "daily": {
-          "2026-12-01": 78,
           "2026-12-02": 78,
           "2026-12-03": 78,
           "2026-12-04": 78,
@@ -1778,12 +1601,13 @@
           "2026-12-28": 81,
           "2026-12-29": 81,
           "2026-12-30": 81,
-          "2026-12-31": 81
+          "2026-12-31": 81,
+          "2027-01-01": 81
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 77,
-          "2026-12-01": 78
+          "2026-12-01": 78,
+          "2027-01-01": 81
         }
       },
       "in_progress": null,
@@ -2003,7 +1827,6 @@
         "changed_at": "2026-12-27T13:50:36Z",
         "count": 124,
         "daily": {
-          "2026-12-01": 122,
           "2026-12-02": 122,
           "2026-12-03": 122,
           "2026-12-04": 122,
@@ -2033,28 +1856,17 @@
           "2026-12-28": 124,
           "2026-12-29": 124,
           "2026-12-30": 124,
-          "2026-12-31": 124
+          "2026-12-31": 124,
+          "2027-01-01": 124
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 121,
-          "2026-12-01": 122
+          "2026-12-01": 122,
+          "2027-01-01": 124
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "GeoGuessr": {
-              "launches": 2,
-              "minutes": 485
-            }
-          },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,60,109,120,120,71,2,0,0,0],
-          "launches": 2,
-          "minutes": 485,
-          "viewer_minutes": 1498
-        },
         "2026-12": {
           "categories": {
             "GeoGuessr": {
@@ -2089,7 +1901,6 @@
         "changed_at": "2026-10-03T10:18:31Z",
         "count": 39,
         "daily": {
-          "2026-12-01": 39,
           "2026-12-02": 39,
           "2026-12-03": 39,
           "2026-12-04": 39,
@@ -2119,12 +1930,13 @@
           "2026-12-28": 39,
           "2026-12-29": 39,
           "2026-12-30": 39,
-          "2026-12-31": 39
+          "2026-12-31": 39,
+          "2027-01-01": 39
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 39,
-          "2026-12-01": 39
+          "2026-12-01": 39,
+          "2027-01-01": 39
         }
       },
       "in_progress": null,
@@ -2136,7 +1948,6 @@
         "changed_at": "2026-12-24T19:10:39Z",
         "count": 150,
         "daily": {
-          "2026-12-01": 147,
           "2026-12-02": 147,
           "2026-12-03": 147,
           "2026-12-04": 147,
@@ -2166,32 +1977,17 @@
           "2026-12-28": 150,
           "2026-12-29": 150,
           "2026-12-30": 150,
-          "2026-12-31": 150
+          "2026-12-31": 150,
+          "2027-01-01": 150
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 142,
-          "2026-12-01": 147
+          "2026-12-01": 147,
+          "2027-01-01": 150
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "CONTROL Resonant": {
-              "launches": 6,
-              "minutes": 661
-            },
-            "Stardew Valley": {
-              "launches": 3,
-              "minutes": 209
-            }
-          },
-          "hours": [76,120,134,63,74,60,21,0,0,0,0,0,0,0,0,0,0,0,0,0,61,120,84,58],
-          "launches": 9,
-          "minutes": 870,
-          "viewer_minutes": 1633
-        },
         "2026-12": {
           "categories": {
             "Fable III": {
@@ -2425,7 +2221,6 @@
         "changed_at": "2026-12-28T13:40:44Z",
         "count": 998,
         "daily": {
-          "2026-12-01": 1000,
           "2026-12-02": 1000,
           "2026-12-03": 1000,
           "2026-12-04": 1000,
@@ -2455,12 +2250,13 @@
           "2026-12-28": 998,
           "2026-12-29": 998,
           "2026-12-30": 998,
-          "2026-12-31": 998
+          "2026-12-31": 998,
+          "2027-01-01": 998
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 1001,
-          "2026-12-01": 1000
+          "2026-12-01": 1000,
+          "2027-01-01": 998
         }
       },
       "in_progress": null,
@@ -2472,7 +2268,6 @@
         "changed_at": "2026-12-26T12:50:41Z",
         "count": 664,
         "daily": {
-          "2026-12-01": 658,
           "2026-12-02": 660,
           "2026-12-03": 660,
           "2026-12-04": 660,
@@ -2502,44 +2297,17 @@
           "2026-12-28": 664,
           "2026-12-29": 664,
           "2026-12-30": 664,
-          "2026-12-31": 664
+          "2026-12-31": 664,
+          "2027-01-01": 664
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 645,
-          "2026-12-01": 658
+          "2026-12-01": 658,
+          "2027-01-01": 664
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Battlefield 6": {
-              "launches": 1,
-              "minutes": 57
-            },
-            "Dishonored": {
-              "launches": 1,
-              "minutes": 156
-            },
-            "Grand Theft Auto VI": {
-              "launches": 4,
-              "minutes": 726
-            },
-            "KILLFLOW": {
-              "launches": 3,
-              "minutes": 46
-            },
-            "Metal Thunder": {
-              "launches": 1,
-              "minutes": 90
-            }
-          },
-          "hours": [185,146,110,46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,106,120,128,108,120],
-          "launches": 8,
-          "minutes": 1075,
-          "viewer_minutes": 14092
-        },
         "2026-12": {
           "categories": {
             "Battlefield 6": {
@@ -2796,7 +2564,6 @@
         "changed_at": "2026-12-28T10:50:43Z",
         "count": 137,
         "daily": {
-          "2026-12-01": 135,
           "2026-12-02": 135,
           "2026-12-03": 135,
           "2026-12-04": 135,
@@ -2826,32 +2593,17 @@
           "2026-12-28": 136,
           "2026-12-29": 137,
           "2026-12-30": 137,
-          "2026-12-31": 137
+          "2026-12-31": 137,
+          "2027-01-01": 137
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 134,
-          "2026-12-01": 135
+          "2026-12-01": 135,
+          "2027-01-01": 137
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Genshin Impact": {
-              "launches": 1,
-              "minutes": 174
-            },
-            "ROBLOX": {
-              "launches": 1,
-              "minutes": 204
-            }
-          },
-          "hours": [48,0,0,0,0,0,0,0,0,0,0,23,60,60,60,1,0,0,0,0,0,6,60,60],
-          "launches": 2,
-          "minutes": 378,
-          "viewer_minutes": 1037
-        },
         "2026-12": {
           "categories": {
             "Just Chatting": {
@@ -2920,7 +2672,6 @@
         "changed_at": "2026-12-24T19:10:39Z",
         "count": 77,
         "daily": {
-          "2026-12-01": 75,
           "2026-12-02": 75,
           "2026-12-03": 75,
           "2026-12-04": 75,
@@ -2950,12 +2701,13 @@
           "2026-12-28": 77,
           "2026-12-29": 77,
           "2026-12-30": 77,
-          "2026-12-31": 77
+          "2026-12-31": 77,
+          "2027-01-01": 77
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 75,
-          "2026-12-01": 75
+          "2026-12-01": 75,
+          "2027-01-01": 77
         }
       },
       "in_progress": null,
@@ -2967,7 +2719,6 @@
         "changed_at": "2026-11-17T14:10:49Z",
         "count": 229,
         "daily": {
-          "2026-12-01": 229,
           "2026-12-02": 229,
           "2026-12-03": 229,
           "2026-12-04": 229,
@@ -2997,12 +2748,13 @@
           "2026-12-28": 229,
           "2026-12-29": 229,
           "2026-12-30": 229,
-          "2026-12-31": 229
+          "2026-12-31": 229,
+          "2027-01-01": 229
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 231,
-          "2026-12-01": 229
+          "2026-12-01": 229,
+          "2027-01-01": 229
         }
       },
       "in_progress": null,
@@ -3014,7 +2766,6 @@
         "changed_at": "2026-12-30T14:33:36Z",
         "count": 204,
         "daily": {
-          "2026-12-01": 192,
           "2026-12-02": 193,
           "2026-12-03": 193,
           "2026-12-04": 193,
@@ -3044,48 +2795,17 @@
           "2026-12-28": 197,
           "2026-12-29": 201,
           "2026-12-30": 202,
-          "2026-12-31": 204
+          "2026-12-31": 204,
+          "2027-01-01": 204
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 176,
-          "2026-12-01": 192
+          "2026-12-01": 192,
+          "2027-01-01": 204
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "ELDEN RING": {
-              "launches": 10,
-              "minutes": 1102
-            },
-            "Fear & Hunger 2: Termina": {
-              "launches": 3,
-              "minutes": 452
-            },
-            "Just Chatting": {
-              "launches": 3,
-              "minutes": 291
-            },
-            "Lucky Tower Ultimate": {
-              "launches": 1,
-              "minutes": 80
-            },
-            "RV There Yet?": {
-              "launches": 2,
-              "minutes": 261
-            },
-            "The Witcher 3: Wild Hunt Remastered": {
-              "launches": 5,
-              "minutes": 624
-            }
-          },
-          "hours": [90,0,0,0,0,0,0,0,0,0,0,0,0,54,145,334,573,540,297,105,143,127,210,190],
-          "launches": 21,
-          "minutes": 2810,
-          "viewer_minutes": 26112
-        },
         "2026-12": {
           "categories": {
             "Ancient Cities": {
@@ -3424,7 +3144,6 @@
         "changed_at": "2026-12-29T21:10:03Z",
         "count": 208,
         "daily": {
-          "2026-12-01": 206,
           "2026-12-02": 206,
           "2026-12-03": 206,
           "2026-12-04": 206,
@@ -3454,92 +3173,17 @@
           "2026-12-28": 207,
           "2026-12-29": 207,
           "2026-12-30": 207,
-          "2026-12-31": 208
+          "2026-12-31": 208,
+          "2027-01-01": 208
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 201,
-          "2026-12-01": 206
+          "2026-12-01": 206,
+          "2027-01-01": 208
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "007 First Light": {
-              "launches": 1,
-              "minutes": 62
-            },
-            "CONTROL Resonant": {
-              "launches": 1,
-              "minutes": 250
-            },
-            "Clive Barker's Hellraiser: Revival": {
-              "launches": 1,
-              "minutes": 127
-            },
-            "Crimson Desert": {
-              "launches": 1,
-              "minutes": 311
-            },
-            "Grand Theft Auto V": {
-              "launches": 3,
-              "minutes": 565
-            },
-            "Grand Theft Auto: Vice City - The Definitive Edition": {
-              "launches": 4,
-              "minutes": 591
-            },
-            "HELLDIVERS 2": {
-              "launches": 1,
-              "minutes": 227
-            },
-            "Hell Let Loose": {
-              "launches": 1,
-              "minutes": 89
-            },
-            "How to Fish": {
-              "launches": 2,
-              "minutes": 589
-            },
-            "Poppy Playtime": {
-              "launches": 1,
-              "minutes": 75
-            },
-            "Poppy Playtime: Chapter 2 - Fly in a Web": {
-              "launches": 2,
-              "minutes": 397
-            },
-            "RV There Yet?": {
-              "launches": 1,
-              "minutes": 255
-            },
-            "Resonance: A Plague Tale Legacy": {
-              "launches": 1,
-              "minutes": 127
-            },
-            "Serious Sam 3: BFE": {
-              "launches": 4,
-              "minutes": 629
-            },
-            "The Game Awards": {
-              "launches": 1,
-              "minutes": 88
-            },
-            "The Sinking City 2": {
-              "launches": 1,
-              "minutes": 72
-            },
-            "Untitled Goose Game": {
-              "launches": 1,
-              "minutes": 157
-            }
-          },
-          "hours": [280,81,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,62,285,1321,1452,1083],
-          "launches": 25,
-          "minutes": 4611,
-          "viewer_minutes": 20623
-        },
         "2026-12": {
           "categories": {
             "Amnesia: The Bunker": {
@@ -3988,7 +3632,6 @@
         "changed_at": "2026-12-28T10:50:43Z",
         "count": 952,
         "daily": {
-          "2026-12-01": 946,
           "2026-12-02": 947,
           "2026-12-03": 947,
           "2026-12-04": 947,
@@ -4018,32 +3661,17 @@
           "2026-12-28": 951,
           "2026-12-29": 952,
           "2026-12-30": 952,
-          "2026-12-31": 952
+          "2026-12-31": 952,
+          "2027-01-01": 952
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 940,
-          "2026-12-01": 946
+          "2026-12-01": 946,
+          "2027-01-01": 952
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Dressmaker (2026)": {
-              "launches": 1,
-              "minutes": 111
-            },
-            "World of Warcraft": {
-              "launches": 1,
-              "minutes": 192
-            }
-          },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,60,60,56,60,24,0,0,0,0],
-          "launches": 2,
-          "minutes": 303,
-          "viewer_minutes": 4637
-        },
         "2026-12": {
           "categories": {
             "World of Warcraft": {
@@ -4078,7 +3706,6 @@
         "changed_at": "2026-12-29T19:40:45Z",
         "count": 173,
         "daily": {
-          "2026-12-01": 165,
           "2026-12-02": 165,
           "2026-12-03": 165,
           "2026-12-04": 165,
@@ -4108,40 +3735,17 @@
           "2026-12-28": 173,
           "2026-12-29": 174,
           "2026-12-30": 173,
-          "2026-12-31": 173
+          "2026-12-31": 173,
+          "2027-01-01": 173
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 161,
-          "2026-12-01": 165
+          "2026-12-01": 165,
+          "2027-01-01": 173
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Board Games": {
-              "launches": 1,
-              "minutes": 231
-            },
-            "DragonSword: Awakening": {
-              "launches": 1,
-              "minutes": 6
-            },
-            "Platform 8": {
-              "launches": 1,
-              "minutes": 90
-            },
-            "The Stanley Parable: Ultra Deluxe": {
-              "launches": 1,
-              "minutes": 109
-            }
-          },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46,80,120,99,60,31],
-          "launches": 2,
-          "minutes": 436,
-          "viewer_minutes": 925
-        },
         "2026-12": {
           "categories": {
             "Board Games": {
@@ -4265,7 +3869,6 @@
         "changed_at": "2026-12-28T21:01:57Z",
         "count": 323,
         "daily": {
-          "2026-12-01": 313,
           "2026-12-02": 314,
           "2026-12-03": 315,
           "2026-12-04": 315,
@@ -4295,52 +3898,17 @@
           "2026-12-28": 322,
           "2026-12-29": 322,
           "2026-12-30": 323,
-          "2026-12-31": 323
+          "2026-12-31": 323,
+          "2027-01-01": 323
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 304,
-          "2026-12-01": 313
+          "2026-12-01": 313,
+          "2027-01-01": 323
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Art": {
-              "launches": 17,
-              "minutes": 2156
-            },
-            "Dressmaker (2026)": {
-              "launches": 2,
-              "minutes": 262
-            },
-            "Games + Demos": {
-              "launches": 6,
-              "minutes": 937
-            },
-            "Just Chatting": {
-              "launches": 4,
-              "minutes": 488
-            },
-            "STAR WARS: Galactic Racer": {
-              "launches": 1,
-              "minutes": 222
-            },
-            "Species: Unknown": {
-              "launches": 2,
-              "minutes": 190
-            },
-            "Thief: Deadly Shadows": {
-              "launches": 1,
-              "minutes": 164
-            }
-          },
-          "hours": [434,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,340,1798,1776],
-          "launches": 30,
-          "minutes": 4421,
-          "viewer_minutes": 35121
-        },
         "2026-12": {
           "categories": {
             "Art": {
@@ -4794,7 +4362,6 @@
         "changed_at": "2026-12-28T02:00:38Z",
         "count": 83,
         "daily": {
-          "2026-12-01": 79,
           "2026-12-02": 79,
           "2026-12-03": 79,
           "2026-12-04": 80,
@@ -4824,41 +4391,30 @@
           "2026-12-28": 84,
           "2026-12-29": 83,
           "2026-12-30": 83,
-          "2026-12-31": 83
+          "2026-12-31": 83,
+          "2027-01-01": 83
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 74,
-          "2026-12-01": 79
+          "2026-12-01": 79,
+          "2027-01-01": 83
         }
       },
       "in_progress": {
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 44272
+            "sec": 44871
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3037],
-        "last_seen_at": "2026-12-31T20:50:37Z",
+        "hours_sec": [36,0,0,0,0,0,0,0,0,0,0,1635,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600],
+        "last_seen_at": "2026-12-31T21:00:36Z",
         "started_at": "2026-12-31T08:32:45Z",
         "stream_id": "319972511973",
-        "viewer_sec": 73651,
-        "viewers": 2
+        "viewer_sec": 74549,
+        "viewers": 1
       },
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Just Chatting": {
-              "launches": 16,
-              "minutes": 44662
-            }
-          },
-          "hours": [1860,1860,1860,1860,1860,1859,1860,1860,1860,1860,1866,1877,1860,1860,1860,1860,1860,1860,1860,1860,1860,1860,1860,1860],
-          "launches": 16,
-          "minutes": 44662,
-          "viewer_minutes": 47027
-        },
         "2026-12": {
           "categories": {
             "Just Chatting": {
@@ -5101,7 +4657,6 @@
         "changed_at": "2026-12-24T11:50:36Z",
         "count": 963,
         "daily": {
-          "2026-12-01": 955,
           "2026-12-02": 955,
           "2026-12-03": 956,
           "2026-12-04": 957,
@@ -5131,44 +4686,17 @@
           "2026-12-28": 963,
           "2026-12-29": 963,
           "2026-12-30": 963,
-          "2026-12-31": 963
+          "2026-12-31": 963,
+          "2027-01-01": 963
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 944,
-          "2026-12-01": 955
+          "2026-12-01": 955,
+          "2027-01-01": 963
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Baldur's Gate 3": {
-              "launches": 1,
-              "minutes": 132
-            },
-            "Chants of Sennaar": {
-              "launches": 7,
-              "minutes": 537
-            },
-            "Dead Space 2": {
-              "launches": 1,
-              "minutes": 136
-            },
-            "Silver Pines": {
-              "launches": 9,
-              "minutes": 1139
-            },
-            "The Witcher 3: Wild Hunt Remastered": {
-              "launches": 1,
-              "minutes": 109
-            }
-          },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,25,884,916,229,0,0,0,0,0,0,0],
-          "launches": 16,
-          "minutes": 2053,
-          "viewer_minutes": 50755
-        },
         "2026-12": {
           "categories": {
             "Batman: Arkham Asylum": {
@@ -5538,7 +5066,6 @@
         "changed_at": "2026-12-31T03:17:16Z",
         "count": 1063,
         "daily": {
-          "2026-12-01": 1048,
           "2026-12-02": 1048,
           "2026-12-03": 1052,
           "2026-12-04": 1053,
@@ -5568,12 +5095,13 @@
           "2026-12-28": 1059,
           "2026-12-29": 1061,
           "2026-12-30": 1062,
-          "2026-12-31": 1062
+          "2026-12-31": 1062,
+          "2027-01-01": 1063
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 1019,
-          "2026-12-01": 1048
+          "2026-12-01": 1048,
+          "2027-01-01": 1063
         }
       },
       "in_progress": {
@@ -5588,89 +5116,17 @@
           },
           {
             "game": "Scawy Game",
-            "sec": 4199
+            "sec": 4798
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3229,3037],
-        "last_seen_at": "2026-12-31T20:50:37Z",
+        "hours_sec": [36,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3229,3600],
+        "last_seen_at": "2026-12-31T21:00:36Z",
         "started_at": "2026-12-31T19:06:11Z",
         "stream_id": "317600646102",
-        "viewer_sec": 80290,
-        "viewers": 20
+        "viewer_sec": 91671,
+        "viewers": 18
       },
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Bodycam": {
-              "launches": 1,
-              "minutes": 93
-            },
-            "Counter-Strike": {
-              "launches": 5,
-              "minutes": 1620
-            },
-            "Diablo II: Resurrected": {
-              "launches": 1,
-              "minutes": 228
-            },
-            "ELDEN RING": {
-              "launches": 1,
-              "minutes": 332
-            },
-            "How to Fish": {
-              "launches": 2,
-              "minutes": 626
-            },
-            "Just Chatting": {
-              "launches": 2,
-              "minutes": 929
-            },
-            "Legend of Grimrock": {
-              "launches": 2,
-              "minutes": 777
-            },
-            "Outlast": {
-              "launches": 1,
-              "minutes": 266
-            },
-            "Outlast II": {
-              "launches": 2,
-              "minutes": 572
-            },
-            "PAYDAY 2": {
-              "launches": 1,
-              "minutes": 73
-            },
-            "R.E.P.O.": {
-              "launches": 2,
-              "minutes": 359
-            },
-            "RV There Yet?": {
-              "launches": 1,
-              "minutes": 287
-            },
-            "Red Dead Redemption II": {
-              "launches": 1,
-              "minutes": 532
-            },
-            "Species: Unknown": {
-              "launches": 4,
-              "minutes": 615
-            },
-            "The Witcher 3: Wild Hunt Remastered": {
-              "launches": 16,
-              "minutes": 5405
-            },
-            "Valheim": {
-              "launches": 8,
-              "minutes": 2129
-            }
-          },
-          "hours": [1620,1620,1620,1620,1453,1082,517,116,0,0,0,0,0,0,0,0,17,60,96,158,552,1154,1540,1620],
-          "launches": 27,
-          "minutes": 14843,
-          "viewer_minutes": 169207
-        },
         "2026-12": {
           "categories": {
             "Counter-Strike": {
@@ -6159,7 +5615,6 @@
         "changed_at": "2026-12-24T19:10:39Z",
         "count": 330,
         "daily": {
-          "2026-12-01": 328,
           "2026-12-02": 328,
           "2026-12-03": 328,
           "2026-12-04": 328,
@@ -6189,40 +5644,17 @@
           "2026-12-28": 330,
           "2026-12-29": 330,
           "2026-12-30": 330,
-          "2026-12-31": 330
+          "2026-12-31": 330,
+          "2027-01-01": 330
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 312,
-          "2026-12-01": 328
+          "2026-12-01": 328,
+          "2027-01-01": 330
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Grand Theft Auto VI": {
-              "launches": 7,
-              "minutes": 2216
-            },
-            "HELLDIVERS": {
-              "launches": 1,
-              "minutes": 231
-            },
-            "Hell Let Loose": {
-              "launches": 1,
-              "minutes": 175
-            },
-            "Red Dead Redemption II": {
-              "launches": 1,
-              "minutes": 193
-            }
-          },
-          "hours": [240,219,36,0,0,0,0,0,0,0,0,0,0,0,0,24,120,159,198,180,360,519,432,329],
-          "launches": 10,
-          "minutes": 2815,
-          "viewer_minutes": 9605
-        },
         "2026-12": {
           "categories": {
             "Human: Fall Flat": {
@@ -6265,7 +5697,6 @@
         "changed_at": "2026-12-24T19:10:39Z",
         "count": 17,
         "daily": {
-          "2026-12-01": 15,
           "2026-12-02": 15,
           "2026-12-03": 15,
           "2026-12-04": 15,
@@ -6295,28 +5726,17 @@
           "2026-12-28": 17,
           "2026-12-29": 17,
           "2026-12-30": 17,
-          "2026-12-31": 17
+          "2026-12-31": 17,
+          "2027-01-01": 17
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 8,
-          "2026-12-01": 15
+          "2026-12-01": 15,
+          "2027-01-01": 17
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Just Chatting": {
-              "launches": 5,
-              "minutes": 635
-            }
-          },
-          "hours": [0,0,3,60,60,113,76,132,179,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-          "launches": 5,
-          "minutes": 635,
-          "viewer_minutes": 968
-        },
         "2026-12": {
           "categories": {
             "Just Chatting": {
@@ -6416,7 +5836,6 @@
         "changed_at": "2026-12-31T17:10:41Z",
         "count": 137,
         "daily": {
-          "2026-12-01": 125,
           "2026-12-02": 127,
           "2026-12-03": 128,
           "2026-12-04": 128,
@@ -6446,52 +5865,17 @@
           "2026-12-28": 131,
           "2026-12-29": 131,
           "2026-12-30": 134,
-          "2026-12-31": 136
+          "2026-12-31": 136,
+          "2027-01-01": 137
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 117,
-          "2026-12-01": 125
+          "2026-12-01": 125,
+          "2027-01-01": 137
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Counter-Strike": {
-              "launches": 1,
-              "minutes": 128
-            },
-            "Dishonored": {
-              "launches": 4,
-              "minutes": 849
-            },
-            "Just Chatting": {
-              "launches": 13,
-              "minutes": 514
-            },
-            "League of Legends": {
-              "launches": 3,
-              "minutes": 552
-            },
-            "Megabonk": {
-              "launches": 1,
-              "minutes": 20
-            },
-            "S.T.A.L.K.E.R.: Call of Prypiat - Enhanced Edition": {
-              "launches": 1,
-              "minutes": 93
-            },
-            "Slay the Spire II": {
-              "launches": 1,
-              "minutes": 162
-            }
-          },
-          "hours": [29,0,0,0,0,0,0,0,0,0,0,5,70,337,440,480,380,247,66,0,31,60,102,71],
-          "launches": 10,
-          "minutes": 2319,
-          "viewer_minutes": 19977
-        },
         "2026-12": {
           "categories": {
             "Just Chatting": {
@@ -6674,7 +6058,6 @@
         "changed_at": "2026-12-24T19:10:39Z",
         "count": 413,
         "daily": {
-          "2026-12-01": 411,
           "2026-12-02": 411,
           "2026-12-03": 411,
           "2026-12-04": 411,
@@ -6704,12 +6087,13 @@
           "2026-12-28": 413,
           "2026-12-29": 413,
           "2026-12-30": 413,
-          "2026-12-31": 413
+          "2026-12-31": 413,
+          "2027-01-01": 413
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 410,
-          "2026-12-01": 411
+          "2026-12-01": 411,
+          "2027-01-01": 413
         }
       },
       "in_progress": null,
@@ -6721,7 +6105,6 @@
         "changed_at": "2026-12-24T19:10:39Z",
         "count": 51,
         "daily": {
-          "2026-12-01": 50,
           "2026-12-02": 50,
           "2026-12-03": 50,
           "2026-12-04": 50,
@@ -6751,12 +6134,13 @@
           "2026-12-28": 51,
           "2026-12-29": 51,
           "2026-12-30": 51,
-          "2026-12-31": 51
+          "2026-12-31": 51,
+          "2027-01-01": 51
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 49,
-          "2026-12-01": 50
+          "2026-12-01": 50,
+          "2027-01-01": 51
         }
       },
       "in_progress": null,
@@ -6768,7 +6152,6 @@
         "changed_at": "2026-12-24T19:00:40Z",
         "count": 164,
         "daily": {
-          "2026-12-01": 162,
           "2026-12-02": 162,
           "2026-12-03": 162,
           "2026-12-04": 162,
@@ -6798,52 +6181,17 @@
           "2026-12-28": 164,
           "2026-12-29": 164,
           "2026-12-30": 164,
-          "2026-12-31": 164
+          "2026-12-31": 164,
+          "2027-01-01": 164
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 150,
-          "2026-12-01": 162
+          "2026-12-01": 162,
+          "2027-01-01": 164
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Games + Demos": {
-              "launches": 1,
-              "minutes": 194
-            },
-            "How to Fish": {
-              "launches": 2,
-              "minutes": 581
-            },
-            "Just Chatting": {
-              "launches": 2,
-              "minutes": 217
-            },
-            "PEAK": {
-              "launches": 2,
-              "minutes": 148
-            },
-            "RV There Yet?": {
-              "launches": 2,
-              "minutes": 296
-            },
-            "Silver Pines": {
-              "launches": 11,
-              "minutes": 1611
-            },
-            "Species: Unknown": {
-              "launches": 2,
-              "minutes": 199
-            }
-          },
-          "hours": [583,380,54,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,172,489,774,771],
-          "launches": 20,
-          "minutes": 3247,
-          "viewer_minutes": 23119
-        },
         "2026-12": {
           "categories": {
             "Counter-Strike": {
@@ -7071,7 +6419,6 @@
         "changed_at": "2026-12-24T19:10:39Z",
         "count": 184,
         "daily": {
-          "2026-12-01": 182,
           "2026-12-02": 182,
           "2026-12-03": 182,
           "2026-12-04": 182,
@@ -7101,29 +6448,17 @@
           "2026-12-28": 184,
           "2026-12-29": 184,
           "2026-12-30": 184,
-          "2026-12-31": 184
+          "2026-12-31": 184,
+          "2027-01-01": 184
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 181,
-          "2026-12-01": 182
+          "2026-12-01": 182,
+          "2027-01-01": 184
         }
       },
       "in_progress": null,
-      "monthly": {
-        "2026-11": {
-          "categories": {
-            "Just Chatting": {
-              "launches": 2,
-              "minutes": 262
-            }
-          },
-          "hours": [20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,41,118,84],
-          "launches": 2,
-          "minutes": 262,
-          "viewer_minutes": 2033
-        }
-      },
+      "monthly": {},
       "recent_sessions": []
     },
     "watafakablr": {
@@ -7131,7 +6466,6 @@
         "changed_at": "2026-12-28T18:09:11Z",
         "count": 500,
         "daily": {
-          "2026-12-01": 482,
           "2026-12-02": 483,
           "2026-12-03": 483,
           "2026-12-04": 485,
@@ -7161,48 +6495,17 @@
           "2026-12-28": 498,
           "2026-12-29": 500,
           "2026-12-30": 500,
-          "2026-12-31": 500
+          "2026-12-31": 500,
+          "2027-01-01": 500
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 478,
-          "2026-12-01": 482
+          "2026-12-01": 482,
+          "2027-01-01": 500
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Black Mesa": {
-              "launches": 2,
-              "minutes": 374
-            },
-            "Broforce": {
-              "launches": 2,
-              "minutes": 411
-            },
-            "HELLDIVERS 2": {
-              "launches": 1,
-              "minutes": 226
-            },
-            "Just Chatting": {
-              "launches": 1,
-              "minutes": 88
-            },
-            "The Elder Scrolls V: Skyrim": {
-              "launches": 4,
-              "minutes": 593
-            },
-            "WARDOGS": {
-              "launches": 4,
-              "minutes": 1000
-            }
-          },
-          "hours": [35,0,0,0,0,0,0,0,0,0,0,0,0,60,164,180,134,60,170,253,448,480,468,240],
-          "launches": 13,
-          "minutes": 2692,
-          "viewer_minutes": 25665
-        },
         "2026-12": {
           "categories": {
             "Batman: Arkham Asylum": {
@@ -7517,7 +6820,6 @@
         "changed_at": "2026-12-24T19:00:40Z",
         "count": 17,
         "daily": {
-          "2026-12-01": 14,
           "2026-12-02": 15,
           "2026-12-03": 15,
           "2026-12-04": 15,
@@ -7547,28 +6849,17 @@
           "2026-12-28": 17,
           "2026-12-29": 17,
           "2026-12-30": 17,
-          "2026-12-31": 17
+          "2026-12-31": 17,
+          "2027-01-01": 17
         },
         "fail_runs": 0,
         "snapshots": {
-          "2026-11-01": 0,
-          "2026-12-01": 14
+          "2026-12-01": 14,
+          "2027-01-01": 17
         }
       },
       "in_progress": null,
       "monthly": {
-        "2026-11": {
-          "categories": {
-            "Escape from Tarkov": {
-              "launches": 20,
-              "minutes": 1471
-            }
-          },
-          "hours": [0,0,0,0,0,0,0,0,0,0,56,60,34,25,16,46,43,0,113,183,258,404,207,24],
-          "launches": 20,
-          "minutes": 1471,
-          "viewer_minutes": 1700
-        },
         "2026-12": {
           "categories": {
             "Escape from Tarkov": {
@@ -7798,6 +7089,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T20:50:37Z",
+  "updated_at": "2026-12-31T21:00:36Z",
   "viewers_since": "2026-11-02"
 }
