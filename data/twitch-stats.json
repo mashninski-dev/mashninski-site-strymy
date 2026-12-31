@@ -1803,20 +1803,7 @@
           "2026-12-01": 78
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Kingdom Come: Deliverance II",
-            "sec": 13967
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,2523,3600,3600,3600,644,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-31T10:10:44Z",
-        "started_at": "2026-12-31T06:17:57Z",
-        "stream_id": "320014580710",
-        "viewer_sec": 25914,
-        "viewers": 2
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
@@ -1825,8 +1812,8 @@
               "minutes": 77
             },
             "Kingdom Come: Deliverance II": {
-              "launches": 2,
-              "minutes": 350
+              "launches": 3,
+              "minutes": 584
             },
             "System Shock 2: 25th Anniversary Remaster": {
               "launches": 1,
@@ -1837,13 +1824,26 @@
               "minutes": 1399
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,23,81,216,406,281,214,159,145,104,123,97,60,16,0,0],
-          "launches": 13,
-          "minutes": 1924,
-          "viewer_minutes": 3451
+          "hours": [0,0,0,0,0,0,0,0,0,65,141,276,466,293,214,159,145,104,123,97,60,16,0,0],
+          "launches": 14,
+          "minutes": 2158,
+          "viewer_minutes": 3886
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Kingdom Come: Deliverance II",
+              "minutes": 234
+            }
+          ],
+          "ended_at": "2026-12-31T10:11:57Z",
+          "hours": [0,0,0,0,0,0,0,0,0,42,60,60,60,12,0,0,0,0,0,0,0,0,0,0],
+          "started_at": "2026-12-31T06:17:57Z",
+          "viewer_minutes": 435,
+          "viewers_last": 2
+        },
         {
           "categories": [
             {
@@ -3470,14 +3470,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 2235
+            "sec": 2403
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,1591,644,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-31T10:10:44Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,1591,812,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-31T10:13:32Z",
         "started_at": "2026-12-31T09:33:29Z",
         "stream_id": "317564078677",
-        "viewer_sec": 9020,
+        "viewer_sec": 9860,
         "viewers": 5
       },
       "monthly": {
@@ -4823,14 +4823,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 5879
+            "sec": 6047
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,644,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2026-12-31T10:10:44Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,812,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2026-12-31T10:13:32Z",
         "started_at": "2026-12-31T08:32:45Z",
         "stream_id": "319972511973",
-        "viewer_sec": 6005,
+        "viewer_sec": 6341,
         "viewers": 2
       },
       "monthly": {
@@ -7820,6 +7820,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T10:10:44Z",
+  "updated_at": "2026-12-31T10:13:32Z",
   "viewers_since": "2026-11-02"
 }
