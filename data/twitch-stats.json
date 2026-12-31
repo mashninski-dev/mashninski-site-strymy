@@ -3416,19 +3416,6 @@
           "started_at": "2026-11-30T17:15:51Z",
           "viewer_minutes": 1165,
           "viewers_last": 4
-        },
-        {
-          "categories": [
-            {
-              "game": "RV There Yet?",
-              "minutes": 15
-            }
-          ],
-          "ended_at": "2026-11-30T17:14:14Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,14,0,0,0],
-          "started_at": "2026-11-30T16:59:04Z",
-          "viewer_minutes": 11,
-          "viewers_last": 1
         }
       ]
     },
@@ -4836,14 +4823,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 31076
+            "sec": 31677
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,3600,3600,3600,3600,3600,3600,3600,641,0,0,0],
-        "last_seen_at": "2026-12-31T17:10:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1635,3600,3600,3600,3600,3600,3600,3600,3600,1242,0,0,0],
+        "last_seen_at": "2026-12-31T17:20:42Z",
         "started_at": "2026-12-31T08:32:45Z",
         "stream_id": "319972511973",
-        "viewer_sec": 54092,
+        "viewer_sec": 55895,
         "viewers": 3
       },
       "monthly": {
@@ -7042,19 +7029,6 @@
           "started_at": "2026-11-30T17:12:34Z",
           "viewer_minutes": 2007,
           "viewers_last": 10
-        },
-        {
-          "categories": [
-            {
-              "game": "RV There Yet?",
-              "minutes": 6
-            }
-          ],
-          "ended_at": "2026-11-30T17:11:24Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0],
-          "started_at": "2026-11-30T17:05:14Z",
-          "viewer_minutes": 5,
-          "viewers_last": 1
         }
       ]
     },
@@ -7829,6 +7803,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T17:10:41Z",
+  "updated_at": "2026-12-31T17:20:42Z",
   "viewers_since": "2026-11-02"
 }
