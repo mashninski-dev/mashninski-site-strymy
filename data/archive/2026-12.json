@@ -2325,8 +2325,8 @@
       "added_at": "2026-09-11",
       "categories": {
         "Counter-Strike": {
-          "launches": 4,
-          "minutes": 1486
+          "launches": 5,
+          "minutes": 1849
         },
         "Demonologist": {
           "launches": 3,
@@ -2353,8 +2353,8 @@
           "minutes": 962
         },
         "Path of Exile 2": {
-          "launches": 8,
-          "minutes": 2255
+          "launches": 9,
+          "minutes": 2401
         },
         "Red Dead Redemption II": {
           "launches": 3,
@@ -2388,9 +2388,9 @@
       "display_name": "ShagraeL_BY",
       "followers_end": null,
       "followers_start": 1048,
-      "hours": [1500,1496,1440,1389,1322,1101,832,330,93,59,0,0,0,0,0,0,0,45,60,60,117,421,1215,1472],
-      "launches": 25,
-      "minutes": 12953,
+      "hours": [1560,1556,1500,1449,1382,1161,848,330,93,59,0,0,0,0,0,0,0,45,60,60,117,433,1275,1532],
+      "launches": 26,
+      "minutes": 13461,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -2543,9 +2543,15 @@
           "ended_at": "2026-12-30T02:47:51Z",
           "started_at": "2026-12-29T19:16:40Z",
           "viewer_minutes": 3945
+        },
+        {
+          "duration_min": 508,
+          "ended_at": "2026-12-31T03:15:42Z",
+          "started_at": "2026-12-30T18:47:52Z",
+          "viewer_minutes": 5325
         }
       ],
-      "viewer_minutes": 166745
+      "viewer_minutes": 172070
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -3149,5 +3155,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-31T01:03:23Z"
+  "updated_at": "2026-12-31T03:17:16Z"
 }

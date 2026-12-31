@@ -4554,6 +4554,21 @@
       "display_name": "ShagraeL_BY",
       "history": [
         {
+          "duration_min": 508,
+          "ended_at": "2026-12-31T03:15:42Z",
+          "game": "Path of Exile 2",
+          "source": "vod",
+          "started_at": "2026-12-30T18:47:52Z",
+          "stream_id": "319828134759",
+          "title": "Апошняя PoE у гэтым годзе від Іринка подруга",
+          "vod": {
+            "gone": false,
+            "id": "2973322278",
+            "seen_at": "2026-12-31T03:17:17Z",
+            "url": "https://www.twitch.tv/videos/2973322278"
+          }
+        },
+        {
           "duration_min": 451,
           "ended_at": "2026-12-30T02:47:51Z",
           "game": "PRAGMATA",
@@ -4837,44 +4852,29 @@
             "seen_at": "2026-12-10T02:05:35Z",
             "url": "https://www.twitch.tv/videos/2954069961"
           }
-        },
-        {
-          "duration_min": 489,
-          "ended_at": "2026-12-09T02:35:55Z",
-          "game": "Red Dead Redemption II",
-          "source": "vod",
-          "started_at": "2026-12-08T18:27:05Z",
-          "stream_id": "319727622246",
-          "title": "Артурчык робіць піў-піў (першае праходжанне) від Іринка подруга",
-          "vod": {
-            "gone": false,
-            "id": "2953073387",
-            "seen_at": "2026-12-09T02:37:46Z",
-            "url": "https://www.twitch.tv/videos/2953073387"
-          }
         }
       ],
       "last_stream": {
-        "duration_min": 451,
-        "ended_at": "2026-12-30T02:47:51Z",
-        "game": "PRAGMATA",
+        "duration_min": 508,
+        "ended_at": "2026-12-31T03:15:42Z",
+        "game": "Path of Exile 2",
         "source": "vod",
-        "started_at": "2026-12-29T19:16:40Z",
-        "stream_id": "319953213541",
-        "title": "ШІ здаровага чалавека від Іринка подруга",
+        "started_at": "2026-12-30T18:47:52Z",
+        "stream_id": "319828134759",
+        "title": "Апошняя PoE у гэтым годзе від Іринка подруга",
         "vod": {
           "gone": false,
-          "id": "2972388105",
-          "seen_at": "2026-12-30T02:50:03Z",
-          "url": "https://www.twitch.tv/videos/2972388105"
+          "id": "2973322278",
+          "seen_at": "2026-12-31T03:17:17Z",
+          "url": "https://www.twitch.tv/videos/2973322278"
         }
       },
       "live": {
-        "game": "Path of Exile 2",
-        "since": "2026-12-30T18:47:52Z",
-        "stream_id": "319828134759",
-        "title": "Апошняя PoE у гэтым годзе від Іринка подруга",
-        "viewers": 14
+        "game": null,
+        "since": null,
+        "stream_id": null,
+        "title": null,
+        "viewers": null
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/11188f41-2c6e-4943-ac26-61949d8c42fe-profile_image-300x300.png",
@@ -6372,5 +6372,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-31T03:00:41Z"
+  "updated_at": "2026-12-31T03:17:16Z"
 }

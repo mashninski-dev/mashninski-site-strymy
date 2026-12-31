@@ -4797,14 +4797,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 153483
+            "sec": 153882
           }
         ],
-        "hours_sec": [7200,7200,7200,7200,7200,7200,4237,3600,3600,3600,3600,5246,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
-        "last_seen_at": "2026-12-31T03:10:37Z",
+        "hours_sec": [7200,7200,7200,7200,7200,7200,4636,3600,3600,3600,3600,5246,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200],
+        "last_seen_at": "2026-12-31T03:17:16Z",
         "started_at": "2026-12-29T08:32:34Z",
         "stream_id": "319945745381",
-        "viewer_sec": 168801,
+        "viewer_sec": 169200,
         "viewers": 1
       },
       "monthly": {
@@ -5496,8 +5496,8 @@
     },
     "shagrael_by": {
       "followers": {
-        "changed_at": "2026-12-29T01:30:37Z",
-        "count": 1062,
+        "changed_at": "2026-12-31T03:17:16Z",
+        "count": 1063,
         "daily": {
           "2026-12-01": 1048,
           "2026-12-02": 1048,
@@ -5537,24 +5537,7 @@
           "2026-12-01": 1048
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Counter-Strike",
-            "sec": 21766
-          },
-          {
-            "game": "Path of Exile 2",
-            "sec": 8399
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,637,0,0,0,0,0,0,0,0,0,0,0,0,0,0,728,3600,3600],
-        "last_seen_at": "2026-12-31T03:10:37Z",
-        "started_at": "2026-12-30T18:47:52Z",
-        "stream_id": "319828134759",
-        "viewer_sec": 315263,
-        "viewers": 14
-      },
+      "in_progress": null,
       "monthly": {
         "2026-11": {
           "categories": {
@@ -5631,8 +5614,8 @@
         "2026-12": {
           "categories": {
             "Counter-Strike": {
-              "launches": 4,
-              "minutes": 1486
+              "launches": 5,
+              "minutes": 1849
             },
             "Demonologist": {
               "launches": 3,
@@ -5659,8 +5642,8 @@
               "minutes": 962
             },
             "Path of Exile 2": {
-              "launches": 8,
-              "minutes": 2255
+              "launches": 9,
+              "minutes": 2401
             },
             "Red Dead Redemption II": {
               "launches": 3,
@@ -5691,13 +5674,30 @@
               "minutes": 502
             }
           },
-          "hours": [1500,1496,1440,1389,1322,1101,832,330,93,59,0,0,0,0,0,0,0,45,60,60,117,421,1215,1472],
-          "launches": 25,
-          "minutes": 12953,
-          "viewer_minutes": 166745
+          "hours": [1560,1556,1500,1449,1382,1161,848,330,93,59,0,0,0,0,0,0,0,45,60,60,117,433,1275,1532],
+          "launches": 26,
+          "minutes": 13461,
+          "viewer_minutes": 172070
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Counter-Strike",
+              "minutes": 363
+            },
+            {
+              "game": "Path of Exile 2",
+              "minutes": 146
+            }
+          ],
+          "ended_at": "2026-12-31T03:15:42Z",
+          "hours": [60,60,60,60,60,60,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,60,60],
+          "started_at": "2026-12-30T18:47:52Z",
+          "viewer_minutes": 5325,
+          "viewers_last": 14
+        },
         {
           "categories": [
             {
@@ -7807,6 +7807,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-31T03:10:37Z",
+  "updated_at": "2026-12-31T03:17:16Z",
   "viewers_since": "2026-11-02"
 }
