@@ -3333,11 +3333,11 @@
         }
       },
       "live": {
-        "game": null,
-        "since": null,
-        "stream_id": null,
-        "title": null,
-        "viewers": null
+        "game": "Just Chatting",
+        "since": "2026-12-31T09:33:29Z",
+        "stream_id": "317564078677",
+        "title": "[BLR] Вынікі 2026",
+        "viewers": 0
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e1336d7b-9cd5-4ce0-8926-c76bed69befd-profile_image-300x300.png",
@@ -6372,5 +6372,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2026-12-31T09:10:36Z"
+  "updated_at": "2026-12-31T09:33:57Z"
 }
