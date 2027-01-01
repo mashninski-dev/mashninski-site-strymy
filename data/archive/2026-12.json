@@ -2384,6 +2384,10 @@
           "launches": 1,
           "minutes": 384
         },
+        "Just Chatting": {
+          "launches": 1,
+          "minutes": 20
+        },
         "Legend of Grimrock": {
           "launches": 5,
           "minutes": 1421
@@ -2393,12 +2397,16 @@
           "minutes": 962
         },
         "Path of Exile 2": {
-          "launches": 9,
-          "minutes": 2401
+          "launches": 10,
+          "minutes": 2415
         },
         "Red Dead Redemption II": {
           "launches": 3,
           "minutes": 1643
+        },
+        "Scawy Game": {
+          "launches": 2,
+          "minutes": 460
         },
         "Species: Unknown": {
           "launches": 1,
@@ -2416,9 +2424,21 @@
           "launches": 2,
           "minutes": 438
         },
+        "The Long Dark": {
+          "launches": 1,
+          "minutes": 110
+        },
         "The Witcher 3: Wild Hunt Remastered": {
           "launches": 4,
           "minutes": 1937
+        },
+        "Tormented Souls": {
+          "launches": 1,
+          "minutes": 487
+        },
+        "Trash Day": {
+          "launches": 1,
+          "minutes": 360
         },
         "Valheim": {
           "launches": 1,
@@ -2428,9 +2448,9 @@
       "display_name": "ShagraeL_BY",
       "followers_end": 1063,
       "followers_start": 1048,
-      "hours": [1560,1556,1500,1449,1382,1161,848,330,93,59,0,0,0,0,0,0,0,45,60,60,117,433,1275,1532],
-      "launches": 26,
-      "minutes": 13461,
+      "hours": [1620,1616,1560,1509,1442,1221,908,390,153,119,60,60,60,60,60,60,60,105,120,120,177,493,1347,1592],
+      "launches": 27,
+      "minutes": 14913,
       "prev_broadcast_at": null,
       "prev_ended_at": "2026-12-01T02:51:01Z",
       "sessions": [
@@ -2589,9 +2609,15 @@
           "ended_at": "2026-12-31T03:15:42Z",
           "started_at": "2026-12-30T18:47:52Z",
           "viewer_minutes": 5325
+        },
+        {
+          "duration_min": 1452,
+          "ended_at": "2027-01-01T19:18:13Z",
+          "started_at": "2026-12-31T19:06:11Z",
+          "viewer_minutes": 24544
         }
       ],
-      "viewer_minutes": 172070
+      "viewer_minutes": 196614
     },
     "sla5her_by": {
       "added_at": "2026-10-08",
@@ -3201,5 +3227,5 @@
       "viewer_minutes": 1460
     }
   },
-  "updated_at": "2026-12-31T21:00:36Z"
+  "updated_at": "2027-01-01T19:20:07Z"
 }

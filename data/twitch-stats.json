@@ -3655,15 +3655,15 @@
           },
           {
             "game": "Just Chatting",
-            "sec": 9595
+            "sec": 10161
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,1305,3600,3600,3600,3600,3600,3600,3600,641,0],
-        "last_seen_at": "2027-01-01T19:10:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,1305,3600,3600,3600,3600,3600,3600,3600,1207,0],
+        "last_seen_at": "2027-01-01T19:20:07Z",
         "started_at": "2027-01-01T11:38:15Z",
         "stream_id": "316553972842",
-        "viewer_sec": 124044,
-        "viewers": 4
+        "viewer_sec": 126025,
+        "viewers": 3
       },
       "monthly": {
         "2026-12": {
@@ -3831,15 +3831,15 @@
         "categories": [
           {
             "game": "Art",
-            "sec": 621
+            "sec": 1187
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,621,0],
-        "last_seen_at": "2027-01-01T19:10:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1187,0],
+        "last_seen_at": "2027-01-01T19:20:07Z",
         "started_at": "2027-01-01T19:00:20Z",
         "stream_id": "317664332756",
-        "viewer_sec": 2583,
-        "viewers": 9
+        "viewer_sec": 8809,
+        "viewers": 13
       },
       "monthly": {
         "2026-12": {
@@ -4324,14 +4324,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 124676
+            "sec": 125242
           }
         ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5235,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4241,3600],
-        "last_seen_at": "2027-01-01T19:10:41Z",
+        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,5235,7200,7200,7200,7200,7200,7200,7200,7200,7200,7200,4807,3600],
+        "last_seen_at": "2027-01-01T19:20:07Z",
         "started_at": "2026-12-31T08:32:45Z",
         "stream_id": "319972511973",
-        "viewer_sec": 165158,
+        "viewer_sec": 165724,
         "viewers": 1
       },
       "monthly": {
@@ -5011,44 +5011,7 @@
           "2027-01-01": 1063
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Path of Exile 2",
-            "sec": 868
-          },
-          {
-            "game": "Just Chatting",
-            "sec": 1199
-          },
-          {
-            "game": "Scawy Game",
-            "sec": 13808
-          },
-          {
-            "game": "Trash Day",
-            "sec": 21593
-          },
-          {
-            "game": "Scawy Game",
-            "sec": 13802
-          },
-          {
-            "game": "The Long Dark",
-            "sec": 6602
-          },
-          {
-            "game": "Tormented Souls",
-            "sec": 28798
-          }
-        ],
-        "hours_sec": [3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3600,3870,3600],
-        "last_seen_at": "2027-01-01T19:10:41Z",
-        "started_at": "2026-12-31T19:06:11Z",
-        "stream_id": "317600646102",
-        "viewer_sec": 1461809,
-        "viewers": 24
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
@@ -5072,6 +5035,10 @@
               "launches": 1,
               "minutes": 384
             },
+            "Just Chatting": {
+              "launches": 1,
+              "minutes": 20
+            },
             "Legend of Grimrock": {
               "launches": 5,
               "minutes": 1421
@@ -5081,12 +5048,16 @@
               "minutes": 962
             },
             "Path of Exile 2": {
-              "launches": 9,
-              "minutes": 2401
+              "launches": 10,
+              "minutes": 2415
             },
             "Red Dead Redemption II": {
               "launches": 3,
               "minutes": 1643
+            },
+            "Scawy Game": {
+              "launches": 2,
+              "minutes": 460
             },
             "Species: Unknown": {
               "launches": 1,
@@ -5104,22 +5075,71 @@
               "launches": 2,
               "minutes": 438
             },
+            "The Long Dark": {
+              "launches": 1,
+              "minutes": 110
+            },
             "The Witcher 3: Wild Hunt Remastered": {
               "launches": 4,
               "minutes": 1937
+            },
+            "Tormented Souls": {
+              "launches": 1,
+              "minutes": 487
+            },
+            "Trash Day": {
+              "launches": 1,
+              "minutes": 360
             },
             "Valheim": {
               "launches": 1,
               "minutes": 502
             }
           },
-          "hours": [1560,1556,1500,1449,1382,1161,848,330,93,59,0,0,0,0,0,0,0,45,60,60,117,433,1275,1532],
-          "launches": 26,
-          "minutes": 13461,
-          "viewer_minutes": 172070
+          "hours": [1620,1616,1560,1509,1442,1221,908,390,153,119,60,60,60,60,60,60,60,105,120,120,177,493,1347,1592],
+          "launches": 27,
+          "minutes": 14913,
+          "viewer_minutes": 196614
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Path of Exile 2",
+              "minutes": 14
+            },
+            {
+              "game": "Just Chatting",
+              "minutes": 20
+            },
+            {
+              "game": "Scawy Game",
+              "minutes": 230
+            },
+            {
+              "game": "Trash Day",
+              "minutes": 360
+            },
+            {
+              "game": "Scawy Game",
+              "minutes": 230
+            },
+            {
+              "game": "The Long Dark",
+              "minutes": 110
+            },
+            {
+              "game": "Tormented Souls",
+              "minutes": 487
+            }
+          ],
+          "ended_at": "2027-01-01T19:18:13Z",
+          "hours": [60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,72,60],
+          "started_at": "2026-12-31T19:06:11Z",
+          "viewer_minutes": 24544,
+          "viewers_last": 24
+        },
         {
           "categories": [
             {
@@ -5788,15 +5808,15 @@
           },
           {
             "game": "Minecraft",
-            "sec": 4203
+            "sec": 4769
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2431,3600,641,0],
-        "last_seen_at": "2027-01-01T19:10:41Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2431,3600,1207,0],
+        "last_seen_at": "2027-01-01T19:20:07Z",
         "started_at": "2027-01-01T17:19:29Z",
         "stream_id": "319850643303",
-        "viewer_sec": 60556,
-        "viewers": 12
+        "viewer_sec": 67914,
+        "viewers": 14
       },
       "monthly": {
         "2026-12": {
@@ -5952,27 +5972,6 @@
           "started_at": "2026-12-02T10:19:05Z",
           "viewer_minutes": 819,
           "viewers_last": 2
-        },
-        {
-          "categories": [
-            {
-              "game": "League of Legends",
-              "minutes": 7
-            },
-            {
-              "game": "Just Chatting",
-              "minutes": 10
-            },
-            {
-              "game": "League of Legends",
-              "minutes": 182
-            }
-          ],
-          "ended_at": "2026-12-01T19:12:24Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,60,60,60,12,0],
-          "started_at": "2026-12-01T15:53:42Z",
-          "viewer_minutes": 1192,
-          "viewers_last": 6
         }
       ]
     },
@@ -6999,6 +6998,6 @@
       ]
     }
   },
-  "updated_at": "2027-01-01T19:10:41Z",
+  "updated_at": "2027-01-01T19:20:07Z",
   "viewers_since": "2026-11-02"
 }
