@@ -1118,7 +1118,20 @@
           "2027-01-01": 58
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "The Blood of Dawnwalker",
+            "sec": 24
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T11:06:01Z",
+        "started_at": "2027-01-02T11:05:37Z",
+        "stream_id": "319998261605",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-12": {
           "categories": {
@@ -1545,14 +1558,14 @@
         "categories": [
           {
             "game": "Kingdom Come: Deliverance II",
-            "sec": 5933
+            "sec": 6247
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2286,3600,47,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T11:00:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2286,3600,361,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T11:06:01Z",
         "started_at": "2027-01-02T09:21:54Z",
         "stream_id": "319858390503",
-        "viewer_sec": 6250,
+        "viewer_sec": 6564,
         "viewers": 1
       },
       "monthly": {
@@ -4326,14 +4339,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 8871
+            "sec": 9185
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,47,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T11:00:47Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,361,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T11:06:01Z",
         "started_at": "2027-01-02T08:32:56Z",
         "stream_id": "319858124391",
-        "viewer_sec": 9472,
+        "viewer_sec": 9786,
         "viewers": 1
       },
       "monthly": {
@@ -6977,6 +6990,6 @@
       ]
     }
   },
-  "updated_at": "2027-01-02T11:00:47Z",
+  "updated_at": "2027-01-02T11:06:01Z",
   "viewers_since": "2026-11-02"
 }
