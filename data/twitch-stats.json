@@ -1109,14 +1109,14 @@
         "categories": [
           {
             "game": "The Blood of Dawnwalker",
-            "sec": 9299
+            "sec": 9899
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,3263,3600,2436,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T13:40:36Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,3263,3600,3036,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T13:50:36Z",
         "started_at": "2027-01-02T11:05:37Z",
         "stream_id": "319998261605",
-        "viewer_sec": 56582,
+        "viewer_sec": 60782,
         "viewers": 7
       },
       "monthly": {
@@ -4313,14 +4313,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 18460
+            "sec": 19060
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,3600,3600,2436,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T13:40:36Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,3600,3600,3036,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T13:50:36Z",
         "started_at": "2027-01-02T08:32:56Z",
         "stream_id": "319858124391",
-        "viewer_sec": 21454,
+        "viewer_sec": 22054,
         "viewers": 1
       },
       "monthly": {
@@ -5934,23 +5934,6 @@
           "started_at": "2026-12-04T09:06:20Z",
           "viewer_minutes": 599,
           "viewers_last": 7
-        },
-        {
-          "categories": [
-            {
-              "game": "Just Chatting",
-              "minutes": 182
-            },
-            {
-              "game": "League of Legends",
-              "minutes": 23
-            }
-          ],
-          "ended_at": "2026-12-02T13:43:59Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,41,60,60,44,0,0,0,0,0,0,0],
-          "started_at": "2026-12-02T10:19:05Z",
-          "viewer_minutes": 819,
-          "viewers_last": 2
         }
       ]
     },
@@ -6951,6 +6934,6 @@
       ]
     }
   },
-  "updated_at": "2027-01-02T13:40:36Z",
+  "updated_at": "2027-01-02T13:50:36Z",
   "viewers_since": "2026-11-02"
 }
