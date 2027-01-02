@@ -1541,7 +1541,20 @@
           "2027-01-01": 81
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Kingdom Come: Deliverance II",
+            "sec": 31
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,31,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T09:22:25Z",
+        "started_at": "2027-01-02T09:21:54Z",
+        "stream_id": "319858390503",
+        "viewer_sec": 0,
+        "viewers": 0
+      },
       "monthly": {
         "2026-12": {
           "categories": {
@@ -4313,14 +4326,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 2869
+            "sec": 2969
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,1245,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T09:20:45Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,1345,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T09:22:25Z",
         "started_at": "2027-01-02T08:32:56Z",
         "stream_id": "319858124391",
-        "viewer_sec": 3470,
+        "viewer_sec": 3570,
         "viewers": 1
       },
       "monthly": {
@@ -6964,6 +6977,6 @@
       ]
     }
   },
-  "updated_at": "2027-01-02T09:20:45Z",
+  "updated_at": "2027-01-02T09:22:25Z",
   "viewers_since": "2026-11-02"
 }
