@@ -1077,8 +1077,8 @@
     },
     "dzed_ahey": {
       "followers": {
-        "changed_at": "2026-12-29T00:16:45Z",
-        "count": 58,
+        "changed_at": "2027-01-02T11:50:43Z",
+        "count": 59,
         "daily": {
           "2026-12-03": 55,
           "2026-12-04": 55,
@@ -1122,15 +1122,15 @@
         "categories": [
           {
             "game": "The Blood of Dawnwalker",
-            "sec": 2099
+            "sec": 2706
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2099,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T11:40:36Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2706,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T11:50:43Z",
         "started_at": "2027-01-02T11:05:37Z",
         "stream_id": "319998261605",
-        "viewer_sec": 6997,
-        "viewers": 7
+        "viewer_sec": 10639,
+        "viewers": 5
       },
       "monthly": {
         "2026-12": {
@@ -1495,19 +1495,6 @@
           "started_at": "2026-12-03T08:36:32Z",
           "viewer_minutes": 1766,
           "viewers_last": 2
-        },
-        {
-          "categories": [
-            {
-              "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-              "minutes": 198
-            }
-          ],
-          "ended_at": "2026-12-02T11:43:21Z",
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,35,60,60,43,0,0,0,0,0,0,0,0,0],
-          "started_at": "2026-12-02T08:25:06Z",
-          "viewer_minutes": 1601,
-          "viewers_last": 8
         }
       ]
     },
@@ -1558,14 +1545,14 @@
         "categories": [
           {
             "game": "Kingdom Come: Deliverance II",
-            "sec": 8322
+            "sec": 8929
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2286,3600,2436,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T11:40:36Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2286,3600,3043,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T11:50:43Z",
         "started_at": "2027-01-02T09:21:54Z",
         "stream_id": "319858390503",
-        "viewer_sec": 8639,
+        "viewer_sec": 9246,
         "viewers": 1
       },
       "monthly": {
@@ -4339,14 +4326,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 11260
+            "sec": 11867
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,2436,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T11:40:36Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,3043,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T11:50:43Z",
         "started_at": "2027-01-02T08:32:56Z",
         "stream_id": "319858124391",
-        "viewer_sec": 12457,
+        "viewer_sec": 13064,
         "viewers": 1
       },
       "monthly": {
@@ -6990,6 +6977,6 @@
       ]
     }
   },
-  "updated_at": "2027-01-02T11:40:36Z",
+  "updated_at": "2027-01-02T11:50:43Z",
   "viewers_since": "2026-11-02"
 }
