@@ -1105,20 +1105,7 @@
           "2027-01-01": 58
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "The Blood of Dawnwalker",
-            "sec": 12908
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,3263,3600,3600,2445,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T14:40:45Z",
-        "started_at": "2027-01-02T11:05:37Z",
-        "stream_id": "319998261605",
-        "viewer_sec": 76426,
-        "viewers": 5
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
@@ -1143,9 +1130,34 @@
           "launches": 5,
           "minutes": 413,
           "viewer_minutes": 2196
+        },
+        "2027-01": {
+          "categories": {
+            "The Blood of Dawnwalker": {
+              "launches": 1,
+              "minutes": 215
+            }
+          },
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,60,60,41,0,0,0,0,0,0],
+          "launches": 1,
+          "minutes": 215,
+          "viewer_minutes": 1275
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "The Blood of Dawnwalker",
+              "minutes": 215
+            }
+          ],
+          "ended_at": "2027-01-02T14:40:53Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,60,60,41,0,0,0,0,0,0],
+          "started_at": "2027-01-02T11:05:37Z",
+          "viewer_minutes": 1275,
+          "viewers_last": 5
+        },
         {
           "categories": [
             {
@@ -4313,14 +4325,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 22069
+            "sec": 22179
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,3600,3600,3600,2445,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T14:40:45Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,3600,3600,3600,2555,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T14:42:35Z",
         "started_at": "2027-01-02T08:32:56Z",
         "stream_id": "319858124391",
-        "viewer_sec": 25063,
+        "viewer_sec": 25173,
         "viewers": 1
       },
       "monthly": {
@@ -5763,7 +5775,20 @@
           "2027-01-01": 137
         }
       },
-      "in_progress": null,
+      "in_progress": {
+        "categories": [
+          {
+            "game": "Just Chatting",
+            "sec": 83
+          }
+        ],
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,83,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T14:42:35Z",
+        "started_at": "2027-01-02T14:41:12Z",
+        "stream_id": "317669241300",
+        "viewer_sec": 83,
+        "viewers": 1
+      },
       "monthly": {
         "2026-12": {
           "categories": {
@@ -6934,6 +6959,6 @@
       ]
     }
   },
-  "updated_at": "2027-01-02T14:40:45Z",
+  "updated_at": "2027-01-02T14:42:35Z",
   "viewers_since": "2026-11-02"
 }

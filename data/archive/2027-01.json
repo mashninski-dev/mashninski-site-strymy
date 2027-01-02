@@ -43,16 +43,29 @@
     },
     "dzed_ahey": {
       "added_at": "2026-09-11",
-      "categories": {},
+      "categories": {
+        "The Blood of Dawnwalker": {
+          "launches": 1,
+          "minutes": 215
+        }
+      },
       "display_name": "Dzed_Ahey",
       "followers_end": null,
       "followers_start": 58,
-      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
-      "launches": 0,
-      "minutes": 0,
+      "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,60,60,41,0,0,0,0,0,0],
+      "launches": 1,
+      "minutes": 215,
       "prev_broadcast_at": null,
-      "prev_ended_at": null,
-      "sessions": []
+      "prev_ended_at": "2026-12-26T14:27:15Z",
+      "sessions": [
+        {
+          "duration_min": 215,
+          "ended_at": "2027-01-02T14:40:53Z",
+          "started_at": "2027-01-02T11:05:37Z",
+          "viewer_minutes": 1275
+        }
+      ],
+      "viewer_minutes": 1275
     },
     "dzedmaksim": {
       "added_at": "2026-09-11",
@@ -472,5 +485,5 @@
       "sessions": []
     }
   },
-  "updated_at": "2027-01-02T11:57:57Z"
+  "updated_at": "2027-01-02T14:42:35Z"
 }
