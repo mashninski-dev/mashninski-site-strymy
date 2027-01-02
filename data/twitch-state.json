@@ -990,7 +990,7 @@
         "since": "2027-01-02T16:08:34Z",
         "stream_id": "320044636518",
         "title": "Чакаем Люсію ⌚️ | Grand Theft Auto VI",
-        "viewers": 8
+        "viewers": 11
       },
       "missing_runs": 0,
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d6cbe77c-dfc8-48ef-9775-ed4b867e195f-profile_image-300x300.png",
@@ -5261,14 +5261,19 @@
       "display_name": "thelelyskek",
       "history": [
         {
-          "duration_min": 183,
-          "ended_at": "2027-01-02T17:43:56Z",
+          "duration_min": 181,
+          "ended_at": "2027-01-02T17:42:12Z",
           "game": "Minecraft",
-          "source": "observed",
+          "source": "vod",
           "started_at": "2027-01-02T14:41:12Z",
           "stream_id": "317669241300",
           "title": "[BEL/ENG] Поўны анбілівабал!",
-          "vod": null
+          "vod": {
+            "gone": false,
+            "id": "2975881883",
+            "seen_at": "2027-01-02T18:10:38Z",
+            "url": "https://www.twitch.tv/videos/2975881883"
+          }
         },
         {
           "duration_min": 472,
@@ -5497,14 +5502,19 @@
         }
       ],
       "last_stream": {
-        "duration_min": 183,
-        "ended_at": "2027-01-02T17:43:56Z",
+        "duration_min": 181,
+        "ended_at": "2027-01-02T17:42:12Z",
         "game": "Minecraft",
-        "source": "observed",
+        "source": "vod",
         "started_at": "2027-01-02T14:41:12Z",
         "stream_id": "317669241300",
         "title": "[BEL/ENG] Поўны анбілівабал!",
-        "vod": null
+        "vod": {
+          "gone": false,
+          "id": "2975881883",
+          "seen_at": "2027-01-02T18:10:38Z",
+          "url": "https://www.twitch.tv/videos/2975881883"
+        }
       },
       "live": {
         "game": null,
@@ -6452,5 +6462,5 @@
       "user_id": "1211332409"
     }
   },
-  "updated_at": "2027-01-02T18:00:39Z"
+  "updated_at": "2027-01-02T18:10:36Z"
 }
