@@ -1545,15 +1545,15 @@
         "categories": [
           {
             "game": "Kingdom Come: Deliverance II",
-            "sec": 31
+            "sec": 527
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,31,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T09:22:25Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,527,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T09:30:41Z",
         "started_at": "2027-01-02T09:21:54Z",
         "stream_id": "319858390503",
-        "viewer_sec": 0,
-        "viewers": 0
+        "viewer_sec": 248,
+        "viewers": 1
       },
       "monthly": {
         "2026-12": {
@@ -4326,14 +4326,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 2969
+            "sec": 3465
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,1345,0,0,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T09:22:25Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,1841,0,0,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T09:30:41Z",
         "started_at": "2027-01-02T08:32:56Z",
         "stream_id": "319858124391",
-        "viewer_sec": 3570,
+        "viewer_sec": 4066,
         "viewers": 1
       },
       "monthly": {
@@ -6977,6 +6977,6 @@
       ]
     }
   },
-  "updated_at": "2027-01-02T09:22:25Z",
+  "updated_at": "2027-01-02T09:30:41Z",
   "viewers_since": "2026-11-02"
 }
