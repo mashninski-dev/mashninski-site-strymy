@@ -1122,15 +1122,15 @@
         "categories": [
           {
             "game": "The Blood of Dawnwalker",
-            "sec": 2706
+            "sec": 3140
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,2706,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T11:50:43Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,3140,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T11:57:57Z",
         "started_at": "2027-01-02T11:05:37Z",
         "stream_id": "319998261605",
-        "viewer_sec": 10639,
-        "viewers": 5
+        "viewer_sec": 13243,
+        "viewers": 7
       },
       "monthly": {
         "2026-12": {
@@ -1541,20 +1541,7 @@
           "2027-01-01": 81
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Kingdom Come: Deliverance II",
-            "sec": 8929
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,2286,3600,3043,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T11:50:43Z",
-        "started_at": "2027-01-02T09:21:54Z",
-        "stream_id": "319858390503",
-        "viewer_sec": 9246,
-        "viewers": 1
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
@@ -1583,17 +1570,30 @@
         "2027-01": {
           "categories": {
             "Kingdom Come: Deliverance II": {
-              "launches": 1,
-              "minutes": 152
+              "launches": 2,
+              "minutes": 306
             }
           },
-          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,60,60,29,0,0,0],
-          "launches": 1,
-          "minutes": 152,
-          "viewer_minutes": 233
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,38,60,56,0,0,3,60,60,29,0,0,0],
+          "launches": 2,
+          "minutes": 306,
+          "viewer_minutes": 392
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Kingdom Come: Deliverance II",
+              "minutes": 154
+            }
+          ],
+          "ended_at": "2027-01-02T11:56:16Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,38,60,56,0,0,0,0,0,0,0,0,0],
+          "started_at": "2027-01-02T09:21:54Z",
+          "viewer_minutes": 159,
+          "viewers_last": 1
+        },
         {
           "categories": [
             {
@@ -4326,14 +4326,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 11867
+            "sec": 12301
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,3043,0,0,0,0,0,0,0,0,0],
-        "last_seen_at": "2027-01-02T11:50:43Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,3477,0,0,0,0,0,0,0,0,0],
+        "last_seen_at": "2027-01-02T11:57:57Z",
         "started_at": "2027-01-02T08:32:56Z",
         "stream_id": "319858124391",
-        "viewer_sec": 13064,
+        "viewer_sec": 13498,
         "viewers": 1
       },
       "monthly": {
@@ -6977,6 +6977,6 @@
       ]
     }
   },
-  "updated_at": "2027-01-02T11:50:43Z",
+  "updated_at": "2027-01-02T11:57:57Z",
   "viewers_since": "2026-11-02"
 }
