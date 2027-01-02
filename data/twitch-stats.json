@@ -764,15 +764,15 @@
         "categories": [
           {
             "game": "Grand Theft Auto VI",
-            "sec": 5523
+            "sec": 5722
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3086,2437,0,0,0],
-        "last_seen_at": "2027-01-02T17:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3086,2636,0,0,0],
+        "last_seen_at": "2027-01-02T17:43:56Z",
         "started_at": "2027-01-02T16:08:34Z",
         "stream_id": "320044636518",
-        "viewer_sec": 27030,
-        "viewers": 6
+        "viewer_sec": 28124,
+        "viewers": 5
       },
       "monthly": {
         "2026-12": {
@@ -4338,14 +4338,14 @@
         "categories": [
           {
             "game": "Just Chatting",
-            "sec": 32861
+            "sec": 33060
           }
         ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,3600,3600,3600,3600,3600,3600,2437,0,0,0],
-        "last_seen_at": "2027-01-02T17:40:37Z",
+        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,1624,3600,3600,3600,3600,3600,3600,3600,3600,2636,0,0,0],
+        "last_seen_at": "2027-01-02T17:43:56Z",
         "started_at": "2027-01-02T08:32:56Z",
         "stream_id": "319858124391",
-        "viewer_sec": 35855,
+        "viewer_sec": 36054,
         "viewers": 1
       },
       "monthly": {
@@ -5788,24 +5788,7 @@
           "2027-01-01": 137
         }
       },
-      "in_progress": {
-        "categories": [
-          {
-            "game": "Just Chatting",
-            "sec": 1765
-          },
-          {
-            "game": "Minecraft",
-            "sec": 9000
-          }
-        ],
-        "hours_sec": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1128,3600,3600,2437,0,0,0],
-        "last_seen_at": "2027-01-02T17:40:37Z",
-        "started_at": "2027-01-02T14:41:12Z",
-        "stream_id": "317669241300",
-        "viewer_sec": 96299,
-        "viewers": 6
-      },
+      "in_progress": null,
       "monthly": {
         "2026-12": {
           "categories": {
@@ -5830,21 +5813,38 @@
         "2027-01": {
           "categories": {
             "Just Chatting": {
-              "launches": 1,
-              "minutes": 41
+              "launches": 2,
+              "minutes": 70
             },
             "Minecraft": {
-              "launches": 1,
-              "minutes": 431
+              "launches": 2,
+              "minutes": 584
             }
           },
-          "hours": [60,60,60,60,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,41,60,60,60],
-          "launches": 1,
-          "minutes": 472,
-          "viewer_minutes": 4994
+          "hours": [60,60,60,60,12,0,0,0,0,0,0,0,0,0,0,0,0,19,60,60,85,60,60,60],
+          "launches": 2,
+          "minutes": 655,
+          "viewer_minutes": 6619
         }
       },
       "recent_sessions": [
+        {
+          "categories": [
+            {
+              "game": "Just Chatting",
+              "minutes": 29
+            },
+            {
+              "game": "Minecraft",
+              "minutes": 153
+            }
+          ],
+          "ended_at": "2027-01-02T17:43:56Z",
+          "hours": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,60,60,44,0,0,0],
+          "started_at": "2027-01-02T14:41:12Z",
+          "viewer_minutes": 1625,
+          "viewers_last": 6
+        },
         {
           "categories": [
             {
@@ -6976,6 +6976,6 @@
       ]
     }
   },
-  "updated_at": "2027-01-02T17:40:37Z",
+  "updated_at": "2027-01-02T17:43:56Z",
   "viewers_since": "2026-11-02"
 }
